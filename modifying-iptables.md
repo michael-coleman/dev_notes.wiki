@@ -1,0 +1,64 @@
+[Back to home](Home.md)
+
+## configuring iptables rules
+
+Here is a good [article on how to configure iptables](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04)
+
+To see current iptable rules
+~~~~
+sudo iptables -L
+~~~~
+From man page: -L, --list [chain]
+              List all rules in the selected chain.  If no chain is selected, all chains are listed. Like every other iptables
+              command, it applies to the specified table (filter is the default)
+
+We can see the output in a format that reflects the commands necessary to enable each rule and policy by instead using the -S flag:
+~~~~
+sudo iptables -S
+~~~~
+In other words, To replicate the configuration, we'd just need to type sudo iptables followed by each of the lines in the output. 
+
+If you do have rules in place and wish to scrap them and start over, you can flush the current rules by typing:
+(NOTE - THIS DID NOT WORK FOR ME - IT DID THE EXACT OPPOSITE AND ADDED DOZENS OF STRICT RULES AND TOTALLY LOCKED SERVER DOWN)
+~~~~
+sudo iptables -F
+~~~~
+
+## Adding new rules - basic structure and syntax
+
+To add a new rule temporarily commands have following syntax:
+~~~~
+iptables [-t table] {-A|-C|-D} chain rule-specification
+~~~~
+If no table is specified (and its usually not) default table of `filter` is used
+So an actual rule command looks like:
+~~~~
+$ sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+~~~~
+
+`-A` flag appends a rule to the end of a chain. This is the portion of the command that tells iptables that we wish to add a new rule, that we want that rule added to the end of the chain, and that the chain we want to operate on is the INPUT chain.
+
+`* -j ACCEPT`: This specifies the target of matching packets. Here, we tell iptables that packets that match the preceding criteria should be accepted and allowed through.
+
+We can see the changes if we list the rules:
+~~~~
+sudo iptables -L
+~~~~
+
+## More parameters
+-p tcp: This option matches packets if the protocol being used is TCP. This is a connection-based protocol that will be used by most applications because it allows for reliable communication.
+--dport: This option is available if the -p tcp flag is given. It gives a further requirement of matching the destination port for the matching packet.
+e.g.
+~~~~
+sudo iptables -A INPUT -p tcp --dport 80 -j ACCEPT
+~~~~
+ matches for TCP packets destined for port x.
+
+### Allow all incoming connections
+Run the following. It'll insert the rule at the top of your iptables and will allow all traffic unless subsequently handled by another rule.
+~~~~
+iptables -I INPUT -j ACCEPT
+~~~~
+There is  **more allow all rules** at [this superuser.com post](http://superuser.com/questions/634469/need-iptables-rule-to-accept-all-incoming-traffic)
+
+
