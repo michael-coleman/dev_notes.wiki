@@ -2,10 +2,12 @@
 
 ## Displaying phperrors
 
-In order to display errors in php, you need to turn on error reporting in 2 locations
+The directives which control displaying errors in php, are in 2 locations:
 
 * **`php.ini`** i.e. need to set certain directives in "Error reporting" section of `php.ini`
 * In the script itself
+
+Obviously the `php.ini` has priority and in order to display errors - **`php.ini` must be configured to allow error reporting**
 
 location in Ubuntu:
 ~~~~
@@ -13,8 +15,21 @@ location in Ubuntu:
 ~~~~
 If you open and read php.ini - its pretty well commented
 
-## Displaying Errors - Option 1, per directives
+## Modifying **php.ini**
+
+### Displaying Errors - Option 1, modify individual directives in `php.ini`
 Open `php.ini` and reconfigure appropriate directives (these values shoud be checked)
 ~~~~
-display_errors 
+display_errors  - (Im not sure what exact syntax - but its documented)
 ~~~~
+
+### Displaying Errors - Option 2, Replace `php.ini-production` with `php.ini-development`
+For development environments its better to turn on error reporting permanantly - to show errors with meaningful messages.
+location of development version in ubuntu
+~~~~
+/usr/share/php5/
+~~~~
+
+
+
+  
