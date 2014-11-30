@@ -32,8 +32,10 @@ display_errors  - (Im not sure what exact syntax - but its documented)
 For development environments its better to turn on error reporting permanantly - to show errors with meaningful messages.
 location of development version in ubuntu
 ~~~~
-/usr/share/php5/
+/usr/share/php5/php.ini-development
 ~~~~
+**Make a backup copy of original `php.ini`**
+Replace original "production `php.ini` with development version
 
 
 
