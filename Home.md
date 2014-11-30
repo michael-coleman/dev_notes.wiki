@@ -16,17 +16,5 @@
 * [Display Errors in PHP](php-errors.md) - Display PHP Errors to screen
 
 **********
-Note: in order to display errors in php, you need to set certain directives in "Error reporting" section of `php.ini`
-location in Ubuntu:
-~~~~
-/etc/php5/apache2/php.ini
-~~~~
-If you open and read php.ini - its pretty well commented
-
-## Displaying Errors - Option 1, per directives
-Open `php.ini` and reconfigure appropriate directives (these values shoud be checked)
-~~~~
-display_errors 
-~~~~
 
 
