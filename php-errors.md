@@ -40,6 +40,6 @@ Replace original "production `php.ini` with development version
 *******
 ## Resources
 
-[good explanation Stackoverflow](http://stackoverflow.com/questions/845021/how-to-get-useful-error-messages-in-php)
-[official php docs](http://php.net/manual/en/errorfunc.configuration.php#ini.error-reporting)
+* [good explanation Stackoverflow](http://stackoverflow.com/questions/845021/how-to-get-useful-error-messages-in-php)
+* [official php docs](http://php.net/manual/en/errorfunc.configuration.php#ini.error-reporting)
   
