@@ -6,8 +6,13 @@ The directives which control displaying errors in php, are in 2 locations:
 
 * **`php.ini`** i.e. need to set certain directives in "Error reporting" section of `php.ini`
 * In the script itself
+(Obviously the `php.ini` has priority)
 
-Obviously the `php.ini` has priority and in order to display errors - **`php.ini` must be configured to allow error reporting**
+## Quick overview
+To to display errors:
+
+*  **`php.ini` must be configured to allow error reporting**
+* If `php.ini` is modified - apache2 server must be restarted to re-parse config
 
 location in Ubuntu:
 ~~~~
