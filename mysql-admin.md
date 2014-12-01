@@ -9,7 +9,7 @@
 * configure `/etc/mysql/my.ini` - or what ever config file is - to allow remote connections
 * Restart mysql
 * Open firewall
-* Assign user with remote host access permissions - usually from within phpmyadmin
+* Assign user with remote host access permissions -** NOTE: when modifying privileges with  phpmyadmin need to reload the privileges before they can take effect e.g. `FLUSH PRIVILEDGES`**
 
 **Note:** users permissions should be such that they cant see/interfere with other databases on the server
 
