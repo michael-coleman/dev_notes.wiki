@@ -10,3 +10,6 @@
 * Restart mysql
 * Open firewall
 * Assign user with remote host access permissions - usually from within phpmyadmin
+
+**Note:** users permissions should be such that they cant see/interfere with other databases on the server
+see thread here for more info <http://dba.stackexchange.com/questions/72142/how-do-i-allow-remote-mysql-access-to-all-users>
