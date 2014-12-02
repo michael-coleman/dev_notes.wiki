@@ -38,7 +38,7 @@
 
 to grep into a directory recursively (and show the line numbers) :
 ~~~~
-$ grep -nr text-tosearch /folderpath
+$ grep -nr textToSearch /folderpath
 ~~~~
 
 
