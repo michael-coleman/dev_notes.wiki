@@ -1,8 +1,20 @@
 # Personal dev docs
 
+**********
+
+# Server Config
+
+********
+
+## Configuring Apache2
+
+* [configuring /etc/hosts](etc-hosts.md) - Configuring `/etc/hosts`  with example
+
+
 ********
 
 ## Configuring firewall on Ubuntu server
+
 
 * [introduction ufw and iptables](iptables-ufw-overview.md) - intro
 * [modifying iptables rules](modifying-iptables.md) - configuring iptables
