@@ -13,7 +13,7 @@ Need to **insert** not append rule:
 ~~~~
 sudo iptables -I INPUT -p tcp -m state --state NEW,ESTABLISHED -m tcp --dport 3306 -j ACCEPT
 ~~~~
--  
+.  
 Not sure how secure this is so security needs to be considered, i.e.
 
 * open port only on "as needed basis"  for mysql sessions.  
