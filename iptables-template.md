@@ -3,8 +3,8 @@
 ## This is set of iptables rules that provide a pretty standard firewall setup.
 
 ## one off rule to allow remote mysql - connections 
-Note: `my.cnf` and DBMS user accounts etc will also need to be configured to allow this
-This doesn't work
+Note: `my.cnf` and DBMS user accounts etc will also need to be configured to allow this.  
+NOTE: This doesn't work
 
 ~~sudo iptables -A INPUT -p tcp -m state --state NEW,ESTABLISHED -m tcp --dport 3306 -j ACCEPT~~
 
