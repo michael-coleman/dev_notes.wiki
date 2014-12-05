@@ -1,9 +1,5 @@
 # Personal dev docs
 
-**********
-
-# Server Config
-
 ********
 
 ## Configuring Apache2
