@@ -22,7 +22,9 @@
 * [iptables rules template code](iptables-template.md) - example template code for iptables config
 
 ********
+## PHP
 
+* [php home](php-home.md) - Home - All PHP documentation
 ## Display PHP Errors to screen (for use in development environment only)
 
 * [Display Errors in PHP](php-errors.md) - Display PHP Errors to screen
