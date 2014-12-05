@@ -10,4 +10,4 @@
 
 ## X-debug
 
-[how to setup x debug](xdebug-setup.md) - how to setup
+* [how to setup x debug](xdebug-setup.md) - how to setup
