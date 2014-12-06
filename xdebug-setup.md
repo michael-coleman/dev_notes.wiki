@@ -26,7 +26,7 @@ if not installed run:
 sudo apt-get install php5-xdebug
 ```
 
-Check `php-xdebug` module is being loaded 
+## Check `php-xdebug` module is being loaded 
 load instance of `phpinfo.php` in browser
 
 ************
