@@ -40,12 +40,16 @@ execute a page with phpinfo(); PHP function and make sure that you have Xdebug e
 
 ![xdebug config2](http://wiki.eclipse.org/images/b/be/PHP_INI2.png)
   
-
-**as well as the php-xdebug.ini should be  showing in the Additional .ini files parsed** - i.e. the `xdebug.ini` config is being read in by the php engine 
-
-
-
-
+## Make sure xdebug.ini file is being parsed by the php engine 
+in the `phpinfo()` output, the `php-xdebug.ini` should be  showing in the Additional .ini files parsed.
+alternatively, use:
+```
+~$ php --ini
+```
+and you should see:
+```
+/etc/php5/cli/conf.d/20-xdebug.ini
+```
 
 ************
 
