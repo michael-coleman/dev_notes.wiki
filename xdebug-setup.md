@@ -16,8 +16,17 @@ Before seting up xdebug you should consider that the following steps are involve
 * Set up PHP storm - to use zero configuration debugging -  (I believe) this allows for browsing to different URI's during debugging?
 
 *************
-## Check current status of xdebug
+## Check current install / config status of xdebug
 
+```
+~$ dpkg -l | grep xdebug
+```
+if not installed run:
+```
+sudo apt-get install php5-xdebug
+```
+
+Check `php-xdebug` module is being loaded 
 load instance of `phpinfo.php` in browser
 
 ************
