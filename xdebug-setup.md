@@ -24,20 +24,6 @@ as per the debian/ubuntu package config.
 
 From my experience this config does not work, and instructions on how to get up and running are below in this article
 
-*********
-## Overview of steps
-Before seting up xdebug you should consider that the following steps are involved and have varying importance:
-
-* install xdebug
-* configure php.ini - which may involve creating a xdebug specific "sub .ini"
-* address "error message" - where (I believe) the xdebug creator states that the package maintainers are reporting a "false positive message"
-* load PHP 
-* maybe look into old OS file - to see if xdebug config settings are in there
-* check output using phpinfo e.g.
-    - xdebug module should be showing in the "loaded modules section"
-    - xdebug section - should show all correct specific details
-* Set up PHP storm - to use zero configuration debugging -  (I believe) this allows for browsing to different URI's during debugging?
-
 *************
 ##  install  xdebug
 
@@ -76,8 +62,17 @@ and you should see:
 
 ************
 
-## Make sure the xdebug.ini is properly configured
-In order to config 
+## Provide correct `.ini` config details
+
+This basic config file wil get xdebug working (it can be customised further as per requirements)
+Always look through the php.ini and ensure that any reference to Zend Debugger is also commented out.
+```
+# Added for xdebug
+zend_extension="/usr/lib/php5/20100525/xdebug.so"
+xdebug.remote_enable=1
+xdebug.remote_handler=dbgp xdebug.remote_mode=req
+xdebug.remote_host=127.0.0.1 xdebug.remote_port=9000
+```
 
 
 
