@@ -16,18 +16,30 @@ Before seting up xdebug you should consider that the following steps are involve
 * Set up PHP storm - to use zero configuration debugging -  (I believe) this allows for browsing to different URI's during debugging?
 
 *************
-## Check current install / config status of xdebug
+##  install  xdebug
 
+First **check to see if xdebug is installed**
 ```
 ~$ dpkg -l | grep xdebug
 ```
 if not installed run:
 ```
-sudo apt-get install php5-xdebug
+sudo apt-get install php5-xdebug![zoho-crm-logo.png](https://bitbucket.org/repo/aGdbeL/images/1304135988-zoho-crm-logo.png)
 ```
 
+************
+## Check config status of xdebug
+
 ## Check `php-xdebug` module is being loaded 
-load instance of `phpinfo.php` in browser
+
+execute a page with phpinfo(); PHP function and make sure that you have Xdebug extension enabled. The xdebug section of the document with the installed version should be available.
+
+should look like:
+
+
+
+
+
 
 ************
 
