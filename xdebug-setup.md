@@ -1,6 +1,6 @@
 [Bsck to home](Home.md) | [php-home](php-home.md)
 
-# Setting up xdebug
+# Setting up xdebug on ubuntu
 
 ## Overview of steps
 Before seting up xdebug you should consider that the following steps are involved and have varying importance:
@@ -14,6 +14,9 @@ Before seting up xdebug you should consider that the following steps are involve
     - xdebug module should be showing in the "loaded modules section"
     - xdebug section - should show all correct specific details
 * Set up PHP storm - to use zero configuration debugging -  (I believe) this allows for browsing to different URI's during debugging?
+
+*************
+## Check current status of xdebug
 
 ## Xdebug phpmodule install and config
 
