@@ -4,8 +4,14 @@
 Note: you will have to setup xdebug in the following order
 
 * install xdebug
-* configure php.ini 
+* configure php.ini - which may involve creating a xdebug specific "sub .ini"
+* address "error message" - where (I believe) the xdebug creator states that the package maintainers are reporting a "false positive message"
 * load PHP 
+* maybe look into old OS file - to see if xdebug config settings are in there
+* check output using phpinfo e.g.
+    - xdebug module should be showing in the "loaded modules section"
+    - xdebug section - should show all correct specific details
+* Set up PHP storm - to use zero configuration debugging -  (I believe) this allows for browsing to different URI's during debugging?
 
 ## Xdebug phpmodule install and config
 
