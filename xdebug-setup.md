@@ -34,12 +34,14 @@ sudo apt-get install php5-xdebug
 
 execute a page with phpinfo(); PHP function and make sure that you have Xdebug extension enabled. The xdebug section of the document with the installed version should be available.
 
-Basically should look like:  
+## The output for a properly configured xdebug install will look like (varies depending on setup):  
 
 ![xdebug config](http://confluence.jetbrains.com/download/attachments/37238246/xdebug_phpinfo.png)  
 
 ![xdebug config2](http://wiki.eclipse.org/images/b/be/PHP_INI2.png)
   
+
+**as well as the php-xdebug.ini should be  showing in the Additional .ini files parsed** - i.e. the `xdebug.ini` config is being read in by the php engine 
 
 
 
@@ -47,10 +49,9 @@ Basically should look like:
 
 ************
 
+## Make sure the xdebug.ini is properly configured
+In order to config 
 
-## Xdebug phpmodule install and config
-
-## On Ubuntu 14.04
 
 
 
@@ -58,11 +59,6 @@ Basically should look like:
 
 ## Phpstorm config
 
-
-**********
-
-## Using
-
-
+see using xdebug with phpstorm page for this
 
 
