@@ -11,8 +11,7 @@ According to the xdebug creator, this is a mistake on the part of the debian pac
 
 > Note: You should ignore any prompts to add "extension=xdebug.so" to php.ini — this will cause problems.
 
-When you install xdebug from ubuntu package repositories, it does seem to come configured this way,
-i.e. , if you:
+When you install xdebug from ubuntu package repositories, it seems its default config is:
 ```
 ~$ cat /etc/php5/cli/conf.d/20-xdebug.ini
 ```
@@ -22,7 +21,7 @@ zend_extension=xdebug.so
 ```
 as per the debian/ubuntu package config.
 
-From my experience this config does not work, and instructions on how to get up and running are below in this article
+From my experience (so far) this config does seem to work - and default config can basically be left alone 
 
 *************
 ##  install  xdebug
@@ -78,20 +77,19 @@ should return nothing and
 
 basic xdebug .ini file
 ```
-# zend_extension=xdebug.so   -- this is commented (or removed)
+# Xdebug extension binary
+zend_extension=xdebug.so  
+# Alternative binary
+# zend_extension="/usr/lib/php5/20100525/xdebug.so"
 
-# Added for xdebug
-# I suspect this is correct - possibly check though
-zend_extension="/usr/lib/php5/20100525/xdebug.so"
-
+# Configs
 xdebug.remote_enable=1
 xdebug.remote_handler=dbgp xdebug.remote_mode=req
 xdebug.remote_host=127.0.0.1 xdebug.remote_port=9000
-
 xdebug.remote_host=localhost
 xdebug.remote_connect_back=on
 
-; Settings per Jeffrey Way laracasts tut
+# Settings per Jeffrey Way laracasts tut
 xdebug.remote_autostart=1
 xdebug.profiler_enable=1
 xdebug.idekey=PHPSTORM
