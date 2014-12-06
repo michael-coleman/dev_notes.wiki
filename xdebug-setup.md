@@ -18,6 +18,11 @@ Before seting up xdebug you should consider that the following steps are involve
 *************
 ## Check current status of xdebug
 
+load instance of `phpinfo.php` in browser
+
+************
+
+
 ## Xdebug phpmodule install and config
 
 ## On Ubuntu 14.04
