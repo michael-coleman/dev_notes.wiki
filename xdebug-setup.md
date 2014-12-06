@@ -24,7 +24,7 @@ First **check to see if xdebug is installed**
 ```
 if not installed run:
 ```
-sudo apt-get install php5-xdebug![zoho-crm-logo.png](https://bitbucket.org/repo/aGdbeL/images/1304135988-zoho-crm-logo.png)
+sudo apt-get install php5-xdebug
 ```
 
 ************
@@ -34,8 +34,9 @@ sudo apt-get install php5-xdebug![zoho-crm-logo.png](https://bitbucket.org/repo/
 
 execute a page with phpinfo(); PHP function and make sure that you have Xdebug extension enabled. The xdebug section of the document with the installed version should be available.
 
-should look like:
+should look like:  
 
+![xdebug config](http://confluence.jetbrains.com/download/attachments/50497722/xdebug_phpinfo.png)
 
 
 
