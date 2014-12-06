@@ -59,6 +59,6 @@ In order to config
 
 ## Phpstorm config
 
-see using xdebug with phpstorm page for this
+see [using xdebug with phpstorm](phpstorm-debugging.md) page for this
 
 
