@@ -2,6 +2,29 @@
 
 # Setting up xdebug on ubuntu
 
+Note: on "zend_extension" issue.  
+When you install xdebug from command line, you will likely get a message along the lines: 
+
+>  You need to add "extension=xdebug.so" to php.ini 
+
+According to the xdebug creator, this is a mistake on the part of the debian package maintainers. See [official xdebug install page](http://xdebug.org/docs/install), from creator:  
+
+> Note: You should ignore any prompts to add "extension=xdebug.so" to php.ini — this will cause problems.
+
+When you install xdebug from ubuntu package repositories, it does seem to come configured this way,
+i.e. , if you:
+```
+~$ cat /etc/php5/cli/conf.d/20-xdebug.ini
+```
+output will be 
+```
+zend_extension=xdebug.so
+```
+as per the debian/ubuntu package config.
+
+From my experience this config does not work, and instructions on how to get up and running are below in this article
+
+*********
 ## Overview of steps
 Before seting up xdebug you should consider that the following steps are involved and have varying importance:
 
