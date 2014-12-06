@@ -66,7 +66,7 @@ and you should see:
 
 *******
 
-### **Update:** Phpstorm 8 seems to pass  basic configuration flags to php when it runs xdebug - which seems to provide the necessary config details. If "extra" config details are needed then the below config process may be needed.
+### **Update:** Phpstorm 8 seems to pass  basic configuration flags to php when it runs xdebug - which seems to provide the necessary config details (as well as the URL of the script to be debugged). If "extra" config details are needed then the below config process may be needed.
 
 *******
 This basic config file wil get xdebug working (it can be customised further as per requirements).  
@@ -81,10 +81,21 @@ basic xdebug .ini file
 # zend_extension=xdebug.so   -- this is commented (or removed)
 
 # Added for xdebug
+# I suspect this is correct - possibly check though
 zend_extension="/usr/lib/php5/20100525/xdebug.so"
+
 xdebug.remote_enable=1
 xdebug.remote_handler=dbgp xdebug.remote_mode=req
 xdebug.remote_host=127.0.0.1 xdebug.remote_port=9000
+
+xdebug.remote_host=localhost
+xdebug.remote_connect_back=on
+
+; Settings per Jeffrey Way laracasts tut
+xdebug.remote_autostart=1
+xdebug.profiler_enable=1
+xdebug.idekey=PHPSTORM
+
 ```
 ## Now restart Apache.
 ```
