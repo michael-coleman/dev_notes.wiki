@@ -11,3 +11,9 @@ first make sure [xdebug is setup](xdebug-setup.md)
 * goto **settings** >> **languages and frameworks** >> PHP (top parent level item) >> Select  `...` to browse for interpreter.  
 * On ubuntu it usually picks up where php binary is located. (you  can check where PHP binary is with `~$ which php`
  
+*************
+
+## Resources
+A great tutorial on getting setup with xdebug and phpstorm is laracasts - (as well as other phpstorm stuff)
+
+* [Laracasts - how to be awesome in phpstorm](https://laracasts.com/series/how-to-be-awesome-in-phpstorm)
