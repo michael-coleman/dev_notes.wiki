@@ -1,0 +1,20 @@
+[Back to home](Home.md)
+
+# Managing packages in Ubuntu
+
+*****************
+## How to see whether a package is currently installed.
+
+e.g. to see what `php` packages are installed
+```
+~$  dpkg -l | grep php
+```
+
+Or can use
+```
+~$ dpkg --get-selections | grep php
+```
+From man dpkg
+--get-selections [package-name-pattern...]
+              Get list of package selections, and write it to stdout. Without a pattern, non-installed packages (i.e. those which  have  been  previously
+              purged) will not be shown.
