@@ -64,18 +64,27 @@ and you should see:
 
 ## Provide correct `.ini` config details
 
-This basic config file wil get xdebug working (it can be customised further as per requirements)
-Always look through the php.ini and ensure that any reference to Zend Debugger is also commented out.
+This basic config file wil get xdebug working (it can be customised further as per requirements).  
+look through the php.ini and ensure that any reference to Zend Debugger is also commented out. e.g.  
 ```
+grep -n zend_extension /etc/php5/cli/php.ini
+```
+should return nothing and 
+
+basic xdebug .ini file
+```
+# zend_extension=xdebug.so   -- this is commented (or removed)
+
 # Added for xdebug
 zend_extension="/usr/lib/php5/20100525/xdebug.so"
 xdebug.remote_enable=1
 xdebug.remote_handler=dbgp xdebug.remote_mode=req
 xdebug.remote_host=127.0.0.1 xdebug.remote_port=9000
 ```
-
-
-
+## Now restart Apache.
+```
+~$ sudo service apache2 restart
+```
 
 *************
 
