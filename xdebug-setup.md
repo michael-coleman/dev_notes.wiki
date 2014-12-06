@@ -69,4 +69,5 @@ see [using xdebug with phpstorm](phpstorm-debugging.md) page for this
 ## Resources
 The following resources were helpful in writing this guide
 
+* [laracasts - GOOD general phpstorm tut.](https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/19)
 
