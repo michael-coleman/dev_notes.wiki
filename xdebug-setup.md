@@ -34,9 +34,12 @@ sudo apt-get install php5-xdebug
 
 execute a page with phpinfo(); PHP function and make sure that you have Xdebug extension enabled. The xdebug section of the document with the installed version should be available.
 
-should look like:  
+Basically should look like:  
 
-![xdebug config](http://confluence.jetbrains.com/download/attachments/50497722/xdebug_phpinfo.png)
+![xdebug config](http://confluence.jetbrains.com/download/attachments/37238246/xdebug_phpinfo.png)  
+
+![xdebug config2](http://wiki.eclipse.org/images/b/be/PHP_INI2.png)
+  
 
 
 
