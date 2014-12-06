@@ -64,6 +64,8 @@ and you should see:
 
 ## Provide correct `.ini` config details
 
+**Update:** Phpstorm 8 seems to pass  basic configuration flags to php when it runs xdebug - which seems to provide the necessary config details. If "extra" config details are needed then the below config process may be needed.
+
 This basic config file wil get xdebug working (it can be customised further as per requirements).  
 look through the php.ini and ensure that any reference to Zend Debugger is also commented out. e.g.  
 ```
