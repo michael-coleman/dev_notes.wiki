@@ -17,5 +17,5 @@ first make sure [xdebug is setup](xdebug-setup.md)
 A great tutorial on getting setup with xdebug and phpstorm is laracasts - (as well as other phpstorm stuff)
 
 * [Laracasts - introduction to xdebug and debugging SINGLE SCRIPTS](https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/19)
-* [Laracasts - how to DEBUG APPLICATIONS](https://laracasts.com/series/how-to-be-awesome-in-phpstorm)
+* [Laracasts - how to DEBUG APPLICATIONS](https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/20)
 * [Laracasts - how to be awesome in phpstorm - GENERAL TUTORIAL SERIES](https://laracasts.com/series/how-to-be-awesome-in-phpstorm)
