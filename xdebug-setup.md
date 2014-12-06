@@ -65,4 +65,8 @@ In order to config
 
 see [using xdebug with phpstorm](phpstorm-debugging.md) page for this
 
+********
+## Resources
+The following resources were helpful in writing this guide
+
 
