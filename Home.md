@@ -41,5 +41,5 @@ $ grep -nr textToSearch /folderpath
 
 ## Ubuntu How to's
 
-* [Package management](ubuntu-packages.md) - managing packages
+* [Package management](ubuntu-packages.md) - managing packages (including how to show if a package is installed)
 
