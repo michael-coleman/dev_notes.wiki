@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [php-home](php-home.md)
+[Back to home](Home.md) | [php-directory](php.md)
 
 # setting up Debugging with Phpstorm
 
