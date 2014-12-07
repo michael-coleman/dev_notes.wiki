@@ -2,6 +2,8 @@
 
 # Configuring Apache2 Virtual Hosts
 
+Note good digital ocean tutorial here:  
+<https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts>
 ***********
 
 Folder with `virtual host` files to be configured
@@ -38,11 +40,6 @@ $ sudo service apache2 restart
         # However, you must set it for any further virtual host explicitly.
         #ServerName www.example.com
 
-        # IMPORTANT NOTE:
-        # This quotenowsoftware.co.nz /etc/hosts and virtual host setup
-        # is just temporary to allow wordpresses url system to function 
-        # so wordpress will function long enough to change url to "thequotenow.co.nz"
-
         ServerAdmin webmaster@localhost
         ServerName thequotenow.co.nz
         ServerAlias www.thequotenow.co.nz
@@ -74,3 +71,13 @@ $ sudo service apache2 restart
 # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
                                  
 ```
+Note: There are example of more simplfied vitualhost config files available on the web - but I find they generally dont work.
+particurly need to add the following
+
+```
+                AllowOverride All 
+                Allow from all
+                # New Directive (apparently) needed from apache 2.4.3 onwards
+                Require all granted
+```
+
