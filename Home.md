@@ -36,7 +36,7 @@
 ********** 
 ## Security
 
-* [Security](security.md)
+* [SSH-keys](ssh-keys.md) - How to setup SSH keys
 
 ********
 ## Shell Tools
