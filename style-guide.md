@@ -107,5 +107,5 @@ Where format is **`.<module>-<submodule>`**
 .is-btn-active {}
 .is-panel-collapsed {}
 ```
-
+NOTE: if state is applicable to module - then module gets included in class name e.g  **`.is-btn-active`**
 
