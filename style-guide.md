@@ -118,3 +118,9 @@ NOTE: if state is applicable to module - then module gets included in class name
 
 .theme-border {}
 ```
+in case of hierarchy e.g. font 
+```
+.font-1 {}
+.font-2 {}
+```
+
