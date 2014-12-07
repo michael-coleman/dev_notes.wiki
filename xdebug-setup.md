@@ -115,19 +115,12 @@ xdebug.remote_mode=req
 # xdebug has 2 options
 #
 # 1.  With a static IP/single developer
-#
-
-using xdebug.remote_connect_back=on - this may be required to open xdebug to remote connections/control - be  
-# careful, this means other people can debug your server too while it is enabled
-# 2. With an unknown IP/multiple developers
-# xdebug.remote_connect_back=1
-
-by specifying the address/hostname of authorised remotes users - e.g. xdebug.remote_host=localhost
-#
 # xdebug.remote_host=localhost
 xdebug.remote_host=127.0.0.1
 
-
+# 2. With an unknown IP/multiple developers 
+# to use uncomment xdebug.remote_connect_back
+# xdebug.remote_connect_back=1
 
 
 # Settings per Jeffrey Way laracasts tut
