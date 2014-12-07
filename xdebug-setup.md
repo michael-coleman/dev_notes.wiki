@@ -83,8 +83,8 @@ Also, if running a single script, the URL of the script to be debugged is passed
 
 *******
 ## Check Zend Debugger is not being loaded
-Not sure how to do this? It seems to be a problem other people have had, and recommend to watch out for.
-My experience has been that it hasn't been a problem - i.e. I have searched the **development** `/etc/php5/apache2/php.ini` - and no reference to "zend" - maybe php just has no debugger by default so its not a problem.
+Others have complained , butI have generally not had any problems with this, if problems 
+there is info on this at <https://www.jetbrains.com/phpstorm/webhelp/configuring-xdebug.html>
 
 ## example xdebug cd /etc.ini file - use lines as needed
 ```
