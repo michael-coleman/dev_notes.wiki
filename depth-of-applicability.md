@@ -41,7 +41,7 @@ example with HTML - `.nav li { float: left; }`
     <li><a href="">........</a></li>
 </ul>
 ```
-if need to modify to..... e.g.
+if need to modify to nested dropdown..... e.g.
 ```
 #!html
 <ul class="nav">
