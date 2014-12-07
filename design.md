@@ -12,3 +12,4 @@
 .  
 * [depth-of-applicability](depth-of-applicability.md) - managing CSS applicability  
 .  
+* [VIDEO Changing states with javascript](http://tv.adobe.com/watch/adc-presents-smacss/smacss-changing-state-with-javascript/)
