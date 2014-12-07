@@ -4,6 +4,8 @@
 
 Limit the impact the CSS has on the HTML
 
+********
+
 ## Too many selectors
 
 ```
@@ -20,6 +22,27 @@ should reduce selectors - to as close to one as possible e.g.
 .comment-author { ... }
 ```
 
+********
 
+## Descendant selectors
+```
+#!css
+.nav {.. }
+.nav li { ... }
 
+```
+example with HTML - `.nav li { float: left; }`
+```
+#!html
+<nav>
+
+</nav>
+```
+
+use immediate
+
+```
+#!css
+.nav li { ... }
+```
 
