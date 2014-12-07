@@ -41,6 +41,20 @@ example with HTML - `.nav li { float: left; }`
     <li><a href="">........</a></li>
 </ul>
 ```
+if need to modify to..... e.g.
+```
+#!html
+<ul class="nav">
+    <li><a href="">Home</a></li>
+    <li><a href="">.......</a></li>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">.......</a></li>
+        </ul>
+    <li><a href="">........</a></li>
+</ul>
+```
+### Would need to rewrite CSS rules to accomodate HTML changes
 
 use immediate
 
