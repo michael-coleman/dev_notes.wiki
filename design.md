@@ -19,7 +19,7 @@ benefit of this being:
     - **Consistancy** - using the same style rule across multiple elements will ensure the look the same
    
 ## Why haven't I been able to do this in the past?
-I think the main problems I have had is the fact that multiple aspects need to be reconciled - I believe in advance - in order to be able to modify the style/design of existing elements/pages and to be able to create new content and incorporate the design into the new elements
+I think the main problems I have had is the fact that multiple aspects need to be reconciled - I believe in advance - in order to be able to modify the style/design of existing elements/pages and to be able to create new content and incorporate the design into the new elements.  
 I think these main problems have been related to:
 
 ### Understanding of the overall Organisation of the CSS rules and relationships to the HTML elements in order that I can know how they will behave in the bigger picture of the website. And be able to do it within a tolerable degree of difficulty/time.
@@ -27,3 +27,5 @@ e.g.
 
 * If I say, modify the `padding` of a `H2` element that is used in a side bar - and I try to do it "properly" by modifying the  `padding` property of a global style rule
     - Where else will the style rule be applied - where else has the author applied the rule - yes I could look at the various other pages of the website and see if anything is "crazy" out of whack after I changed rules - but there may be elements that were using the rule and therefore effected - but I couldn't identify them because the change to them was unnoticeable. I could `grep -nr` search for instances of the rule - but knowing I would really need to do this for every page across the site - this becomes possible - but as per above, I need to be able to make changes *within a tolerable degree of difficulty/time*
+
+## Reconciling the relationship between the style rules/properties that have been defined on the Parent level elements, any **multiple** or **nested** selector rules.
