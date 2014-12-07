@@ -12,13 +12,11 @@
 
 ## Debugging
 
-#### X-debug
-
-* [how to setup x debug](xdebug-setup.md) - how to setup xdebug on Ubuntu 
-
 #### Phpstorm and xdebug
+debugging PHP is a complicated setup and these guides kind of have to be all read in conjunction with each other as they kind of all contain pieces to the puzzle! 
 Note: it is possible phpstorms  **Zero configuration debugging** is simple a instance of remote debugging being used locally?  
 Official xdebug remote debugging overview is [here](http://xdebug.org/docs/remote)  
 
+* [how to setup x debug](xdebug-setup.md) - how to setup xdebug on Ubuntu 
 * [Setting up Debugging with Phpstorm](phpstorm-debugging.md) - How to's, SETTING UP standard and remote Debugging with phpstorm
 * [remote debugging xdebug - phpstorm](phpstorm-remote-debugging.md) - Includes **ZERO configuration debugging** 
