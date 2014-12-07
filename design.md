@@ -18,5 +18,5 @@ benefit of this being:
      - **Saves time on updates** i.e. a particular global style rule can changed in one place and then many elements across the website can be updated.
     - **Consistancy** - using the same style rule across multiple elements will ensure the look the same
    
-
+## Why haven't I been able to do this in the past?
 I think the main problems I had had is the fact that multiple aspects need to be reconciled - I believe in advance - in order to be 
