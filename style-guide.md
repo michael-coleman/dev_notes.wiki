@@ -90,12 +90,16 @@ or
 Where format is **`.<module>-<submodule>`**
 
 ```
+#!css
+
 // module (modal)
 .modal {} 
 // Submodules
 .modal-head {} 
 .modal-body {}
+
 ```
+
 ********
 
 ## States
