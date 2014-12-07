@@ -2,6 +2,13 @@
 
 # Setting up xdebug on ubuntu
 
+## Official (very good) explanations of xdebugs config settings
+
+* [http://xdebug.org/docs/basic](http://xdebug.org/docs/basic)
+* <http://xdebug.org/docs/>
+* <http://xdebug.org/docs/remote>
+
+**************
 Note: on "zend_extension" issue.  
 When you install xdebug from command line, you will likely get a message along the lines: 
 
