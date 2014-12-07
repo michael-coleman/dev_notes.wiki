@@ -81,10 +81,14 @@ My experience has been that it hasn't been a problem - i.e. I have searched the 
 
 ## example xdebug cd /etc.ini file - use lines as needed
 ```
-# Xdebug extension binary
+# --------------------------------------------------------------------
+# xdebug extension binary
+# --------------------------------------------------------------------
+#   Alternative binary/path - I think I have used this in the past?
+#   zend_extension="/usr/lib/php5/20100525/xdebug.so"
+#
 zend_extension=xdebug.so  
-# Alternative binary
-# zend_extension="/usr/lib/php5/20100525/xdebug.so"
+
 
 # --------------------------------------------------------------------
 # Remote Configs
