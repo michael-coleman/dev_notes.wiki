@@ -126,7 +126,12 @@ xdebug.remote_host=127.0.0.1
 # Settings per Jeffrey Way laracasts tut
 xdebug.remote_autostart=1
 xdebug.profiler_enable=1
-xdebug.idekey=PHPSTORM
+
+# Controls which IDE Key Xdebug should pass on to the DBGp debugger handler
+#  For more details goto: http://xdebug.org/docs/remote
+# generally 2 option available
+# xdebug.idekey=PHPSTORM
+# xdebug.idekey=<somenumber phpstorm is expecting>
 
 ```
 ## Now restart Apache.
