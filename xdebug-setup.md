@@ -84,7 +84,7 @@ My experience has been that it hasn't been a problem - i.e. I have searched the 
 # --------------------------------------------------------------------
 # xdebug extension binary
 # --------------------------------------------------------------------
-#   Alternative binary/path - I think I have used this in the past?
+#   Alternative absolute path - I think I have used this in the past?
 #   zend_extension="/usr/lib/php5/20100525/xdebug.so"
 #
 zend_extension=xdebug.so  
@@ -101,10 +101,10 @@ xdebug.remote_mode=req
 
 # Authentication? I believe these settings are essentially required by xdebug in order to prove you are
 # authorised to access this sensitive debug info etc
-# e.g. (need to confirm this) it seems xdebug may authenticate you 2 ways  
+# e.g. (need to confirm this) it seems xdebug may authenticate/identify you 2 ways  
 # 1. using xdebug.remote_connect_back=on - this may be required to open xdebug to remote connections/control - be  
 # careful, this means other people can debug your server too while it is enabled
-#
+# 2. by specifying the address/hostname of authorised remotes users - e.g. xdebug.remote_host=localhost
 #
 # xdebug.remote_host=localhost
 xdebug.remote_host=127.0.0.1
