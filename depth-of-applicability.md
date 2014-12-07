@@ -48,13 +48,20 @@ if need to modify to nested dropdown..... e.g.
     <li><a href="">Home</a></li>
     <li><a href="">.......</a></li>
         <ul>
-            <li><a href="">Home</a></li>
+            <li><a href="">.....</a></li>
             <li><a href="">.......</a></li>
         </ul>
     <li><a href="">........</a></li>
 </ul>
 ```
 ### Would need to rewrite CSS rules to accomodate HTML changes
+```
+#!css
+.nav {}
+.nav li { float : left }
+.nav li ul li { float : none }
+```
+
 
 use immediate
 
