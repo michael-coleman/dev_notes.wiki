@@ -3,3 +3,9 @@
 # depth-of-applicability
 
 Limit the impact the CSS has on the HTML
+
+## Too many selectors
+
+```
+#comments .comment .meta .authorname { ... }
+```
