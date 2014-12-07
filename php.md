@@ -15,4 +15,5 @@
 #### X-debug
 
 * [how to setup x debug](xdebug-setup.md) - how to setup xdebug on Ubuntu 
-* [Debugging with Phpstorm](phpstorm-debugging.md) - How to's, info on Debugging with phpstorm
+* [Setting up Debugging with Phpstorm](phpstorm-debugging.md) - How to's, info on Debugging with phpstorm
+* [remote debugging xdebug - phpstorm](phpstorm-remote-debugging.md) - Includes **ZERO configuration debugging** 
