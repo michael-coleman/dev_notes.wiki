@@ -13,7 +13,10 @@ this involves 2 basic steps
 
 See bookmarked resources for selecting color palettes
 
-* 
+* <http://www.degraeve.com/color-palette/index.php?q=http://thequotenow.co.nz/wp-content/uploads/2014/06/quotenow-250px-wide1.png,505C6A3B49564E79963B455035404A,435B772D4A642A80BA30455A2A4055>
+* Adobe Kuler
+* Paletton
+
 
 *************
 
