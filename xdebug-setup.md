@@ -156,6 +156,10 @@ for more details see : <http://xdebug.org/docs/remote>
 *******
 
 ## try those config options above
+Some are likely to already be set - so can check with 
+```
+$ php -i | grep xdebug | less
+```
 
 ## Now restart Apache.
 ```
