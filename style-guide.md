@@ -82,7 +82,7 @@ or
 .btn-callToAction {}
 ```
 ## Submodules -
-Written `<module>-<submodule>`
+Where format is **`.<module>-<submodule>`**
 
 ```
 // module (modal)
