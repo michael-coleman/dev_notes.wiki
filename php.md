@@ -1,2 +1,18 @@
+[Back to home](Home.md)
 
-connet here
+# Native PHP
+
+***********
+
+## Display PHP Errors to screen (for use in development environment only)
+
+* [Display Errors in PHP](php-errors.md) - Display PHP Errors to screen
+
+************
+
+## Debugging
+
+#### X-debug
+
+* [how to setup x debug](xdebug-setup.md) - how to setup xdebug on Ubuntu 
+* [Debugging with Phpstorm](phpstorm-debugging.md) - How to's, info on Debugging with phpstorm
