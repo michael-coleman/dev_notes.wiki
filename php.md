@@ -20,8 +20,13 @@ Especially when you consider that the way phpstorm invokes  single scripts, i.e.
 ```
 /usr/bin/php -dxdebug.remote_enable=1 -dxdebug.remote_mode=req -dxdebug.remote_port=9000 -dxdebug.remote_host=127.0.0.1 /var/www/html/02experiments/simple-invoices-script/query.php
 ```
-Where it just calls direct to `php` interpreter with `-d` flag
+Where it just calls direct to `php` interpreter with `-d` flag  
+
 Official xdebug remote debugging overview is [here](http://xdebug.org/docs/remote)  
+
+***********
+
+## Resources
 
 * [how to setup x debug](xdebug-setup.md) - how to setup xdebug on Ubuntu (with links to **GREAT xdebug docs**)
 * [Setting up Debugging with Phpstorm](phpstorm-debugging.md) - How to's, SETTING UP standard and remote Debugging with phpstorm
