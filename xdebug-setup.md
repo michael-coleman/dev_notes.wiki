@@ -160,6 +160,18 @@ Some are likely to already be set - so can check with
 ```
 $ php -i | grep xdebug | less
 ```
+Here is an example that has worked for  me (after following official instructions)
+
+
+```
+#!ini
+
+zend_extension=xdebug.so
+xdebug.remote_enable=1
+xdebug.idekey=PHPSTORM
+
+```
+
 
 ## Now restart Apache.
 ```
