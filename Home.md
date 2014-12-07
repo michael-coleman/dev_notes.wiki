@@ -20,7 +20,7 @@
 ********
 ## PHP
 
-* [php home](php-home.md) - Home - All PHP documentation
+* [php](php.md) - Home - All PHP documentation
 
 
 **********
