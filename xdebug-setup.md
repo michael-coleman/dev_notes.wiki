@@ -7,15 +7,15 @@ When you install xdebug from command line, you will likely get a message along t
 
 >  You need to add "extension=xdebug.so" to php.ini 
 
-According to the xdebug creator, this is a mistake on the part of the debian package maintainers. See [official xdebug install page](http://xdebug.org/docs/install) (its buried in page may need to `ctrl + f` to find), also this, from creator :
-at this page <http://xdebug.org/docs/faq>
+According to the xdebug creator, this is a mistake on the part of the debian package maintainers. See [official xdebug install page](http://xdebug.org/docs/install) (its buried in page may need to `ctrl + f` to find),
+
+> Note: You should ignore any prompts to add "extension=xdebug.so" to php.ini — this will cause problems.
+
+Again this, from creator : at this page <http://xdebug.org/docs/faq>  
 
 > In order for Xdebug to work properly, including breakpoints etc. it is required that it is loaded as a Zend extension, and not > just as a normal PHP extension. Some installation tools (PEAR/PECL) sometimes advice you to use extension=xdebug.so > to load Xdebug. This is not correct. In order to fix this issue, please look for a line extension=xdebug.so in any of the INI ?
 > files that are listed under "Loaded Configuration File" and "Additional .ini files parsed" in the top block. Remove this line, >and go back to the Tailored Installation Instructions.
 
-also
-
-> Note: You should ignore any prompts to add "extension=xdebug.so" to php.ini — this will cause problems.
 
 When you install xdebug from ubuntu package repositories, it seems its default config is:
 ```
@@ -68,21 +68,18 @@ and you should see:
 
 ************
 
-## Provide correct `.ini` config details
+## Provide `.ini` config details
+
+### **Update:** Phpstorm 8 seems to pass  basic configuration flags to php when it runs xdebug - which seems to provide basic config details - which may be sufficient to get xdebug working e.g. (for a single script).  
+Also, if running a single script, the URL of the script to be debugged is passed into the php engine.  
+ If "extra" config details are needed then the below config process may be needed.
 
 *******
+## Check Zend Debugger is not being loaded
+Not sure how to do this? It seems to be a problem other people have had, and recommend to watch out for.
+My experience has been that it hasn't been a problem - i.e. I have searched the **development** `/etc/php5/apache2/php.ini` - and no reference to "zend" - maybe php just has no debugger by default so its not a problem.
 
-### **Update:** Phpstorm 8 seems to pass  basic configuration flags to php when it runs xdebug - which seems to provide the necessary config details (as well as the URL of the script to be debugged). If "extra" config details are needed then the below config process may be needed.
-
-*******
-This basic config file wil get xdebug working (it can be customised further as per requirements).  
-look through the php.ini and ensure that any reference to Zend Debugger is also commented out. e.g.  
-```
-grep -n zend_extension /etc/php5/cli/php.ini
-```
-should return nothing and 
-
-basic xdebug .ini file
+## example xdebug cd /etc.ini file - use lines as needed
 ```
 # Xdebug extension binary
 zend_extension=xdebug.so  
