@@ -1,4 +1,4 @@
-[Bsck to home](Home.md) | [php-home](php-home.md)
+[Bsck to home](Home.md) | [php-home](php.md)
 
 # Setting up xdebug on ubuntu
 
