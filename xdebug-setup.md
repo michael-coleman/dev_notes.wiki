@@ -53,6 +53,11 @@ sudo apt-get install php5-xdebug
 
 ## Check `php-xdebug` module is being loaded 
 
+### Easy way - shows modules loaded into php
+```
+~$ php -m
+```
+
 execute a page with phpinfo(); PHP function and make sure that you have Xdebug extension enabled. The xdebug section of the document with the installed version should be available.
 
 ## The output for a properly configured xdebug install will look like (varies depending on setup):  
