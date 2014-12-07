@@ -57,9 +57,17 @@ e.g. within Quote NOW, could have a "Marketing / WOW factor" type theme and also
 
 ********
 
-When looking at writing rules for the above categories, good to have a naming convention in mind
+When looking at writing rules for the above categories, good to have a naming convention in mind that helps clarify intent for rules etc
 
-## Base - already defined - not needed
+## Base 
+names (HTML elements) already defined - no naming convention
+
+## Layout
+e.g.
+```
+.layout-header { ... }  
+.layout-footer { .... }
+```
 
 
 
