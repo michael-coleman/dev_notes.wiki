@@ -30,12 +30,11 @@
 * [Allowing remote users to connect](mysql-admin.md) - Allowing remote users to connect
 
 ********** 
-## using Grep
 
-to grep into a directory recursively (and show the line numbers) :
-~~~~
-$ grep -nr textToSearch /folderpath
-~~~~
+## Shell Tools
+
+* [Shell Tools](shell-tools.md)
+
 
 ********
 
