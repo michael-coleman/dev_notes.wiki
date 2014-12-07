@@ -91,26 +91,37 @@ zend_extension=xdebug.so
 
 
 # --------------------------------------------------------------------
-# Remote Configs
+# Remote Configs - basic
 # --------------------------------------------------------------------
 #
 xdebug.remote_enable=1
 xdebug.remote_handler=dbgp  
 xdebug.remote_mode=req
 
+# xdebug.remote_port | tells xdebug the port of the IDE or client that it needs to send its debug info to
+# xdebug.remote_port=9000
 
-# Authentication? I believe these settings are essentially required by xdebug in order to prove you are
-# authorised to access this sensitive debug info etc
-# e.g. (need to confirm this) it seems xdebug may authenticate/identify you 2 ways  
-# 1. using xdebug.remote_connect_back=on - this may be required to open xdebug to remote connections/control - be  
+#---------------------------------------------------------------------  
+# Remote configs -  Communication setup
+# --------------------------------------------------------------------  
+# For more details goto: http://xdebug.org/docs/remote
+# xdebug has 2 options
+#
+# 1.  With a static IP/single developer
+#
+
+using xdebug.remote_connect_back=on - this may be required to open xdebug to remote connections/control - be  
 # careful, this means other people can debug your server too while it is enabled
-# 2. by specifying the address/hostname of authorised remotes users - e.g. xdebug.remote_host=localhost
+# 2. With an unknown IP/multiple developers
+# xdebug.remote_connect_back=1
+
+by specifying the address/hostname of authorised remotes users - e.g. xdebug.remote_host=localhost
 #
 # xdebug.remote_host=localhost
 xdebug.remote_host=127.0.0.1
-xdebug.remote_port=9000
 
-xdebug.remote_connect_back=on
+
+
 
 # Settings per Jeffrey Way laracasts tut
 xdebug.remote_autostart=1
