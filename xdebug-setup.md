@@ -86,11 +86,22 @@ zend_extension=xdebug.so
 # Alternative binary
 # zend_extension="/usr/lib/php5/20100525/xdebug.so"
 
-# Configs
+# --------------------------------------------------------------------
+# Remote Configs
+# --------------------------------------------------------------------
+#
 xdebug.remote_enable=1
 xdebug.remote_handler=dbgp  
 xdebug.remote_mode=req
-# Local host can be used if 127.0.0.1 causes problems?
+
+
+# Authentication? I believe these settings are essentially required by xdebug in order to prove you are
+# authorised to access this sensitive debug info etc
+# e.g. (need to confirm this) it seems xdebug may authenticate you 2 ways  
+# 1. using xdebug.remote_connect_back=on - this may be required to open xdebug to remote connections/control - be  
+# careful, this means other people can debug your server too while it is enabled
+#
+#
 # xdebug.remote_host=localhost
 xdebug.remote_host=127.0.0.1
 xdebug.remote_port=9000
