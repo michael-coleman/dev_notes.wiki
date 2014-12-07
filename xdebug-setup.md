@@ -90,9 +90,11 @@ zend_extension=xdebug.so
 xdebug.remote_enable=1
 xdebug.remote_handler=dbgp  
 xdebug.remote_mode=req
+# Local host can be used if 127.0.0.1 causes problems?
+# xdebug.remote_host=localhost
 xdebug.remote_host=127.0.0.1
 xdebug.remote_port=9000
-xdebug.remote_host=localhost
+
 xdebug.remote_connect_back=on
 
 # Settings per Jeffrey Way laracasts tut
