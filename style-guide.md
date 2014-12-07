@@ -109,3 +109,12 @@ Where format is **`.<module>-<submodule>`**
 ```
 NOTE: if state is applicable to module - then module gets included in class name e.g  **`.is-btn-active`**
 
+***********
+
+## Theme
+
+```
+.theme-background {}
+
+.theme-border {}
+```
