@@ -2,11 +2,22 @@
 
 # Configuring Apache2 Virtual Hosts
 
+***********
+
 Folder with `virtual host` files to be configured
 ~~~~
 /etc/apache2/sites-available
 ~~~~
+## After modifying files - need to activate or deactivate symlinks in sites-enabled folder
 
+enable new virtual hosts config file
+```
+~$ sudo a2ensite example.com.conf
+```
+to disable
+```
+~$ sudo a2dissite example.com.conf
+```
 
 ## Remember to restart apache - After changing files 
 ~~~~
