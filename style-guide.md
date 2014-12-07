@@ -16,3 +16,5 @@ This is pretty much as per the SMACSS base style rules - as Jonathan Snook says 
 
 * **are styled the same no matter where they apear in the page** - i.e. if you define a rule `h3 { color : green ; } ` it will be green no matter if its buried inside divs, inside a span in the body etc.  
 Because even if those elements have their own rules because the rules of the `h3` is more specific than the rules it would otherwise inherit from its parents
+
+Within Bootstrap this basically is the `normalise.less` file
