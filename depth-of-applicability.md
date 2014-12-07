@@ -31,12 +31,15 @@ should reduce selectors - to as close to one as possible e.g.
 .nav li { ... }
 
 ```
+.  
 example with HTML - `.nav li { float: left; }`
 ```
 #!html
-<nav>
-
-</nav>
+<ul class="nav">
+    <li><a href="">Home</a></li>
+    <li><a href="">.......</a></li>
+    <li><a href="">........</a></li>
+</ul>
 ```
 
 use immediate
