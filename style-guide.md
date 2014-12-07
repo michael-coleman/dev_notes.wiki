@@ -81,3 +81,15 @@ or
 .btn-default {}
 .btn-callToAction {}
 ```
+## Submodules - Written `<module>-<submodule>
+```#CSS
+// module (modal)
+.modal {} 
+// Submodules
+.modal-head {} 
+.modal-body {}
+```
+
+
+
+
