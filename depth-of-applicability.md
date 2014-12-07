@@ -66,6 +66,7 @@ e.g.
 ```
 #!css
 .nav > li { float : left; }
+.menu > li {.. }
 ```
 in order to target HTML elements (added `.menu`)
 
