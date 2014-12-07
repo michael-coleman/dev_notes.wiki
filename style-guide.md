@@ -27,3 +27,25 @@ Within Bootstrap this basically is the `normalise.less` file
 
 Define the major sections of the page/site - including
 #### Header, footer, main, sidebar
+
+*******
+
+## Modules 
+
+Basically items/components that live inside the layout elements
+If you needed a items within a module to have its own styling it would be considered a:
+#### Submodule
+
+*********
+
+## States
+
+* Layouts and modules can exist with different states
+* A module could be hidden, active, collapsed or expanded
+
+********
+
+## Themes
+
+Theses are design alterations that can affect layouts and modules
+e.g. within Quote NOW, could have a "Marketing / WOW factor" type theme and also a more subdued "User manual / Documentation" theme.
