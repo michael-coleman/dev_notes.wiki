@@ -100,7 +100,7 @@ Where format is **`.<module>-<submodule>`**
 
 ## States
 
-`.is` prefix helps indicate state, also indicates a **javascript** dependancy
+`.is` prefix helps indicate state, also indicates a  possible **javascript** dependency
 
 ```
 .is-hidden {}
