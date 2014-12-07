@@ -7,7 +7,13 @@ When you install xdebug from command line, you will likely get a message along t
 
 >  You need to add "extension=xdebug.so" to php.ini 
 
-According to the xdebug creator, this is a mistake on the part of the debian package maintainers. See [official xdebug install page](http://xdebug.org/docs/install), from creator:  
+According to the xdebug creator, this is a mistake on the part of the debian package maintainers. See [official xdebug install page](http://xdebug.org/docs/install) (its buried in page may need to `ctrl + f` to find), also this, from creator :
+at this page <http://xdebug.org/docs/faq>
+
+> In order for Xdebug to work properly, including breakpoints etc. it is required that it is loaded as a Zend extension, and not > just as a normal PHP extension. Some installation tools (PEAR/PECL) sometimes advice you to use extension=xdebug.so > to load Xdebug. This is not correct. In order to fix this issue, please look for a line extension=xdebug.so in any of the INI ?
+> files that are listed under "Loaded Configuration File" and "Additional .ini files parsed" in the top block. Remove this line, >and go back to the Tailored Installation Instructions.
+
+also
 
 > Note: You should ignore any prompts to add "extension=xdebug.so" to php.ini — this will cause problems.
 
@@ -36,7 +42,7 @@ sudo apt-get install php5-xdebug
 ```
 
 ************
-## Check config status of xdebug
+## Configuring xdebug
 
 ## Check `php-xdebug` module is being loaded 
 
@@ -58,6 +64,7 @@ and you should see:
 ```
 /etc/php5/cli/conf.d/20-xdebug.ini
 ```
+**Note:** This output will only show the **symlinks** of the files that are being parsed.
 
 ************
 
