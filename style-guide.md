@@ -11,6 +11,8 @@ My basic format for organising and structuring my CSS and HTML modules has so fa
 
 ## Organising CSS / LESS style sheets
 
+*************
+
 ### Base styles
 This is pretty much as per the SMACSS base style rules - as Jonathan Snook says , They are almost exclusively single HTML element selectors, and as such (unless/until they get overridden of course)
 
@@ -18,3 +20,10 @@ This is pretty much as per the SMACSS base style rules - as Jonathan Snook says 
 Because even if those elements have their own rules because the rules of the `h3` is more specific than the rules it would otherwise inherit from its parents
 
 Within Bootstrap this basically is the `normalise.less` file
+
+*************
+
+## Layout
+
+Define the major sections of the page/site - including
+#### Header, footer, main, sidebar
