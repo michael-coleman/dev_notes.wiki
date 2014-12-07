@@ -58,15 +58,13 @@ if need to modify to nested dropdown..... e.g.
 ```
 #!css
 .nav {}
-.nav li { float : left }
-.nav li ul li { float : none }
+.nav li { float : left; }
+.nav li ul li { float : none; }
 ```
-
-
-use immediate
+###  Instead - use child selectors
 
 ```
 #!css
-.nav li { ... }
+.nav > li { float : left; }
 ```
 
