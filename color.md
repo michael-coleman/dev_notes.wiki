@@ -1,4 +1,4 @@
-[Back to home](Home.md) | <design.md>
+[Back to home](Home.md) | [design](design.md)
 
 # Color
 
