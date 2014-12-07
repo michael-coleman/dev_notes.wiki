@@ -62,9 +62,22 @@ if need to modify to nested dropdown..... e.g.
 .nav li ul li { float : none; }
 ```
 ###  Instead - use child selectors
-
+e.g.
 ```
 #!css
 .nav > li { float : left; }
 ```
+in order to target HTML elements (added `.menu`)
 
+```
+#!html
+<ul class="nav">
+    <li><a href="">Home</a></li>
+    <li><a href="">.......</a></li>
+        <ul class="menu">
+            <li><a href="">.....</a></li>
+            <li><a href="">.......</a></li>
+        </ul>
+    <li><a href="">........</a></li>
+</ul>
+```
