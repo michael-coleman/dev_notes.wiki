@@ -59,8 +59,12 @@ e.g. within Quote NOW, could have a "Marketing / WOW factor" type theme and also
 
 When looking at writing rules for the above categories, good to have a naming convention in mind that helps clarify intent for rules etc
 
+********
+
 ## Base 
 names (HTML elements) already defined - no naming convention
+
+*********
 
 ## Layout
 e.g.
@@ -73,6 +77,7 @@ or
 .grid { ... }
 .grid-column { ... }
 ```
+***********
 
 ## Modules
 
@@ -91,7 +96,9 @@ Where format is **`.<module>-<submodule>`**
 .modal-head {} 
 .modal-body {}
 ```
+********
 
+## States
 
 
 
