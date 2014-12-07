@@ -139,6 +139,24 @@ xdebug.profiler_enable=1
 # xdebug.idekey=<somenumber phpstorm is expecting>
 
 ```
+## Ok so they are all the options so which ones do  I actually use?
+
+This is from <http://xdebug.org/docs/remote>  
+
+*********
+### Starting The Debugger
+
+In order to enable Xdebug's debugger you need to make some configuration settings in `php.ini`.  
+These settings are `xdebug.remote_enable` to enable the debugger, `xdebug.remote_host` and `xdebug.remote_port` to configure the IP address and port where the debugger should connect to.  
+If you want the debugger to initiate a session when an error situation occurs (php error or exception) then you also need to change the `xdebug.remote_mode setting`.  
+Allowed values for this setting are "req" (the default) which makes the debugger initiate a session as soon as a script is started, or "jit" when a session should only be initiated on an error.  
+After made all those settings Xdebug will still not start a debugging session automatically when a script is run. You need to activate Xdebug's debugger and you can do that in three ways:
+for more details see : <http://xdebug.org/docs/remote> 
+
+*******
+
+## try those config options above
+
 ## Now restart Apache.
 ```
 ~$ sudo service apache2 restart
