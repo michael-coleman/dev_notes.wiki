@@ -19,4 +19,4 @@ benefit of this being:
     - **Consistancy** - using the same style rule across multiple elements will ensure the look the same
    
 ## Why haven't I been able to do this in the past?
-I think the main problems I had had is the fact that multiple aspects need to be reconciled - I believe in advance - in order to be 
+I think the main problems I have had is the fact that multiple aspects need to be reconciled - I believe in advance - in order to be able to modify the style/design of existing elements/pages and to be able to create new content and incorporate the design into the new elements
