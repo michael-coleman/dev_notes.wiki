@@ -33,3 +33,15 @@ e.g.
 ## 2. Not having a series of pre-defined components -
  that is **CSS and HTML combinations** that are "hooked in" with the global stylesheet , whereby it is known in advance - the result the combination will provide, and therefore they can be used to produce an item on a page - that has the desired styling AND is hooked into the global style sheet
 
+### ** Solution - either create or use an existing "style guide"**
+This is where all the components have been laid out and organised into components which
+
+* are made up of html element and css rules combinations to create components that achieve the desired design
+* A set of rules about how these components need to be used e.g.
+The rules contained within the specific components alone may not have all the style rules necessary to achieve a desired design, they may assume/require that the component be placed inside a parent element/s - and that the parents will supply the rules which then provide a complete set to achieve the style.  
+These rules then need to be defined, either informally (in the designers mind or notes) or in a formalised style guide e.g.
+
+* [mapbox style guide](https://www.mapbox.com/base/html/)
+* [Boostrap system](http://getbootstrap.com)
+
+A balance will 
