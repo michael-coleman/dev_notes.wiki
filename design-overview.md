@@ -44,6 +44,7 @@ These rules then need to be defined, either informally (in the designers mind or
 .
     * [mapbox style guide](https://www.mapbox.com/base/html/)
     * [Boostrap system](http://getbootstrap.com)
+    * [lonely planet styleguide](http://rizzo.lonelyplanet.com/styleguide/design-elements/colours)
 
 A balance will need to be made about whether or not a component should inherit rules - which is elegant/minimal - or simply define a full set of its own rules.
 
