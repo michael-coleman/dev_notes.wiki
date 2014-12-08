@@ -39,7 +39,7 @@ This is where all the components have been laid out and organised into component
 * are made up of html element and css rules combinations to create components that achieve the desired design  
 .
 * A set of rules about how these components need to be used e.g.
-The rules contained within the specific components alone may not have all the style rules necessary to achieve a desired design, they may assume/require that the component be placed inside a parent element/s - and that the parents will supply the rules which then provide a complete set to achieve the style.  
+The rules contained within the specific components alone may not have all the style rules necessary to achieve a desired design, they may assume/require that the component be placed inside a parent element/s (category - "layout")- and that the parents will supply the rules which then provide a complete set to achieve the style.  
 These rules then need to be defined, either informally (in the designers mind or notes) or in a formalised style guide e.g.  
 .
     * [mapbox style guide](https://www.mapbox.com/base/html/)
