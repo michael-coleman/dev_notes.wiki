@@ -43,8 +43,9 @@ The rules contained within the specific components alone may not have all the st
 These rules then need to be defined, either informally (in the designers mind or notes) or in a formalised style guide e.g.  
 .
     * [mapbox style guide](https://www.mapbox.com/base/html/)
-    * [Boostrap system](http://getbootstrap.com)
+    * [Bootstrap system](http://getbootstrap.com)
     * [lonely planet styleguide](http://rizzo.lonelyplanet.com/styleguide/design-elements/colours)
+    * [web field manual](http://webfieldmanual.com/#best-practices)
 
 A balance will need to be made about whether or not a component should inherit rules - which is elegant/minimal - or simply define a full set of its own rules.
 
