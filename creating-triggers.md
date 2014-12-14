@@ -23,15 +23,13 @@ DELIMITER ;
 
 ## Trigger discussions with Claudia
 
-
-
-I got your trigger code working - thought you might be interested.
+*I got your trigger code working - thought you might be interested.
 I highlighted what I changed so you can see,
-thanks
-
-
--- your trigger code
-
+thanks*  
+.  
+-- your trigger code  
+```
+#!mysql
 Drop table sample;
 CREATE TABLE sample (
 sample_id int AUTO_INCREMENT PRIMARY KEY,  -- moved primary key definition to bottom  of block 
@@ -59,14 +57,12 @@ Select * from sample;
 insert into sample (CustName) values ('Tom');
 Select * from sample;
 
+```
 
-Here is finished code :
+## Here is finished code :
 trigger adds  timestamp to `created` and then later on when the record is updated,  `updated` gets timestamped (and created stays the same) - and I just added sleep for 9 seconds between queries, so you can see the time difference as it happens.
-
-/*--------------------------------------------------------------------------------------
-|   Begin code
-*/--------------------------------------------------------------------------------------
-
+```
+#!mysql
 Drop table IF EXISTS sample;
 CREATE TABLE sample (
 sample_id int AUTO_INCREMENT,
@@ -95,5 +91,4 @@ Select * from sample;
 SELECT sleep(9);
 UPDATE sample SET CustName='Tom - updated' WHERE sample_id = 2;
 SELECT * from sample;
-
-
+```
