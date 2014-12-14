@@ -78,8 +78,11 @@ PRIMARY KEY(`sample_id`)
 CREATE TRIGGER myTable_Updatetime  
 BEFORE INSERT ON sample FOR EACH ROW
     SET New.Created=CURRENT_TIMESTAMP;
+```
 
-
+## Sql block to test the above DDL
+```
+#!mysql
 insert into sample (CustName) values ('Mike');
 Select * from sample;
 SELECT sleep(9);
