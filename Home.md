@@ -2,7 +2,7 @@
 
 ## Design and Styling
 
-* [Design](design.md) - "Mikes web design section"
+* [Web Design](design.md) - "Mikes web design section"
 
 ********
 
