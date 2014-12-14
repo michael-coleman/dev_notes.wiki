@@ -25,7 +25,7 @@
 
 ## MySQL 
 
-* [Allowing remote users to connect](mysql-admin.md) - Allowing remote users to connect
+* [MySQL](mysql.md)
 
 ********
 ## Node JS
