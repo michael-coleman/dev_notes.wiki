@@ -25,7 +25,7 @@ If you open and read php.ini - its pretty well commented
 ### Displaying Errors - Option 1, modify individual directives in `php.ini`
 Open `php.ini` and reconfigure appropriate directives (these values shoud be checked)
 ~~~~
-display_errors  - (Im not sure what exact syntax - but its documented)
+display_errors  - (Im not sure what exact syntax - but its documented within php.ini)
 ~~~~
 
 ### Displaying Errors - Option 2, Replace `php.ini-production` with `php.ini-development`
