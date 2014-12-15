@@ -10,4 +10,11 @@
 
 * [creating-triggers](creating-triggers.md)
 
+***********
+
+## How to back up databases
+
+* [Backing up mysql databases](mysql-backingup.md)
+
+
 
