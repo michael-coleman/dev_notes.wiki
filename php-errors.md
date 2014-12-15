@@ -39,12 +39,34 @@ These are contained within the section beggining with:
 ; Error handling and logging ;  
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;  
 Note: take care to get the right line, if you do a search through the `php.ini` file, you will find many (usually commented ) instances of "display errors" or "error reporting" but the lines you are looking for will likely be uncommented i.e. they are actually being parsed, they will look something like this:  
-; Production Value: Off
-; http://php.net/display-errors
 ```
-display_errors = Off
-```
-
+453 ; Common Values:
+ 454 ;   E_ALL (Show all errors, warnings and notices including coding standards.)
+ 455 ;   E_ALL & ~E_NOTICE  (Show all errors, except for notices)
+ 456 ;   E_ALL & ~E_NOTICE & ~E_STRICT  (Show all errors, except for notices and coding standards warnings.)
+ 457 ;   E_COMPILE_ERROR|E_RECOVERABLE_ERROR|E_ERROR|E_CORE_ERROR  (Show only errors)
+ 458 ; Default Value: E_ALL & ~E_NOTICE & ~E_STRICT & ~E_DEPRECATED
+ 459 ; Development Value: E_ALL
+ 460 ; Production Value: E_ALL & ~E_DEPRECATED & ~E_STRICT
+ 461 ; http://php.net/error-reporting
+ 462 error_reporting = E_ALL & ~E_DEPRECATED & ~E_STRICT    {{{ THIS IS PHP's REPORTING LEVEL }}}
+ 463 
+ 464 ; This directive controls whether or not and where PHP will output errors,
+ 465 ; notices and warnings too. Error output is very useful during development, but
+ 466 ; it could be very dangerous in production environments. Depending on the code
+ 467 ; which is triggering the error, sensitive information could potentially leak
+ 468 ; out of your application such as database usernames and passwords or worse.
+ 469 ; It's recommended that errors be logged on production servers rather than
+ 470 ; having the errors sent to STDOUT.
+ 471 ; Possible Values:
+ 472 ;   Off = Do not display any errors
+ 473 ;   stderr = Display errors to STDERR (affects only CGI/CLI binaries!)
+ 474 ;   On or stdout = Display errors to STDOUT
+ 475 ; Default Value: On
+ 476 ; Development Value: On
+ 477 ; Production Value: Off
+ 478 ; http://php.net/display-errors
+ 479 display_errors = Off   {{{ THIS IS WHAT YOU ARE LOOKING FOR }}}
 
 
 ```
