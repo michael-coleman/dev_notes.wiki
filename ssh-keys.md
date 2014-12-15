@@ -4,7 +4,7 @@
 
 ### Create key pair
 
-need these files `id_rsa` (identity) and `id_rsa.pub` (public key)
+In order to perform 2 way auth, need to generate these files and encrypted keys inside (only need to create if they havent been created already): `id_rsa` (identity) and `id_rsa.pub` (public key)
 
 Check to see if key pair already exists inside directory
 ````
