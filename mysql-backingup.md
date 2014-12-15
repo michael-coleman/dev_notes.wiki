@@ -3,6 +3,7 @@
 
 # Backing up mysql
 
+Note lots in info about backing up mysql at [quad legacy repo wiki](https://bitbucket.org/MichaelColeman/quad-legacy-database/wiki/Home)
 ************
 
 ## Back up all databases
