@@ -33,10 +33,23 @@ If you open and read php.ini - its pretty well commented
 ### Displaying Errors - Option 1, modify individual directives in `php.ini`
 ## php.ini error directives
 
-2 entries in [php.ini][1] dictate the output of errors:
+### 2 entries in `php.ini` dictate the output of errors:
+These are contained within the section beggining with:  
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;  
+; Error handling and logging ;  
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;  
+Note: take care to get the right line, if you do a search through the `php.ini` file, you will find many (usually commented ) instances of "display errors" or "error reporting" but the lines you are looking for will likely be uncommented i.e. they are actually being parsed, they will look something like this:  
+; Production Value: Off
+; http://php.net/display-errors
+```
+display_errors = Off
+```
 
- 1. **[`display_errors`][2]**
- 2. **[`error_reporting`][3]**
+
+
+```
+
+**IMPORTANT** the
 
 In **production**, `display_errors` is usually set to `Off` (Which is a good thing, because error display in production sites is generally not desirable!).
 
@@ -49,11 +62,8 @@ However, in **development**, it should be set to `On`, so that errors get displa
 ## To display errors to screen (after php.ini or htaccess is configured to allow error reporting)
 
 
-
-
 **note: these dont work if you dont ovverride `php.ini`** - but if you got them working they would  provide a high level of error reporting.
 ```
-#!php
 ini_set('display_startup_errors',1);
 ini_set('display_errors',1);
 error_reporting(-1);
