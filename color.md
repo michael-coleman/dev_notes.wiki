@@ -17,6 +17,9 @@ See bookmarked resources for selecting color palettes
 * Adobe Kuler
 * [Paletton](http://paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF)
 
+## Useful tutorials on color palette selection
+
+* [using paletton for inforgraphic](https://www.youtube.com/watch?v=XFcqTmLhJFA)
 
 *************
 
