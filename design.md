@@ -8,7 +8,7 @@
 .  
 * [color](color.md) - choosing and applying color palettes  
 .  
-* [basic design style guide / template](style-guide.md) - **SMACSS - Categories and naming conventions**  - based on SMACSS and bootstrap  
+* [SMACSS CSS structure system](style-guide.md) - **SMACSS - Categories and naming conventions**  - based on SMACSS and bootstrap  
 .  
 * [depth-of-applicability](depth-of-applicability.md) - managing CSS applicability  
 .  
