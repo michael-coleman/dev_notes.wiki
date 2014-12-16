@@ -19,7 +19,7 @@ See bookmarked resources for selecting color palettes
 
 ## Useful tutorials on color palette selection
 
-* [using paletton for inforgraphic](https://www.youtube.com/watch?v=XFcqTmLhJFA)
+* [using paletton for inforgraphic](https://www.youtube.com/watch?v=XFcqTmLhJFA) - **Takeaway point** - the colour wheel give colour combinations that MIGHT look good - but not guaranteed, i.e. its probably just a better starting point than you randomly choosing
 
 *************
 
