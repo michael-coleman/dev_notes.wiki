@@ -2,20 +2,27 @@
 
 # Design and styling
 
-*******
-
 * [design overview](design-overview.md) - Mikes thoughts etc on style  
-.  
+
+********
+## Colour
+
 * [color](color.md) - choosing and applying color palettes  
-.  
+
+***********
+
+# CSS / LESS and HTML
+
 * [SMACSS CSS structure system](style-guide.md) - **SMACSS - Categories and naming conventions**  - based on SMACSS and bootstrap  
 .  
 * [depth-of-applicability](depth-of-applicability.md) - managing CSS applicability  
 .  
 * [VIDEO Changing states with javascript](http://tv.adobe.com/watch/adc-presents-smacss/smacss-changing-state-with-javascript/)
-.  
-# Project organisation
-example file structure
+
+********
+
+# file organisation
+example structure
 
 * base.less
 * layout.less
@@ -24,3 +31,4 @@ example file structure
 * btn.less
 * modal.less
 
+* [example SCSS file organisation](https://www.youtube.com/watch?v=34yWSY0qnVY) - easy dev tuts - advanced bootstrap tutorial
