@@ -2,6 +2,16 @@
 
 # Paypal
 
+**********
+
 ## Contact centre
 
-* Phone # to use in phone system 64021872338
+### Phone number to use in phone system 
+
+When prompted for your phone number enter ? nothing seems to work here
+
+tried
+
+* 6421872338
+* 021872338
+* 64021872338
