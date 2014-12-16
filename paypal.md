@@ -4,7 +4,7 @@
 
 **********
 
-## Contact centre
+## Contact - call centre
 
 ### Phone number to use in phone system 
 
@@ -17,3 +17,14 @@ tried
 * 64021872338
 
 Do I enter #?
+
+************
+
+## Contact - Technical support
+
+visit 
+* <https://ppmts.custhelp.com/>   
+or 
+* <https://paypal.com/mts>
+
+ and click "contact technical support"
