@@ -38,5 +38,5 @@ In this case the `%{REQUEST_URI}` would match the URL segment "/user" or "user/s
 
 * Because the `RewriteCond` matched - then the  `RewriteRule` would be checked.
 * note if the `RewriteCond` wasn;t there - the `RewriteRule` **would have run**
-* If the `RewriteCond` didnt match - I believe the `RewriteRule` would not have run
+* If the `RewriteCond` didnt match - I believe the `RewriteRule` would **not have run** i.e. the *Condition* was not satisfied
 
