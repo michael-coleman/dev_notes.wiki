@@ -21,3 +21,10 @@
 
 #### AllowOverride
 You need to modify the line containing AllowOverride None to read AllowOverride All. This tells Apache that it's okay to allow .htaccess files to over-ride previous directives. You must reload Apache before this change will have an effect:
+
+*********
+## useful apache commands
+
+```
+$ sudo apache2ctl -M
+```
