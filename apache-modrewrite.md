@@ -43,4 +43,4 @@ In this case the `%{REQUEST_URI}` would match the URL segment "/user" or "user/s
 *****
 ## REsource
 
-Tutorial <https://www.youtube.com/watch?v=MniFCgtnez0>
+Tutorial <https://www.youtube.com/watch?v=MniFCgtnez0> - GOOD tutorial that explains this example in more detail
