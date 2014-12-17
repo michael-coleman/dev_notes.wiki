@@ -25,6 +25,7 @@ You need to modify the line containing AllowOverride None to read AllowOverride 
 *********
 ## useful apache commands
 
+Show if a module is loaded (e.g. mod_rewrite)
 ```
 $ sudo apache2ctl -M
 ```
