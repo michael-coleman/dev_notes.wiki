@@ -4,6 +4,12 @@
 
 * [Apache.org getting started reference](http://httpd.apache.org/docs/2.4/getting-started.html)
 * [Apache - directive quick reference](http://httpd.apache.org/docs/2.4/mod/quickreference.html)
+
+***********
+## How to understand modrewrite
+
+Good intro - <http://httpd.apache.org/docs/2.4/rewrite/intro.html>
+
 *********
 
 * [configuring /etc/hosts](etc-hosts.md) - Configuring `/etc/hosts`  with example
