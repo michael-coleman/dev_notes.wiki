@@ -16,7 +16,7 @@ tried
 * 021872338
 * 64021872338
 
-Do I enter #?
+Do I enter `#` after  number or `+` before country code ?
 
 ************
 
