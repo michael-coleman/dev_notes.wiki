@@ -6,6 +6,10 @@
 * [Apache - directive quick reference](http://httpd.apache.org/docs/2.4/mod/quickreference.html)
 
 ***********
+## Mod rewrite
+
+* [modrewrite](apache-modrewrite.md)
+
 ## How to understand modrewrite
 
 * [Beginners intro modrewrite](https://www.addedbytes.com/articles/for-beginners/url-rewriting-for-beginners/)
