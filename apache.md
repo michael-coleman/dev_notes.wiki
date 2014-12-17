@@ -2,6 +2,8 @@
 
 # Apache
 
+* [Apache.org getting started reference](http://httpd.apache.org/docs/2.4/getting-started.html)
+* [Apache - directive quick reference](http://httpd.apache.org/docs/2.4/mod/quickreference.html)
 *********
 
 * [configuring /etc/hosts](etc-hosts.md) - Configuring `/etc/hosts`  with example
