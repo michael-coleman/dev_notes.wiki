@@ -26,8 +26,17 @@ phpinfo(INFO_VARIABLES);
 ```
 Supposedly you can access this as `$_SESSION['REQUEST_URI']` inside PHP - but this hasn't worked for me.
 
-
+## How RewriteCond works in a .htaccess file
+if the URL above is requested and your `.htaccess` file is setup as below
 ```
 RewriteEngine on
-RewriteCond 
+RewriteCond %{REQUEST_URI} /user   # I dont think it matters that the full URL is not matched..
+RewriteRule # do dome rewrite   rule here
+
 ```
+In this case the `%{REQUEST_URI}` would match the URL segment "/user" or "user/stuff/foo" etc, this means:
+
+* Because the `RewriteCond` matched - then the  `RewriteRule` would be checked.
+* note if the `RewriteCond` wasn;t there - the `RewriteRule` **would have run**
+* If the `RewriteCond` didnt match - I believe the `RewriteRule` would not have run
+
