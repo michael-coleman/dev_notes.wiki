@@ -17,10 +17,5 @@
 * [Saving iptables rules](persisting-rules.md) - allowing iptables rules on reboot
 * [iptables rules template code](iptables-template.md) - example template code for iptables config
 
-***********
-
-## Managing traffic to apache
-
-* [apache traffic blacklists](apache-blacklists.md) - i.e. because the firewall allows ANY and ALL http traffic on port 80 - then Apache should be configured (usually via htaccess) to provide further checks against the traffic trying to access your web server
 
 
