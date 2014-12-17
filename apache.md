@@ -9,3 +9,13 @@
 
 *********
 
+## Managing traffic to apache
+
+* [apache traffic blacklists](apache-blacklists.md) - i.e. because the firewall allows ANY and ALL http traffic on port 80 - then Apache should be configured (usually via htaccess) to provide further checks against the traffic trying to access your web server
+
+*******
+
+## Apache directives
+
+#### AllowOverride
+You need to modify the line containing AllowOverride None to read AllowOverride All. This tells Apache that it's okay to allow .htaccess files to over-ride previous directives. You must reload Apache before this change will have an effect:
