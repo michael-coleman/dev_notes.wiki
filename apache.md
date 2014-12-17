@@ -27,7 +27,7 @@ Supposedly you can access this as `$_SESSION['REQUEST_URI']` inside PHP - but th
 ```
 RewriteEngine on
 RewriteCond 
-
+```
 *********
 
 * [configuring /etc/hosts](etc-hosts.md) - Configuring `/etc/hosts`  with example
