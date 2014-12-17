@@ -8,7 +8,8 @@
 ***********
 ## How to understand modrewrite
 
-Good intro- Including  info on **apache's perl based regular expressions**- <http://httpd.apache.org/docs/2.4/rewrite/intro.html>
+* [Begginers intro](https://www.addedbytes.com/articles/for-beginners/url-rewriting-for-beginners/)
+* Offical -good-  intro- Including  info on **apache's perl based regular expressions**- <http://httpd.apache.org/docs/2.4/rewrite/intro.html>
 
 *********
 
