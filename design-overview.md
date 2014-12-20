@@ -30,7 +30,7 @@ e.g.
 
 ## Reconciling the relationship between the style rules/properties that have been defined on the Parent level elements, any **multiple** or **nested** selector rules.
 
-## 2. Not having a series of pre-defined components -
+## 2. Not having a series of pre-defined **components** -
  that is **CSS and HTML combinations** that are "hooked in" with the global stylesheet , whereby it is known in advance - the result the combination will provide, and therefore they can be used to produce an item on a page - that has the desired styling AND is hooked into the global style sheet
 
 ### ** Solution - either create or use an existing "style guide"**
