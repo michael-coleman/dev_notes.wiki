@@ -11,15 +11,10 @@
 
 ***********
 
-# CSS / LESS and HTML
+# Overall structure CSS / LESS and HTML
 
 * [SMACSS CSS structure system](style-guide.md) - **SMACSS - Categories and naming conventions**  - based on SMACSS and bootstrap  
 .  
-* [depth-of-applicability](depth-of-applicability.md) - managing CSS applicability  
-.  
-* [VIDEO Changing states with javascript](http://tv.adobe.com/watch/adc-presents-smacss/smacss-changing-state-with-javascript/)
-
-********
 
 # file organisation
 example structure
@@ -32,3 +27,11 @@ example structure
 * modal.less
 
 * [example SCSS file organisation](https://www.youtube.com/watch?v=34yWSY0qnVY) - easy dev tuts - advanced bootstrap tutorial
+
+***********
+## Resources
+
+* [depth-of-applicability](depth-of-applicability.md) - managing CSS applicability  
+.  
+* [VIDEO Changing states with javascript](http://tv.adobe.com/watch/adc-presents-smacss/smacss-changing-state-with-javascript/)
+
