@@ -12,23 +12,6 @@ My basic format for organising and structuring my CSS and HTML modules has so fa
 
 # Categories of CSS
 
-*************
-
-## Base styles
-This is pretty much as per the SMACSS base style rules - as Jonathan Snook says , They are almost exclusively single HTML element selectors, and as such (unless/until they get overridden of course)
-
-* **are styled the same no matter where they appear on any/all  pages of the web site ** - i.e. if you define a rule `h3 { color : green ; } ` it will be green no matter if its buried inside divs, inside a span in the body etc.  
-Because even if those elements have their own rules because the rules of the `h3` is more specific than the rules it would otherwise inherit from its parents
-
-Within Bootstrap this basically is the `normalise.less` file
-
-*************
-
-## Layout
-
-Define the major sections of the page/site - including
-#### Header, footer, main, sidebar
-
 *******
 
 ## Modules 
@@ -61,12 +44,22 @@ When looking at writing rules for the above categories, good to have a naming co
 
 ********
 
-## Base 
-names (HTML elements) already defined - no naming convention
+## Base styles
+This is pretty much as per the SMACSS base style rules - as Jonathan Snook says , They are almost exclusively single HTML element selectors, and as such (unless/until they get overridden of course)
+
+* **are styled the same no matter where they appear on any/all  pages of the web site ** - i.e. if you define a rule `h3 { color : green ; } ` it will be green no matter if its buried inside divs, inside a span in the body etc.  
+Because even if those elements have their own rules because the rules of the `h3` is more specific than the rules it would otherwise inherit from its parents
+
+* Within Bootstrap this basically is the `normalise.less` file
+* (obviously) - no custom naming convention - names (HTML elements) already defined 
 
 *********
 
 ## Layout
+
+Define the major sections of the page/site - including
+#### Header, footer, main, sidebar
+## Naming convention
 e.g.
 ```
 .layout-header { ... }  
