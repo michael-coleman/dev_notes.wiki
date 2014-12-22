@@ -35,13 +35,6 @@ But if bootstrap doesn't have a pre-existing semantic class or HTML5 name e.g. i
 
 ********
 
-## Themes
-
-Theses are design alterations that can affect layouts and modules
-e.g. within Quote NOW, could have a "Marketing / WOW factor" type theme and also a more subdued "User manual / Documentation" theme.
-
-********
-
 ## Base styles
 per the SMACSS base style rules , They are almost exclusively single HTML element selectors, and as such (unless/until they get overridden of course)
 
@@ -112,12 +105,15 @@ NOTE: if state is applicable to module - then module gets included in class name
 
 ***********
 
-## Theme
+## Themes
+
+Theses are design alterations that can affect layouts and modules
+e.g. within Quote NOW, could have a "Marketing / WOW factor" type theme and also a more subdued "User manual / Documentation" theme.
 
 ```
-.theme-background {}
+.docs-background {}
 
-.theme-border {}
+.marketing-border {}
 ```
 in case of hierarchy e.g. font 
 ```
