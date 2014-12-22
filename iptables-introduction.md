@@ -8,9 +8,13 @@ Alot of definitions here come from this [digital ocean - how iptables works tuto
 ## Definitions
 A user can create chains as needed. There are three chains defined by default. They are:
 
-INPUT: This chain handles all packets that are addressed to your server.  
-OUTPUT: This chain contains rules for traffic created by your server.  
-FORWARD: This chain is used to deal with traffic destined for other servers that are not created on your server. This chain is basically a way to configure your server to route requests to other machines.  
+### INPUT
+This chain handles all packets that are addressed to your server.  
+### OUTPUT
+This chain contains rules for traffic created by your server.  
+###
+FORWARD
+This chain is used to deal with traffic destined for other servers that are not created on your server. This chain is basically a way to configure your server to route requests to other machines.  
 in other words:  
 `FORWARD` chain  
 This refers to packet traffic whose destination is another **network adapter** on the network.  
