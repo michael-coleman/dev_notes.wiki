@@ -49,3 +49,14 @@ These rules then need to be defined, either informally (in the designers mind or
 
 A balance will need to be made about whether or not a component should inherit rules - which is elegant/minimal - or simply define a full set of its own rules.
 
+## Learn the issues etc, by styling a significant website myself
+
+I think the highest level of web design skill is the ability to be able to understand and then modify and extend other peoples designs, whilst at the same time, using their existing components and having your work integrate with their stylesheets.  
+However before you can understand other peoples, foreign design/stylesheet structures, I believe you need to be able to at least
+
+* Create a design/theme yourself, from scratch - to be able to know the relevant issues. i.e. If you cant properly design a site when you have all the freedom to organise and so things the way you want, then you definitely wont be able to understand other peoples foreign, and often disorganised style structures.
+
+ 
+
+
+
