@@ -90,12 +90,12 @@ modules
 
 ## even more
 ```
---| base.less
-  | layout.less
-  | state.less
-  / modules -- /    (if modules stylesheet files are getting to long could break them into seperate files like this)
-                 | btn.less 
-                 | modal.less
+base.less
+layout.less
+state.less
+/ modules -- /    (if modules stylesheet files are getting to long could break them into seperate files like this)
+----------------| btn.less 
+----------------| modal.less
 ```
 
 
