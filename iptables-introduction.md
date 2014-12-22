@@ -26,8 +26,8 @@ It contains the built-in chains INPUT (for packets destined to local sockets), F
 This table is consulted when a packet that creates a new connection is encountered.  It consists of three  built-ins:  
     * PRE‐ROUTING (for altering packets as soon as they come in), 
     * OUTPUT (for altering locally-generated packets before routing), and
-    * POSTROUTING (for altering packets as they are about to go out). 
-
+    * POSTROUTING (for altering packets as they are about to go out).  
+.  
 * **mangle**
 This table is used for specialized packet alteration.  Until kernel 2.4.17 it had  two  built-in  chains:  
     * PREROUTING  (for altering incoming packets before routing) and 
