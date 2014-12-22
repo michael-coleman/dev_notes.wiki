@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home.md) | [back to security](security.md)
 
 ## configuring iptables rules
 
@@ -7,6 +7,8 @@ Here is a good [article on how to configure iptables](https://www.digitalocean.c
 To see current iptable rules
 ~~~~
 sudo iptables -L
+or 
+sudo iptables -vnL  // more verbose
 ~~~~
 From man page: -L, --list [chain]
               List all rules in the selected chain.  If no chain is selected, all chains are listed. Like every other iptables
