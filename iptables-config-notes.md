@@ -30,3 +30,11 @@ In this case, we're adding this rule as the very first rule of the INPUT chain. 
 ### -i lo
 This component of the rule matches if the interface that the packet is using is the "lo" interface. The "lo" interface is another name for the loopback device. This means that any packet using that interface to communicate (packets generated on our server, for our server) should be accepted.  
 I believe some people may specify "normal" network interfaces here e.g. `eth0` etc
+
+*****************
+
+## Logging
+
+here is basic article on logging - havent tried - not sure if it works.
+
+
