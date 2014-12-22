@@ -3,13 +3,19 @@
 # Iptables introduction
 
 Alot of definitions here come from this [digital ocean - how iptables works tutorial](https://www.digitalocean.com/community/tutorials/how-the-iptables-firewall-works)
-
+Also the iptables man page
+```
+$ man iptables
+```
+is a good resource to read
 
 ## Definitions
 A user can create chains as needed. There are three chains defined by default. They are:
 
 ### INPUT
-This chain handles all packets that are addressed to your server.  
+This chain handles all packets that are addressed to your server.   
+Definition form the iptables man page
+INPUT *-  (for packets destined to local sockets)*
 ### OUTPUT
 This chain contains rules for traffic created by your server.  
 ###
@@ -23,6 +29,12 @@ I believe this makes its use case distinctly different to when you want to forwa
 ## Defintion - policy
 
 a CHAIN policy is the action/target that is used  as the default policy of the chain - i.e. if no match is found on any of the  actual rules)
+
+## Tables
+
+
+
+
 ***************
 
 ## How iptables works
