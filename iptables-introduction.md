@@ -115,3 +115,9 @@ Through a module that can be loaded via rules, iptables can also track connectio
 ## Things to Keep in Mind
 the order of the rules in each chain matter. A packet must not come across a more general rule that it matches if it is meant to match a more specific rule.
 
+Because of this, rules near the top of a chain should have a higher level of specificity than rules at the bottom. You should match specific cases first, and then provide more general rules to match broader patterns. If a packet falls through the entire chain (doesn't match any rules), it will hit the most general rule, the default policy.
+
+For this reason, a chain's default policy very strongly dictates the types of rules that will be included in the chain. A chain with the default policy of ACCEPT will contain rules that explicitly drop packets. A chain that defaults to DROP will contain exceptions for packets that should be specifically accepted.
+
+
+
