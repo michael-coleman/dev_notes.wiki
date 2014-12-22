@@ -68,3 +68,9 @@ These rules are organized into groups called chains. A chain is a set of rules t
 
 ## CHAIN POLICIES
 Each chain can contain zero or more rules, and has a default policy. The policy determines what happens when a packet drops through all of the rules in the chain and does not match any rule. You can either drop the packet or accept the packet if no rules match.
+
+## Traffic states
+Through a module that can be loaded via rules, iptables can also track connections. This means you can create rules that define what happens to a packet based on its relationship to previous packets. We call this capability "state tracking", "connection tracking", or configuring the "state machine".
+
+
+
