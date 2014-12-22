@@ -9,7 +9,46 @@ My basic format for organising and structuring my CSS and HTML modules has so fa
 * this SMACSS style guide - <http://smacss.com/book/categorizing>  
 
 **********
+# Questions
 
+## How do I use these SMACSS categories regarding features, like nav, sidebar etc?
+e.g. do I apply the SMACSS categories at a global level  i.e.
+```
+base ----| // all elements described here is a reset file
+layout --| // layout rules relating to ALL features in here e.g.
+-----------| layout-navigatio rules
+-----------| layout-footer -rules
+-----------| layout-sidebar - rules
+modules| ALL modules layout here
+-----------| modal-header rules
+-----------| modal-body - rules
+-----------| footer-heading rules
+-----------| footer-button -rules
+
+```
+
+Or do I use the SMACSS  where some are applied globally (base styles) and/or as essentially sub-categories within "feature"  categories? i.e.
+
+```
+Global rules
+base styles
+
+Feature - Navigation
+
+navigation |
+--------------| navigation-layout
+--------------| navigation-modules
+--------------| navigation-state
+footer------|
+--------------| footer-layout
+--------------| footer-modules
+--------------| footer-state
+```
+
+
+
+
+*********
 ##  Custom stylesheet file structure and organisation
 When considering how to structure and  organise custom stylesheet files (as opposed to the stylesheets pre-defined by bootstrap) , generally go with structure that is the easiest to understand and to find files, consider the following:
 , How many files, features, do you need to account for? 
