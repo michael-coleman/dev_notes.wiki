@@ -37,9 +37,10 @@ I believe some people may specify "normal" network interfaces here e.g. `eth0` e
 
 My ideas on what might work for logging - not sure if it works.
 ### Theory
-The idea is that because my INPUT chain has a default policy of DROP, only traffic that explicitly get matched to a rule will be ACCEPTED, the IP packets that don't get matched fall to the 
-```
+The idea is that because my INPUT chain has a default policy of DROP, only traffic that explicitly get matched to a rule will be ACCEPTED, the IP packets that don't get matched either get DROP'ed because of the policy, or if there is a "match everything and DROP" type rule as shown below.  
+Anyway, the idea is that those packets who dont get ACCEPT'ed by a rule - are inevitably goiing to be dropped when they get to the end of the CHAIN - this is where you insert a LOG RULE that matches everything, e.g.
 
+```
 iptables -A INPUT -j LOG --log-prefix "INPUT:DROP:" --log-level 6
 
 # Reject all other inbound - default deny unless explicitly allowed
