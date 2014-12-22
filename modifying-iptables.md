@@ -91,4 +91,5 @@ to modify the default policy of our INPUT chain. We can do this by typing:
 ```
 $ sudo iptables -P INPUT DROP
 ```
-
+This will catch any packets that fall through our INPUT chain, and drop them. This is what we call a default drop policy.   
+One of the implications of this type of a design is that it falls back on dropping packets **if the rules are flushed.**
