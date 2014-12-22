@@ -7,9 +7,14 @@ Iptables  and ip6tables are used to set up, maintain, and inspect the tables of 
 
 ### Definition from the article below
  iptables directs packets that come through its interface (direct the packet to the appropriate chain, check it against each rule until one matches, issue the default policy of the chain if no match is found)
-.  
-Alot of definitions here come from this [digital ocean - how iptables works tutorial](https://www.digitalocean.com/community/tutorials/how-the-iptables-firewall-works)
-Also the iptables man page
+
+### Resources
+
+Alot of definitions here come from
+
+* [digital ocean - how iptables works tutorial](https://www.digitalocean.com/community/tutorials/how-the-iptables-firewall-works)
+* Also the iptables man page
+
 ```
 $ man iptables
 ```
