@@ -15,3 +15,49 @@ in other words:
 `FORWARD` chain  
 This refers to packet traffic whose destination is another **network adapter** on the network.  
 I believe this makes its use case distinctly different to when you want to forward traffic from a `firewall port >> port (on the server running iptables)` 
+
+***************
+
+## How iptables works
+
+The iptables firewall operates by comparing network traffic against a set of rules. The rules define the characteristics that a packet must have to match the rule, and the action that should be taken for matching packets.
+
+### Matching packets to rules
+There are many options to establish which packets match a specific rule. You can match the packet protocol type, the source or destination address or port, the interface that is being used, its relation to previous packets, etc.
+
+### when a packet matches a rule
+When the defined pattern matches, the **action** that takes place is called a **target**.  
+Note: `target` may not be the best word, but I think "action" and "target" can be considered synonyms in regard to iptables.  
+**example of iptables referring to a ""target** if you run the command
+```
+$ sudo iptables -vnL
+```
+you will see output like:
+```
+Chain INPUT (policy DROP 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+  299 13612 fail2ban-ssh  tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            multiport dports 22
+ 1674  205K ACCEPT     all  --  lo     *       0.0.0.0/0            0.0.0.0/0           
+68523   16M ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0            ctstate RELATED,ESTABLISHED
+    7   420 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:1978
+ 2268  131K ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:80
+ 2875  171K DROP       all  --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain FORWARD (policy DROP 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 81953 packets, 92M bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain fail2ban-ssh (1 references)
+ pkts bytes target     prot opt in     out     source               destination         
+  299 13612 RETURN     all  --  *      *       0.0.0.0/0            0.0.0.0/0 
+```
+
+
+
+
+A target can be a final policy decision for the packet, such as accept, or drop. It can also be move the packet to a different chain for processing, or simply log the encounter. There are many options.
+
+
+
