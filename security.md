@@ -32,3 +32,10 @@ echo '1' > /proc/sys/net/ipv4/conf/ppp0/forwarding
 echo '1' > /proc/sys/net/ipv4/conf/eth0/forwarding
 ```
 Also - DNAT could be applied on nat table only. - what ever that means? needs more investigation
+
+***************
+## Fail2ban
+
+tutorials that MAY be a good introduction to fail2ban
+
+* <https://www.youtube.com/watch?v=-D1-lTowMWY>
