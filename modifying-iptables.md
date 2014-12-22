@@ -17,9 +17,11 @@ To show a results for a specific table
 $ sudo iptables -vnL -t nat
 ```
 
-From man page: -L, --list [chain]
-              List all rules in the selected chain.  If no chain is selected, all chains are listed. Like every other iptables
-              command, it applies to the specified table (filter is the default)
+From man page: 
+
+* -L, --list [chain] List all rules in the selected chain.  If no chain is selected, all chains are listed. Like every other iptables 
+ command, it applies to the specified table (filter is the default)
+* `-n` lists the number of the port
 
 We can see the output in a format that reflects the commands necessary to enable each rule and policy by instead using the -S flag:
 ~~~~
