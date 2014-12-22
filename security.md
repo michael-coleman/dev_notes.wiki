@@ -12,7 +12,8 @@
 ## Configuring firewall on Ubuntu server
 
 
-* [introduction ufw and iptables](iptables-ufw-overview.md) - intro
+* [introduction ufw and iptables](iptables-ufw-overview.md) - general intro iptables AND ufw
+* [Introduction to iptables](iptables-introduction.md) - general introduction to iptables itself
 * [modifying iptables rules](modifying-iptables.md) - Using and configuring iptables
 * [Saving iptables rules](persisting-rules.md) - allowing iptables rules on reboot
 * [iptables rules template code](iptables-template.md) - example template code for iptables config
