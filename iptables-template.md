@@ -44,6 +44,9 @@ Text to be copied starts here
 
 *filter
 
+# Mikes custom iptables rules script
+#
+
 # Allow all loopback traffic (lo0)
 -A INPUT -i lo -j ACCEPT
 
