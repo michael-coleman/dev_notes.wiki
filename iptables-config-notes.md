@@ -28,4 +28,5 @@ The `-I` flag tells iptables to insert a rule. This is different than the -A fla
 The -I flag takes a chain and the rule position where you want to insert the new rule.  
 In this case, we're adding this rule as the very first rule of the INPUT chain. This will bump the rest of the rules down. We want this at the top because it is fundamental and should not be affected by subsequent rules.  
 ### -i lo
-This component of the rule matches if the interface that the packet is using is the "lo" interface. The "lo" interface is another name for the loopback device. This means that any packet using that interface to communicate (packets generated on our server, for our server) should be accepted.
+This component of the rule matches if the interface that the packet is using is the "lo" interface. The "lo" interface is another name for the loopback device. This means that any packet using that interface to communicate (packets generated on our server, for our server) should be accepted.  
+I believe some people may specify "normal" network interfaces here e.g. `eth0` etc
