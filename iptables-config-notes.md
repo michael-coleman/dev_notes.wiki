@@ -51,7 +51,7 @@ The idea below is log IP packets that dont get ACCEPTED - just before it fall to
 ```
  e.g.
 ```
-iptables -A INPUT -j LOG --log-prefix "MIKES INPUT:DROP:" --log-level 6
+iptables -A INPUT -m limit --limit 5/m limit-burst 7 -j LOG --log-prefix "MIKES INPUT:DROP:" --log-level 6
 
 # Reject all other inbound - default deny unless explicitly allowed
 -A INPUT -j DROP
