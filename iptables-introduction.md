@@ -57,7 +57,7 @@ Chain fail2ban-ssh (1 references)
   299 13612 RETURN     all  --  *      *       0.0.0.0/0            0.0.0.0/0 
 ```
 You can see here how iptables refers to **target**
-A target can be a final policy decision for the packet, such as accept, or drop. It can also be move the packet to a different chain for processing, or simply log the encounter. There are many options.
+A target can be a final policy decision for the packet, such as `ACCEPT`, or `DROP`. It can also be move the packet to a different chain for processing, or simply log the encounter. There are many options.
 
 
 
