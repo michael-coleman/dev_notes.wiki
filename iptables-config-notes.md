@@ -36,6 +36,12 @@ I believe some people may specify "normal" network interfaces here e.g. `eth0` e
 ## Logging
 LOG module
 To enable logging option you need to use LOG iptables/kernel module. It turn on kernel logging of matching packets. When this option is set for a rule, the Linux kernel will print some information on all matching packets (like most IP header fields) via the kernel log.  
+
+### By default this log output will come out at **/etc/log/syslog**
+Article on changing log output file <http://mugurel.sumanariu.ro/linux/force-iptables-to-log-messages-to-a-different-log-file/>
+
+
+## modify iptables to LOG
 .  
 The idea below is log IP packets that dont get ACCEPTED - just before it fall to the final DROP rule
 ```
@@ -51,7 +57,7 @@ The idea below is log IP packets that dont get ACCEPTED - just before it fall to
 ```
  e.g.
 ```
-iptables -A INPUT -m limit --limit 5/m limit-burst 7 -j LOG --log-prefix "MIKES INPUT:DROP:" --log-level 6
+iptables -A INPUT -m limit --limit 5/m --limit-burst 7 -j LOG --log-prefix "MIKES INPUT:DROP:" --log-level 6
 
 # Reject all other inbound - default deny unless explicitly allowed
 -A INPUT -j DROP
@@ -65,6 +71,6 @@ iptables -A INPUT -s 1.1.1.1 -m limit --limit 5/m --limit-burst 7 -j LOG --log-p
 
 * --log-level 4: Level of logging. The level # 4 is for warning.
 * --log-prefix '*** TEXT ***': Prefix log messages with the specified prefix (TEXT); up to 29 letters long, and useful for distinguishing messages in the logs.
-.  
-**NOTE:** By default this log output will come out at syslog
+
+
 
