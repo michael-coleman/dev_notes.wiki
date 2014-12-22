@@ -14,7 +14,7 @@ A user can create chains as needed. There are three chains defined by default. T
 
 ### INPUT
 This chain handles all packets that are addressed to your server.   
-Definition form the iptables man page
+Definition form the iptables man page:  
 INPUT *-  (for packets destined to local sockets)*
 ### OUTPUT
 This chain contains rules for traffic created by your server.  
