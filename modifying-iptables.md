@@ -45,9 +45,12 @@ So an actual rule command looks like:
 $ sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
 ~~~~
 
-`-A` flag appends a rule to the end of a chain. This is the portion of the command that tells iptables that we wish to add a new rule, that we want that rule added to the end of the chain, and that the chain we want to operate on is the INPUT chain.
-
-`* -j ACCEPT`: This specifies the target of matching packets. Here, we tell iptables that packets that match the preceding criteria should be accepted and allowed through.
+`-A` flag appends a rule to the end of a chain. This is the portion of the command that tells iptables that we wish to add a new rule, that we want that rule added to the end of the chain, and that the chain we want to operate on is the INPUT chain.  
+.  
+`* -j ACCEPT`: 
+From man pages:  
+`-j, --jump target` This  specifies  the  target  of  the  rule; i.e., what to do if the packet matches it.  To me the `-j` is simply a standard option flag used in a classic sense, i.e. its telling the program "Im using the `-j ` option, and heres what Im passing to it".  
+`ACCEPT` - Here, we tell iptables that packets that match the preceding criteria should be accepted and allowed through
 
 We can see the changes if we list the rules:
 ~~~~
