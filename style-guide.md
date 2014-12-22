@@ -22,8 +22,8 @@ When considering how to structure and  organise custom stylesheet files, general
   | layout.less
   | state.less
   / modules -- /    (if modules stylesheet files are getting to long could break them into seperate files like this)
-                      | btn.less 
-                      | modal.less
+                 | btn.less 
+                 | modal.less
 ```
 Generally I wouldn't worry TOO much about file organisation as ultimately - it is kind of an organisation thing - its not a critical / breaking requirement , if your stylesheets are super organised.
 
