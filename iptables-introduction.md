@@ -2,6 +2,9 @@
 
 # Iptables introduction
 
+Defintion from iptables man page
+Iptables  and ip6tables are used to set up, maintain, and inspect the tables of IPv4 and IPv6 packet filter rules in the Linux kernel.  
+.  
 Alot of definitions here come from this [digital ocean - how iptables works tutorial](https://www.digitalocean.com/community/tutorials/how-the-iptables-firewall-works)
 Also the iptables man page
 ```
@@ -10,7 +13,26 @@ $ man iptables
 is a good resource to read
 
 ## Definitions
-A user can create chains as needed. There are three chains defined by default. They are:
+
+## Tables 
+Several different tables may be defined.  Each table contains a number of built-in chains and may also contain user-defined chains
+Some of the main tables are
+
+* filter
+When issuing commands to iptables e.g. `$ iptables -A .......` This is the default table (if no -t option is passed).  
+It contains the built-in chains INPUT (for packets destined to local sockets), FORWARD (for packets being routed through the box), and OUTPUT (for locally-generated packets).
+
+* nat
+This table is consulted when a packet that creates a new connection is encountered.  It consists of three  built-ins:  
+    * PRE‐ROUTING (for altering packets as soon as they come in), 
+    * OUTPUT (for altering locally-generated packets before routing), and
+    * POSTROUTING (for altering packets as they are about to go out). 
+
+* mangle
+* and there are more tables too....
+
+## CHAINS
+A user can create chains as needed. There are three chains defined by default (in the FILTER tables). They are:
 
 ### INPUT
 This chain handles all packets that are addressed to your server.   
@@ -18,8 +40,9 @@ Definition form the iptables man page:
 INPUT *-  (for packets destined to local sockets)*
 ### OUTPUT
 This chain contains rules for traffic created by your server.  
-###
-FORWARD
+From man page: OUTPUT (for locally-generated packets)
+
+### FORWARD
 This chain is used to deal with traffic destined for other servers that are not created on your server. This chain is basically a way to configure your server to route requests to other machines.  
 in other words:  
 `FORWARD` chain  
