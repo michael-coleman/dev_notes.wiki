@@ -5,12 +5,18 @@
 Here is a good [article on how to configure iptables](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04)
 
 To see current iptable rules
-~~~~
+```
 sudo iptables -L
-; or 
+```
+or ( more verbose )
+```
 sudo iptables -vnL  
-/* more verbose */
-~~~~
+```
+To show a results for a specific table
+```
+$ sudo iptables -vnL -t nat
+```
+
 From man page: -L, --list [chain]
               List all rules in the selected chain.  If no chain is selected, all chains are listed. Like every other iptables
               command, it applies to the specified table (filter is the default)
