@@ -52,11 +52,6 @@ From man pages:
 `-j, --jump target` This  specifies  the  target  of  the  rule; i.e., what to do if the packet matches it.  To me the `-j` is simply a standard option flag used in a classic sense, i.e. its telling the program "Im using the `-j ` option, and heres what Im passing to it".  
 `ACCEPT` - Here, we tell iptables that packets that match the preceding criteria should be accepted and allowed through
 
-We can see the changes if we list the rules:
-~~~~
-sudo iptables -L
-~~~~
-
 ## More parameters
 -p tcp: This option matches packets if the protocol being used is TCP. This is a connection-based protocol that will be used by most applications because it allows for reliable communication.
 --dport: This option is available if the -p tcp flag is given. It gives a further requirement of matching the destination port for the matching packet.
@@ -67,10 +62,15 @@ sudo iptables -A INPUT -p tcp --dport 80 -j ACCEPT
  matches for TCP packets destined for port x.
 
 ### Allow all incoming connections
-Run the following. It'll insert the rule at the top of your iptables and will allow all traffic unless subsequently handled by another rule.
+Run the following. It'll **insert** the rule at the top of your iptables and will allow all traffic unless subsequently handled by another rule.
 ~~~~
 iptables -I INPUT -j ACCEPT
 ~~~~
 There is  **more allow all rules** at [this superuser.com post](http://superuser.com/questions/634469/need-iptables-rule-to-accept-all-incoming-traffic)
 
+**********
 
+##  Viewing the changes after we modified firewall rules:
+~~~~
+sudo iptables -L
+~~~~
