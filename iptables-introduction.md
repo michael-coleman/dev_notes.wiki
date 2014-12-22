@@ -16,6 +16,9 @@ in other words:
 This refers to packet traffic whose destination is another **network adapter** on the network.  
 I believe this makes its use case distinctly different to when you want to forward traffic from a `firewall port >> port (on the server running iptables)` 
 
+## Defintion - policy
+
+a CHAIN policy is the action/target that is used  as the default policy of the chain - i.e. if no match is found on any of the  actual rules)
 ***************
 
 ## How iptables works
