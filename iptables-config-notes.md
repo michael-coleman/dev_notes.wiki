@@ -54,7 +54,7 @@ Anyway, the idea is that those packets who dont get ACCEPT'ed by a rule - are in
 
 
 ```
-iptables -A INPUT -j LOG --log-prefix "INPUT:DROP:" --log-level 6
+iptables -A INPUT -j LOG --log-prefix "MIKES INPUT:DROP:" --log-level 6
 
 # Reject all other inbound - default deny unless explicitly allowed
 -A INPUT -j DROP
