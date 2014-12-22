@@ -27,6 +27,7 @@ iptables-restore < /etc/iptables.firewall.rules
 exit 0
 ~~~~
 4. Give script execute permissions
-sudo chmod +x -v /etc/network/if-pre-up.d/iptablesload
-
+```
+$ sudo chmod +x -v /etc/network/if-pre-up.d/iptablesload
+```
 
