@@ -82,3 +82,13 @@ There is  **more allow all rules** at [this superuser.com post](http://superuser
 ~~~~
 sudo iptables -L
 ~~~~
+
+***********
+## changing the default policy for a CHAIN
+
+
+to modify the default policy of our INPUT chain. We can do this by typing:
+```
+$ sudo iptables -P INPUT DROP
+```
+
