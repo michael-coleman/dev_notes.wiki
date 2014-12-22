@@ -2,11 +2,11 @@
 
 # Iptables introduction
 
+Alot of definitions here come from this [digital ocean - how iptables works tutorial](https://www.digitalocean.com/community/tutorials/how-the-iptables-firewall-works)
+
+
 ## Definitions
-
-
 A user can create chains as needed. There are three chains defined by default. They are:
-as per [this digital ocean - how iptables works tutorial](https://www.digitalocean.com/community/tutorials/how-the-iptables-firewall-works)
 
 INPUT: This chain handles all packets that are addressed to your server.  
 OUTPUT: This chain contains rules for traffic created by your server.  
