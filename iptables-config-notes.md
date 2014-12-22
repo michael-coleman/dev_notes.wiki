@@ -72,5 +72,27 @@ iptables -A INPUT -s 1.1.1.1 -m limit --limit 5/m --limit-burst 7 -j LOG --log-p
 * --log-level 4: Level of logging. The level # 4 is for warning.
 * --log-prefix '*** TEXT ***': Prefix log messages with the specified prefix (TEXT); up to 29 letters long, and useful for distinguishing messages in the logs.
 
+  LOG
+       Turn on kernel logging of matching packets.  When this option is set for a rule, the Linux kernel will print some information  on  all  matching  packets
+       (like most IP header fields) via the kernel log (where it can be read with dmesg or syslogd(8)).  This is a "non-terminating target", i.e. rule traversal
+       continues at the next rule.  So if you want to LOG the packets you refuse, use two separate rules with the same matching criteria, first using target LOG
+       then DROP (or REJECT).
 
+       --log-level level
+              Level of logging (numeric or see syslog.conf(5)).
+
+       --log-prefix prefix
+              Prefix log messages with the specified prefix; up to 29 letters long, and useful for distinguishing messages in the logs.
+
+       --log-tcp-sequence
+              Log TCP sequence numbers. This is a security risk if the log is readable by users.
+
+       --log-tcp-options
+              Log options from the TCP packet header.
+
+       --log-ip-options
+              Log options from the IP packet header.
+
+       --log-uid
+              Log the userid of the process which generated the packet.
 
