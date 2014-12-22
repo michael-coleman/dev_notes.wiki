@@ -1,6 +1,6 @@
 [Back to home](Home.md) | [Back to security](security.md)
 
-## Notes specific to the type of web server I run
+## Notes specific to iptables config I run on webserver
 This page goes a bit more into the hows and whys of the config settings used/shown here:
 <https://bitbucket.org/MichaelColeman/personal-dev-documentation/wiki/iptables-template.md>
 
