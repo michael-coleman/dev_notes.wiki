@@ -49,7 +49,3 @@ iptables -A INPUT -j LOG --log-prefix "INPUT:DROP:" --log-level 6
 ```
 
 
-
-
-* iptables -N LOGGING: Create a new chain called LOGGING
-
