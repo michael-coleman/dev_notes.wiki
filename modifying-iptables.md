@@ -35,7 +35,7 @@ sudo iptables -F
 
 ## Adding new rules - basic structure and syntax
 
-To add a new rule temporarily commands have following syntax:
+To add a new rule (which will only last as long as the server stays up) commands have following syntax:
 ~~~~
 iptables [-t table] {-A|-C|-D} chain rule-specification
 ~~~~
