@@ -55,8 +55,7 @@ sudo iptables -A INPUT -j DROP
 ```
 (Im pretty sure) This rule will match every packet - and (in this case) subsequently DROP those matched packets .
 
-
-An example of a more typical rule command looks like:
+### An example of a more typical rule command looks like:
 ~~~~
 $ sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
 ~~~~
