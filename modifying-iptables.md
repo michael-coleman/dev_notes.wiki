@@ -8,7 +8,8 @@ To see current iptable rules
 ~~~~
 sudo iptables -L
 ; or 
-sudo iptables -vnL  ; more verbose
+sudo iptables -vnL  
+/* more verbose */
 ~~~~
 From man page: -L, --list [chain]
               List all rules in the selected chain.  If no chain is selected, all chains are listed. Like every other iptables
