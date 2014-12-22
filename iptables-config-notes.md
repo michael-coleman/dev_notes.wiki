@@ -35,7 +35,20 @@ I believe some people may specify "normal" network interfaces here e.g. `eth0` e
 
 ## Logging
 
-here is basic article on logging - havent tried - not sure if it works.
+My ideas on what might work for logging - not sure if it works.
+### Theory
+The idea is that because my INPUT chain has a default policy of DROP, only traffic that explicitly get matched to a rule will be ACCEPTED, the IP packets that don't get matched fall to the 
+```
+
+iptables -A INPUT -j LOG --log-prefix "INPUT:DROP:" --log-level 6
+
+# Reject all other inbound - default deny unless explicitly allowed
+-A INPUT -j DROP
+
+```
+
+
+
 
 * iptables -N LOGGING: Create a new chain called LOGGING
 
