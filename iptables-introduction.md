@@ -66,3 +66,5 @@ A target can be a final policy decision for the packet, such as `ACCEPT`, or `DR
 ### CHAINS
 These rules are organized into groups called chains. A chain is a set of rules that a packet is checked against sequentially. When the packet matches one of the rules, it executes the associated `action` and is not checked against the remaining rules in the chain.
 
+## CHAIN POLICIES
+Each chain can contain zero or more rules, and has a default policy. The policy determines what happens when a packet drops through all of the rules in the chain and does not match any rule. You can either drop the packet or accept the packet if no rules match.
