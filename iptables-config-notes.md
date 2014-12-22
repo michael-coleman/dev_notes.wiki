@@ -34,10 +34,10 @@ I believe some people may specify "normal" network interfaces here e.g. `eth0` e
 *****************
 
 ## Logging
-
-My ideas on what might work for logging - not sure if it works.
-### Theory
-The idea is that because my INPUT chain has a default policy of DROP, only traffic that explicitly get matched to a rule will be ACCEPTED, the IP packets that don't get matched either get DROP'ed because of the policy, or if there is a "match everything and DROP" type rule as shown below.  
+LOG module
+To enable logging option you need to use LOG iptables/kernel module. It turn on kernel logging of matching packets. When this option is set for a rule, the Linux kernel will print some information on all matching packets (like most IP header fields) via the kernel log.  
+.  
+The idea below is log IP packets that dont get ACCEPTED - just before it fall to the final DROP rule
 ```
 |----------------------------------------------
 | Rules that get ACCEPT'ed
@@ -49,10 +49,7 @@ The idea is that because my INPUT chain has a default policy of DROP, only traff
 | Final DROP - rule or CHAIN policy
 |
 ```
-Anyway, the idea is that those packets who dont get ACCEPT'ed by a rule - are inevitably goiing to be dropped when they get to the end of the CHAIN - this is where you insert a LOG RULE that matches everything, e.g.
-
-
-
+ e.g.
 ```
 iptables -A INPUT -j LOG --log-prefix "MIKES INPUT:DROP:" --log-level 6
 
@@ -60,5 +57,14 @@ iptables -A INPUT -j LOG --log-prefix "MIKES INPUT:DROP:" --log-level 6
 -A INPUT -j DROP
 
 ```
+or alternatively
+```
+iptables -A INPUT -s 1.1.1.1 -m limit --limit 5/m --limit-burst 7 -j LOG --log-prefix '** HACKERS **'--log-level 4
 
+```
+
+* --log-level 4: Level of logging. The level # 4 is for warning.
+* --log-prefix '*** TEXT ***': Prefix log messages with the specified prefix (TEXT); up to 29 letters long, and useful for distinguishing messages in the logs.
+.  
+**NOTE:** By default this log output will come out at syslog
 
