@@ -29,9 +29,4 @@ exit 0
 4. Give script execute permissions
 sudo chmod +x -v /etc/network/if-pre-up.d/iptablesload
 
-************************************
-IMPORTANT
-**********************************
 
-This only saves and reloads the **rules** on reboot - but **DOES NOT RELOAD THE FIREWALL ITSELF**  
-The firewall not loading on reboot is likely a safety feature to enable admins to re-connect to a server in case of reboot power failure etc.
