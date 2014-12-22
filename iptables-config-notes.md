@@ -37,4 +37,5 @@ I believe some people may specify "normal" network interfaces here e.g. `eth0` e
 
 here is basic article on logging - havent tried - not sure if it works.
 
+* iptables -N LOGGING: Create a new chain called LOGGING
 
