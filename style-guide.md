@@ -24,25 +24,16 @@ When considering how to structure and  organise custom stylesheet files (as oppo
 // file - main.less or dashboard.css or login.css etc
 
 /*
- * Base structure
+ * Base styles
  */
 
 /* Move down content because we have a fixed navbar that is 50px tall */
 body {
-  padding-top: 50px;
+ 
 }
 
-
 /*
- * Global add-ons
- */
-.sub-header {
-  
-}
-
-
-/*
- * Sidebar
+ * Layout
  */
 
 /* Hide for mobile, show later */
@@ -53,6 +44,15 @@ body {
 
   }
 }
+/*
+ * Global add-ons
+ */
+.sub-header {
+  
+}
+
+
+
 
 /* Sidebar navigation */
 .nav-sidebar {
