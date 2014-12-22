@@ -33,14 +33,30 @@ If you do have rules in place and wish to scrap them and start over, you can flu
 sudo iptables -F
 ~~~~
 
-## Adding new rules - basic structure and syntax
+******************************************************************
+
+## Adding / modifying rules - basic structure and syntax
 
 To add a new rule (which will only last as long as the server stays up) commands have following syntax:
-~~~~
-iptables [-t table] {-A|-C|-D} chain rule-specification
-~~~~
 If no table is specified (and its usually not) default table of `filter` is used
-So an actual rule command looks like:
+(need to confirm , but I believe this is basically how it works)
+~~~~
+iptables [-t table] {-A|-C|-D} chain rule-specification TARGET
+~~~~
+So basically the structure is
+```
+$ iptables <-A, -I > <CHAIN>  <rule match criteria> -j <TARGET/action to perform when matched>
+```
+
+## Accept all rule
+As an example to help understand the basic structure of a rule consider this rule:
+```
+sudo iptables -A INPUT -j DROP
+```
+(Im pretty sure) This rule will match every packet - and (in this case) subsequently DROP those matched packets .
+
+
+An example of a more typical rule command looks like:
 ~~~~
 $ sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
 ~~~~
