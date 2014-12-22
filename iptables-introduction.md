@@ -20,8 +20,8 @@ Some of the main tables are
 
 * filter
 When issuing commands to iptables e.g. `$ iptables -A .......` This is the default table (if no -t option is passed).  
-It contains the built-in chains INPUT (for packets destined to local sockets), FORWARD (for packets being routed through the box), and OUTPUT (for locally-generated packets).
-
+It contains the built-in chains INPUT (for packets destined to local sockets), FORWARD (for packets being routed through the box), and OUTPUT (for locally-generated packets).  
+.  
 * nat
 This table is consulted when a packet that creates a new connection is encountered.  It consists of three  built-ins:  
     * PRE‐ROUTING (for altering packets as soon as they come in), 
@@ -29,6 +29,10 @@ This table is consulted when a packet that creates a new connection is encounter
     * POSTROUTING (for altering packets as they are about to go out). 
 
 * mangle
+This table is used for specialized packet alteration.  Until kernel 2.4.17 it had  two  built-in  chains:  
+    * PREROUTING  (for altering incoming packets before routing) and 
+    * OUTPUT (for altering locally-generated packets before routing).  Since kernel 2.4.18, three other built-in chains are also supported: INPUT, FORWARD  and POSTROUTING (for altering packets as they are about to go out).
+
 * and there are more tables too....
 
 ## CHAINS
