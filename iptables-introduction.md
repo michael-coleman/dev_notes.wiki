@@ -59,5 +59,6 @@ Chain fail2ban-ssh (1 references)
 You can see here how iptables refers to **target**
 A target can be a final policy decision for the packet, such as `ACCEPT`, or `DROP`. It can also be move the packet to a different chain for processing, or simply log the encounter. There are many options.
 
-
+### CHAINS
+These rules are organized into groups called chains. A chain is a set of rules that a packet is checked against sequentially. When the packet matches one of the rules, it executes the associated `action` and is not checked against the remaining rules in the chain.
 
