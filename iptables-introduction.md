@@ -2,8 +2,11 @@
 
 # Iptables introduction
 
-Defintion from iptables man page
+### Defintion from iptables man page
 Iptables  and ip6tables are used to set up, maintain, and inspect the tables of IPv4 and IPv6 packet filter rules in the Linux kernel.  
+
+### Definition from the article below
+ iptables directs packets that come through its interface (direct the packet to the appropriate chain, check it against each rule until one matches, issue the default policy of the chain if no match is found)
 .  
 Alot of definitions here come from this [digital ocean - how iptables works tutorial](https://www.digitalocean.com/community/tutorials/how-the-iptables-firewall-works)
 Also the iptables man page
@@ -118,6 +121,5 @@ the order of the rules in each chain matter. A packet must not come across a mor
 Because of this, rules near the top of a chain should have a higher level of specificity than rules at the bottom. You should match specific cases first, and then provide more general rules to match broader patterns. If a packet falls through the entire chain (doesn't match any rules), it will hit the most general rule, the default policy.
 
 For this reason, a chain's default policy very strongly dictates the types of rules that will be included in the chain. A chain with the default policy of ACCEPT will contain rules that explicitly drop packets. A chain that defaults to DROP will contain exceptions for packets that should be specifically accepted.
-
 
 
