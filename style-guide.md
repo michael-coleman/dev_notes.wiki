@@ -18,9 +18,66 @@ When considering how to structure and  organise custom stylesheet files (as oppo
 
 * keep one stylesheet and break items into sections (generally only a single, basic web page would be this simple) , otherwise example structure (basically based on SMACSS) could be:
 
-### simplest
+### simplest - single file - rules grouped / labelled within
+[example from bootstraps "dashboard" theme](http://getbootstrap.com/examples/dashboard/dashboard.css)
 ```
-main.less
+// file - main.less or dashboard.css or login.css etc
+
+/*
+ * Base structure
+ */
+
+/* Move down content because we have a fixed navbar that is 50px tall */
+body {
+  padding-top: 50px;
+}
+
+
+/*
+ * Global add-ons
+ */
+.sub-header {
+  
+}
+
+
+/*
+ * Sidebar
+ */
+
+/* Hide for mobile, show later */
+.sidebar {
+
+}
+@media (min-width: 768px) {
+
+  }
+}
+
+/* Sidebar navigation */
+.nav-sidebar {
+}
+.nav-sidebar > li > a {
+
+}
+
+
+/*
+ * Main content
+ */
+
+.main {
+  padding: 20px;
+}
+
+
+/*
+ * Placeholder dashboard ideas
+ */
+
+.placeholder {
+  margin-bottom: 20px;
+}
 ```
 
 ## when you start to get greater number of style rules
