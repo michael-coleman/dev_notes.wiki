@@ -22,7 +22,17 @@ This page describes the methods of the SMACSS system - in regards to
 ## Semantic style rules
 The SMACSS system below are based on the idea that style rules should be fairly **semantic** i.e. that the class, id names *describe* what they do, identify the module/group/compont etc they belong to .  
 Bootstraps naming conventions, seem to be very similar, however, if you want to use your own purely semantic markup, would need to completely define your own rules, rather than use bootstraps existing rules, as this guy does 
-[in this tutorial](https://www.youtube.com/watch?v=34yWSY0qnVY) - easy dev tuts - advanced bootstrap tutorial
+[in this tutorial](https://www.youtube.com/watch?v=34yWSY0qnVY) - easy dev tuts - advanced bootstrap tutorial.  
+.  
+So for example , if you wanted to define a header, according the SMACSS system you would use something like,
+
+```
+.layout-header {
+// .......
+}
+```
+But if bootstrap doesn't have a pre-existing semantic class or HTML5 name e.g. is there an element `<header>` tag for headers?? then you would need to use a generic bootstrap layout class like `.container-fluid`, not a big deal but something to watch out for
+
 ********
 
 ## Themes
