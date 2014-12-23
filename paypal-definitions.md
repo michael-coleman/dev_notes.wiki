@@ -2,8 +2,20 @@
 
 ## Paypal defintions
 
+NOTE this article (from 2011) <http://www.smashingmagazine.com/2011/09/05/getting-started-with-the-paypal-api/>
+give defintions covering
 
-## Defintions: 
+* Express Checkout  
+The premier PayPal service. Express Checkout allows you to receive payments without having a merchant account and without having to meet special requirements other than verifying your account (either via a bank account or a credit card). Previously, you could receive Express Checkout payments from PayPal users only, but PayPal has since added a credit-card option for non-PayPal users, making this service accessible to practically anyone with a major credit card. Note that the Express Checkout process occurs on PayPal’s platform and thus can never be fully integrated in your website’s experience.
+* Direct Payment  
+The Direct Payment method allows you to receive credit-card payments directly through an API call. This enables you to host the payment process on your website in full, which might make for a more complete shopping experience for your customers. The Direct Payment method has several variations that enable you to authorize a payment and complete it at a later date: the appropriately named Authorization and Capture methods. These variations are a part of the Website Payments Pro API, which is available only to US, Canadian and UK accounts.
+* Recurring Payments  
+This allows you to set up a recurring transaction (i.e. a subscription payment).
+* Mass Payments  
+This allows you to transfer money to multiple accounts at once.
+* Adaptive Payments  
+Here is another API for sending funds to multiple recipients, with some differences from the Mass Payments API. (Did I mention that the PayPal API is confusing and a bit redundant?)
+ 
 *************
 
 #### Paypal API
