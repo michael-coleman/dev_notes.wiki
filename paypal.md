@@ -2,9 +2,23 @@
 
 # Paypal
 
+*********
+
+## Overview
+
+## Defintions
+
+* [Defintions of paypal features](paypal-definitions.md)
+
+
+
+
+
 **********
 
-## Contact - call centre
+## Contact 
+
+#### Contact - call centre
 
 ### Phone number to use in phone system 
 
@@ -18,7 +32,6 @@ tried
 
 Do I enter `#` after  number or `+` before country code ?
 
-************
 
 ## Contact - Technical support
 
