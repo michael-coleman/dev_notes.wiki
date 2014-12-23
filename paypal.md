@@ -10,7 +10,9 @@
 
 * [Defintions of paypal features](paypal-definitions.md)
 
+## Subscriptions
 
+* [subscriptions overview](paypal-subscriptions-overview.md) - General info on subscriptions
 
 
 
