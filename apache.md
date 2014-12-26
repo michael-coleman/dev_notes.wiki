@@ -12,9 +12,27 @@
 
 
 *********
+## etc hosts
 
 * [configuring /etc/hosts](etc-hosts.md) - Configuring `/etc/hosts`  with example
+
+*********
+## Virtual hosts
+
 * [configuring virtual hosts](virtual-hosts.md) - Apache virtual hosts config
+
+*********
+## htaccess config
+
+* [basic htaccess config examples](htaccess.md) -
+
+```
+# prevent directory listing
+IndexIgnore *
+
+# Custom 404
+ErrorDocument 404 /mikesCustom404.html
+```
 
 *********
 
