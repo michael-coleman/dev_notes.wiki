@@ -40,3 +40,9 @@ tutorials that MAY be a good introduction to fail2ban
 
 * <https://www.youtube.com/watch?v=-D1-lTowMWY>
 * <https://www.youtube.com/watch?v=XvluDYshyEM>
+
+*****************
+
+## SSL
+
+* Good introduction tutorial on SSL - <https://www.youtube.com/watch?v=xKxJKaqBkHc&list=PLAfhZD5UnLHIzLL5_c9RBNSGyMCaqjxRG&index=6>
