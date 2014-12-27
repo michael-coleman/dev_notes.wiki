@@ -2,9 +2,9 @@
 
 # Apache
 
-* [Apache.org getting started reference](http://httpd.apache.org/docs/2.4/getting-started.html) - If you're completely new to the Apache HTTP Server, or even to running a website at all, you might not know where to start, or what questions to ask. This document walks you through the basics.
-* [Apache - directive quick reference](http://httpd.apache.org/docs/2.4/mod/quickreference.html)
-
+* [Official Apache.org getting started reference](http://httpd.apache.org/docs/2.4/getting-started.html) - If you're completely new to the Apache HTTP Server, or even to running a website at all, you might not know where to start, or what questions to ask. This document walks you through the basics.
+* [Official Apache - directive quick reference](http://httpd.apache.org/docs/2.4/mod/quickreference.html)
+* [Good video tutorial series](https://www.youtube.com/watch?v=VZmartTvwxI&list=PLAfhZD5UnLHIzLL5_c9RBNSGyMCaqjxRG)
 ***********
 ## Mod rewrite
 
