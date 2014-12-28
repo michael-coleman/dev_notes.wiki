@@ -45,7 +45,11 @@ footer------|
 --------------| footer-state
 ```
 
+## Possible solution
+Im thinking that the answer basically is use both i.e.
 
+* The **preferred method** should always be to write rules that can be applied in as generic a manner as possible, which can be shared by components. And therefore, use put generic rules in generic sections, however:
+* If the various style rules apply **specifically** to that element/feature and **only** to that feature - **put the rules, layout, states, module specific (obviously) rules into the "modules" section**
 
 
 *********
