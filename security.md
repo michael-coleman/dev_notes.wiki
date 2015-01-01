@@ -36,10 +36,8 @@ Also - DNAT could be applied on nat table only. - what ever that means? needs mo
 ***************
 ## Fail2ban
 
-tutorials that MAY be a good introduction to fail2ban
+* [Fail2ban](fail2ban.md) - primers and notes on fail2ban
 
-* <https://www.youtube.com/watch?v=-D1-lTowMWY>
-* <https://www.youtube.com/watch?v=XvluDYshyEM>
 
 *****************
 
