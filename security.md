@@ -43,4 +43,5 @@ Also - DNAT could be applied on nat table only. - what ever that means? needs mo
 
 ## SSL
 
+* good tutorialon how to prevent SSL bruteforce and how to turn off 1 way auth (usernmame + passwords) and usepub/private key auth <http://www.la-samhna.de/library/brutessh.html>
 * Good introduction tutorial on SSL - <https://www.youtube.com/watch?v=xKxJKaqBkHc&list=PLAfhZD5UnLHIzLL5_c9RBNSGyMCaqjxRG&index=6>
