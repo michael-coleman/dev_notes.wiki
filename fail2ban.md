@@ -24,7 +24,18 @@ Particularly it notes:
 
 Also it seems to maybe explain how to use the files in `/etc/fail2ban/filters.d` ie. are they actual configurations that can be read directly by fail2ban or do you need to copy paste text from them?
 
+*****************
 
+## Testing
+To test fail2ban, look at iptable rules:
+```
+sudo iptables -L 
+```
+Attempt to login to a service that fail2ban is monitoring (preferably from another machine) and look at the iptable rules again to see if that IP source gets added.
+
+********************
+
+## Resources
 
 tutorials that MAY be a good introduction to fail2ban
 
