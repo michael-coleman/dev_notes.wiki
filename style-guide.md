@@ -11,45 +11,27 @@ My basic format for organising and structuring my CSS and HTML modules has so fa
 **********
 # Questions
 
-## How do I use these SMACSS categories regarding features, like nav, sidebar etc?
-e.g. do I apply the SMACSS categories at a global level  i.e.
-```
-base ----| // all elements described here is a reset file
-layout --| // layout rules relating to ALL features in here e.g.
------------| layout-navigatio rules
------------| layout-footer -rules
------------| layout-sidebar - rules
-modules| ALL modules layout here
------------| modal-header rules
------------| modal-body - rules
------------| footer-heading rules
------------| footer-button -rules
+## When organising style rules into categories especially regarding features, like nav, sidebar etc?
+e.g. 
+If I have a module "basic marketing callout" - with a heading, text and image inside a panel,
+do I distribute the "basic marketing callout" rule sets across categories and files
+or do I keep a rules and their properties within a file/category dedicated to "basic marketing callout"
+
+
+**Answer: Ideally as many rules as possible should be obtained from pre-written core/global rule sets.  
+Also, because a rule set will contain rules that belong to many global categories - the **only possible** place that makes sense is to dedicate a category/file to a module.  
+e.g. consider the panel from the "basic marleting callout"
+
 
 ```
-
-Or do I use the SMACSS  where some are applied globally (base styles) and/or as essentially sub-categories within "feature"  categories? i.e.
-
+. marketing-panel {
+// rules related to LAYOUT 
+// rules related to TYPOGRAPHY
+// rules related to COLOR
+// rules related to BORDERS
+}
 ```
-Global rules
-base styles
-
-Feature - Navigation
-
-navigation |
---------------| navigation-layout
---------------| navigation-modules
---------------| navigation-state
-footer------|
---------------| footer-layout
---------------| footer-modules
---------------| footer-state
-```
-
-## Working solution
-Im thinking that the answer basically is use both i.e.
-
-* The **preferred method** should always be to write rules that can be applied in as generic a manner as possible, which can be shared by components. And therefore, use put generic rules in generic sections, however:
-* If the various style rules apply **specifically** to that element/feature and **only** to that feature - **put the rules, layout, states, module specific (obviously) rules into the "modules" section** - because it keeps them all in one easy to find location - rather than scattered across stylesheets
+Basically because the rule set traverses ALL categories of CSS rules - they **have to be dedicated to a new category for the module**
 
 
 *********
