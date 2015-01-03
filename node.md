@@ -4,6 +4,8 @@
 
 ****************
 
+# NPM
+
 ## how to install node modules globally on Ubuntu - without using sudo
 
 If you want to run commands like `npm install -g protractor` without using sudo you need to 
