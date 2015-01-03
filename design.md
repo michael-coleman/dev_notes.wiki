@@ -21,8 +21,9 @@
 # Free image resources - All free of cost, royalties and copyright restrictions, easy to use interface - no signups etc
 
 * <http://www.gratisography.com/>
-* https://unsplash.com/
-* easy to use - 
+* <https://unsplash.com/>
+* <http://www.pexels.com/>
+* <http://thestocks.im/> - **Good** - website which has indexed sites with free images! 
 
 
 
