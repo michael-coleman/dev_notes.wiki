@@ -7,8 +7,7 @@
 ## how to install node modules globally on Ubuntu - without using sudo
 
 If you want to run commands like `npm install -g protractor` without using sudo you need to 
-
-* Configure NPM to copy files to a location that doesnt require `sudo` permissions (I believe the only place in Ubuntu which allows this by default is `/home/user-name/`)
+configure NPM to copy files to a location that doesnt require `sudo` permissions (I believe the only place in Ubuntu which allows this by default is `/home/user-name/`)
 
 ### First need to establish where node is currently configured to install global packages
 Based on  [NPM official config docs](https://docs.npmjs.com/cli/config) - as well as various other sources  
@@ -41,7 +40,7 @@ The default prefix on ubuntu 14.04 is `/usr`, which means that npm  will create 
 for example if you run 
 
     $ ls -al  /usr/bin | grep npm
-    you will get something like
+    # you will get something like
     lrwxrwxrwx  1 root root 38 Oct 25 13:28 npm -> ../lib/node_modules/npm/bin/npm-cli.js
      
 
