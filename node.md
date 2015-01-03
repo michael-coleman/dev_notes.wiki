@@ -10,7 +10,8 @@
 
 If you want to run commands like `npm install -g protractor` without using sudo you need to 
 
-* Configure NPM to copy package files to, and execute from a location that doesnt require `sudo` permissions (I believe the only place in Ubuntu which allows this by default is `/home/user-name/`)
+* Configure NPM to copy package files to, and execute from a location that doesnt require `sudo` permissions (I believe the only place in Ubuntu which allows this by default is `/home/user-name/`)  
+.  
 * Update the $PATH variable that BASH looks to when determining what scripts/programs are available to run from a command prompt
 
 ### First need to establish where node is currently configured to install global packages
