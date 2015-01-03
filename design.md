@@ -18,7 +18,17 @@
 
 
 ***********
-## Resources
+# Free image resources - All free of cost, royalties and copyright restrictions
+
+* <http://www.gratisography.com/>
+*
+
+
+
+
+***********
+
+## Design Resources
 
 * [depth-of-applicability](depth-of-applicability.md) - managing CSS applicability  
 .  
