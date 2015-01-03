@@ -6,7 +6,8 @@
 
 ## how to install node modules globally on Ubuntu - without using sudo
 
-### establish where node is configured to install global packages
+### First need to establish where node is configured to install global packages
+Based on  [NPM official config docs](https://docs.npmjs.com/cli/config) - as well as various other sources
 run:
 ~~~~
 $ npm config get prefix
@@ -24,7 +25,7 @@ $ npm config ls -l
 The default prefix on ubuntu 14.04 is `/usr`, which means that npm  will create symlink in `/usr/bin`, and these symlinks will point to binaries (in a lib ? folder or similar).  
 This `/usr/bin` is already  on the PATH. and hence global packages run from anywhere.
 
-If you run `$ npm config ls -l` you can see the `key : value` pair for `userconfig = /home/michael/.npmrc` i think this means *if the .npmrc and any key/values within exist* then use those settings will override the main npm settings.
+If you run `$ npm config ls -l` you can see the `key : value` pair for `userconfig = /home/your-user-name/.npmrc` i think this means *if the .npmrc and any key/values within exist* then use those settings will override the main npm settings.
 
 #### Better way
 set the `prefix` directly by using :
