@@ -35,24 +35,13 @@ It means
 * you have a user level config `/home/michael/.npmrc` that NPM will parse **with higher priority than the global/system config file**
 * that when you specify a global install `npm install -g protractor` protractor files will be installed into  `/home/michael/npm`
 
-## Not necessary - but good to know info
-The default prefix on ubuntu 14.04 is `/usr`, which means that npm  will create a symlink in `/usr/bin`, and these symlinks will point to binaries (in a lib ? folder or similar).  
-for example if you run 
-
-    $ ls -al  /usr/bin | grep npm
-    # you will get something like
-    lrwxrwxrwx  1 root root 38 Oct 25 13:28 npm -> ../lib/node_modules/npm/bin/npm-cli.js
-     
-
-This `/usr/bin` is already  on the PATH. and hence global packages run from anywhere.
-
-If you run `$ npm config ls -l` you can see the `key : value` pair for `userconfig = /home/your-user-name/.npmrc` i think this means *if the .npmrc and any key/values within exist* then use those settings will override the main npm settings.
-
 #### Now make the changes!
 set the `prefix` directly by using :
 
     npm config set prefix ~/npm
 
+
+## Getting the NPM package script files into BASH's path
 append (edit) the `.bashrc` file with:
 
     export PATH="$PATH:$HOME/npm/bin"
