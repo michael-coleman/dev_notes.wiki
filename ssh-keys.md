@@ -1,17 +1,19 @@
 [Back to home](Home.md)
 
-## How to setup ssh keys for remote login
+# How to setup ssh keys for remote login
 
-### Create key pair
+## Create key pair
 
-In order to perform 2 way auth, need to generate these files and encrypted keys inside (only need to create if they havent been created already): `id_rsa` (identity) and `id_rsa.pub` (public key)
+In order to perform 2 way auth, first need encrypted public and private keys.  
+And  keys need to be located inside these path+files:
 
-Check to see if key pair already exists inside directory
 ````
-$ ~/.shh/
+$ ~/.ssh/id_rsa            // private key (identity) 
+and also
+$ ~/.ssh/id_rsa.pub     //  (public key)
 ````
 
-if it doesnt already exist  - Create key pair (type = rsa)
+## If keys dont already exist  - Create key pair (type = rsa)
 
 ```` bash
 $ ssh-keygen -t rsa
