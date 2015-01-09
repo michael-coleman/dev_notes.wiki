@@ -7,12 +7,22 @@
 * [offical fail2ban site overview]()
 
 ***************
+## installation & config
 
-## Basic usage
 
-GOOD intro to usage from **official fail2ban manual ** - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage> 
- 
-#### This seems to be a good practical guide 
+
+**************
+
+## General Basic usage
+
+GOOD intro to usage from **official fail2ban manual** - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage> 
+
+
+**************
+
+# Specific how tos
+
+#### Apache specif how to 
 
 * <http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban>
 
