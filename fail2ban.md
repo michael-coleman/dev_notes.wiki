@@ -2,8 +2,15 @@
 
 # Fail2ban
 
-## Introduction
+## Introduction / Overview
 
+* [offical fail2ban site overview]()
+
+
+## Basic usage
+
+GOOD intro to usage from **official fail2ban manual ** - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage> 
+ 
 #### This seems to be a good practical guide 
 
 * <http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban>
