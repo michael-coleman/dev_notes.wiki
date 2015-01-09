@@ -1,6 +1,6 @@
 [back to home](Home.md) | [Back to security](security.md)
 
-# Fail2ban
+# **Fail2ban**
 
 ## Introduction / Overview
 
@@ -19,6 +19,16 @@ GOOD intro to usage from **official fail2ban manual** - <http://www.fail2ban.org
 
 
 **************
+## Quick commands
+
+```
+$ sudo fail2ban-client status
+Status
+|- Number of jail:	1
+`- Jail list:		ssh
+```
+
+**********
 
 # Examples / Specific how tos
 
