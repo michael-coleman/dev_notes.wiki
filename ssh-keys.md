@@ -20,7 +20,7 @@ It is also possible that the RSA host key has just been changed.
 The fingerprint for the RSA key sent by the remote host is
 c3:ff:6a:ec:10:f9:4f:91:a5:08:51:ac:db:29:cc:2c.
 ```
-Then see  trouble shooting section  below
+Then see  this ** ssh guide** - <http://computing.help.inf.ed.ac.uk/using-ssh-linux>
 
 ````
 $ ~/.ssh/id_rsa            // private key (identity) 
@@ -62,10 +62,4 @@ and `.ssh` directory cannot be less secure than `755` e.g.
 ````
 drwx------ 2 michael michael  4096 Jul 29 00:30 .ssh
 ````
-
-*****
-
-## Troubleshooting - errors
-
-
 
