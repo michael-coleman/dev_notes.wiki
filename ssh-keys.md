@@ -7,6 +7,9 @@
 In order to perform 2 way auth, first need encrypted public and private keys.  
 And  keys need to be located inside these path+files:
 
+* The path filename etc obviously matters as `openssh-client` must read keys in and out of here
+* Also contents of `~/.ssh/known_hosts` matters as well
+
 ````
 $ ~/.ssh/id_rsa            // private key (identity) 
 and also
