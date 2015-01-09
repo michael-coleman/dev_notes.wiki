@@ -26,7 +26,7 @@ Check fail to ban **client** is running
 $ sudo fail2ban-client status
 Status
 |- Number of jail:	1
-`- Jail list:		ssh
+`- Jail list:		ssh     ; this shows SSH jail/s  set up and ready
 ```
 
 Check the **service** is running:
