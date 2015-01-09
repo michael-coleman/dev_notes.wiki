@@ -9,7 +9,7 @@
 ***************
 ## installation & config
 
-
+// .....stuff goes here
 
 **************
 
@@ -28,6 +28,11 @@ Status
 `- Jail list:		ssh
 ```
 
+The service is running:
+```
+$ sudo /etc/init.d/fail2ban status                                      
+Status of authentication failure monitor: fail2ban is running
+```
 **********
 
 # Examples / Specific how tos
