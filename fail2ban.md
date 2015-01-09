@@ -21,6 +21,7 @@ GOOD intro to usage from **official fail2ban manual** - <http://www.fail2ban.org
 **************
 ## Quick commands
 
+Check fail to ban **client** is running
 ```
 $ sudo fail2ban-client status
 Status
@@ -28,7 +29,7 @@ Status
 `- Jail list:		ssh
 ```
 
-The service is running:
+Check the **service** is running:
 ```
 $ sudo /etc/init.d/fail2ban status                                      
 Status of authentication failure monitor: fail2ban is running
