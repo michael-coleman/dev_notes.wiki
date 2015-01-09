@@ -13,16 +13,16 @@
 
 **************
 
-## General Basic usage
+## General theory Basic usage
 
 GOOD intro to usage from **official fail2ban manual** - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage> 
 
 
 **************
 
-# Specific how tos
+# Examples / Specific how tos
 
-#### Apache specif how to 
+#### Apache specific how to 
 
 * <http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban>
 
