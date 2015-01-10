@@ -52,3 +52,4 @@
 ## Miscellaneous
 
 * [Using Cron - esp for running backups](cron.md)
+* [Backing up files/DB's on a remote server](server-backup.md) 
