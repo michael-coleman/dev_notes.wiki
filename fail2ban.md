@@ -9,7 +9,8 @@
 ***************
 ## installation & config
 
-for details on fail2ban config see - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage>
+* Official fail2ban config intro - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage>
+* GOOD D.O. tutorial - <https://www.digitalocean.com/community/tutorials/how-to-install-and-use-fail2ban-on-ubuntu-14-04>
 
 ### fail2ban config structure
 ```
