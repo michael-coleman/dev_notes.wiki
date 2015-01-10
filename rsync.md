@@ -3,7 +3,7 @@
 # rsync
 
 ### Introduction - what is rsync - how and where would you use it?
-What rsync does which kind of sets it apart from all the other file copying applications is that it seems to be able to analyse and compare the remote folder/files against the local - then copy over **only** the difference.  
+as the name r**sync** implies, its a synchroniser, i.e. its able to analyse and compare the remote folder/files against the local - then copy over **only** the difference - including *deleting* files on the remote folder if they were deleted on the local.  
 In the case of a one off file transfer its extra complexity would likely make rsync a poor choice, and for development projects GIT already has this incremental changes only ability - when transferring over a network.  
 Where rsync may be useful is in the context of **scheduled, automated backups from a remote server**.   
 as per this tutorial:
@@ -26,3 +26,4 @@ Rsync  finds  files that need to be transferred using a "quick check" algorithm 
 Rsync is complicated about what switches etc need to be used, and its default behaviour will do unexpected things -like it seems that it might miss out info if you are not careful so more info needs to be gained about what commands need to be run with it
 
 * here is a beginner tutorial on it - <https://www.digitalocean.com/community/tutorials/how-to-use-rsync-to-sync-local-and-remote-directories-on-a-vps>
+* another beginner video - tut - <https://www.youtube.com/watch?v=pQsv-47iEzc>
