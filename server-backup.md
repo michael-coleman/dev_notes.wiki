@@ -62,7 +62,7 @@ mysqldump --add-drop-table -u$DB_USER -p$DB_PASS $DB_NAME > $DB_FILE
 ***************
 ##  Load script into cron scheduler
 
-Because the `cron` part is pretty generic to cron , its detaild here: <cron.md> 
+Because the `cron` part is pretty generic to cron , its detaild [on cron page](cron.md)
 
 *************
 ## copy files from server to safe location
