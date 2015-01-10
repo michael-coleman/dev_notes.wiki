@@ -9,7 +9,30 @@
 ***************
 ## installation & config
 
-// .....stuff goes here
+```
+/etc/fail2ban/
+├── action.d
+│   ├── dummy.conf
+│   ├── hostsdeny.conf
+│   ├── iptables.conf
+│   ├── mail-whois.conf
+│   ├── mail.conf
+│   └── shorewall.conf
+├── fail2ban.conf
+├── fail2ban.local
+├── filter.d
+│   ├── apache-auth.conf
+│   ├── apache-noscript.conf
+│   ├── couriersmtp.conf
+│   ├── postfix.conf
+│   ├── proftpd.conf
+│   ├── qmail.conf
+│   ├── sasl.conf
+│    |── sshd.conf
+│   └── vsftpd.conf
+|── jail.conf
+|——— jail.local
+```
 
 **************
 
