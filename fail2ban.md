@@ -9,6 +9,9 @@
 ***************
 ## installation & config
 
+for details on fail2ban config see - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage>
+
+### fail2ban config structure
 ```
 /etc/fail2ban/
 ├── action.d
