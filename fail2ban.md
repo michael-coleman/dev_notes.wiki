@@ -29,10 +29,14 @@ Status
 `- Jail list:		ssh     ; this shows SSH jail/s  set up and ready
 ```
 
-Check the **service** is running:
+Check the fail2ban service is running:
 ```
 $ sudo /etc/init.d/fail2ban status                                      
 Status of authentication failure monitor: fail2ban is running
+```
+A useful option for debugging is -d. This prints the configuration parsed by fail2ban-client. The output corresponds to the stream sent to the server
+```
+$ sudo sudo fail2ban-client -d
 ```
 **********
 
