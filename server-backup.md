@@ -8,7 +8,7 @@ firstly, assuming of course MySQL database server is fully setup and database ta
 ## Process overview
 
 * create a script which makes a backup file/s - either comprising a mysql back up file and/or regular files
-    * Note the script schould not contain mysql database password in plaintext - see this serverfault question on details around it - <http://serverfault.com/questions/110738/using-mysqldump-in-cron-job-without-root-password>
+    * Note the script should **not contain mysql database password in plaintext** - see this serverfault question on details around it - <http://serverfault.com/questions/110738/using-mysqldump-in-cron-job-without-root-password>
 * Load script into cron scheduler
 * copy files from server to safe location
 
