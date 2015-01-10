@@ -38,6 +38,12 @@ A useful option for debugging is -d. This prints the configuration parsed by fai
 ```
 $ sudo sudo fail2ban-client -d
 ```
+
+the client will tell the server to stop all jails, parses the configuration files again and send the commands to the server
+```
+$ fail2ban-client reload
+```
+for more details see - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage>
 **********
 
 # Examples / Specific how tos
