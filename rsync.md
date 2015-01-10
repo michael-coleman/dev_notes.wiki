@@ -12,6 +12,10 @@ as per this tutorial:
 
 e.g. in the past my backups (databases from a server) have been full backups and they end up taking up tons of space.
 
+**************
+
+## Introduction to rsync
+
 From the man page i.e.
 ```
 $ man rsynch
