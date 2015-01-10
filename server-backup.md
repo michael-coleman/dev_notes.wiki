@@ -16,8 +16,7 @@ firstly, assuming of course MySQL database server is fully setup and database ta
 ## create a script which makes a backup file/s
 
 ### Create mysql dump
-This script will create mysql dump file - but it should probably have variables added to it so its able to be better adapted to different situations
-
+This script will create mysql dump file - **this works** (obviously need to change paths, username etc)but it should probably have variables added to it so its able to be better adapted to different situations
 
 ```
 #!bash
@@ -26,6 +25,36 @@ This script will create mysql dump file - but it should probably have variables 
 mysqldump -u root -pd3velopment simple_invoices > /home/wetpaint/.SI_backup/Dropbox/SI_invoice_backups/simple_invoices-BU_`date +%y%m%d`.sql
 
 # this is a general form of template -which works- change folders, password, names etc as needed 
+
+```
+proposed (but untried solution thats a bit tidier)
+
+```
+#!bash
+
+#! /bin/bash
+
+# IMPORTANT - this script generates a different sql dump file than phpmyadmin export
+# need to be careful about what settings are used.
+
+NOW=$(date +"%Y-%m-%d_%Hhrs_%Mmins")
+
+# -----------------------------------------------------
+# MySQL credentials
+# -----------------------------------------------------
+# IMPOTANT - these credentials shoulld not be here is plain text
+# a solution should be mplemented like ths
+# http://serverfault.com/questions/110738/using-mysqldump-in-cron-job-without-root-password 
+#
+DB_NAME=""
+DB_USER=""
+DB_PASS=""
+
+# Filename to save sql dump as
+# this can have $NOW appended to show the date in the final file name
+DB_FILE="backup.sql"
+
+mysqldump --add-drop-table -u$DB_USER -p$DB_PASS $DB_NAME > $DB_FILE
 
 ```
 
