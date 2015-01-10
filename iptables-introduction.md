@@ -36,6 +36,10 @@ Every iptables command for defining rules, from the very short to the very long,
 
 ![](http://www.linuxjournal.com/files/linuxjournal.com/ufiles/imagecache/large-550px-centered/u1002061/10822f2.png)
 
+Figure 2. Anatomy of an iptables Command  
+To configure all these options and create a complete firewall configuration, you run a series of iptables commands in a specific order.  
+iptables is incredibly powerful and extensible. Besides its many built-in features, iptables also provides an API for custom "match extensions" (modules for classifying packets) and "target extensions" (modules for what actions to take when packets match).
+
 ************
 
 ## Definitions
