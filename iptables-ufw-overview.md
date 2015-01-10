@@ -5,7 +5,7 @@
 
 WARNING: You want to be extremely careful when configuring iptables rules, particularly if you’re SSH’d into a server, because one wrong command can permanently lock you out until it’s manually fixed at the physical machine.
 
-If you do get locked out apparently you can reconnect using Digital Oceans Console
+If you do get locked out  you can reconnect using Digital Oceans Console
 
 
 ## What is iptables - UFW?
