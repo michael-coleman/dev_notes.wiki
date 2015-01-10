@@ -15,6 +15,20 @@ firstly, assuming of course MySQL database server is fully setup and database ta
 ****************
 ## create a script which makes a backup file/s
 
+### Create mysql dump
+This script will create mysql dump file - but it should probably have variables added to it so its able to be better adapted to different situations
+
+
+```
+#!bash
+
+#! /bin/bash
+mysqldump -u root -pd3velopment simple_invoices > /home/wetpaint/.SI_backup/Dropbox/SI_invoice_backups/simple_invoices-BU_`date +%y%m%d`.sql
+
+# this is a general form of template -which works- change folders, password, names etc as needed 
+
+```
+
 
 ***************
 ##  Load script into cron scheduler
