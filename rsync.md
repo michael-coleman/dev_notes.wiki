@@ -3,6 +3,15 @@
 # rsync
 
 ### Introduction - what is rsync - how and where would you use it?
+What rsync does which kind of sets it apart from all the other file copying applications is that it seems to be able to analyse and compare the remote folder/files against the local - then copy over **only** the difference.  
+In the case of a one off file transfer its extra complexity would likely make rsync a poor choice, and for development projects GIT already has this incremental changes only ability - when transferring over a network.  
+Where rsync may be useful is in the context of **scheduled, automated backups from a remote server**.   
+as per this tutorial:
+
+* <http://theme.fm/2011/06/a-shell-script-for-a-complete-wordpress-backup-4/>
+
+e.g. in the past my backups (databases from a server) have been full backups and they end up taking up tons of space.
+
 From the man page i.e.
 ```
 $ man rsynch
