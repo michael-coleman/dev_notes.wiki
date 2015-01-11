@@ -7,11 +7,9 @@
 
 * [SSH-keys](ssh-keys.md) - How to setup SSH keys
 
-
 ********
 
 ## Iptables (netfilter)
-
 
 * [introduction ufw and iptables](iptables-ufw-overview.md) - general intro iptables AND ufw
 * [Introduction to iptables](iptables-introduction.md) - general introduction to iptables itself
@@ -27,6 +25,7 @@
 
 * [Fail2ban](fail2ban.md) - primers and notes on fail2ban
 * [fail2ban testing and troubleshooting](fail2ban-testing.md)
+* [specific examples for using fail2ban](fail2ban-examples.md)
 
 
 *****************
