@@ -65,18 +65,13 @@ mysqldump --add-drop-table -u$DB_USER -p$DB_PASS $DB_NAME > $DB_FILE
 Because the `cron` part is pretty generic to cron , its detaild [on cron page](cron.md)
 
 *************
-## copy files from server to safe location
+## copy files from server to safe location - using rsync
 
 The key point here is that the file copy process **SHOULD BE CALLED FROM THE DESTINATION COMPUTER - ** NOT sent from the server - as this requires that the server has access to the destination computer/dropbox folder etc, which means if the box is compromised, a hacker would have the same level of access as the server.
 
-* from this backup wordpress tutorial - <http://theme.fm/2011/06/a-shell-script-for-a-complete-wordpress-backup-4/>
+* from this backup wordpress tutorial - <http://theme.fm/2011/06/a-shell-script-for-a-complete-wordpress-backup-4/>  
 (I havent confirmed this works yet)
 
-If you’re running a Mac or a Linux environment locally then your system has all the UNIX tools to help you grab your files. If you’re running Windows, you should Google for “rsync windows” or some other tool that will let you grab your files over the SSH protocol.
-
-WordPress Backup Rsync in Action
-
-Why rsync is the right tool? Well there’s no right or wrong when it comes to utility programs, there are many others that help you achieve the same (or almost the same) results. I picked rsync because it’s simple enough to use from the command line and in a task scheduler, and can take off the load and bandwidth by only grabbing the new files without having to re-download the old backups every time it runs.
 
 To try rsync out create a new directory where you’d like to store your backup files and pump in the following:
 
