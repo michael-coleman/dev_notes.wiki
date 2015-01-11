@@ -51,7 +51,7 @@ Try running this from time to time as more backups are created. For testing purp
 
 You may also configure rsync so that it doesn’t ask you for your SSH credentials when launching but to use a password file or an RSA key for SSH in general. There’s a great post on Oracle on how to do it, and this way you can use rsync in your task scheduler on your local machine, so that backups are downloaded automatically. I personally like to use an ssh-rsa key for password-less access to all servers I manage via an RSA key pair, but it’s up to you on which method to use.
 
-* Also here is digital ocean how-to-copy-files-with-rsync-over-ssh tutorial- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>
+* Also here is digital ocean **how-to-copy-files-with-rsync-over-ssh tutorial**- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>
 *************
 ## Resources
 * here is a beginner tutorial on it - <https://www.digitalocean.com/community/tutorials/how-to-use-rsync-to-sync-local-and-remote-directories-on-a-vps>
