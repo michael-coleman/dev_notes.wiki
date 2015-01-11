@@ -26,6 +26,7 @@
 ## Fail2ban
 
 * [Fail2ban](fail2ban.md) - primers and notes on fail2ban
+* [fail2ban testing and troubleshooting](fail2ban-testing.md)
 
 
 *****************
