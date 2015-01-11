@@ -11,6 +11,9 @@ for long version intro to cron see - <http://en.wikipedia.org/wiki/Cron>
 
 ## Crontab vs cron `daily`, `weekly`, `monthly`
 Unless you need granular control over when your backups will be made, you might as well go with an entry to the weekly, daily or hourly cron which are set up by default in Ubuntu.  
+
+***********
+
 ## Edit cron using  `daily`, `weekly`, `monthly`
  I havent set up a script using `daily`, `weekly`, `monthly` versions yet
  but there a tutorial here - <http://theme.fm/2011/06/a-shell-script-for-a-complete-wordpress-backup-4/>
@@ -46,9 +49,6 @@ once updated, hit ctrl+o (to write changes to file)
 ctrl + x (to exit)
 
 Then either run a  few test runs of cron, or simply periodically check the file folder where the backups should be appearing to make sure the backups are occuring as they should be. 
-
-*********
-## Using cron via `daily`, `weekly`, `monthly` files
 
 
 
