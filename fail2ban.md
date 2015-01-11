@@ -6,6 +6,28 @@
 
 * [offical fail2ban site overview]()
 
+## Manual - MUST READ - 
+dont do any else with fail to ban until you have read and understand the following which is covered inthe manual
+
+* Official fail2ban config intro - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8>
+
+Notably it covers the folowing sections:
+
+* 3 Usage
+    * 3.1 Definitions
+    * 3.2 Server
+    * 3.3 Client
+* 4 Configuration
+    * 4.1 General settings
+    * 4.2 Jails
+    * 4.2.1 Jail Options
+    * 4.3 Filters
+    * 4.4 Actions
+* 5 Testing
+* 6 Limitations
+    * 6.1 Reaction time
+
+
 ***************
 ## installation & config
 
