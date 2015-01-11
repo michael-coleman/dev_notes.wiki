@@ -48,6 +48,10 @@ MAKING SURE TO POINT IT TO THE PROPER /home/"username"/bin folder script file
 once updated, hit ctrl+o (to write changes to file) 
 ctrl + x (to exit)
 
+*********
+
+# Testing
+
 Then either run a  few test runs of cron, or simply periodically check the file folder where the backups should be appearing to make sure the backups are occuring as they should be. 
 
 
