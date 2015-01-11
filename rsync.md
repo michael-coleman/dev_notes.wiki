@@ -25,6 +25,8 @@ Rsync  finds  files that need to be transferred using a "quick check" algorithm 
 
 Rsync is complicated about what switches etc need to be used, and its default behaviour will do unexpected things -like it seems that it might miss out info if you are not careful so more info needs to be gained about what commands need to be run with it
 
+
+
 *********
 ## Using rsync to synch files from a remote server (from tutorial - I havent tried this yet)
 
@@ -38,7 +40,10 @@ To try rsync out create a new directory where you’d like to store your backup 
 $ mkdir my_backups && cd my_backups
 $ rsync example.org:/home/username/backups/* .
 ```
+
 * If this command is to be run - prob need to specify the port # for SSH
+
+
 
 Of course replace the example.org domain with your own, and the full path according to your setup. Rsync will receive an incremental file list from the server and will download the files that don’t exist in the directory where you’re pushing these files, in our case it’s the “dot”, meaning current directory, i.e. my_backups.
 
@@ -46,7 +51,7 @@ Try running this from time to time as more backups are created. For testing purp
 
 You may also configure rsync so that it doesn’t ask you for your SSH credentials when launching but to use a password file or an RSA key for SSH in general. There’s a great post on Oracle on how to do it, and this way you can use rsync in your task scheduler on your local machine, so that backups are downloaded automatically. I personally like to use an ssh-rsa key for password-less access to all servers I manage via an RSA key pair, but it’s up to you on which method to use.
 
-
+* Also here is digital ocean how-to-copy-files-with-rsync-over-ssh tutorial- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>
 *************
 ## Resources
 * here is a beginner tutorial on it - <https://www.digitalocean.com/community/tutorials/how-to-use-rsync-to-sync-local-and-remote-directories-on-a-vps>
