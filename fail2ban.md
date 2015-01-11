@@ -7,11 +7,11 @@
 * [offical fail2ban site overview]()
 
 ## Manual - MUST READ - 
-dont do any else with fail to ban until you have read and understand the following which is covered inthe manual
+dont do any else with fail to ban until you have read and understand the following which is covered in the manual here:
 
-* Official fail2ban config intro - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8>
+* <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8>
 
-Notably it covers the folowing sections:
+Notably it covers the following sections:
 
 * 3 Usage
     * 3.1 Definitions
