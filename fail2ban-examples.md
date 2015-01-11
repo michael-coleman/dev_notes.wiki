@@ -2,7 +2,10 @@
 
 # Examples / Specific how tos
 
-#### Apache specific how to 
+
+**************
+
+# General Apache specific how to 
 
 * <http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban>
 
