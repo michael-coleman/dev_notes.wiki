@@ -2,7 +2,7 @@
 
 # **Fail2ban**
 
-## Introduction / Overview
+## Introduction / Overview / concepts
 
 * [offical fail2ban site overview]()
 
@@ -43,7 +43,9 @@
 ## General theory Basic usage
 
 GOOD intro to usage from **official fail2ban manual** - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage> 
+covers the following topics
 
+*
 
 **************
 ## Quick commands
@@ -97,12 +99,25 @@ Also it seems to maybe explain how to use the files in `/etc/fail2ban/filters.d`
 
 *****************
 
-## Testing
+# Testing
 To test fail2ban, look at iptable rules:
 ```
 sudo iptables -L 
 ```
 Attempt to login to a service that fail2ban is monitoring (preferably from another machine) and look at the iptable rules again to see if that IP source gets added.
+
+## General troubleshooting & Checking filter / regular expressions
+
+this block located in the [FAQ / troubleshooting page](http://www.fail2ban.org/wiki/index.php/FAQ_english#Fail2ban_is_running_but_not_banning_SSH_bruteforce) under the heading *Fail2ban is running but not banning SSH bruteforce*
+indicates that the `fail2ban-regex` command may be used to check regular expressions are working i.e. 
+
+> SSH bruteforce logs are identified by fail2ban:
+```
+# fail2ban-regex /var/log/auth.log /etc/fail2ban/filter.d/sshd.conf
+....
+Success, the total number of match is 30
+```
+Indicates
 
 ********************
 
