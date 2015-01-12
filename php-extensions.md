@@ -12,11 +12,13 @@ The way PHP seems to load extension - seems to be as a cascading series of lower
 ```
 php5
 ├── apache2
-│   ├── [conf.d]...........
+│   ├── [conf.d]
+│   │     └──
 │   ├── php.ini
 │   └── php.ini.copy-original-production
 ├── cli
-│   ├── [conf.d].......
+│   ├── [conf.d]
+│   │     └──
 │   └── php.ini
 └── mods-available
     ├── gd.ini
