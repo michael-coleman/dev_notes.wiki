@@ -27,6 +27,8 @@ Notably it covers the following sections:
 * 6 Limitations
     * 6.1 Reaction time
 
+### Video presentation
+
  * **Excellent intro** - once read thru official manual - watch this -- <https://www.youtube.com/watch?v=-D1-lTowMWY>
 ***************
 ## installation & config
