@@ -1,6 +1,30 @@
 [back to home](Home.md) | [Back to security](security.md)
 
-# Examples / Specific how tos
+# Examples / Specific fail2ban how tos
+
+***************
+## add-apache-post-flood-rule
+
+* <http://admintweets.com/fail2ban-add-apache-post-flood-rule/>
+
+
+
+
+```
+#!
+
+[apache-post]
+ enabled = true
+ filter = apache-post
+ action = iptables[name=httpd, port=80, protocol=tcp]
+ sendmail-whois[name=post_block, dest=yourmail@example.com]
+ logpath = /var/log/httpd/access_log
+ findtime = 10
+ bantime = 183600
+ maxretry = 10
+```
+
+
 
 
 **************
