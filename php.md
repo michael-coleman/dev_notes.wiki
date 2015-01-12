@@ -1,6 +1,25 @@
 [Back to home](Home.md)
 
-# Native PHP
+#  Everything PHP - installation, programming , debugging and troubleshooting
+
+*********
+
+## Installing and configuring PHP
+
+Installing PHP in a LAMP environment is well documented - DO give good tutorials - however this section should document the NON-obvious and tricky stuff e.g.
+
+* trouble shooting installs
+*  how installs apply to Ubuntuu and  gotchas - LIKE the 
+    * PHPMYADMIN step - and how PHPMYADMIN symlinks from `/usr/docs` or something crazy like that
+* how to manage a PHPinstall particularly
+    * Commands for checking how a PHP install is configured - e.g.you can use a file with `phpinfo()` in it but what other less difficult options are there e.g. `$ php -m` (which I believe is missing info and unfortunatley you need to use)
+
+*********
+## PHP extensions
+
+* [Managing PHP 5.4 Extensions on Ubuntu](http://www.lornajane.net/posts/2012/managing-php-5-4-extensions-on-ubuntu) - Article discussing how PHP extensions/modules are managed in PHP 5.4 on Ubuntu
+
+
 
 ***********
 
@@ -16,8 +35,6 @@
 * [Setting up Debugging with Phpstorm](phpstorm-debugging.md) - How to's, SETTING UP standard and remote Debugging with phpstorm
 * [Usage - xdebug with phpstorm](phpstorm-remote-debugging.md) - Includes **ZERO configuration debugging** 
 
-***********
 
-## Debugging PHP installs and configs
 
 
