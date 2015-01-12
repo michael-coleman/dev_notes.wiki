@@ -6,6 +6,7 @@
 
 ## Installing,  configuring managing extensions , troubleshooting PHP installs
 
+* [PHP Installing,  configuring managing extensions , troubleshooting PHP installs](php-installation.md)
 Installing PHP in a LAMP environment is well documented - DO give good tutorials - however this section should document the NON-obvious and tricky stuff e.g.
 
 * trouble shooting installs
