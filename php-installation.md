@@ -1,6 +1,9 @@
 [Bsck to home](Home.md) | [php-home](php.md)
 
 
+# Installing, configuring managing extensions , troubleshooting PHP installs
+
+
 Installing PHP in a LAMP environment is well documented - DO give good tutorials - however this section should document the NON-obvious and tricky stuff e.g.
 
 * trouble shooting installs
