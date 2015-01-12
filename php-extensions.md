@@ -14,7 +14,8 @@ NOTE: I think when you install a module in PHP - its config may be loaded automa
 ```
 $ php5enmod <module>
 ```
-is run.  
+is run.  Like apache conf this command creates a symlink in the `/etc/php5/apache2/conf.d` directory (at least im 80% sure it does) .  
+To unlink, use the delightfully predictably-named `php5dismod <module>`
 
 ```
 ~$ cat /etc/php5/cli/conf.d/20-xdebug.ini
