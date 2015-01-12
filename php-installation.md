@@ -9,5 +9,10 @@ Installing PHP in a LAMP environment is well documented - DO give good tutorials
 * trouble shooting installs
 *  how installs apply to Ubuntuu and  gotchas - LIKE the 
     * PHPMYADMIN step - and how PHPMYADMIN symlinks from `/usr/docs` or something crazy like that
-* how to manage a PHPinstall particularly
-    * Commands for checking how a PHP install is configured - e.g.you can use a file with `phpinfo()` in it but what other less difficult options are there e.g. `$ php -m` (which I believe is missing info and unfortunatley you need to use)
+
+***********
+## Commands for checking how a PHP install is configured 
+e.g. I have found nothing beats a file with `phpinfo()` in it - but sometimes its a hassle and a bad idea to make an easily browsable file with sensitive info in it.  
+For list of other commands/options see:
+
+* [PHP extensions](php-extensions.md)
