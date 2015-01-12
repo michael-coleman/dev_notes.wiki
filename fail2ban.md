@@ -27,9 +27,11 @@ Notably it covers the following sections:
 * 6 Limitations
     * 6.1 Reaction time
 
-### Video presentation
+### 3rd party intros to fail2ban
 
  * **Excellent intro** - once read thru official manual - watch this -- <https://www.youtube.com/watch?v=-D1-lTowMWY>
+* Very GOOD introduction - giving **more theory behind HOW** fail2ban and iptables all works together - <http://www.the-art-of-web.com/system/fail2ban/>
+
 ***************
 ## installation & config
 
