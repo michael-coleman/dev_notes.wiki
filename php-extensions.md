@@ -1,40 +1,54 @@
 [Back to home](Home.md) | [php-home](php.md)
 
-# Setting up xdebug on ubuntu
-
-## Official (very good) explanations of xdebugs config settings
-
-* [http://xdebug.org/docs/basic](http://xdebug.org/docs/basic)
-* <http://xdebug.org/docs/>
-* <http://xdebug.org/docs/remote>
-
-**************
-Note: on "zend_extension" issue.  
-When you install xdebug from command line, you will likely get a message along the lines: 
-
->  You need to add "extension=xdebug.so" to php.ini 
-
-According to the xdebug creator, this is a mistake on the part of the debian package maintainers. See [official xdebug install page](http://xdebug.org/docs/install) (its buried in page may need to `ctrl + f` to find),
-
-> Note: You should ignore any prompts to add "extension=xdebug.so" to php.ini — this will cause problems.
-
-Again this, from creator : at this page <http://xdebug.org/docs/faq>  
-
-> In order for Xdebug to work properly, including breakpoints etc. it is required that it is loaded as a Zend extension, and not > just as a normal PHP extension. Some installation tools (PEAR/PECL) sometimes advice you to use extension=xdebug.so > to load Xdebug. This is not correct. In order to fix this issue, please look for a line extension=xdebug.so in any of the INI ?
-> files that are listed under "Loaded Configuration File" and "Additional .ini files parsed" in the top block. Remove this line, >and go back to the Tailored Installation Instructions.
+# PHP extensions in ubuntu
 
 
-When you install xdebug from ubuntu package repositories, it seems its default config is:
+The way PHP seems to load extension - seems to be as a cascading series of lower config file includes - similar to the apache config
+
 ```
 ~$ cat /etc/php5/cli/conf.d/20-xdebug.ini
 ```
+### PHP config struce - /etc/php5
+```
+php5
+├── apache2
+│   ├── conf.d
+│   ├── php.ini
+│   └── php.ini.copy-original-production
+├── cli
+│   ├── conf.d
+│   └── php.ini
+└── mods-available
+    ├── gd.ini
+    ├── json.ini
+    ├── mcrypt.ini
+    ├── mysqli.ini
+    ├── mysql.ini
+    ├── opcache.ini
+    ├── pdo.ini
+    ├── pdo_mysql.ini
+    ├── pdo_sqlite.ini
+    ├── readline.ini
+    ├── sqlite3.ini
+    ├── xdebug.ini
+    └── xsl.ini
+```
+
+
+
+**************
+## PHP extension  - using xdebug as an example
+
+
+> need to add "extension=xdebug.so" to php.ini in order to load module 
+
+
+
 output will be 
 ```
 zend_extension=xdebug.so
 ```
-as per the debian/ubuntu package config.
 
-From my experience (so far) this config does seem to work - and default config can basically be left alone 
 
 *************
 ##  install  xdebug
