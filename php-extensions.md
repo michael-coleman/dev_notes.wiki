@@ -38,8 +38,8 @@ php5
 ```
 
 **************
-## PHP extension  - using xdebug as an example
 
+## PHP extension  - using xdebug as an example
 
 > need to add "extension=xdebug.so" to php.ini in order to load module 
 
