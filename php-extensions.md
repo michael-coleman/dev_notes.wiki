@@ -2,6 +2,8 @@
 
 # PHP extensions in ubuntu
 
+**********
+
 NOTE: these notes are pretty incomplete - work in progress
 
 The way PHP seems to load extension - seems to be as a cascading series of lower config file includes - similar to the apache config
