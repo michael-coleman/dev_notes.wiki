@@ -104,13 +104,6 @@ and you should see:
 ```
 **Note:** This output will only show the **symlinks** of the files that are being parsed.
 
-************
-
-## Provide `.ini` config details
-
-### **Update:** Phpstorm 8 seems to pass  basic configuration flags to php when it runs xdebug - which seems to provide basic config details - which may be sufficient to get xdebug working e.g. (for a single script).  
-Also, if running a single script, the URL of the script to be debugged is passed into the php engine.  
- If "extra" config details are needed then the below config process may be needed.
 
 
 *******
@@ -120,8 +113,6 @@ Some are likely to already be set - so can check with
 ```
 $ php -i | grep xdebug | less
 ```
-
-
 
 ## Now restart Apache.
 ```
