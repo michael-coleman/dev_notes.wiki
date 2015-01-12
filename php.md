@@ -4,7 +4,7 @@
 
 *********
 
-## Installing and configuring PHP
+## Installing,  configuring managing extensions , troubleshooting PHP installs
 
 Installing PHP in a LAMP environment is well documented - DO give good tutorials - however this section should document the NON-obvious and tricky stuff e.g.
 
@@ -20,7 +20,6 @@ Installing PHP in a LAMP environment is well documented - DO give good tutorials
 * [Managing PHP 5.4 Extensions on Ubuntu](http://www.lornajane.net/posts/2012/managing-php-5-4-extensions-on-ubuntu) - Article discussing how PHP extensions/modules are managed in PHP 5.4 on Ubuntu
 
 
-
 ***********
 
 ## Display PHP Errors to screen (for use in development environment only)
@@ -29,7 +28,7 @@ Installing PHP in a LAMP environment is well documented - DO give good tutorials
 
 ************
 
-## Debugging PHP scripts and applications
+## Debugging PHP scripts and applications - (Xdebug)
 
 * [how to setup x debug](xdebug-setup.md) - how to setup xdebug on Ubuntu (with links to **GREAT xdebug docs**)
 * [Setting up Debugging with Phpstorm](phpstorm-debugging.md) - How to's, SETTING UP standard and remote Debugging with phpstorm
