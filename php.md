@@ -10,7 +10,7 @@
 
 ************
 
-## Debugging
+## Debugging PHP scripts and applications
 
 * [how to setup x debug](xdebug-setup.md) - how to setup xdebug on Ubuntu (with links to **GREAT xdebug docs**)
 * [Setting up Debugging with Phpstorm](phpstorm-debugging.md) - How to's, SETTING UP standard and remote Debugging with phpstorm
@@ -31,5 +31,7 @@ Where it just calls direct to `php` interpreter with `-d` flag
 Official xdebug remote debugging overview is [here](http://xdebug.org/docs/remote)  
 
 ***********
+
+## Debugging PHP installs and configs
 
 
