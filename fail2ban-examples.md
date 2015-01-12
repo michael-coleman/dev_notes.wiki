@@ -7,8 +7,12 @@
 
 * <http://admintweets.com/fail2ban-add-apache-post-flood-rule/>
 
+from author
+> If you have problems with POST flood attacks on your web site, fail2ban may be right tool for you. fail2ban can via regex 
+> scan any log file and add appropriate ban rule for undesirable behavior IPs. In this example we will block any client which 
+> exceed 10 POST requests in 10 seconds.
 
-
+In your jail.conf  (usually in /etc/fail2ban/) add
 
 ```
 #!
@@ -24,6 +28,32 @@
  maxretry = 10
 ```
 
+And add new filter apache-post.conf in filter.d directory
+
+
+```
+
+# Fail2Ban configuration file
+ #
+ #
+ # $Revision: 1 $
+ #
+ [Definition]
+ # Option: failregex
+ # Notes.: Regexp to catch known spambots and software alike. Please verify
+ # that it is your intent to block IPs which were driven by
+ # abovementioned bots.
+ # Values: TEXT
+ #
+ failregex = ^<HOST> -.*"POST.*
+ # Option: ignoreregex
+ # Notes.: regex to ignore. If this regex matches, the line is ignored.
+ # Values: TEXT
+ #
+ ignoreregex =
+
+```
+Then  /etc/init.d/fail2ban restart and you are ready to go.
 
 
 
@@ -33,20 +63,5 @@
 
 * <http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban>
 
-Particularly it notes:
-
-** the main configuration file is /etc/fail2ban/jail.conf and in the top of it there is an important note:**
-
-> Fail2Ban configuration file.
->
->This file was composed for Debian systems from the original one
->  provided now under /usr/share/doc/fail2ban/examples/jail.conf
->  for additional examples.
->
-> To avoid merges during upgrades DO NOT MODIFY THIS FILE
-> and rather provide your changes in /etc/fail2ban/jail.local
-
-
-Also it seems to maybe explain how to use the files in `/etc/fail2ban/filters.d` ie. are they actual configurations that can be read directly by fail2ban or do you need to copy paste text from them?
 
 
