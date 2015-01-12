@@ -6,10 +6,11 @@
 
 ## Installing,  configuring managing extensions , troubleshooting PHP installs
 
-* [PHP Installing,  configuring managing extensions , troubleshooting PHP installs](php-installation.md)
+* [PHP Installing,  configuring managing extensions , troubleshooting PHP installs](php-installation.md)  
+.  
 * [PHP extensions](php-extensions.md) - Covers issues like
     * how PHP extensions are configured in Ubuntu
-    * commands to tell how php is configured e.g. `$ php --ini` 
+    * **GENERALLY USEFUL** commands to tell how php is configured e.g. `$ php --ini` 
    
 
 ***********
