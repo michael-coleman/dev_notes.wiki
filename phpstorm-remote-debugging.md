@@ -11,3 +11,19 @@ and the project is configured with a server - that has a `<hostname> / <URL > ` 
 1. Turn on icon - that looks like a phone
 2. click the debug button
 3. a browser window should launch at the URL you want
+
+
+*****************
+
+#### Notes on using Phpstorm and xdebug
+debugging PHP is a complicated setup and these guides kind of have to be all read in conjunction with each other as they kind of all contain pieces to the puzzle!   
+.  
+Note: it is possible phpstorms  **php application** and  **Zero configuration debugging** are actually simple instances of remote debugging being used locally?  
+Especially when you consider that the way phpstorm invokes  single scripts, i.e.
+```
+/usr/bin/php -dxdebug.remote_enable=1 -dxdebug.remote_mode=req -dxdebug.remote_port=9000 -dxdebug.remote_host=127.0.0.1 /var/www/html/02experiments/simple-invoices-script/query.php
+```
+Where it just calls direct to `php` interpreter with `-d` flag  
+
+Official xdebug remote debugging overview is [here](http://xdebug.org/docs/remote)  
+
