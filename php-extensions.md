@@ -2,13 +2,14 @@
 
 # PHP extensions in ubuntu
 
+NOTE: these notes are pretty incomplete - work in progress
 
 The way PHP seems to load extension - seems to be as a cascading series of lower config file includes - similar to the apache config
 
 ```
 ~$ cat /etc/php5/cli/conf.d/20-xdebug.ini
 ```
-### PHP config struce - /etc/php5
+### PHP config structure - /etc/php5
 ```
 php5
 ├── apache2
@@ -35,8 +36,6 @@ php5
     ├── xdebug.ini
     └── xsl.ini
 ```
-
-
 
 **************
 ## PHP extension  - using xdebug as an example
