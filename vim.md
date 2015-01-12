@@ -11,6 +11,10 @@ new tab
 ```
 :tabnew
 ```
+launch vim (from a command prompt - not inside vim itself) open all files in a directory with many tabs
+```
+$ vim -p *
+```
 
 ***********
 
@@ -24,4 +28,6 @@ v - vertical
 ```
 move between windows
 ```
-ctrl + w then simply use arrow keys
+ctrl + w
+```
+ then simply use arrow keys
