@@ -120,17 +120,7 @@ Some are likely to already be set - so can check with
 ```
 $ php -i | grep xdebug | less
 ```
-Here is an example that has worked for  me (after following official instructions)
 
-
-```
-#!ini
-
-zend_extension=xdebug.so
-xdebug.remote_enable=1
-xdebug.idekey=PHPSTORM
-
-```
 
 
 ## Now restart Apache.
@@ -138,15 +128,4 @@ xdebug.idekey=PHPSTORM
 ~$ sudo service apache2 restart
 ```
 
-*************
 
-## Phpstorm config
-
-see [using xdebug with phpstorm](phpstorm-debugging.md) page for this
-
-********
-## Resources
-The following resources were helpful in writing this guide
-
-* [laracasts - GOOD general phpstorm tut.](https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/19)
-* [xdebug site - FAQS](http://xdebug.org/docs/faq)
