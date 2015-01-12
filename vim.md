@@ -9,5 +9,5 @@
 
 new tab
 ```
-:tab
+:tabnew
 ```
