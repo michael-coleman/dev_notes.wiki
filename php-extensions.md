@@ -12,7 +12,7 @@ The way PHP seems to load extension - seems to be as a cascading series of lower
 
 NOTE: I think when you install a module in PHP - its config may be loaded automatically and then the equivalent of
 ```
-$ php5enmod
+$ php5enmod <module>
 ```
 is run.  
 
