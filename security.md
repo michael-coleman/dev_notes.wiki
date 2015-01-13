@@ -29,6 +29,12 @@
 
 
 *****************
+## Mass blocking "bad" countries
+
+[Blocking countries](blocking-countries.md) - Country level blocking "overview" type info that is applicable to fail2ban AND apache 
+
+
+****************
 
 ## SSL
 
@@ -36,6 +42,6 @@
 * Good introduction tutorial on SSL - <https://www.youtube.com/watch?v=xKxJKaqBkHc&list=PLAfhZD5UnLHIzLL5_c9RBNSGyMCaqjxRG&index=6>
 
 ******************
-# Testing
+# Vulnerability Testing
 
 * Free online vulnerability scanner - <https://www.scanmyserver.com>
