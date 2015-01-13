@@ -14,3 +14,11 @@ This service is probably the **easiest to use** that I have seen, you just
 * Download file
 
 <http://www.ip2location.com/free/visitor-blocker>  
+
+
+************
+
+## Resources
+
+* doing a search on server fault provides lots of good leads - <http://serverfault.com/search?q=block+countries>
+
