@@ -1,6 +1,7 @@
 [Back to home](Home.md) | [Back to security](security.md)
 
-# Mass blocking of entire countries
+# Mass blocking of entire countries - generally overview 
+See Iptables or apache for country wide blocks specific to those services
 
 ************
 
