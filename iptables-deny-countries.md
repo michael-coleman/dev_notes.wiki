@@ -2,6 +2,12 @@
 
 # Iptables - Mass blocking of entire countries
 
+*********
+
+## Tutorials and resources
+
+are currently here - <>
+
 ************
 
 ## Solutions that overcome the performance issue with large IP ban lists
