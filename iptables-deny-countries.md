@@ -5,8 +5,7 @@
 *********
 
 ## Tutorials and resources
-
-are currently here - <>
+Basic tutorials and resources are currently here - <blocking-countries.md> - (as some of the info is relevant to apache too)
 
 ************
 
