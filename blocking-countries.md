@@ -7,11 +7,11 @@
 ## Online services that provide ip address lists for blocking
 
 ### ip2location[.]com
-This service is probably the **easiest to use** that I have seen, you just 
+This service is probably the **easiest to use** free that I have seen, you just 
 
 * select the countries you want to block
 * select the method, iptables, htaccess etc and 
-* Download file
+* Download  a file that is **pre-formatted** with IPTABLES rules or htaccess rules etc
 
 <http://www.ip2location.com/free/visitor-blocker>  
 
