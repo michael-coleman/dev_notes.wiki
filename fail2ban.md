@@ -32,6 +32,9 @@ Notably it covers the following sections:
  * **Excellent intro** - once read thru official manual - watch this -- <https://www.youtube.com/watch?v=-D1-lTowMWY>
 * Very GOOD introduction - giving **more theory behind HOW** fail2ban and iptables all works together - <http://www.the-art-of-web.com/system/fail2ban/>
 
+**NOTE: if you read through and understand the aforementioned resources, you should have a pretty good grounding in fail2ban**
+
+
 ***************
 ## installation & config
 
