@@ -3,3 +3,14 @@
 # Iptables - Mass blocking of entire countries
 
 ************
+
+## Solutions that overcome the performance issue with large IP ban lists
+
+There are some more technically advanced solutions such as:
+
+## Maxmind - think its a proprietary solution
+
+## Ipsets
+ - seems to be compiled in to kernel - but runs faster  
+popular tutorial here - <http://www.jsimmons.co.uk/2010/06/08/using-ipset-with-iptables-in-ubuntu-lts-1004-to-block-large-ip-ranges/>
+
