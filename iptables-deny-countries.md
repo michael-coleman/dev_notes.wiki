@@ -9,13 +9,10 @@ Basic tutorials and resources are currently here - [blocking countries - apache 
 
 ************
 
-## Solutions that overcome the performance issue with large IP ban lists
+## Ipsets - Solution that overcomes the performance issue with large IP ban lists
 
-There are some more technically advanced solutions such as:
+its a more technically advanced solutions. - seems to be compiled in to kernel - but runs faster  
 
-## Maxmind - think its a proprietary solution
-
-## Ipsets
- - seems to be compiled in to kernel - but runs faster  
-popular tutorial here - <http://www.jsimmons.co.uk/2010/06/08/using-ipset-with-iptables-in-ubuntu-lts-1004-to-block-large-ip-ranges/>
-
+* Official ipsets site - <http://ipset.netfilter.org/install.html>
+* popular tutorial here - <http://www.jsimmons.co.uk/2010/06/08/using-ipset-with-iptables-in-ubuntu-lts-1004-to-block-large-ip-ranges/>
+   * The above tutorial is a bit out of date and here are some updates to the process used in the tutorial - <http://serverfault.com/questions/427308/howto-use-ipset-and-iptables-on-ubuntu-12-04-to-block-lots-of-ips>
