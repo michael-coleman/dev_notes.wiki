@@ -4,11 +4,8 @@
 
 Here is a good [article on how to configure iptables](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04)
 
-Note: If you have changed iptables rules via the commands below and iptables doesn't update, then running the following may help:
+~~Note: If you have changed iptables rules via the commands below and iptables doesn't update, then running the following may help: $ sudo service iptables restart~~ this may apply on other linux distros - but dont think so on ubuntu
 
-```
-$ sudo service iptables restart
-```
 
 To see current iptable rules
 ```
