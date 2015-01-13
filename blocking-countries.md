@@ -6,7 +6,7 @@
 
 ## Online services that provide ip address lists for blocking
 
-### www.ip2location.com
+### ip2location com
 This service is probably the **easiest to use** that I have seen, you just 
 
 * select the countries you want to block
