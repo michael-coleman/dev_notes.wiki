@@ -68,15 +68,6 @@ Notably it covers the following sections:
 ```
 
 **************
-
-## General theory Basic usage
-
-GOOD intro to usage from **official fail2ban manual** - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage> 
-covers the following topics
-
-*
-
-**************
 ## Quick commands
 
 Check fail to ban **client** is running
