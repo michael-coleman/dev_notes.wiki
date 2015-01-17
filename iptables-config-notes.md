@@ -4,11 +4,13 @@
 This page goes a bit more into the hows and whys of the config settings used/shown here:
 <https://bitbucket.org/MichaelColeman/personal-dev-documentation/wiki/iptables-template.md>
 
-
-
 Just like the general iptables intro, this page draws alot from here:  
 [article on how to configure iptables](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04)
- 
+
+**********
+## Possible TODO
+
+Implement iptables -- general rate limiter feature - <http://www.debian-administration.org/article/187/Using_iptables_to_rate-limit_incoming_connections>
 *******************
 
 ## Loopback interface
