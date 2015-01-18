@@ -34,9 +34,11 @@ Not sure how secure this is so security needs to be considered, i.e.
 
 
 ****
-IMPORTANT - make sure to include *filter at start and COMMIT at end
 
-##  BE SURE TO GET THE TEXT RIGHT - EITHER  COPY FROM WEB PAGE or COPY FROM PLAIN TEXT AND DONT INCLUDE THE MARKDOWN CODE ATTRIBUTES
+##  BE SURE TO GET THE TEXT RIGHT - Iptables is pretty finicky
+e.g. make sure to include *filter at start and COMMIT at end
+
+
 Text to be copied starts here 
 
 ```
