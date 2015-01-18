@@ -11,14 +11,24 @@
 
 ## Iptables (netfilter)
 
+#### General introduction and overview
 * [introduction ufw and iptables](iptables-ufw-overview.md) - general intro iptables AND ufw
 * [Introduction to iptables](iptables-introduction.md) - general introduction to iptables itself
+
+#### General usage
+
 * [modifying iptables rules](modifying-iptables.md) - General use of and configuring iptables
-* [notes on my specific iptables configs](iptables-config-notes.md) - note on my specifc ip config for my server setup
 * [Saving iptables rules](persisting-rules.md) - allowing iptables rules on reboot
-* [iptables rules template code](iptables-template.md) - example template code for iptables config
+
+#### Specific scenarios
+
 * [Port forwarding with iptables](iptables-portforwarding.md) - e.g. packet hits filewall at port 1000 and you want to direct it to an apache webserver listening on port 80 (behind the firewall)
 * [Iptables - blocking countries](iptables-deny-countries)
+
+#### My personal iptables config
+
+* [notes on my specific iptables configs](iptables-config-notes.md) - note on my specifc ip config for my server setup
+* [iptables rules template code](iptables-template.md) - example template code for iptables config
 
 ***************
 ## Fail2ban
