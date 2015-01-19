@@ -20,6 +20,13 @@ first make sure [xdebug package/module is loaded into php engine](xdebug-setup.m
 as described in this tutorial - [Laracasts - how to DEBUG APPLICATIONS](https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/20)
 
 **************
+## Questions  
+
+* What is the "server" that phpstorm is referring to in the "configure server" window?
+
+
+*******
+
 ## Resources
 A great tutorial on getting setup with xdebug and phpstorm is laracasts - (as well as other phpstorm stuff)
 
