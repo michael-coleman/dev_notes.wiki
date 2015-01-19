@@ -26,7 +26,7 @@
 
 ![](http://xdebug.org/images/docs/dbgp-setup.gif)
 
-* [xdebug installation](xdebug-setup.md) - how to setup xdebug on Ubuntu (with links to **GREAT xdebug docs**)
+* [xdebug installation](xdebug-setup.md) - install xdebug package on Ubuntu, load xdebug module into PHP with the correct configuration settings.
 * [Setting up Debugging with Phpstorm](phpstorm-debugging.md) - How to's, SETTING UP standard and remote Debugging with phpstorm
 * [Usage - xdebug with phpstorm](phpstorm-remote-debugging.md) - Includes **ZERO configuration debugging** 
 * [xdebug-remote-debugging - Of physically remote machines](xdebug-remote-debugging.md)
