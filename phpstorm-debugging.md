@@ -2,7 +2,7 @@
 
 # setting up Debugging with Phpstorm
 
-first make sure [xdebug is setup](xdebug-setup.md)
+first make sure [xdebug package/module is loaded into php](xdebug-setup.md)
 
 ********
 
