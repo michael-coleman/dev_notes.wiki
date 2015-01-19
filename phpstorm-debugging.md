@@ -1,6 +1,6 @@
 [Back to home](Home.md) | [php-directory](php.md)
 
-# setting up Debugging with Phpstorm
+# setting up debugging on Phpstorm - using xdebug
 
 first make sure [xdebug package/module is loaded into php engine](xdebug-setup.md)
 
