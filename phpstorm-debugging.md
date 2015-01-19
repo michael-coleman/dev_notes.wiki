@@ -12,8 +12,8 @@ first make sure [xdebug is setup](xdebug-setup.md)
 * ~~On ubuntu it usually picks up where php binary is located. (you  can check where PHP binary is with `~$ which php`~~
 ### Think its better to 
 * Goto "run/debug" menu >> "edit configuration"
-* Add a new PHP application config
-*
+* Click `+` to add a new **PHP application** configuration
+* Select the server to be used - (that has xdebug module loaded) 
 as described in this tutorial - [Laracasts - how to DEBUG APPLICATIONS](https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/20)
 
 **************
