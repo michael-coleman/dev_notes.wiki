@@ -10,9 +10,10 @@ i.e.
 
 ## Use Zero configuration debugging
 
-1. Turn on icon - that looks like a phone
-2. click the debug button
-3. a browser window should launch at the URL you want
+* Select the "xdebug" setting , from the "run/debug" dropdown menu (otherwise it will run other server, e.g. Karma)
+* Turn on icon - that looks like a phone
+* click the debug button
+* a browser window should launch at the URL you want
 
 
 *****************
