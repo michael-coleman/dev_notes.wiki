@@ -10,10 +10,19 @@ i.e.
 
 ## Use Zero configuration debugging
 
+**Important** - make sure to do all the steps below, and then its easy!
+
 * Select the "xdebug" setting , from the "run/debug" dropdown menu (otherwise it will run other server, e.g. Karma)
 * Turn on icon - that looks like a phone
 * click the debug button
 * a browser window should launch at the URL you want
+
+You are now free to start playing around with the web app , and set breakpoints etc!
+
+## When finished - make sure to
+
+* Stop the debugging process - "red square / stop" button in debug console
+* Toggle off the listener (telephone icon)
 
 
 *****************
