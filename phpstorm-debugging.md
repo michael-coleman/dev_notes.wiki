@@ -23,7 +23,9 @@ as described in this tutorial - [Laracasts - how to DEBUG APPLICATIONS](https://
 ## Questions  
 
 * What is the "server" that phpstorm is referring to in the "configure server" window?
+Thinks its just the local PHP server (what else could it be?)  
 
+![](http://xdebug.org/images/docs/dbgp-setup.gif)
 
 *******
 
