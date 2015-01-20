@@ -2,9 +2,7 @@
 
 # Using xdebug with phpstorm
 
-## Make sure xdebug is setup 
-
-i.e.
+First make sure xdebug is setup, i.e.:
 
 * Phpstorm is configured with a server
 * with a correct `<hostname> / <URL > ` so  phpstorm knows where to send the HTTP request to.  
