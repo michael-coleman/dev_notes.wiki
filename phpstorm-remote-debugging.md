@@ -3,8 +3,10 @@
 # Using xdebug with phpstorm
 
 To use zero configuration debugging is easy - once everything is all setup and configured!!
+i.e.
 
-and the project is configured with a server - that has a `<hostname> / <URL > ` so xdebug / phpstorm know where to point the browser to.  
+* Phpstorm is configured with a server
+* with a correct `<hostname> / <URL > ` so  phpstorm knows where to send the HTTP request to.  
 
 ## Use Zero configuration debugging
 
