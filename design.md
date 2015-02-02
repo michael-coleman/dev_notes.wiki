@@ -18,7 +18,8 @@
 
 
 ***********
-# Free image resources - All free of cost, royalties and copyright restrictions, easy to use interface - no signups etc
+# Free image resources 
+**All free of cost, royalties and copyright restrictions, easy to use interface - no signups etc**
 
 * <http://www.gratisography.com/>
 * <https://unsplash.com/>
