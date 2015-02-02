@@ -25,6 +25,9 @@
 * <http://www.pexels.com/>
 * <http://thestocks.im/> - **Good** - website which has indexed sites with free images! 
 
+### Free image sites - that require signups
+
+* <http://www.freeimages.com/>
 
 
 ***********
