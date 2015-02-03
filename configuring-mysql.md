@@ -11,5 +11,5 @@ note: needs to go in `[mysql]` section of my.cnf
 121 prompt=(\\u@\\h) [\\d]>\\_
 ```
 ### allow tab autocompletion
-This doesnt seem to work that well, at best it only seems to provide autocompletion for columns on a table
+only seems to provide autocompletion for columns on a table , but double tab seems to show alot of options
 see this <http://stackoverflow.com/questions/8332338/autocompletion-in-the-mysql-command-line-client>
