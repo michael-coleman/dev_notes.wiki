@@ -2,6 +2,8 @@
 
 # Mysql
 
+* [configuring mysql](configuring-mysql.md) - including custom mysql client configs
+
 * [Allowing remote users to connect](mysql-admin.md) - Allowing remote users to connect
 
 ***********
