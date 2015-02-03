@@ -4,9 +4,7 @@
 
 *************
 
-## Commands
-
-#### Tabs
+## Using Tabs
 
 new tab
 ```
@@ -20,8 +18,8 @@ launch vim (from a command prompt) **mulitple specified** files in a directory w
 ```
 $ vim -p <file1> <file2> <file3> <file4> ....
 ```
-
-
+To navigate between tabs
+simply use `[ctrl] + <pg up>` or `[ctrl] + <pg up>` 
 
 ***********
 
