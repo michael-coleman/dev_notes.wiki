@@ -5,11 +5,17 @@
 *****************
 
 # Testing
+
+* **EXCELLENT tutorial on testing fail2ban is working correctly** - <https://www.youtube.com/watch?v=8J3UVBW3XgU>
+(also shows how to setup fail2ban logging)
+
 To test fail2ban, look at iptable rules:
 ```
 sudo iptables -L 
 ```
 Attempt to login to a service that fail2ban is monitoring (preferably from another machine) and look at the iptable rules again to see if that IP source gets added.
+
+******************
 
 ## General troubleshooting & Checking filter / regular expressions
 
