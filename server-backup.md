@@ -65,9 +65,9 @@ mysqldump --add-drop-table -u$DB_USER -p$DB_PASS $DB_NAME > $DB_FILE
 Because the `cron` part is pretty generic to cron , its detaild [on cron page](cron.md)
 
 *************
-## copy files from server to safe location - using rsync
+## rsync - copy files from server to safe location
 
-The key point here is that the file copy process **SHOULD BE CALLED FROM THE DESTINATION COMPUTER - ** NOT sent from the server - as this requires that the server has access to the destination computer/dropbox folder etc, which means if the box is compromised, a hacker would have the same level of access as the server.  
+The key point here is that the file copy process **SHOULD BE CALLED FROM THE DESTINATION COMPUTER - ** NOT sent from the server - as this requires that the server stores/has access to the destination computer/dropbox folder etc, which means if the box is compromised, a hacker would have the same level of access as the server.  
 .  
 Like cron, rsync is a generic program - My [notes on using rsync are here](rsync.md), where there are notes about synching remote files from a server.  
 Go to the heading - *Using rsync to synch files from a remote server*
