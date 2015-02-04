@@ -12,6 +12,7 @@
 
 ## RewriteCond
 
+* Official RewriteCond docs - <http://httpd.apache.org/docs/current/mod/mod_rewrite.html#rewritecond>
 if you have a url:
 ```
 http://www.example.com/user/stuff/foo
