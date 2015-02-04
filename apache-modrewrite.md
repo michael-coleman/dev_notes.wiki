@@ -8,6 +8,7 @@
 * [Beginners intro modrewrite](https://www.addedbytes.com/articles/for-beginners/url-rewriting-for-beginners/)
 * [Mod rewrite cheatsheet - shows list of flags](http://www.cheatography.com/davechild/cheat-sheets/mod-rewrite/)
 
+* Guide to apache "environment variables" - <http://www.zytrax.com/tech/web/env_var.htm>
 *********
 
 ## RewriteCond
