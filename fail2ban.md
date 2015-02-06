@@ -103,3 +103,16 @@ tutorials that MAY be a good introduction to fail2ban
 * serverfault search on "fail2ban" lots of results - <http://serverfault.com/search?q=fail2ban>
 * <https://www.youtube.com/watch?v=-D1-lTowMWY>
 * <https://www.youtube.com/watch?v=XvluDYshyEM>
+* <https://www.thefanclub.co.za/how-to/how-secure-ubuntu-1204-lts-server-part-1-basics#comment-1091> -  
+contains useful info like:
+
+If you would like to receive emails from Fail2Ban when hosts are banned change the following line to your email address.
+
+    destemail = root@localhost
+
+and change the following line from :
+
+    action = %(action_)s
+to:
+
+    action = %(action_mwl)s
