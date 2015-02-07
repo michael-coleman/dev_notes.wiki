@@ -54,3 +54,8 @@ Show if a module is loaded (e.g. mod_rewrite)
 ```
 $ sudo apache2ctl -M
 ```
+
+************
+## Scenario specic how to's
+
+* How to reconfigure default virtual host to reject traffic pointed from other domains - <http://webmasters.stackexchange.com/questions/72689/block-a-random-domain-pointing-at-my-dedicated-ip/72694#72694>
