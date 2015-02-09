@@ -25,7 +25,7 @@ $ ssh-keygen -t rsa
 
 if remote machine is linux use:
 ````
-$ ssh-copy-id -p port username@ipaddress
+$ ssh-copy-id -p port <remote-username>@<remote-ipaddress>
 ````
 and follow prompt.  
 What this command will do is secure copy i.e. 
