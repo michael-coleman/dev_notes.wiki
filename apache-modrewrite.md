@@ -15,6 +15,7 @@
 ## RewriteCond
 
 * Official RewriteCond docs - <http://httpd.apache.org/docs/current/mod/mod_rewrite.html#rewritecond>
+
 The basic takeway about `RewriteCond` is *"if RewriteCond rules matches, then  do the rewrite"*.
 if you have a url:
 ```
