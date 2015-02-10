@@ -34,7 +34,7 @@ Supposedly you can access this as `$_SESSION['REQUEST_URI']` inside PHP - but th
 if the URL above is requested and your `.htaccess` file is setup as below
 ```
 RewriteEngine on
-RewriteCond %{REQUEST_URI} /user   # I dont think it matters that the full URL is not matched..
+RewriteCond %{REQUEST_URI} /user   ;  NOTE: only part of the URL need to match 
 RewriteRule # do dome rewrite   rule here
 
 ```
