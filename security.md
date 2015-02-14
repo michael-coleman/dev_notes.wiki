@@ -51,10 +51,11 @@
 
 
 * Good conceptual overview of SSL and SSL encryption - <https://www.youtube.com/watch?v=xKxJKaqBkHc&list=PLAfhZD5UnLHIzLL5_c9RBNSGyMCaqjxRG&index=6>
-
+* NICE video tutorial / walkthrough install/setup SSL on apache (I think they created their own unsigned cert) - <https://www.youtube.com/watch?v=X09cT8n2KeE>
 ### Notes on setting up SSL
 
 * Apache needs ssl module i.e. run `a2enmod ssl` + **restart apache**
+
 
 ******************
 # Vulnerability Testing
