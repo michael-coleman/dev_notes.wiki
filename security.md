@@ -50,7 +50,7 @@
 ## SSL (secure sockets layer) - enable HTTPS
 
 
-* Good introduction tutorial on SSL - <https://www.youtube.com/watch?v=xKxJKaqBkHc&list=PLAfhZD5UnLHIzLL5_c9RBNSGyMCaqjxRG&index=6>
+* Good conceptual overview of SSL and SSL encryption - <https://www.youtube.com/watch?v=xKxJKaqBkHc&list=PLAfhZD5UnLHIzLL5_c9RBNSGyMCaqjxRG&index=6>
 
 ### Notes on setting up SSL
 
