@@ -54,7 +54,7 @@
 
 ### Notes on setting up SSL
 
-* Apache needs ssl module i.e. run `a2enmod ssl`
+* Apache needs ssl module i.e. run `a2enmod ssl` + **restart apache**
 
 ******************
 # Vulnerability Testing
