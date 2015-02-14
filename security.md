@@ -47,10 +47,14 @@
 
 ****************
 
-## SSL
+## SSL (secure sockets layer) - enable HTTPS
 
-* good tutorialon how to prevent SSL bruteforce and how to turn off 1 way auth (usernmame + passwords) and usepub/private key auth <http://www.la-samhna.de/library/brutessh.html>
+
 * Good introduction tutorial on SSL - <https://www.youtube.com/watch?v=xKxJKaqBkHc&list=PLAfhZD5UnLHIzLL5_c9RBNSGyMCaqjxRG&index=6>
+
+### Notes on setting up SSL
+
+* Apache needs ssl module i.e. run `a2enmod ssl`
 
 ******************
 # Vulnerability Testing
