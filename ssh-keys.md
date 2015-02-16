@@ -71,8 +71,11 @@ drwx------ 2 michael michael  4096 Jul 29 00:30 .ssh
 ````
 
 **************
-## Troubleshooting
+## Known hosts
 
+I seems a remote computer identifies itself to `ssh-client` by  both its IP address and its RSA key (something like
+c3:ff:6a:ec:10:f9:4f:91:a5:08:51:ac:db:29:cc:2c).  
+If one of these changes, for example if you destroyed a droplet, then created a new one, which received the original IP address you would receive an error like this:
 
 ```
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
@@ -84,7 +87,5 @@ It is also possible that the RSA host key has just been changed.
 The fingerprint for the RSA key sent by the remote host is
 c3:ff:6a:ec:10:f9:4f:91:a5:08:51:ac:db:29:cc:2c.
 ```
-Then see  this ** ssh guide** - <http://computing.help.inf.ed.ac.uk/using-ssh-linux>
-
-
+For more details see  this ** ssh guide** - <http://computing.help.inf.ed.ac.uk/using-ssh-linux>
 
