@@ -25,7 +25,8 @@ $ ~/.ssh/id_rsa            // private key (identity)
 and also
 $ ~/.ssh/id_rsa.pub     //  (public key)
 ````
-* The path filename etc obviously matters - particularly for private key - as `openssh-client` must read keys in and out of here. The public key's location , may or may not matter , not sure. 
+* I'm assuming the file pathname obviously matters - particularly for private key - as `openssh-client` must - by default - read keys in and out of here.  
+The public key's location , may or may not matter , not sure. 
 
 ### SSH Known hosts
 I believe this file - as the name implies - tells `ssh-client` what remote hosts/machines, you know and trust.  
