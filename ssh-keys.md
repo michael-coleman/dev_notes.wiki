@@ -2,6 +2,18 @@
 
 # How to setup ssh keys for remote login
 
+***************
+
+## Basic Premise of SSH keys
+
+You have a key-pair.  
+
+* **public key** - is uploaded to server you want to communicate/authenticate against. (*public* means can be posted on twitter and shared with all the world (crooks included).  
+* **private key** - lives on your computer and must be carefully protected.
+
+
+**************
+
 ## Create key pair
 
 In order to perform 2 way auth, first need encrypted public and private keys.  
