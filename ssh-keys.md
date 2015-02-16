@@ -4,13 +4,16 @@
 
 ***************
 
-## Basic Premise of SSH keys
+## Basic Premise/Overview of SSH keys
 
 You have a key-pair.  
 
 * **public key** - is uploaded to server you want to communicate/authenticate against. (*public* means can be posted on twitter and shared with all the world (crooks included).  
 * **private key** - lives on your computer and must be carefully protected.
 * **You** and the `ssh-keygen` program on your machine is responsible for creating the key pair
+* I believe/suspect you can re-use the same key pair on multiple remote machines.  So if you already have an existing public/private key on your local machine - you can copy the public key to many remote  machines and connect using the corresponding private key.  
+Apparently you can even connect to those remote machines from other remote machines, e.g. you could connect to a server from your  home computer, your work computer and a friends computer.
+* What you often **can't** do though is connect to multiple accounts, e.g. github with the same key pair. 
 
 **************
 
