@@ -93,7 +93,7 @@ c3:ff:6a:ec:10:f9:4f:91:a5:08:51:ac:db:29:cc:2c.
 
 If you are happy that this change in host key is legitimate then you can go ahead and remove the old keys which are stored in your known_hosts file. This is done using the ssh-keygen command.
 
-    ssh-keygen -R staff.ssh.inf.ed.ac.uk
+    ssh-keygen -R <server-ip-address>
 
 
 For more details see  this ** ssh guide** - <http://computing.help.inf.ed.ac.uk/using-ssh-linux>
