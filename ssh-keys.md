@@ -18,17 +18,18 @@ You have a key-pair.
 
 ## Create key pair
 
-In order to perform 2 way auth, first need encrypted public and private keys.  
-And  keys need to be located inside these path+files:
-
-* The path filename etc obviously matters as `openssh-client` must read keys in and out of here
-* Also contents of `~/.ssh/known_hosts` matters as well  e.g. if you get errors see "troubleshooting section below"
+Required end result: keys need to be located inside these path+files:
 
 ````
 $ ~/.ssh/id_rsa            // private key (identity) 
 and also
 $ ~/.ssh/id_rsa.pub     //  (public key)
 ````
+* The path filename etc obviously matters - particularly for private key - as `openssh-client` must read keys in and out of here. The public key's location , may or may not matter , not sure. 
+
+### SSH Known hosts
+I believe this file - as the name implies - tells `ssh-client` what remote hosts/machines, you know and trust.  
+Contents of `~/.ssh/known_hosts` matters as well  e.g. if you get errors see "troubleshooting section below"
 
 ## If keys dont already exist  - Create key pair (type = rsa)
 
