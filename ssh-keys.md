@@ -33,7 +33,10 @@ The public key's location , may or may not matter , not sure.
 
 ### SSH Known hosts
 I believe this file - as the name implies - tells `ssh-client` what remote hosts/machines, you know and trust.  
-Contents of `~/.ssh/known_hosts` matters as well  e.g. if you get errors see "troubleshooting section below"
+Contents of `~/.ssh/known_hosts` matters as well   
+
+**WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!** problems  
+e.g. if you get errors see "troubleshooting section below"
 
 ## If keys dont already exist  - Create key pair (type = rsa)
 
@@ -87,5 +90,11 @@ It is also possible that the RSA host key has just been changed.
 The fingerprint for the RSA key sent by the remote host is
 c3:ff:6a:ec:10:f9:4f:91:a5:08:51:ac:db:29:cc:2c.
 ```
+
+If you are happy that this change in host key is legitimate then you can go ahead and remove the old keys which are stored in your known_hosts file. This is done using the ssh-keygen command.
+
+    ssh-keygen -R staff.ssh.inf.ed.ac.uk
+
+
 For more details see  this ** ssh guide** - <http://computing.help.inf.ed.ac.uk/using-ssh-linux>
 
