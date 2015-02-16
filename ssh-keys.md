@@ -10,9 +10,10 @@ You have a key-pair.
 
 * **public key** - is uploaded to server you want to communicate/authenticate against. (*public* means can be posted on twitter and shared with all the world (crooks included).  
 * **private key** - lives on your computer and must be carefully protected.
-
-
+* The `ssh-keygen` program on **YOUR** machine is responsible for creating the key pair**
 **************
+
+## Technical process
 
 ## Create key pair
 
