@@ -31,3 +31,4 @@ exit 0
 $ sudo chmod +x -v /etc/network/if-pre-up.d/iptablesload
 ```
 
+Now  [template code](iptables-template.md) can be loaded.
