@@ -17,3 +17,29 @@ AND the port mapping definition and target address assignment is split into 2 di
 .  
 
 * **Assign a rule to a device**: goto > "games and applications sharing" page > click on "Assign a game or application to a local network device"
+
+**********
+## Hardening Router
+
+By default the router listens on the following ports
+
+
+```
+#!txt
+
+michael@trusty-ssd:~$ sudo nmap -O 210.86.94.197
+
+Starting Nmap 6.40 ( http://nmap.org ) at 2015-02-22 10:14 NZDT
+Nmap scan report for dsldevice.lan (210.86.94.197)
+Host is up (0.0049s latency).
+Not shown: 995 filtered ports
+PORT     STATE SERVICE
+21/tcp   open  ftp
+23/tcp   open  telnet
+80/tcp   open  http
+443/tcp  open  https
+1723/tcp open  pptp
+```
+
+
+
