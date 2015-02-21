@@ -31,6 +31,11 @@
 * [notes on my specific iptables configs](iptables-config-notes.md) - note on my specifc ip config for my server setup
 * [iptables rules template code](iptables-template.md) - example template code for iptables config
 
+************
+## Thompson TG585v7
+
+* [Configuring Thompson TG585v7](thompson-tg585v7.md) - configuring router
+
 ***************
 ## Fail2ban
 
