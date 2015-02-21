@@ -38,8 +38,15 @@ PORT     STATE SERVICE
 23/tcp   open  telnet
 80/tcp   open  http
 443/tcp  open  https
-1723/tcp open  pptp
+1723/tcp open  pptp  (VPN)
 ```
+### Router detects whether you are connecting from inside, or outside the network
+Interestingly, it seems the router is able to detect whether you are connecting from the **inside** or **outside** the LAN.  
+So if you try to connect to these services from **outside** the network, the applications themselves respond to your request but will not allow you to connect.  
+I suspect Thompson have set this up so the the system only requires a small change (e.g. enable remote assistance) and it  is then able to be externally accessed by a technician. 
 
+### Forwarding HTTP port to another device/IP address
+If you add a rule to forward port 80 to an internal machine, the routers inbuilt web server will not be hit - if you try to access the routers IP from outside the LAN
 
+* Does the router server the website if port is forwarded and you try to connect from **inside** the LAN?
 
