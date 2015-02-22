@@ -30,6 +30,8 @@ I believe this come about from the fact that the router receives these connectio
 
 as per this question I asked - <http://security.stackexchange.com/questions/82248/why-does-a-nmap-scan-give-different-results-depending-on-whether-its-run-from-i>
 
+***********
+
 ### So what is current default config?
 
 here is current firewall connections - which is pretty much the default
@@ -44,3 +46,8 @@ PORT     STATE SERVICE
 80/tcp   open  http
 1935/tcp open  rtmp
 ```
+* **PORT 80 - the webserver** -which I'm assuming is the routers inbuilt webserver - doesn't seem to accept incoming connections on the WAN interface. (but it will accept connections on the LAN, WLAN interfaces) - **which is OK - but not great**
+* **1935/tcp open  rtmp** - not sure about this - think its some type of media setting
+
+
+
