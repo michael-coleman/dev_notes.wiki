@@ -49,5 +49,10 @@ PORT     STATE SERVICE
 * **PORT 80 - the webserver** -which I'm assuming is the routers inbuilt webserver - doesn't seem to accept incoming connections on the WAN interface. (but it will accept connections on the LAN, WLAN interfaces) - **which is OK - but not great**
 * **1935/tcp open  rtmp** - not sure about this - think its some type of media setting
 
+Think this should be ok from a security perspective
 
+*************
 
+## Resources
+
+* Some telnet commands - <https://groups.google.com/forum/#!topic/demon.service/uFtKsZZCx5g>
