@@ -30,4 +30,17 @@ I believe this come about from the fact that the router receives these connectio
 
 as per this question I asked - <http://security.stackexchange.com/questions/82248/why-does-a-nmap-scan-give-different-results-depending-on-whether-its-run-from-i>
 
-I
+### So what is current default config?
+
+here is current firewall connections - which is pretty much the default
+
+michael@trusty-ssd:~$ sudo nmap -Pn 210.86.xxx.xxx
+
+```
+Starting Nmap 6.40 ( http://nmap.org ) at 2015-02-22 11:10 NZDT
+Host is up (0.038s latency).
+Not shown: 998 filtered ports
+PORT     STATE SERVICE
+80/tcp   open  http
+1935/tcp open  rtmp
+```
