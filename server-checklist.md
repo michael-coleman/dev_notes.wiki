@@ -35,7 +35,9 @@ So unless the root user had a blank or extremely obvious password, I would say t
 *********
 ### Create new "regular" (non root) user
 
+Note: this is part 2 of a DO initial server setup - if you want to know whether part 1 contains anything important that you should include - dont worry - its only about "how to SSH to the server" - it can be safely ignored 
 
+* <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-two-—-create-a-new-user>
 ********
 
 ### "harden" SSH
