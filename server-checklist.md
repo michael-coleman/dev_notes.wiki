@@ -19,6 +19,15 @@
 * <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-five-—-configure-ssh>
 * disable - password entry - WHERE IS TUT for this?
 
+**Disable password login**  
+This is pretty easy
+just update this line in `/etc/ssh/sshd_config`
+```
+PubkeyAuthentication yes
+#AuthorizedKeysFile     %h/.ssh/authorized_keys
+```
+
+
 **********
 
 ### Establish firewall
