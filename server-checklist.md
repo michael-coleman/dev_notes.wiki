@@ -65,7 +65,15 @@ Note: this link leads to part 2 of a DO initial server setup - if you want to kn
 * Configure timezones and NTP (network time protocol) syncronisation
 * create a swap file - is this needed?
 * <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
+* **take a Digital Ocean snapshot**
+
+***********
+
+### Install LAMP
 
 
+*********
+
+### another step Ive forgotten?
 
 
