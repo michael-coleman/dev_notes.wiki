@@ -86,9 +86,16 @@ Text to be copied starts here
 #
 # -I INPUT 5 -m limit --limit 5/min -j LOG --log-prefix "iptables denied: " --log-level 7
 
+# Any unmatched packets will be dropped
+# Note: it seems - whilst iptables rules will not persist beyind a reboot by default.  a policy will
+# In this case, the rule below will lock a SSH session out if there is no matching ACCEPT rule
+# which could occur on a server reboot - i.e. this policy would lock you out
+-P INPUT DROP
 
-# Reject all other inbound - default deny unless explicitly allowed
--A INPUT -j DROP
+# Reject all other inbound - as a general "catch all" rule - you might want to use this rule if you dont want a 
+# DROP policy on the input chain (so you can get back into server of rules are reset)
+#-A INPUT -j DROP
+
 
 COMMIT
 
