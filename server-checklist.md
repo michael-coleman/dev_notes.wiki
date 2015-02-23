@@ -15,7 +15,7 @@
 
 ### Move SSH service to obscure port
 
-* <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-five-—-configure-ssh>
+* <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#change-ssh-port-(optional)>
 
 **********
 
