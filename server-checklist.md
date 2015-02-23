@@ -53,9 +53,18 @@ Note: this link leads to part 2 of a DO initial server setup - if you want to kn
 * Create new user and **give the new user user ability to escalate to root priviledges using `sudo`** <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-two-—-create-a-new-user>
 
 *******
+### Harden server
 
+*  setup fail2ban - as per existing material
+* block bad countries  - as per existing material
+
+
+*******
 ### Additional Recommended Steps for New Ubuntu 14.04 Servers
 
+* Configure timezones and NTP (network time protocol) syncronisation
+* create a swap file - is this needed?
+* <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
 
 
 
