@@ -71,7 +71,7 @@ Note: this link leads to part 2 of a DO initial server setup - if you want to kn
 *******
 ### Additional Recommended Steps for New Ubuntu 14.04 Servers
 
-* Configure timezones and NTP (network time protocol) syncronisation
+* Configure timezones and NTP (network time protocol) syncronisation - **Definitely do, as this will show server logs in same time format as NZ**
 * create a swap file - is this needed?
 * <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
 
