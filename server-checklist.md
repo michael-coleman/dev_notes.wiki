@@ -16,8 +16,8 @@
 
 * Move SSH service to obscure port
 * disable SSH root login
-* disable - password entry
 * <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-five-—-configure-ssh>
+* disable - password entry - WHERE IS TUT for this?
 
 **********
 
