@@ -59,14 +59,6 @@ Note: this link leads to part 2 of a DO initial server setup - if you want to kn
 * block bad countries  - as per existing material
 
 
-*******
-### Additional Recommended Steps for New Ubuntu 14.04 Servers
-
-* Configure timezones and NTP (network time protocol) syncronisation
-* create a swap file - is this needed?
-* <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
-* **take a Digital Ocean snapshot**
-
 ***********
 
 ### Install LAMP
@@ -74,6 +66,20 @@ Note: this link leads to part 2 of a DO initial server setup - if you want to kn
 
 *********
 
-### another step Ive forgotten?
+### Install backup script
+
+*******
+### Additional Recommended Steps for New Ubuntu 14.04 Servers
+
+* Configure timezones and NTP (network time protocol) syncronisation
+* create a swap file - is this needed?
+* <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
+
+****************
+### *take a Digital Ocean snapshot**
+This is probably a good point to take a snapshot - as it would be a good generic install - server is secured , but no sites installed yet
+
+* <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
+* **take a Digital Ocean snapshot**
 
 
