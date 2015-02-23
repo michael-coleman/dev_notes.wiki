@@ -5,7 +5,7 @@
 *******
 ### Create new "droplet"
 
-* use "create with public key option" 
+* use "**create with public key option"** 
 
 ***********
 ###  Connect To Your Droplet with SSH
@@ -14,10 +14,10 @@
 *********
 ### "harden" SSH
 
-* Move SSH service to obscure port
-* disable SSH root login
+* **Move SSH service to obscure port**
+* **disable SSH root login**
 * <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-five-—-configure-ssh>
-* disable - password entry - WHERE IS TUT for this?
+* **disable - password entry** - WHERE IS TUT for this?
 
 **Disable password login**  
 This is pretty easy
@@ -26,7 +26,7 @@ just update this line in `/etc/ssh/sshd_config`
 PubkeyAuthentication yes
 #AuthorizedKeysFile     %h/.ssh/authorized_keys
 ```
-
+*Test: You can confirm this works by attempting to login from a machine which doesn't possess `private key`* 
 
 **********
 
