@@ -48,6 +48,12 @@
 
 * [Ubuntu](ubuntu.md)
 
+**************
+## Server
+
+* [Server checklist](server-checklist.md) - to do list of items when building a new server
+
+
 ************
 ## Miscellaneous
 
