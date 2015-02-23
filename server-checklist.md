@@ -17,6 +17,10 @@
 ### Establish firewall
 
 *********
+### Create new "regular" (non root) user
+
+
+********
 
 ### "harden" SSH
 
