@@ -54,8 +54,7 @@ Note: this link leads to part 2 of a DO initial server setup - if you want to kn
 
 *******
 
-### Additional steps
-
+### Additional Recommended Steps for New Ubuntu 14.04 Servers
 
 
 
