@@ -93,7 +93,7 @@ Text to be copied starts here
 -P INPUT DROP
 
 # Any unmatched packets  on FORWARD chain will be dropped
--P INPUT DROP
+-P FORWARD DROP
 
 # Reject all other inbound - as a general "catch all" rule - you might want to use this rule if you dont want a 
 # DROP policy on the input chain (so you can get back into server of rules are reset)
