@@ -15,6 +15,8 @@
 
 ### Move SSH service to obscure port
 
+* <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-five-—-configure-ssh>
+
 **********
 
 ### Establish firewall
@@ -42,8 +44,11 @@ Note: this link leads to part 2 of a DO initial server setup - if you want to kn
 
 ### "harden" SSH
 
-* disable - password entry
+
 * disable SSH root login
+* disable - password entry
+
+* <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-five-—-configure-ssh>
 
 *******
 
