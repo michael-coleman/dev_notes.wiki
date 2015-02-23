@@ -60,3 +60,4 @@
 * [Using Cron - esp for running backups](cron.md)
 * [Backing up files/DB's on a remote server](server-backup.md)  -  i.e. scheduled script which backs up files and / or databases and then getting those backup files off server
 * [Vim](vim.md)
+* useful netstat command - `netstat -plunt`
