@@ -78,7 +78,9 @@ particurly need to add the following
                 # AllowOverride - this tells apache what directives can be overridden by .htaccess files
                 # docs here  http://httpd.apache.org/docs/2.2/mod/core.html#allowoverride
                 AllowOverride All 
+
                 Allow from all
+
                 # New Directive (apparently) needed from apache 2.4.3 onwards
                 Require all granted
 ```
