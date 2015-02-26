@@ -56,6 +56,37 @@ $ sudo apache2ctl -M
 ```
 
 ************
-## Scenario specic how to's
+# Scenario specific how to's
 
+### Apache "catch all" virtual host config
 * How to reconfigure default virtual host to reject traffic pointed from other domains - <http://webmasters.stackexchange.com/questions/72689/block-a-random-domain-pointing-at-my-dedicated-ip/72694#72694>
+* default catch all virtualhost for apache aakash patel
+
+### move web directories to "home" folder
+
+#### Step 1 - update apache2.conf
+
+file: /etc/apache2/apache2.conf
+```
+<Directory /home/user/newWebDirectory>
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Require all granted
+</Directory>
+```
+
+#### Step 2 - create virtual host
+
+file: /etc/apache2/sites-available
+
+
+        # update document root
+        DocumentRoot /home/michael/temp_stuff
+
+        # mikes testing alias
+        Alias /share /usr/share
+        # end mikes test alias
+
+        <Directory /home/michael/temp_stuff>
+                AllowOverride All 
+        </Directory>
