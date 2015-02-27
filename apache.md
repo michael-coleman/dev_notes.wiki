@@ -41,7 +41,15 @@ ErrorDocument 404 /mikesCustom404.html
 * [apache traffic blacklists](apache-blacklists.md) - i.e. because the firewall allows ANY and ALL http traffic on port 80 - then Apache should be configured (usually via htaccess) to provide further checks against the traffic trying to access your web server
 
 *******
+### Accessing Apache environment variables
 
+* official List of available apache variables and an explanation/list of "special" variables that are only available to the **rewrite_module** - <http://httpd.apache.org/docs/current/mod/mod_rewrite.html#rewritecond>
+* askapache.com mod-rewrite variables cheatsheet - <http://www.askapache.com/htaccess/mod_rewrite-variables-cheatsheet.html#HTTP_HOST>
+
+otherwise you can try obtain from a `phpinfo()` dump.  
+Its all a bit fuzzy about what variables are available and where you would find them?
+
+*********
 ## Apache directives
 
 #### AllowOverride
