@@ -27,6 +27,7 @@
 ## Networking
 
 * [Router - Thompson TG585v7](thompson-tg585v7.md) - configuring router
+* Note: telecom flagship VDSL, UFB and AC compatible router is: `HG659B` - note it is not supported by DD-WRT or Open-WRT
 
 *******
 ## Paypal
