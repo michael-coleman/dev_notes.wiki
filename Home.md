@@ -28,6 +28,7 @@
 
 * [Router - Thompson TG585v7](thompson-tg585v7.md) - configuring router
 * Note: telecom flagship VDSL, UFB and AC compatible router is: `HG659B` - note it is not supported by DD-WRT or Open-WRT
+* Question: can **any** router that is compatible with SParks - broadband protocols AND has the appropriate connector able to be used as the broadband data device - **should try - as this might solve "internet dropping problem"**
 
 *******
 ## Paypal
