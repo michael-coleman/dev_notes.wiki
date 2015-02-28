@@ -26,7 +26,7 @@
 *******
 ## Networking
 
-
+* [Router - Thompson TG585v7](thompson-tg585v7.md) - configuring router
 
 *******
 ## Paypal
