@@ -7,6 +7,8 @@ The layout of this router is awful
 
 Note: the actual firewall page - is nothing it relates to pre-set configurations that you would NEVER use.
 
+***********
+
 ## Firewall rules
 This POS calls **firewall rules**  - **"games and applications"** !  
 AND the port mapping definition and target address assignment is split into 2 different categories
@@ -19,7 +21,7 @@ AND the port mapping definition and target address assignment is split into 2 di
 * **Assign a rule to a device**: goto > "games and applications sharing" page > click on "Assign a game or application to a local network device"
 
 **********
-## Securing Router
+## Securing Router Firewall
 
 ### Router detects whether you are connecting from inside, or outside the network
 I believe this come about from the fact that the router receives these connections on different interfaces, e.g.
@@ -31,6 +33,25 @@ I believe this come about from the fact that the router receives these connectio
 as per this question I asked - <http://security.stackexchange.com/questions/82248/why-does-a-nmap-scan-give-different-results-depending-on-whether-its-run-from-i>
 
 ***********
+## Applying a username and password combination to the router management interface
+
+This is not obvious!
+From a completely reset router:  (which has no login by default)
+
+* Go to `toolbox` > `user management`
+* **add a new user**  (with admin priviledges) - select APPLY
+* **Give the new user a password** - 
+    * (from the user management screen) click on the new user   
+    * click "reset password" - it will assign the users name as the password
+* **switch to the new user**
+    * as per the previous step, you will need to use the users name as the password
+    * the breadcrumbs should now update to the show the new user
+* **Change your users password**
+    * once you are logged in as that user - the option to change the password will become available
+* **Set the new user to the default user** - click the link "set the default user" 
+
+
+**********
 
 ### So what is current default config?
 
