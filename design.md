@@ -18,9 +18,10 @@
 
 
 ***********
-# Free image resources 
+# Free photograph resources 
 **All free of cost, royalties and copyright restrictions, easy to use interface - no signups etc**
 
+* <https://www.flickr.com/creativecommons/by-2.0/tags/> - flickr , some photo licenses are royalty free
 * <http://www.gratisography.com/>
 * <https://unsplash.com/>
 * <http://www.pexels.com/>
@@ -29,6 +30,11 @@
 ### Free image sites - that require signups
 
 * <http://www.freeimages.com/>
+
+# Free images
+
+
+# Free vector graphics
 
 
 ***********
