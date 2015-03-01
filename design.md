@@ -31,9 +31,13 @@
 
 * <http://www.freeimages.com/>
 
-# Free images
+**********
 
+# Free background patterns and background images
 
+* Background patterns - <http://subtlepatterns.com/>
+
+**********
 # Free vector graphics
 
 
