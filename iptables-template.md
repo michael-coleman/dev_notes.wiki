@@ -100,10 +100,11 @@ Text to be copied starts here
 #-A INPUT -j DROP
 
 # This rule will allow port forwarding on the local machine
+#  ** NOTE ** this rules works from command line - havent run from a script yet
 # This causes ipatbles to perform NAT, but on the same machine, changing request packets' destination port from say 
 # <1234> to <80> , and that seems to work so far , BUT
 # still not sure if the response packets' originating port needs  to be changed from <80> back to <1234>
-# iptables -t nat -I PREROUTING -p tcp -m tcp --dport <exposed-port-num> -j REDIRECT --to-ports <internal-port-num>
+# -t nat -I PREROUTING -p tcp -m tcp --dport <exposed-port-num> -j REDIRECT --to-ports <internal-port-num>
 
 COMMIT
 
