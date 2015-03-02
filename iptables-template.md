@@ -99,6 +99,11 @@ Text to be copied starts here
 # DROP policy on the input chain (so you can get back into server of rules are reset)
 #-A INPUT -j DROP
 
+# This rule will allow port forwarding on the local machine
+# This causes ipatbles to perform NAT, but on the same machine, changing request packets' destination port from say 
+# <1234> to <80> , and that seems to work so far , BUT
+# still not sure if the response packets' originating port needs  to be changed from <80> back to <1234>
+
 
 COMMIT
 
