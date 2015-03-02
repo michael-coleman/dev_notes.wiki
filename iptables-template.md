@@ -103,7 +103,7 @@ Text to be copied starts here
 # This causes ipatbles to perform NAT, but on the same machine, changing request packets' destination port from say 
 # <1234> to <80> , and that seems to work so far , BUT
 # still not sure if the response packets' originating port needs  to be changed from <80> back to <1234>
-
+# iptables -t nat -I PREROUTING -p tcp -m tcp --dport 2015 -j REDIRECT --to-ports 1979
 
 COMMIT
 
