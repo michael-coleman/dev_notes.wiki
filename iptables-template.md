@@ -99,11 +99,12 @@ Text to be copied starts here
 # DROP policy on the input chain (so you can get back into server of rules are reset)
 #-A INPUT -j DROP
 
-# This rule will allow port forwarding on the local machine
-#  ** NOTE ** this rules works from command line - havent run from a script yet
-# This causes ipatbles to perform NAT, but on the same machine, changing request packets' destination port from say 
-# <1234> to <80> , and that seems to work so far , BUT
-# still not sure if the response packets' originating port needs  to be changed from <80> back to <1234>
+#  ** NOTE ** this rule will capture traffic on a port and then REDIRECT to another port ON THE INPUT CHAIN
+# e.g. this is good if a client is trying to connect to say port <1234> and your service is listening on <80>, this redirects 
+# traffic on <1234>  to port <80>  BUT <80> has to be open. 
+# in other words  its a good way to capture traffic you would otherwise miss.
+# If  you want to "obfuscate" the service by listening on <1234> and BLOCKING <80> this  WONT WORK - all that happens 
+# is traffic will be sent to a blocked port <80>
 # -t nat -I PREROUTING -p tcp -m tcp --dport <exposed-port-num> -j REDIRECT --to-ports <internal-port-num>
 
 COMMIT
