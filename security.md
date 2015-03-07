@@ -61,4 +61,3 @@
 # Vulnerability Testing
 
 * Free online vulnerability scanner - <https://www.scanmyserver.com>
-* another free one - <https://www.scanmyserver.com> - requires email address
