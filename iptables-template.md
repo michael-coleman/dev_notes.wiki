@@ -80,10 +80,11 @@ Text to be copied starts here
 # Allow HTTP connections from anywhere (the normal ports for websites)
 -A INPUT -p tcp --dport 80 -j ACCEPT
 
-
-# With this option commented none of the traffic will be logged.
-# If you would like to log dropped packets to syslog:
-#
+#  log dropped packets to /var/log/syslog
+# Note: this rule does not explicitly match a "dropped" packet - it will simply match all packets in the INPUT
+# chain that were not ACCEPTED - just before the final REJECT or DROP rule or policy, this means you must
+# 1. position this as the LAST rule on the INPUT chain
+# 2. have a   REJECT or DROP rule or policy as the final "rule"
 # -I INPUT 5 -m limit --limit 5/min -j LOG --log-prefix "iptables denied: " --log-level 7
 
 # Any unmatched packets  on INPUT chain will be dropped
