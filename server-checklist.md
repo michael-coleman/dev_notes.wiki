@@ -75,6 +75,25 @@ Note: this link leads to part 2 of a DO initial server setup - if you want to kn
 * create a swap file - is this needed?
 * <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
 
+************
+
+## Reconfigure logrotate
+
+By default logrotate for apache will create a new log file every week - for a busier server this is probably ok, but on a smaller server it can mean more files to have to deal with
+
+you can update settings in
+
+* Main/global logrotate settings - `/etc/logrotate`
+* apache logrotate config - `/etc/logrotate.d/apache`
+
+possible settings
+
+```
+monthly
+size 1000k
+```
+logrotate will give priority to file size, and, in this case - if file size is reached before month is up - log rotate will fire.  
+
 ****************
 ### *take a Digital Ocean snapshot**
 This is probably a good point to take a snapshot - as it would be a good generic install - server is secured , but no sites installed yet
