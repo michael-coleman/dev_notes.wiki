@@ -44,7 +44,7 @@
 ************
 # General graphic images - suitable to begin a blog  post or accompany a slide presentation
 
-* ~~www.graphicstock.com`` - requires credit card and free only for limited time
+* ~~www.graphicstock.com~~ - requires credit card and free only for limited time
 
 
 ***********
