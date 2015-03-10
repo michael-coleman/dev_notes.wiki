@@ -35,11 +35,13 @@ $ sudo nmap -sS -p- <IP of brand new droplet>
 *******
 ### Create new "droplet"
 
-## DONT use public key option"** 
+### public key option"** 
 
 **issue** : when *"use public key option"* is checked ssh key is passed to root rather than my regular user account.  
 This is a bit redundant as the first thing I do is to disable root login, and then I still have to assign public key to regular user anyway - so it doesnt really save any steps + plus the root user has the key assigned to it which might confuse SSH?
-  
+However, it may be better to use it anyway as it means - at no point is a password assigned to root  
+
+
     * How do I pass an ssh key into the new droplet instance, but have it assigned to the regular user?
     * It seems pointless to assign to root as one of the first things I do is disable root logins?
 * **Possible solution: it shouldnt really matter - as you should be able to assign the public key to both the regular user and root**  
