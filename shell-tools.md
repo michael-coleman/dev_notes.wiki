@@ -15,3 +15,7 @@ $ grep -nr textToSearch /folderpath
 ## rsync
 
 * [rsync](rsync.md) 
+
+
+* useful netstat command - `netstat -plunt`
+* useful nmap command - `sudo nmap -n -p-` (no reverse lookup - faster + uses default -sS (TCP SYN scan)  + scan all ports 1 thru 65535) - Note takes a long time - approx. 10-15minutes 
