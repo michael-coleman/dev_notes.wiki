@@ -37,3 +37,10 @@ specify a range of ports, e.g. ports 1000-3000
 ```
 nmap -p 1000-3000 <target IP>
 ```
+# gzipped files
+
+unzip file "on the fly" so it can be passed into a program that cant deal with compression
+```
+gunzip -c file.gz | awk '/Error 123 detected/{++c};c==2'
+```
+
