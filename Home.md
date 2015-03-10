@@ -49,7 +49,7 @@
 ********
 ## General - miscellaneous Shell Tools
 
-* [Shell Tools / commands](shell-tools.md) - including `nmap`, `netstat` etc
+* [Shell Tools / commands](shell-tools.md) - including `grep`,`rsync` , `nmap`, `netstat` etc
 
 *************
 ## Ubuntu (How to's etc)
