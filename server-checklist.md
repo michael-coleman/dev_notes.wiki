@@ -21,6 +21,10 @@ I would take the approach of
 Done, result:
 ```
 $ sudo nmap -sS -p- <IP of brand new droplet>
+
+port 22 open (as to be expected)
+port 80 (this scan was performed on a droplet with the pre-installed LAMP )
+
 ```
 
 2. Once "open" (i.e. firewall, host OS and application are all listening and responsing) services are recognised
