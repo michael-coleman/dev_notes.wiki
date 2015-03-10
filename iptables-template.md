@@ -119,7 +119,7 @@ Text to be copied starts here
 # 1. position this as the LAST rule on the INPUT chain 
 # -- AND --
 # 2. have a   REJECT or DROP rule or policy as the final "rule"
-# -I INPUT 5 -m limit --limit 5/min -j LOG --log-prefix "iptables denied: " --log-level 7
+-A INPUT 5 -m limit --limit 5/min -j LOG --log-prefix "iptables denied: " --log-level 7
 
 # Any unmatched packets  on INPUT chain will be dropped
 # Note: it seems - whilst iptables rules will not persist beyind a reboot by default.  a policy will.
