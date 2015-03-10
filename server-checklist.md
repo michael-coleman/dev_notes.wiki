@@ -27,11 +27,14 @@ port 80 (this scan was performed on a droplet with the pre-installed LAMP )
 
 ```
 
-2. Once "open" (i.e. firewall, host OS and application are all listening and responsing) services are recognised
+### 2.  Once "open"  services are recognised
+(i.e. firewall, host OS and application are all listening and responsing)
+
     * check if they have insecure settings e.g. default password
     * if so secure ASAP
 
-
+My investigations have indicated to me that there is nothing unsecure about a new default droplet - it just hasnt been hardened at all - which would be necessary to provide security over long periods where there is an established site/s on the server , but nothing to indicate an exploitable vulnerability during the initial setup.  
+One issue worth mention, is the fact that a DO droplet with the pre-installed  LAMP has a publicly viewable phpinfo configured on the root web directory -  **I would remove that ASAP**
 
 ***************
 # New server checklist
