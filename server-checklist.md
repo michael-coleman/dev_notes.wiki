@@ -100,6 +100,11 @@ Note: this link leads to part 2 of a DO initial server setup - if you want to kn
 
 * Create new user and **give the new user user ability to escalate to root priviledges using `sudo`** <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-two-—-create-a-new-user>
 
+This can be copied and pasted into a terminal (note: it will require a password to be entered at the prompt)  
+(assuming you are logged in as root)
+```
+adduser michael; gpasswd -a michael sudo
+```
 *******
 ### Harden server
 
