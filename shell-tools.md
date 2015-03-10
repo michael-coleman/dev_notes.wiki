@@ -24,6 +24,11 @@ $ grep -nr textToSearch /folderpath
 ***********
 ## nmap
 
+good summary of commands
+```
+nmap -h | less
+```
+
 (no reverse lookup - faster + uses default -sS (TCP SYN scan)  + scan all ports 1 thru 65535) - Note takes a long time - approx. 10-15minutes 
 ```
 sudo nmap -n -p-
