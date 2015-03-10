@@ -68,5 +68,4 @@
 * [Using Cron - esp for running backups](cron.md)
 * [Backing up files/DB's on a remote server](server-backup.md)  -  i.e. scheduled script which backs up files and / or databases and then getting those backup files off server
 * [Vim](vim.md)
-* useful netstat command - `netstat -plunt`
-* useful nmap command - `sudo nmap -n -p-` (no reverse lookup - faster + uses default -sS (TCP SYN scan)  + scan all ports 1 thru 65535) - Note takes a long time - approx. 10-15minutes 
+
