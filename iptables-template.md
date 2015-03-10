@@ -80,6 +80,39 @@ Text to be copied starts here
 # Allow HTTP connections from anywhere (the normal ports for websites)
 -A INPUT -p tcp --dport 80 -j ACCEPT
 
+# Attempt to block portscans
+# Anyone who tried to portscan us is locked out for an entire day.
+# iptables -A INPUT   -m recent --name portscan --rcheck --seconds 86400 -j DROP
+# iptables -A FORWARD -m recent --name portscan --rcheck --seconds 86400 -j DROP
+ 
+# Once the day has passed, remove them from the portscan list
+# iptables -A INPUT   -m recent --name portscan --remove
+# iptables -A FORWARD -m recent --name portscan --remove
+ 
+# These rules add scanners to the portscan list, and log the attempt.
+# iptables -A INPUT   -p tcp -m tcp --dport 139 -m recent --name portscan --set -j LOG --log-prefix "Portscan:"
+# iptables -A INPUT   -p tcp -m tcp --dport 139 -m recent --name portscan --set -j DROP
+ 
+# iptables -A FORWARD -p tcp -m tcp --dport 139 -m recent --name portscan --set -j LOG --log-prefix "Portscan:"
+# iptables -A FORWARD -p tcp -m tcp --dport 139 -m recent --name portscan --set -j DROP
+
+
+#  ** NOTE ** this rule will capture traffic on a port and then REDIRECT to another port ON THE INPUT CHAIN
+# e.g. this is good if a client is trying to connect to say port <1234> and your service is listening on <80>, this redirects 
+# traffic on <1234>  to port <80>  BUT <80> has to be open. 
+# in other words  its a good way to capture traffic you would otherwise miss.
+# If  you want to "obfuscate" the service by listening on <1234> and BLOCKING <80> this  WONT WORK - all that happens 
+# is traffic will be sent to a blocked port <80>
+# -t nat -I PREROUTING -p tcp -m tcp --dport <exposed-port-num> -j REDIRECT --to-ports <internal-port-num>
+
+# -------------------------------------------------------------------------------------------
+# End specific rules - start final, general and POLICY rules
+# -------------------------------------------------------------------------------------------
+#
+# The order of iptables rules matters - these rules in the section below must be registered into the rules sets
+# at the end of their respective chains 
+#
+
 #  log dropped packets to /var/log/syslog
 # Note: this rule does not explicitly match a "dropped" packet - it will simply match all packets in the INPUT
 # chain that were not ACCEPTED - just before the final REJECT or DROP rule or policy, this means you must
@@ -100,13 +133,6 @@ Text to be copied starts here
 # DROP policy on the input chain (so you can get back into server of rules are reset)
 #-A INPUT -j DROP
 
-#  ** NOTE ** this rule will capture traffic on a port and then REDIRECT to another port ON THE INPUT CHAIN
-# e.g. this is good if a client is trying to connect to say port <1234> and your service is listening on <80>, this redirects 
-# traffic on <1234>  to port <80>  BUT <80> has to be open. 
-# in other words  its a good way to capture traffic you would otherwise miss.
-# If  you want to "obfuscate" the service by listening on <1234> and BLOCKING <80> this  WONT WORK - all that happens 
-# is traffic will be sent to a blocked port <80>
-# -t nat -I PREROUTING -p tcp -m tcp --dport <exposed-port-num> -j REDIRECT --to-ports <internal-port-num>
 
 COMMIT
 
