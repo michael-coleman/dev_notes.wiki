@@ -6,8 +6,9 @@
 The basic theory here is that when a server is created from newly installed and trusted components and source code e.g. operating system + applications/services + web apps then you can have some confidence that your server is free from attackers having access into your system and malware running on it.  
 
 ### Using a pre-built and configured droplet as "base" for future deployments
-Knowing that I will assume this deployment to be trusted in the future how do I make sure that the server is created without  vulnerabilities and compromised before its secured?
-(is this even possible? how could this happen? a random bot brute forcing ssh port - in the time between I deploy and secure?)
+Knowing that this build will be used for multiple future instances, and that I will assume this deployment to be trusted (e.g. as a clean slate after a hack) how do I make sure that the server is created without  vulnerabilities and compromised before its secured?
+(is this even possible or likely? how could this happen? a random bot brute forcing ssh port - in the time between I deploy and secure?)
+
 
 Note:
 1. The "base" droplet will only have a limited lifespan (2 yrs) before a new LTS comes out and you may want to consider a switch anyway
