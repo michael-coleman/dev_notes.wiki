@@ -42,7 +42,10 @@ nmap -p 1000-3000 <target IP>
 ## gzipped files
 
 unzip file "on the fly" so it can be passed into a program that cant deal with compression
+(command shows the 3 column of text from <file>)
+Note: doesnt seem to work if `gzip` used instead of `gunzip`
 ```
-gunzip -c file.gz | awk '/Error 123 detected/{++c};c==2'
+sudo gunzip -c access.log.14.gz | awk '{print $3}'
+
 ```
 
