@@ -9,7 +9,7 @@
 
 ## Configuring Apache2
 
-* [Apache web server](apache.md)
+* [Apache web server](apache.md) - **Everything** to do with apache is here (except install - which is available online usually)
 
 
 **********
