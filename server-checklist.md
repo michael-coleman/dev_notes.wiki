@@ -8,8 +8,17 @@ The basic theory here is that when a server is created from newly installed and 
 ### Using a pre-built and configured droplet as "base" for future deployments
 Knowing that I will assume this deployment to be trusted in the future how do I make sure that the server is created without the vulnerabilities?
 
+Note:
 1. The "base" droplet will only have a limited lifespan (2 yrs) before a new LTS comes out and you may want to consider a switch anyway
 2. If a hacker did obtain access during the period while the server was online and being configured - does that actually mean that cloned instances would also be hacked? i.e. they *could* be compromised but, being on different IP addresses  would they be - possibly if the domains were the same? 
+
+I would take the approach of 
+
+1. scanning the ports of the new server to see what was open
+<TODO: do a full nmap -sT scan of all ports to see what - if any a "naked" install of a DO droplet has>
+2. Once "open" (i.e. firewall, host OS and application are all listening and responsing) services are recognised
+    * check if they have insecure settings e.g. default password
+    * if so secure ASAP
 
 
 ***************
