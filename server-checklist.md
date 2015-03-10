@@ -40,7 +40,7 @@ $ sudo nmap -sS -p- <IP of brand new droplet>
 * ** issue: ssh key being assigned to root rather than my regular user account.**  
     * How do I pass an ssh key into the new droplet instance, but have it assigned to the regular user?
     * It seems pointless to assign to root as one of the first things I do is disable root logins?
-* **Possible solution: it shouldnt really matter - as you should be able to assign the public key to both the regular user and root** 
+* **Possible solution: it shouldnt really matter - as you should be able to assign the public key to both the regular user and root**  
 Once logged in - if you disable root logins - then there it shouldnt really matter that the root login would have the public key registered against its ssh keys.  
 For info on [assigning ssh key to user](ssh-keys.md)
 
