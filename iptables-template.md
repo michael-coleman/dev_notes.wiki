@@ -80,21 +80,20 @@ Text to be copied starts here
 # Allow HTTP connections from anywhere (the normal ports for websites)
 -A INPUT -p tcp --dport 80 -j ACCEPT
 
-# Attempt to block portscans
+# Attempt to block portscans - not tested yet
 # Anyone who tried to portscan us is locked out for an entire day.
-# iptables -A INPUT   -m recent --name portscan --rcheck --seconds 86400 -j DROP
-# iptables -A FORWARD -m recent --name portscan --rcheck --seconds 86400 -j DROP
+# -A INPUT   -m recent --name portscan --rcheck --seconds 86400 -j DROP
+# -A FORWARD -m recent --name portscan --rcheck --seconds 86400 -j DROP
  
-# Once the day has passed, remove them from the portscan list
-# iptables -A INPUT   -m recent --name portscan --remove
-# iptables -A FORWARD -m recent --name portscan --remove
+# Once the day has passed, remove them from the portscan list - not tested yet
+# -A INPUT   -m recent --name portscan --remove
+# -A FORWARD -m recent --name portscan --remove
  
-# These rules add scanners to the portscan list, and log the attempt.
-# iptables -A INPUT   -p tcp -m tcp --dport 139 -m recent --name portscan --set -j LOG --log-prefix "Portscan:"
-# iptables -A INPUT   -p tcp -m tcp --dport 139 -m recent --name portscan --set -j DROP
- 
-# iptables -A FORWARD -p tcp -m tcp --dport 139 -m recent --name portscan --set -j LOG --log-prefix "Portscan:"
-# iptables -A FORWARD -p tcp -m tcp --dport 139 -m recent --name portscan --set -j DROP
+# These rules add scanners to the portscan list, and log the attempt. - not tested yet
+# -A INPUT   -p tcp -m tcp --dport 139 -m recent --name portscan --set -j LOG --log-prefix "Portscan:"
+# -A INPUT   -p tcp -m tcp --dport 139 -m recent --name portscan --set -j DROP
+# -A FORWARD -p tcp -m tcp --dport 139 -m recent --name portscan --set -j LOG --log-prefix "Portscan:"
+# -A FORWARD -p tcp -m tcp --dport 139 -m recent --name portscan --set -j DROP
 
 
 #  ** NOTE ** this rule will capture traffic on a port and then REDIRECT to another port ON THE INPUT CHAIN
@@ -104,6 +103,12 @@ Text to be copied starts here
 # If  you want to "obfuscate" the service by listening on <1234> and BLOCKING <80> this  WONT WORK - all that happens 
 # is traffic will be sent to a blocked port <80>
 # -t nat -I PREROUTING -p tcp -m tcp --dport <exposed-port-num> -j REDIRECT --to-ports <internal-port-num>
+
+# Force SYN packets check - not tested yet
+# iptables -A INPUT -p tcp ! --syn -m state --state NEW -j DROP
+
+# Drop all NULL packets - not tested yet
+# iptables -A INPIT -p tcp --tcp-flags ALL NONE -j DROP
 
 # -------------------------------------------------------------------------------------------
 # End specific rules - start final, general and POLICY rules
