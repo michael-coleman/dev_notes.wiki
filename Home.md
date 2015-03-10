@@ -49,7 +49,7 @@
 ********
 ## General - miscellaneous Shell Tools
 
-* [Shell Tools](shell-tools.md)
+* [Shell Tools / commands](shell-tools.md) - including `nmap`, `netstat` etc
 
 *************
 ## Ubuntu (How to's etc)
