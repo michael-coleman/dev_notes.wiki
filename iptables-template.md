@@ -81,6 +81,8 @@ Text to be copied starts here
 -A INPUT -p tcp --dport 80 -j ACCEPT
 
 # Attempt to block portscans - not tested yet
+# should be tested by: reducing timeout to say, 10mins + running scan + check results - does firewall block all 
+# ports/requests from the "attackers" IP address? 
 # Anyone who tried to portscan us is locked out for an entire day.
 # -A INPUT   -m recent --name portscan --rcheck --seconds 86400 -j DROP
 # -A FORWARD -m recent --name portscan --rcheck --seconds 86400 -j DROP
