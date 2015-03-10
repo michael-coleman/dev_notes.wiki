@@ -28,7 +28,7 @@ good summary of commands
 ```
 nmap -h | less
 ```
-use `-v` or `nmap --stats-every 10s`,  `-v` is very useful for giving status reports on long duration scans, e.g.
+use `-v`, `-vv` or `nmap --stats-every 10s`,  `-v` is very useful for giving status reports on long duration scans, e.g.
 ```
 sudo nmap -v -p- <target ip>
 ```
