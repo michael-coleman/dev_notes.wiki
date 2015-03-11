@@ -19,7 +19,11 @@ first make sure [xdebug package/module is loaded into php engine](xdebug-setup.m
     * `+` - from top left corner
     * Give it a name that will make it easy to distinguish from other run configs (Karma, protractor etc)
     * In the `Host` field enter the host for the server  typically `localhost` port: `80`
- 
+* **Back in "run / debug" screen** 
+* give run/debug config a name - that will distinguish it from karma, phpunit and other run/debug configs
+* specify the **start URL** this will typically be the folder relative to the `host` e.g.  
+`03_my_projects/QuoteNOW` 
+
 as described in this tutorial - [Laracasts - how to DEBUG APPLICATIONS](https://laracasts.com/series/how-to-be-awesome-in-phpstorm/episodes/20)
 
 **************
