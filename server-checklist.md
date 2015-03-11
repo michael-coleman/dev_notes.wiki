@@ -89,7 +89,7 @@ Malicious actions from either Randomised scheduled IPv4 bots OR less likely that
 
 * SSH bruteforce - Typically port 22 (sometimes port 80 - but shows as closed as no application is listening on it ) are the only exposed service on a brand new server -  in which case they would only realistically have a shot at logging in with root user. If passing public key in at droplet creation - this is very unlikely.  
 Assuming no user: 'michael' is created at this point.  
-So unless the root user had a blank or very obvious password, I would say the server would be safe from scripted attacks, in the interim between creating the droplet and hardening it.
+So unless the root user had a blank or very obvious password, I would say the server would be safe from scripted attacks, in the interim between creating the droplet and setting up the firewall, bascially because there are no services/applications listening on any ports anyway.
 
 * Create script with iptables rules - (persisting-rules.md)
 * Run script
