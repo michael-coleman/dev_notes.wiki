@@ -78,21 +78,24 @@ PubkeyAuthentication yes
 
 **********
 
-### Establish firewall
+## Establish firewall
 
+#### Security considerations
 This should be established ASAP, ideally you should have the firewall steps and scripts worked out BEFORE setting up server so that the "unsecured" period is as short as possible.  
 Is this true?, i.e. what risk is there when there is no firewall, but also no services yet? 
 
 #### Possible risks?
-
 Malicious actions from either Randomised scheduled IPv4 bots OR less likely that the IP address belonged to a busy server previously?
 
 * SSH bruteforce - Typically port 22 (sometimes port 80 - but shows as closed as no application is listening on it ) are the only exposed service on a brand new server -  in which case they would only realistically have a shot at logging in with root user. If passing public key in at droplet creation - this is very unlikely.  
 Assuming no user: 'michael' is created at this point.  
 So unless the root user had a blank or very obvious password, I would say the server would be safe from scripted attacks, in the interim between creating the droplet and setting up the firewall, bascially because there are no services/applications listening on any ports anyway.
 
+### **Setup Firewall - action steps**
+
+
 * Create script with iptables rules - (persisting-rules.md)
-* Run script
+* Run script - or reboot to test configuration
 
 *********
 ### Create new "regular" (non root) user 
