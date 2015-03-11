@@ -94,7 +94,7 @@ So unless the root user had a blank or very obvious password, I would say the se
 ### **Setup Firewall - action steps**
 
 
-* Create script with iptables rules - (persisting-rules.md)
+* Create script using my [iptables template code/rules](persisting-rules.md)
 * Run script - or reboot to test configuration
 
 *********
