@@ -65,6 +65,22 @@ it shouldnt really matter - as you should be able to assign the public key to bo
 ***********
 ###  Connect To Your Droplet with SSH
 
+*********
+## Create and setup new "regular" (non root) user 
+
+Create new user and **give the new user user ability to escalate to root priviledges using `sudo`** 
+
+This can be copied and pasted into a terminal (note: it will require a password to be entered at the prompt)  
+(assuming you are logged in as root)
+```
+adduser michael; gpasswd -a michael sudo
+```
+
+### Assign ssh key to regular user
+(Need to test this - as I havent done it when root user has the same SSH key)
+
+Once logged in - if you disable root logins - then there it shouldnt really matter that the root login would have the public key registered against its ssh keys.  
+For info on [assigning ssh key to user](ssh-keys.md)
 
 *********
 ## configure and "harden" SSH
@@ -73,7 +89,7 @@ This guide - <https://www.digitalocean.com/community/tutorials/initial-server-se
 covers the following
 
 * **Move SSH service to obscure port**
-* **disable SSH root login**
+* **disable SSH root login** (note: must have created regular user first!)
 
 ## disable SSH login using a password
   
@@ -105,25 +121,6 @@ So unless the root user had a blank or very obvious password, I would say the se
 * Obtain a copy of my [template code](iptables-template.md)
 * Create script using template code and [configure iptables rules to be applied on startup](persisting-rules.md)
 * Run script - or reboot to test configuration
-
-*********
-### Create new "regular" (non root) user 
-
-Note: this link leads to part 2 of a DO initial server setup - if you want to know whether part 1 contains anything important that you should include - dont worry - its only about "how to SSH to the server" - it can be safely ignored 
-
-* Create new user and **give the new user user ability to escalate to root priviledges using `sudo`** <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-two-—-create-a-new-user>
-
-This can be copied and pasted into a terminal (note: it will require a password to be entered at the prompt)  
-(assuming you are logged in as root)
-```
-adduser michael; gpasswd -a michael sudo
-```
-
-### Assign ssh key to regular user
-(Need to test this - as I havent done it when root user has the same SSH key)
-
-Once logged in - if you disable root logins - then there it shouldnt really matter that the root login would have the public key registered against its ssh keys.  
-For info on [assigning ssh key to user](ssh-keys.md)
 
 
 *******
