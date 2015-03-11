@@ -89,7 +89,16 @@ Question:
 
 ### Vodafone
 
+**Naked broadband **
 
+* $69inc GST /mnth (because ive got mobile - would be $79 if didn't have mobile)
+* 12 month contract 
+* 80GB / mnth 
+* VDSL - Vodaphone - 
+* Huawei HG659 - free with contr
+
+
+Landline 
 
 *********
 ## Resources
