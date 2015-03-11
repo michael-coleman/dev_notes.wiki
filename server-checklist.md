@@ -150,12 +150,12 @@ monthly
 size 1000k
 ```
 logrotate will give priority to file size, and, in this case - if file size is reached before month is up - log rotate will fire.  
+To me this makes more sense as basically the log file sizes will be consistent even if the traffic is not -e.g. if the site is taken offline logrotate wont keep generating empty log files each week as is the default config.
 
 ****************
 ### *take a Digital Ocean snapshot**
 This is probably a good point to take a snapshot - as it would be a good generic install - server is secured , but no sites installed yet
+*  as per [DO additional-recommended-steps-for-new-ubuntu-14-04-servers guide](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers#take-a-snapshot-of-your-current-configuration)  
 
-* <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
-* **take a Digital Ocean snapshot**
 
 
