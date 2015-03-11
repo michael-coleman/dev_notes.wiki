@@ -10,7 +10,7 @@
 * 12 month contract 
 * 80GB / mnth 
 * VDSL - Vodaphone - 
-* Huawei HG659 - free with contr
+* Huawei HG659 - free with 12 mth contract
 
 Router tips  
 Use different usernames for 2.4GHZ and 5GHZ.  
