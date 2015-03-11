@@ -2,7 +2,9 @@
 
 # vodafone-hg659
 
-### Vodafone VDSL
+*********
+
+## Vodafone VDSL Contract details
 
 **Naked broadband **
 
@@ -12,12 +14,19 @@
 * VDSL - Vodaphone - 
 * Huawei HG659 - free with 12 mth contract
 
-Router tips  
-Use different usernames for 2.4GHZ and 5GHZ.  
-  
 #### Vodafone user account details (e.g. for logging in to check data)
 
 * Vodafone account #: 11047116
+
+***********
+Router tips  
+Use different usernames for 2.4GHZ and 5GHZ.  
+
+
+********
+#### SSH and web interface admin passwords are separate
+BTW as a word of warning, perhaps not surprising but the SSH and web interface admin passwords are seperate. Even i you change the web interface password, it'll still be the default one for SSH.
+
 
 ***********
 
