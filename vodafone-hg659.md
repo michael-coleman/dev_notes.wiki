@@ -17,6 +17,4 @@ Use different usernames for 2.4GHZ and 5GHZ.
   
 #### Vodafone user account details (e.g. for logging in to check data)
 
-* Vodafone password: huawei15  
-* Vodafone Name: Michael Coleman
 * Vodafone account #: 11047116
