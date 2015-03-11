@@ -4,6 +4,7 @@
 
 ## Digital ocean guides
 The DO guides are heavily referred to in this document, because they are obviously good guides and it doesnt make sense to rewrite them, however, this guide should be considered the canonical guide for building a new server. for the following reasons.
+
 * Only some of the sections of the DO guides are relevant so I have "cherry picked" and inserted  the relevant sections of the DO guides into this guide where appropriate, this means
 * You dont have to work through all the redundant info
 * (assuming I have covered everything - pretty sure I have) - Saves the issue of possibly missing out steps/guides due to not knowing about or forgetting them - or at  least saves having to search for them  
