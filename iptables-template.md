@@ -60,7 +60,7 @@ Text to be copied starts here
 
 
 # Allow all outbound traffic (Im figuring this will allow git pulling, wget'ing etc)
-#
+# Also - I believe this is needed to allow NTP (network time protocol)
 # I suspect this rule is generally applied by default config - if not, use:
 # -A OUTPUT -j ACCEPT
 
