@@ -42,7 +42,7 @@ One issue worth mention, is the fact that a DO droplet with the pre-installed  L
 *******
 ### Create new "droplet"
 
-### public key option"** 
+### option: "inject" public SSH key at droplet creation 
 
 **issue** : when *"use public key option"* is checked ssh key is passed to root rather than my regular user account.  
 This is a bit redundant as the first thing I do is to disable root login, and then I still have to assign public key to regular user anyway - so it doesnt really save any steps + plus the root user has the key assigned to it which might confuse SSH?
