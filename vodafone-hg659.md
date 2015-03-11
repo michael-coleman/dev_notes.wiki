@@ -18,3 +18,9 @@ Use different usernames for 2.4GHZ and 5GHZ.
 #### Vodafone user account details (e.g. for logging in to check data)
 
 * Vodafone account #: 11047116
+
+***********
+
+## Resources
+
+* Some users "useful notes" - <http://www.neatstuff.co.nz/HG659.html>
