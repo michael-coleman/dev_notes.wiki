@@ -27,7 +27,7 @@
 ## Networking
 
 * [Router - Thompson TG585v7](thompson-tg585v7.md) - configuring router
-
+* [Vodafone / Huawei hg659](vodafone-hg659.md) - router + vodafone details
 
 *******
 ## Paypal
