@@ -23,5 +23,5 @@ Use different usernames for 2.4GHZ and 5GHZ.
 
 ## Resources
 
-* [Official Huawei / Vodafone manual](http://help.vodafone.co.nz/ci/fattach/get/1301526/1395867242/redirect/1/filename/HG659_Home_Gateway_User_Guide%20LO.pdf)
+* [Official Huawei / Vodafone manual](http://help.vodafone.co.nz/ci/fattach/get/1301526/1395867242/redirect/1/filename/HG659_Home_Gateway_User_Guide%20LO.pdf) - Likely another "non-technical" users manual
 * Some users "useful notes" - <http://www.neatstuff.co.nz/HG659.html>
