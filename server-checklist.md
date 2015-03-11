@@ -58,28 +58,25 @@ One issue worth mention, is the fact that a DO droplet with the pre-installed  L
 
 **issue** : when *"use public key option"* is checked ssh key is passed to root rather than my regular user account.  
 This is a bit redundant as the first thing I do is to disable root login, and then I still have to assign public key to regular user anyway - so it doesnt really save any steps + plus the root user has the key assigned to it which might confuse SSH?
-However, it may be better to use it anyway as it means - at no point is a password assigned to root  
 
-
-    * How do I pass an ssh key into the new droplet instance, but have it assigned to the regular user?
-    * It seems pointless to assign to root as one of the first things I do is disable root logins?
-* **Possible solution: it shouldnt really matter - as you should be able to assign the public key to both the regular user and root**  
-Once logged in - if you disable root logins - then there it shouldnt really matter that the root login would have the public key registered against its ssh keys.  
-For info on [assigning ssh key to user](ssh-keys.md)
-
+However, **current practice is to to use it anyway ** as it means - at no point is a password assigned to root , i.e.
+it shouldnt really matter - as you should be able to assign the public key to both the regular user and root*
+ 
 ***********
 ###  Connect To Your Droplet with SSH
 
 
 *********
-### "harden" SSH
+## configure and "harden" SSH
+
+This guide - <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-five-—-configure-ssh>  
+covers the following
 
 * **Move SSH service to obscure port**
 * **disable SSH root login**
-* <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-five-—-configure-ssh>
-* **disable - password entry** - WHERE IS TUT for this?
 
-**Disable password login**  
+## disable SSH login using a password
+  
 This is pretty easy
 just update this line in `/etc/ssh/sshd_config`
 ```
@@ -121,6 +118,14 @@ This can be copied and pasted into a terminal (note: it will require a password 
 ```
 adduser michael; gpasswd -a michael sudo
 ```
+
+### Assign ssh key to regular user
+(Need to test this - as I havent done it when root user has the same SSH key)
+
+Once logged in - if you disable root logins - then there it shouldnt really matter that the root login would have the public key registered against its ssh keys.  
+For info on [assigning ssh key to user](ssh-keys.md)
+
+
 *******
 ### Harden server
 
