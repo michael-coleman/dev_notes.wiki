@@ -128,9 +128,9 @@ adduser michael; gpasswd -a michael sudo
 *******
 ### Additional Recommended Steps for New Ubuntu 14.04 Servers
 
-* Configure timezones and NTP (network time protocol) syncronisation - **Definitely do, as this will show server logs in same time format as NZ**
+* Configure timezones and NTP (network time protocol) syncronisation - **Definitely do, as this will show server logs in same time format as NZ** - per [NTP section of the DO additional steps for new ubuntu 14.04 servers](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers#configure-timezones-and-network-time-protocol-synchronization)
 * create a swap file - is this needed?
-* <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
+* Full article - <https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers>  
 
 ************
 
