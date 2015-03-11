@@ -73,7 +73,25 @@ PORT     STATE SERVICE
 Think this should be ok from a security perspective
 
 *************
+## VDSL upgrade 
 
+#### Telecom
+* 12 month contract
+* Free modem - **Huawei hg630b**
+* $199 Early termination 
+* Note: telecom flagship VDSL, UFB and AC compatible router is: **Huawei HG659B** - note it is not supported by DD-WRT or Open-WRT
+
+### cost
+$89 / month (exactly the same) - extra $10/month for VDSL , less $10 for naked broadband 
+
+Question:  
+ can **any** router that is compatible with SParks - broadband protocols AND has the appropriate connector able to be used as the broadband data device - **should try - as this might solve "internet dropping problem"**
+
+### Vodafone
+
+
+
+*********
 ## Resources
 
 * Some telnet commands - <https://groups.google.com/forum/#!topic/demon.service/uFtKsZZCx5g>
