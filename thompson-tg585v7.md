@@ -87,26 +87,7 @@ $89 / month (exactly the same) - extra $10/month for VDSL , less $10 for naked b
 Question:  
  can **any** router that is compatible with SParks - broadband protocols AND has the appropriate connector able to be used as the broadband data device - **should try - as this might solve "internet dropping problem"**
 
-### Vodafone
 
-**Naked broadband **
-
-* $69inc GST /mnth (because ive got mobile - would be $79 if didn't have mobile)
-* 12 month contract 
-* 80GB / mnth 
-* VDSL - Vodaphone - 
-* Huawei HG659 - free with contr
-
-Router tips  
-Use different usernames for 2.4GHZ and 5GHZ.  
-  
-#### Vodafone user account details (e.g. for logging in to check data)
-
-* Vodafone password: huawei15  
-* Vodafone Name: Michael Coleman
-* Vodafone account #: 11047116
-
-Landline 
 
 *********
 ## Resources
