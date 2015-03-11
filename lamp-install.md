@@ -2,6 +2,10 @@
 
 # LAMP install
 
+The basic guide I am operating to is the [Digital Ocean LAMP Ubuntu 14.04 install guide](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-14-04)  
+obviously there is no point trying to rewrite or improve upon this article, however anything in addition to this can be added on this page.
+
+
 *UNTESTED* bash script
 
 ```
