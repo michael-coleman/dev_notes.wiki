@@ -155,7 +155,7 @@ To me this makes more sense as basically the log file sizes will be consistent e
 ****************
 ### *take a Digital Ocean snapshot**
 This is probably a good point to take a snapshot - as it would be a good generic install - server is secured , but no sites installed yet
-*  as per [DO additional-recommended-steps-for-new-ubuntu-14-04-servers guide](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers#take-a-snapshot-of-your-current-configuration)  
+*  as per "take a snapshot section of "[DO additional-recommended-steps-for-new-ubuntu-14-04-servers guide](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers#take-a-snapshot-of-your-current-configuration)  
 
 
 
