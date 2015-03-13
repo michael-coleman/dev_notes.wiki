@@ -54,4 +54,19 @@ Note: doesnt seem to work if `gzip` used instead of `gunzip`
 sudo gunzip -c access.log.14.gz | awk '{print $3}'
 
 ```
+**********
+## Find
+
+help: `find -help`
+
+Note: a good way to see the behaviour of find is to simply run find without filters etc, e.g. simply type
+```
+find
+```
+and it will list all files in the current directory and also subdirectories.  
+A good command to find a file is
+```
+find -name <filename>
+```
+* Find tutorial - <https://www.youtube.com/watch?v=VbxDP9Ck3sc>
 
