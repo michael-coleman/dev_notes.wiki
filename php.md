@@ -31,5 +31,7 @@
 * [Usage - launching xdebug with phpstorm](phpstorm-remote-debugging.md) - Includes **ZERO configuration debugging** 
 * [xdebug-remote-debugging - Of physically remote machines](xdebug-remote-debugging.md)
 
+*************
+## PEAR
 
-
+* basic install and usage intro - <https://www.youtube.com/watch?v=dKO4MfOpDVs>
