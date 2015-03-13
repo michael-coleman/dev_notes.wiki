@@ -2,9 +2,28 @@
 
 # Mysql logging
 
+My experience is that mysql does not log anything on ubuntu 14.04 by default
+Also there are 3 locations for logging.  
+
+### syslog
+
+* `/var/log/syslog`
+
+### /var/log folder
+
+* `/var/log/mysql.log`
+* `/var/log/mysql.err`
+
+### /var/log/mysql folder
+
+* `/var/log/mysql/mysql.log`
+* `/var/log/mysql/mysql.err`
+
+
+
 
 *****
-## REsources
+## Resources
 
 * Good basic introduction to the logging situation in debian / Ubuntu - <http://www.pontikis.net/blog/how-and-when-to-enable-mysql-logs> 
 * official docs - <http://dev.mysql.com/doc/refman/5.7/en/server-logs.html>
