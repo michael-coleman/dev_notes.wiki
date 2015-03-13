@@ -11,12 +11,12 @@ Also there are 3 locations for logging.
 
 ### /var/log folder
 
-* `/var/log/mysql.log`
-* `/var/log/mysql.err`
+* `/var/log/mysql.log` - (confirmed) by default no **error or query logging**
+* `/var/log/mysql.err` - (confirmed) by default no **error or query logging**
 
 ### /var/log/mysql folder
 
-* `/var/log/mysql/mysql.log`
+* `/var/log/mysql/mysql.log` - (confirmed) **YES !!** by default no **both query and error logging**
 * `/var/log/mysql/mysql.err`
 
 
