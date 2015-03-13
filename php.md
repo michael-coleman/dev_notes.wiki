@@ -35,3 +35,4 @@
 ## PEAR
 
 * basic install and usage intro - <https://www.youtube.com/watch?v=dKO4MfOpDVs>
+* official - <http://pear.php.net/manual/en/installation.introduction.php>
