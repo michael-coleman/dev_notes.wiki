@@ -7,7 +7,7 @@ Also there are 3 locations for logging.
 
 ### syslog
 
-* `/var/log/syslog`
+* `/var/log/syslog` - (confirmed) by default no **error or query logging**
 
 ### /var/log folder
 
