@@ -1,6 +1,9 @@
 [Back to home](Home.md) | [php-home](php.md)
 
 # PHP extensions in ubuntu
+*******
+
+* basic intro - extensions and PECL - <https://www.youtube.com/watch?v=u_8Kha8iNCY>
 
 **********
 
