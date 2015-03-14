@@ -39,6 +39,7 @@
 *************
 ## **PEAR**
 
+* basic concepts of PEAR - <https://www.youtube.com/watch?v=ywuR6k6s-18>
 * basic install and usage intro - <https://www.youtube.com/watch?v=dKO4MfOpDVs>
 * official PEAR website - <http://pear.php.net/manual/en/installation.introduction.php>
 * Ubuntu PEAR docs (last updated 2008)- <https://help.ubuntu.com/community/PhpPear>
