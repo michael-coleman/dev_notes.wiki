@@ -61,4 +61,7 @@ set number
 set laststatus=2
 ```
 
+*********
+## vim plugin's
 
+* nginx config file highlighting - <http://zduck.com/2012/syntax-highlighting-for-nginx-in-vim/>
