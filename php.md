@@ -55,6 +55,7 @@ Note: it seems `php5-fpm` is a service and therefore you need to start stop etc 
 sudo service php5-fpm start | stop | etc
 ```
 configuring `php5-fpm` to listen on `127.0.0.1` (by default ubuntu not setup for this)
+
 * <http://stackoverflow.com/questions/13777017/using-php5-fpm-and-nginx-in-a-debian-machine>
 
 
