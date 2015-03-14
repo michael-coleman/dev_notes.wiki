@@ -17,7 +17,6 @@
 #### Vodafone user account details (e.g. for logging in to check data)
 
 * Vodafone account #: 11047116
-ph 0800 438448
 
 ***********
 Router tips  
