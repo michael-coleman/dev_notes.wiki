@@ -7,7 +7,7 @@
 * Nginx main site - <http://nginx.org> 
 * Nginx wiki - on subdomain of main site - <http://wiki.nginx.org/Main>
 
-recommended reading from inside `/etc/nginx/nginx.conf`
+recommended reading from inside `/etc/nginx/sites-available/default`
 
 * <http://wiki.nginx.org/Pitfalls>
 * <http://wiki.nginx.org/QuickStart>
