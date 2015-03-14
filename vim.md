@@ -36,3 +36,16 @@ move between windows
 ctrl + w
 ```
  then simply use arrow keys
+
+*********
+## Syntax highlighting
+
+to check how vim is detecting the current filetype
+```
+:set ft?
+```
+to set a filetype (and therefore enable syntax highlighting for it)
+e.g. to set as a `.conf`
+```
+:setf conf
+```
