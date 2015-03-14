@@ -65,3 +65,9 @@ set laststatus=2
 ## vim plugin's
 
 * nginx config file highlighting - <http://zduck.com/2012/syntax-highlighting-for-nginx-in-vim/>
+Note: need to change the following from the tutorial
+File: `~/.vim/filetype.vim`
+```
+au BufRead,BufNewFile /etc/nginx/* set ft=nginx
+```
+
