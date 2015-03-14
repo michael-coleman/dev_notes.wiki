@@ -4,7 +4,7 @@
 
 *************
 
-## Using Tabs
+## Using Tabs (screen tabs - not indentation)
 
 new tab
 ```
@@ -71,3 +71,7 @@ File: `~/.vim/filetype.vim`
 au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 ```
 
+*********
+## showing different tab charcters (particularly vertical lines)
+
+* <http://vim.wikia.com/wiki/See_the_tabs_in_your_file>
