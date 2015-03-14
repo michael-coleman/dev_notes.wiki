@@ -15,7 +15,7 @@
 * migrate to nginx from apache - <https://www.digitalocean.com/community/tutorials/how-to-migrate-from-an-apache-web-server-to-nginx-on-an-ubuntu-vps>
 
 ***********
-## List / index of all digital ocean nginx tutorials!
+## List / index of all digital ocean nginx on Ubuntu tutorials!
 
 #### Includes
 * How To Install Linux, nginx, MySQL, PHP (LEMP) stack on Ubuntu 14.04
