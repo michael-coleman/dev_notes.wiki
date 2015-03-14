@@ -54,6 +54,7 @@
     * `rsync`
     * `nmap`
     * `netstat`
+    * `find`
 
 *************
 ## Ubuntu (How to's etc)
