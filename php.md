@@ -4,7 +4,7 @@
 
 *********
 
-## Installing,  configuring managing extensions , troubleshooting PHP installs
+## **Installing,  configuring managing extensions , troubleshooting PHP installs**
 
 * [PHP Installing,  configuring managing extensions , troubleshooting PHP installs](php-installation.md)
     * **GENERALLY USEFUL** commands to tell how php is configured e.g. `$ php --ini`  
@@ -13,7 +13,7 @@
     * how PHP extensions are configured in Ubuntu
 
 *******
-## PECL - PHP Extension Library?
+## **PECL - PHP Extension Library?**
 
 * **Official website** - <http://pecl.php.net/> 
 * basic intro -  PECL - <https://www.youtube.com/watch?v=u_8Kha8iNCY>
@@ -21,13 +21,13 @@
 
 ***********
 
-## Display PHP Errors to screen (for use in development environment only)
+## **Display PHP Errors**  (for use in development environment only)
 
-* [Display Errors in PHP](php-errors.md) - Display PHP Errors to screen
+* [Display Errors in PHP to screen](php-errors.md) - Display PHP Errors to screen
 
 ************
 
-## Debugging PHP scripts and applications - (Xdebug)
+## **Debugging PHP scripts and applications - (Xdebug)**
 
 ![](http://xdebug.org/images/docs/dbgp-setup.gif)
 
@@ -37,7 +37,8 @@
 * [xdebug-remote-debugging - Of physically remote machines](xdebug-remote-debugging.md)
 
 *************
-## PEAR
+## **PEAR**
 
 * basic install and usage intro - <https://www.youtube.com/watch?v=dKO4MfOpDVs>
-* official - <http://pear.php.net/manual/en/installation.introduction.php>
+* official PEAR website - <http://pear.php.net/manual/en/installation.introduction.php>
+* Ubuntu PEAR docs (last updated 2008)- <https://help.ubuntu.com/community/PhpPear>
