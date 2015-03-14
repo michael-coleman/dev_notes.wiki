@@ -25,4 +25,4 @@
 * How To Optimize Nginx Configuration
 * Understanding the Nginx Configuration File Structure and Configuration Contexts
  
-*  <https://www.digitalocean.com/community/tags/nginx>
+<https://www.digitalocean.com/community/tags/nginx>
