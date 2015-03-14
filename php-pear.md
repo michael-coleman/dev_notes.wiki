@@ -6,5 +6,8 @@
 ## Installation
 
 ### Include path
-You can check include path using PHP info
+You can check include path to PEAR using phpinfo() and checking:
+
+* Module: core
+    * Include path
 
