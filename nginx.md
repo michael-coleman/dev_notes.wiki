@@ -26,3 +26,11 @@
 * Understanding the Nginx Configuration File Structure and Configuration Contexts
  
 <https://www.digitalocean.com/community/tags/nginx>
+
+*************
+## URL Rewriting
+
+* Basic apache to nginx URL rewrite converter (havent tried but may be ok) - <http://www.anilcetin.com/convert-apache-htaccess-to-nginx/> 
+* primer on converting apache rewrites to nginx - <http://nginx.org/en/docs/http/converting_rewrite_rules.html>
+
+
