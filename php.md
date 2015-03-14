@@ -9,10 +9,14 @@
 * [PHP Installing,  configuring managing extensions , troubleshooting PHP installs](php-installation.md)
     * **GENERALLY USEFUL** commands to tell how php is configured e.g. `$ php --ini`  
 .  
-* [PHP extensions + PECL](php-extensions.md) - Covers issues like
+* [PHP extensions](php-extensions.md) - Covers issues like
     * how PHP extensions are configured in Ubuntu
 
-   
+*******
+## PECL
+
+* basic intro -  PECL - <https://www.youtube.com/watch?v=u_8Kha8iNCY>
+
 
 ***********
 
