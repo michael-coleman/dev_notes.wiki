@@ -48,3 +48,9 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 * **Official** Nginx guide to rewrites - <http://nginx.org/en/docs/http/ngx_http_rewrite_module.html#rewrite>
 * Basic apache to nginx URL rewrite converter (havent tried but may be ok) - <http://www.anilcetin.com/convert-apache-htaccess-to-nginx/> 
 * primer on converting apache rewrites to nginx - <http://nginx.org/en/docs/http/converting_rewrite_rules.html>
+
+
+************
+## Nginx extras, gotchas
+
+* meaning of `server_name _;` - <http://blog.gahooa.com/2013/08/21/nginx-how-to-specify-a-default-server/>
