@@ -30,7 +30,7 @@
 *************
 ## URL Rewriting
 
+* **Official** Nginx guide to rewrites - <http://wiki.nginx.org/HttpRewriteModule#rewrite>
 * Basic apache to nginx URL rewrite converter (havent tried but may be ok) - <http://www.anilcetin.com/convert-apache-htaccess-to-nginx/> 
 * primer on converting apache rewrites to nginx - <http://nginx.org/en/docs/http/converting_rewrite_rules.html>
-* Official Nginx guide to rewrites - <http://wiki.nginx.org/HttpRewriteModule#rewrite>
 
