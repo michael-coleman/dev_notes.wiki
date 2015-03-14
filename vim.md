@@ -79,6 +79,11 @@ au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 :set listchars=tab:\|\<Space>
 ```
 
+to turn off fancy characters
+```
+:set nolist
+```
+
 *********
 ## Managing indentation
 
