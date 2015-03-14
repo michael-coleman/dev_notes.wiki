@@ -9,8 +9,6 @@
 ***********
 ## List / index of all digital ocean nginx tutorials!
 
-*  <https://www.digitalocean.com/community/tags/nginx>
-
 #### Includes
 * How To Install Linux, nginx, MySQL, PHP (LEMP) stack on Ubuntu 14.04
 * Apache vs Nginx: Practical Considerations
@@ -27,3 +25,4 @@
 * How To Optimize Nginx Configuration
 * Understanding the Nginx Configuration File Structure and Configuration Contexts
  
+*  <https://www.digitalocean.com/community/tags/nginx>
