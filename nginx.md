@@ -2,6 +2,14 @@
 
 # nginx
 
+**Note**: Nginx official documentation seems to have 2 locations:
+
+* Nginx main site - <http://nginx.org> 
+* Nginx wiki - on subdomain of main site - <http://wiki.nginx.org/Main>
+
+*********
+## Nginx tutorials
+
 * how to install nginx ubuntu 14.04 - <https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts>
 * how to configure nginx virtual server
 * migrate to nginx from apache - <https://www.digitalocean.com/community/tutorials/how-to-migrate-from-an-apache-web-server-to-nginx-on-an-ubuntu-vps>
@@ -33,4 +41,3 @@
 * **Official** Nginx guide to rewrites - <http://wiki.nginx.org/HttpRewriteModule#rewrite>
 * Basic apache to nginx URL rewrite converter (havent tried but may be ok) - <http://www.anilcetin.com/convert-apache-htaccess-to-nginx/> 
 * primer on converting apache rewrites to nginx - <http://nginx.org/en/docs/http/converting_rewrite_rules.html>
-
