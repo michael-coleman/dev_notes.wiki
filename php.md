@@ -42,3 +42,18 @@
 * basic install and usage intro - <https://www.youtube.com/watch?v=dKO4MfOpDVs>
 * official PEAR website - <http://pear.php.net/manual/en/installation.introduction.php>
 * Ubuntu PEAR docs (last updated 2008)- <https://help.ubuntu.com/community/PhpPear>
+
+
+*************
+## **PHP extensions**
+
+#### php5-fpm
+
+Note: it seems `php5-fpm` is a service and therefore you need to start stop etc with
+```
+sudo service php5-fpm start | stop | etc
+```
+
+
+
+
