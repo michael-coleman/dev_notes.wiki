@@ -74,6 +74,10 @@ au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 *********
 ## Managing how characters are displayed
 
+help
+```
+:help listchars
+```
 * show vertical lines for tabs - <http://vim.wikia.com/wiki/See_the_tabs_in_your_file>
 ```
 :set listchars=tab:\|\<Space>
