@@ -42,6 +42,9 @@ recommended reading from inside `/etc/nginx/sites-available/default`
  
 <https://www.digitalocean.com/community/tags/nginx>
 
+### Other Digital Ocean nginx tutorials
+
+* understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
 *************
 ## URL Rewriting
 
