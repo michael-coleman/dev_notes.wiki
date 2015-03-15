@@ -47,14 +47,19 @@
 * [security](security.md)
 
 ********
-## General - miscellaneous Shell Tools
+## Shell Tools
 
-* [Shell Tools / commands](shell-tools.md) - including
+* [General Shell Tools / commands](shell-tools.md) - including
     * `grep`
     * `rsync`
     * `nmap`
     * `netstat`
     * `find`
+
+* [Shell text manipulators](shell-text.md) - including
+    * `grep`
+    * `awk` - no entries yet but they should go here
+    * `sed` - no entries yet but they should go here
 
 *************
 ## Ubuntu (How to's etc)
