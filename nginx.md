@@ -55,3 +55,4 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 
 * meaning of `server_name _;` - <http://blog.gahooa.com/2013/08/21/nginx-how-to-specify-a-default-server/>
 * 403 forbidden explanation (as well as `namei -l <path>` utility) - <http://nginxlibrary.com/403-forbidden-error/>
+* test config  - `sudo nginx -t`
