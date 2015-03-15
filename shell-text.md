@@ -16,7 +16,7 @@ awk and sed are completly different than grep. awk and sed are text processors. 
 
 ************
 
-##  Grep
+##  grep, egrep
 
 to grep into a directory recursively (and show the line numbers) :
 ~~~~
@@ -26,6 +26,12 @@ Remove comments and blank lines in a config file
 ```
 grep -v '^;' php.ini | grep -n -v '^$'
 ```
+Search for multiple patterns
+as per this - <http://unix.stackexchange.com/questions/37313/how-do-i-grep-for-multiple-patterns>
+
+> First, you need to protect the pattern from expansion by the shell. The easiest way to do that is to put single quotes around > it. Single quotes prevent expansion of anything between them (including backslashes); the only thing you can't do then is 
+> have single quotes in the pattern.
+
 ********
 ## Awk
 
