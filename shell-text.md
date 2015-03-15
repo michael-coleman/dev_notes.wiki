@@ -3,10 +3,16 @@
 # Shell text manipulation
 
 ### Intro - what are the differences - grep, sed and awk
+
+Exlpnation from stackoverflow - <http://stackoverflow.com/questions/7727640/differences-among-grep-awk-and-sed>  
+.  
 awk and sed are completly different than grep. awk and sed are text processors. Not only do they have the ability to find what you are looking for in text, they have the ability to remove, add and modify the text as well (and much more). 
 
-awk is mostly used for data extraction and reporting. sed is a stream editor
-Each one of them has its own functionality and specialties.
+**Grep** is useful if you want to quickly search for lines that match in a file. It can also return some other simple information like matching line numbers, match count, and file name lists.
+
+**Awk** is an entire programming language built around reading CSV-style files, processing the records, and optionally printing out a result data set. It can do many things but it is not the easiest tool to use for simple tasks.
+
+**Sed** is useful when you want to make changes to a file based on regular expressions. It allows you to easily match parts of lines, make modifications, and print out results. It's less expressive than awk but that lends it to somewhat easier use for simple tasks. It has many more complicated operators you can use (I think it's even turing complete), but in general you won't use those features.
 
 ************
 
