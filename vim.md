@@ -26,7 +26,7 @@ either use
 or
  
 * `:tabn` - (tabnext)  
-* `tabp` -  - (tab previous)
+* `:tabp` - (tab previous)
 
 ***********
 
