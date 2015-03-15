@@ -57,7 +57,7 @@
 .  
 
 * [Shell text manipulators](shell-text.md) - including
-    * `grep`
+    * `grep` , `egrep`
     * `awk` - no entries yet but they should go here
     * `sed` - no entries yet but they should go here
 
