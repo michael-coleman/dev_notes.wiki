@@ -59,3 +59,4 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 * meaning of `server_name _;` - <http://blog.gahooa.com/2013/08/21/nginx-how-to-specify-a-default-server/>
 * 403 forbidden explanation (as well as `namei -l <path>` utility) - <http://nginxlibrary.com/403-forbidden-error/>
 * test config  - `sudo nginx -t`
+* common nginx php error - connecting to unix socket after PHP update - <http://stackoverflow.com/questions/23443398/nginx-error-connect-to-php5-fpm-sock-failed-13-permission-denied>
