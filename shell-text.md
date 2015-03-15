@@ -29,8 +29,12 @@ grep -v '^;' php.ini | grep -n -v '^$'
 Search for multiple patterns
 as per this - <http://unix.stackexchange.com/questions/37313/how-do-i-grep-for-multiple-patterns>
 
-> First, you need to protect the pattern from expansion by the shell. The easiest way to do that is to put single quotes around > it. Single quotes prevent expansion of anything between them (including backslashes); the only thing you can't do then is 
-> have single quotes in the pattern.
+> First, you need to protect the pattern from expansion by the shell. The easiest way to do that is to put single quotes around > it. Single quotes prevent expansion of anything between them (including backslashes).
+
+**Note:** egrep must also be used to enable "extended regular expressions"
+```
+egrep -nR 'location|server' nginx/
+```
 
 ********
 ## Awk
