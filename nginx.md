@@ -70,10 +70,8 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 #-----------------------------------------------------------
 #
 
-# error logging, available options are 
-# <info>
-# <notice>
-# <debug> - very verbose
+# error logging, for details see:
+# https://www.digitalocean.com/community/tutorials/how-to-configure-logging-and-log-rotation-in-nginx-on-an-ubuntu-vps
 
 
 ```
