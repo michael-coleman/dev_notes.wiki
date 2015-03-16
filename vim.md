@@ -3,6 +3,11 @@
 # Vim
 
 *************
+## Multiline editing - `-- VISUAL BLOCK --` mode
+ 
+* <http://vimcasts.org/episodes/selecting-columns-with-visual-block-mode/>
+
+*************
 
 ## Using Tabs (screen tabs - not indentation)
 
