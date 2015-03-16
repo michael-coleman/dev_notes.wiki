@@ -60,3 +60,23 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 * 403 forbidden explanation (as well as `namei -l <path>` utility) - <http://nginxlibrary.com/403-forbidden-error/>
 * test config  - `sudo nginx -t`
 * common nginx php error - connecting to unix socket after PHP update - <http://stackoverflow.com/questions/23443398/nginx-error-connect-to-php5-fpm-sock-failed-13-permission-denied>
+
+************
+## nginx template config with notes
+
+```
+#-----------------------------------------------------------
+#  Mikes  nginx template config with notes
+#-----------------------------------------------------------
+#
+
+# error logging, available options are 
+# <info>
+# <notice>
+# <debug> - very verbose
+
+
+```
+
+
+
