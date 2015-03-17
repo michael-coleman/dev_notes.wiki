@@ -20,7 +20,7 @@ For how extension structured / configured see:
 
 **************
 
- ## check to see if php module is installed
+ ## check to see if php module is installed on operating system
 ```
 ~$ dpkg -l | grep <module>
 ```
