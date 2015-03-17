@@ -31,7 +31,7 @@ sudo apt-get install php5-<module>
 
 ************
 
-## Check module is being loaded 
+## Check module is being loaded into the phpwrapper - i.e.
 
 ### Easy way - shows modules loaded into php
 ```
