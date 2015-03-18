@@ -91,6 +91,12 @@ Need to finishing reading this:
 
 #### Other directives used in themotorreport.com.au nginx config
 
+*********
+#### Parameters Passed to a FastCGI Server
+
+HTTP request header fields are passed to a FastCGI server as parameters. In applications and scripts running as FastCGI servers, these parameters are usually made available as environment variables. For example, the “User-Agent” header field is passed as the HTTP_USER_AGENT parameter. In addition to HTTP request header fields, it is possible to pass arbitrary parameters using the fastcgi_param directive.
+
+
 *******
 
 #### building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
