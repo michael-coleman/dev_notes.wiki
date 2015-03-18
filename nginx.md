@@ -93,7 +93,7 @@ Need to finishing reading this:
 
 #### building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
 
-* Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>
+* Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
 This actually is pretty good: (from docs)
 
 > Syntax:	fastcgi_index name;
