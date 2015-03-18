@@ -96,12 +96,11 @@ Need to finishing reading this:
 * Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
 This actually is pretty good: (from docs)
 
-> Syntax:	fastcgi_index name;
-> Default:	—
+> Syntax:	fastcgi_index name;  
+> Default:	—  
 > Context:	http, server, location
 
 Sets a file name that will be appended after a URI that ends with a slash, in the value of the $fastcgi_script_name variable. For example, with these settings
-
 
 ```
 #!ini
