@@ -128,5 +128,5 @@ to turn off fancy characters
 ## Cuting, Copying and pasting
 
 Select all 
-`g``g` `"` `+` `y` `G` - on keyboard is `g` , `g`, `shift + '`, `shift + =`, `y`, `shift + g`
+`g` `g` `"` `+` `y` `G` - on keyboard is `g` , `g`, `shift + '`, `shift + =`, `y`, `shift + g`
 
