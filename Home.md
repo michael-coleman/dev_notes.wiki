@@ -26,9 +26,9 @@
 *******
 ## Networking
 
-* [Router - Thompson TG585v7](thompson-tg585v7.md) - configuring router
-* [Vodafone / Huawei hg659](vodafone-hg659.md) - router + vodafone details
-* [Comparison - routers available in NZ](https://docs.google.com/spreadsheets/d/1G-GvFs_EQDjUhCJ9evMTYSauLLdHGuP_Tk08G3US5H4/edit#gid=0)
+* [General networking](networking.md) - all networking stuff, including
+    * Routers
+    * Wifi
 
 *******
 ## Paypal
