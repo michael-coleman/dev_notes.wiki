@@ -45,6 +45,7 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 ### Other Digital Ocean nginx tutorials
 
 * understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
+
 *************
 ## URL Rewriting
 
@@ -83,7 +84,8 @@ i.e. how to fix the problems associated with getting a local instance of *themot
 #### Getting the location blocks to work
 
 Note: probably should have a terminal/s `tail`ing error logs
-Reading: 
+Reading:  
+Need to finishing reading this:
 
 * understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
 
