@@ -116,10 +116,14 @@ to turn off fancy characters
 *********
 ## moving around
 
-Move cursor to last line of file in vim  
+#### Move cursor to last line of file in vim  
 `<ESC>G` - which translates to `ESC` then `Shift+g` on  keyboard layout (`$` or `shift +4` is end of line - but simply using the "end" key on keyboard is easier)
 
+#### Move cursor back to first line
 
+`gg`
+
+ 
 **********
 ## Cuting, Copying and pasting
 
