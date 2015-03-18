@@ -110,8 +110,8 @@ to turn off fancy characters
 *********
 ## Managing indentation
 
-* <http://vimcasts.org/episodes/indentation-commands/>
-Good over tut, covers things like
+* <http://vimcasts.org/episodes/indentation-commands/>  
+Good overall tut., covers things like
 
 * `>>` to indent a single line of code
 * `how to indent many lines`
