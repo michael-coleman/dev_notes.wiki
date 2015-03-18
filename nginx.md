@@ -91,6 +91,8 @@ Need to finishing reading this:
 
 #### Other directives used in themotorreport.com.au nginx config
 
+*******
+
 #### building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
 
 * Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
@@ -108,5 +110,16 @@ Sets a file name that will be appended after a URI that ends with a slash, in th
 fastcgi_index index.php;
 fastcgi_param SCRIPT_FILENAME /home/www/scripts/php$fastcgi_script_name;
 ```
-and the “/page.php” request, the SCRIPT_FILENAME parameter will be equal to “/home/www/scripts/php/page.php”, and with the “/” request it will be equal to “/home/www/scripts/php/index.php”.
+and the** “/page.php”** request, the **SCRIPT_FILENAME** parameter will be equal to “/home/www/scripts/php/page.php”, and with the **“/”** request it will be equal to** “/home/www/scripts/php/index.php”.**
+
+Takeaway:
+
+* `SCRIPT_FILENAME` is a parameter sent to php5-fpm that dictates what file php will read?
+* `$fastcgi_index` only gets used when a request is for a directory - in which case it is assigned to the variable [$fastcgi_scriptname] -  otherwise `$fastcgi_index` is ignored?
+
+*********
+
+#### `fastcgi_param`
+
+<http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>
 
