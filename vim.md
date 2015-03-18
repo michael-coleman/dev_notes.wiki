@@ -108,6 +108,20 @@ to turn off fancy characters
 ```
 
 *********
-## Managing indentation
+## Managing indentation - of mulitple lines at once etc
 
 * <http://vimcasts.org/episodes/indentation-commands/>
+
+
+*********
+## moving around
+
+Move cursor to end of file in vim  
+`<ESC>G$a` - which translates to `ESC` then `Shift+g` then `Shift+4` + `a` on  keyboard layout
+
+
+**********
+## Cuting, Copying and pasting
+
+
+
