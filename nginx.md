@@ -76,6 +76,16 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 # structured quite differently
 
 ```
+*************
+## nginx - getting nginx to work with PHP problems
+i.e. how to fix the problems associated with getting a local instance of *themotorreport.com.au* to work with nginx
 
+#### Getting the location blocks to work
 
+Note: probably should have a terminal/s `tail`ing error logs
+Reading: 
+
+* understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
+
+ 
 
