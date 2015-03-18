@@ -116,12 +116,13 @@ to turn off fancy characters
 *********
 ## moving around
 
-Move cursor to end of file in vim  
-`<ESC>G$a` - which translates to `ESC` then `Shift+g` then `Shift+4` + `a` on  keyboard layout
+Move cursor to last line of file in vim  
+`<ESC>G` - which translates to `ESC` then `Shift+g` on  keyboard layout (`$` or `shift +4` is end of line - but simply using the "end" key on keyboard is easier)
 
 
 **********
 ## Cuting, Copying and pasting
 
-
+Select all 
+g g " + y G
 
