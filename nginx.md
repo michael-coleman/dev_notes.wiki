@@ -87,5 +87,9 @@ Reading:
 
 * understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
 
- 
+ #### Other directives used in themotorreport.com.au nginx config
+
+#### building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
+
+* Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>
 
