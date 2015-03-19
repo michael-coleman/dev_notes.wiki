@@ -45,8 +45,11 @@ Takeaway:
 Note: `fastcgi param` directive is part of the nginx [http_fastcgi_module](http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html)
 
 This is a **important** common directive - it is essentially saying:  
+
 > "variable to be sent to PHP/fast-cgi  | variablename | variable value"
-e.g. 
+
+e.g.  
+
 (For scripts that process POST requests, the following three parameters are also required:)
 
 ```
