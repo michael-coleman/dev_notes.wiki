@@ -1,15 +1,12 @@
 [Back to home](Home.md) | [Back to nginx](nginx.md)
 
 
-# "Taking to PHP" - (php5-fpm using the fastcgi protocol)
+# "Taking to PHP" - ( http_fastcgi_module, php5-fpm and the fastcgi protocol)
 
 **************
 ## Introduction
 
 * <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx>
-
-
-
 
 ********
 ## Parameters Passed to a FastCGI Server
@@ -42,10 +39,9 @@ Takeaway:
 * `$fastcgi_index` only gets used when a request is for a directory - in which case it is assigned to the variable [$fastcgi_scriptname] -  otherwise `$fastcgi_index` is ignored?
 
 
-
 *********
 
-#### `fastcgi_param` - (part of t)
+## Directive: `fastcgi_param` + **sendin POST requests to php5-fpm**
 Note: `fastcgi param` directive is part of the nginx [http_fastcgi_module](http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html)
 
 This is a **important** common directive - it is essentially saying:  
