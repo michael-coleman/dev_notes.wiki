@@ -98,7 +98,7 @@ location / {
 }
 ```
 
-how does it work?
+more on: how does `try_files` work?
 
 * There is an explnation of how this work in the "**When Does Location Block Evaluation Jump to Other Locations**" section of this article - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
 * serverfault question - <http://serverfault.com/questions/329592/how-does-try-files-work>
