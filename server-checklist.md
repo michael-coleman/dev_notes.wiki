@@ -122,6 +122,13 @@ So unless the root user had a blank or very obvious password, I would say the se
 * Create script using template code and [configure iptables rules to be applied on startup](persisting-rules.md)
 * Run script - or reboot to test configuration
 
+*******
+## Update server
+Remember DO will give you a droplet which will be pretty outdated, so **before you download any packages** make sure to:
+```
+sudo apt-get update
+```
+
 
 *******
 ### Harden server
