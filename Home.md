@@ -11,6 +11,7 @@
 
 * [Apache web server](apache.md) - **Everything** to do with apache is here (except install - which is available online usually)
 * [nginx](nginx.md) - all nginx setup and config etc
+* [/etc/hosts](etc-hosts.md) - Configuring `/etc/hosts`  with example
 
 **********
 
