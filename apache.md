@@ -10,12 +10,6 @@
 
 * [modrewrite](apache-modrewrite.md)
 
-
-*********
-## etc hosts
-
-* [configuring /etc/hosts](etc-hosts.md) - Configuring `/etc/hosts`  with example
-
 *********
 ## Virtual hosts
 
