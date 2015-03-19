@@ -120,7 +120,7 @@ refer: <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#variables>
 #### building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
 
 * Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
-This actually is pretty good: (from docs)
+The actually give a good explanation of this: (from docs)
 
 > Syntax:	fastcgi_index name;  
 > Default:	—  
