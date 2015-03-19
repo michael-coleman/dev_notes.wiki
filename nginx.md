@@ -96,7 +96,7 @@ Need to finishing reading this:
 #### Other directives used in themotorreport.com.au nginx config
 
 *******
-## "Taking to PHP" (php5-fpm)
+## "Taking to PHP" - (php5-fpm using the fastcgi protocol)
 #### building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
 
 * Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
