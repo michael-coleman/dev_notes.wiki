@@ -77,6 +77,22 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 # structured quite differently
 
 ```
+*********
+## Debugging configs
+
+test/report on nginx config
+```
+sudo nginx -t
+```
+#### Debugging URL rewrite
+
+apparently nginx will report on rewrite errors
+need:
+```
+rewrite on;
+error_log /path/to/log notice;
+```
+
 *************
 ## nginx - getting nginx to work with PHP problems
 i.e. how to fix the problems associated with getting a local instance of *themotorreport.com.au* to work with nginx
