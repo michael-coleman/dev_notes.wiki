@@ -64,50 +64,6 @@ Official docs on `location` - <http://nginx.org/en/docs/http/ngx_http_core_modul
 
 * [php5-fpm and http_fastcgi_module](nginx-fastcgi-php.md)
 
-************
-## URL Rewriting
-
-* **Official** docs rewrite **module** - <http://nginx.org/en/docs/http/ngx_http_rewrite_module.html>
-* **Official** docs rewrite **directive** (within rewrite module) -  <http://nginx.org/en/docs/http/ngx_http_rewrite_module.html#rewrite>
-* Basic apache to nginx URL rewrite converter (havent tried but may be ok) - <http://www.anilcetin.com/convert-apache-htaccess-to-nginx/> 
-* primer on converting apache rewrites to nginx - <http://nginx.org/en/docs/http/converting_rewrite_rules.html>
-
-#### Debugging URL rewrite
-
-apparently nginx will report on rewrite errors
-need:
-```
-rewrite on;
-error_log /path/to/log notice;
-```
-per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
-
-************
-## Nginx extras, gotchas
-
-* meaning of `server_name _;` - <http://blog.gahooa.com/2013/08/21/nginx-how-to-specify-a-default-server/>
-* 403 forbidden explanation (as well as `namei -l <path>` utility) - <http://nginxlibrary.com/403-forbidden-error/>
-* test config  - `sudo nginx -t`
-* common nginx php error - connecting to unix socket after PHP update - <http://stackoverflow.com/questions/23443398/nginx-error-connect-to-php5-fpm-sock-failed-13-permission-denied>
-
-
-*********
-## Debugging configs
-
-test/report on nginx config
-```
-sudo nginx -t
-```
-
-*******
-## Server variables
-from nginx wiki:  
-The core module supports built-in variables, whose names correspond with the names of variables in Apache.
-
-First of all, there are variables which represent header lines in the client request, for example, $http_user_agent, $http_cookie, and so forth. Note that because these correspond to what the client actually sends, they are not guaranteed to exist and their meaning is defined elsewhere (e.g. in relevant standards).
-Official  variables docs - <http://nginx.org/en/docs/varindex.html> 
-
-
 ***********
 ## try_files directive
 Note: `try_files` directive is part of nginx `http_core_module`
@@ -147,6 +103,50 @@ how does it work?
 * There is an explnation of how this work in the "**When Does Location Block Evaluation Jump to Other Locations**" section of this article - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
 * serverfault question - <http://serverfault.com/questions/329592/how-does-try-files-work>
 * official docs - <http://nginx.org/en/docs/http/ngx_http_core_module.html#try_files>
+
+
+************
+## URL Rewriting
+
+* **Official** docs rewrite **module** - <http://nginx.org/en/docs/http/ngx_http_rewrite_module.html>
+* **Official** docs rewrite **directive** (within rewrite module) -  <http://nginx.org/en/docs/http/ngx_http_rewrite_module.html#rewrite>
+* Basic apache to nginx URL rewrite converter (havent tried but may be ok) - <http://www.anilcetin.com/convert-apache-htaccess-to-nginx/> 
+* primer on converting apache rewrites to nginx - <http://nginx.org/en/docs/http/converting_rewrite_rules.html>
+
+#### Debugging URL rewrite
+
+apparently nginx will report on rewrite errors
+need:
+```
+rewrite on;
+error_log /path/to/log notice;
+```
+per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
+
+*******
+## Server variables
+from nginx wiki:  
+The core module supports built-in variables, whose names correspond with the names of variables in Apache.
+
+First of all, there are variables which represent header lines in the client request, for example, $http_user_agent, $http_cookie, and so forth. Note that because these correspond to what the client actually sends, they are not guaranteed to exist and their meaning is defined elsewhere (e.g. in relevant standards).
+Official  variables docs - <http://nginx.org/en/docs/varindex.html> 
+
+************
+## Nginx extras, gotchas
+
+* meaning of `server_name _;` - <http://blog.gahooa.com/2013/08/21/nginx-how-to-specify-a-default-server/>
+* 403 forbidden explanation (as well as `namei -l <path>` utility) - <http://nginxlibrary.com/403-forbidden-error/>
+* test config  - `sudo nginx -t`
+* common nginx php error - connecting to unix socket after PHP update - <http://stackoverflow.com/questions/23443398/nginx-error-connect-to-php5-fpm-sock-failed-13-permission-denied>
+
+
+*********
+## Debugging configs
+
+test/report on nginx config
+```
+sudo nginx -t
+```
 
 *************
 ## nginx template configs
