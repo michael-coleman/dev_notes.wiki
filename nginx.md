@@ -92,6 +92,7 @@ need:
 rewrite on;
 error_log /path/to/log notice;
 ```
+per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
 
 *************
 ## nginx - getting nginx to work with PHP problems
