@@ -95,7 +95,8 @@ error_log /path/to/log notice;
 per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
 
 *************
-## nginx - getting nginx to work with PHP problems
+# nginx - getting nginx to work with PHP problems
+### Things I still need to read and understand
 i.e. how to fix the problems associated with getting a local instance of *themotorreport.com.au* to work with nginx
 
 #### Error reporting
