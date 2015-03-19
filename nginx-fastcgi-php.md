@@ -42,8 +42,9 @@ Takeaway:
 *********
 
 ## Directive: `fastcgi_param` + **sendin POST requests to php5-fpm**
-Note: `fastcgi param` directive is part of the nginx [http_fastcgi_module](http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html)
 
+* `fastcgi param` directive is part of the nginx [http_fastcgi_module](http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html)
+* Official docs on `fastcgi_param` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>
 This is a **important** common directive - it is essentially saying:  
 
 > "variable to be sent to PHP/fast-cgi  | variablename | variable value"
@@ -59,6 +60,5 @@ fastcgi_param CONTENT_LENGTH  $content_length;
 ```
 If a value is not provided in the local context, I think nginx look back up the parent contexts for the values.
 
-<http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>
 
 
