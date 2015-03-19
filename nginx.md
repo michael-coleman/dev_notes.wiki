@@ -40,6 +40,11 @@ recommended reading from inside `/etc/nginx/sites-available/default`
     * Understanding the Nginx Configuration File Structure and Configuration Contexts
 
 *************
+## nginx template configs
+
+* [nginx templates](nginx-templates.md)
+
+************
 ## URL Rewriting
 
 * **Official** Nginx guide to rewrites - <http://nginx.org/en/docs/http/ngx_http_rewrite_module.html#rewrite>
@@ -64,21 +69,7 @@ per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
 * test config  - `sudo nginx -t`
 * common nginx php error - connecting to unix socket after PHP update - <http://stackoverflow.com/questions/23443398/nginx-error-connect-to-php5-fpm-sock-failed-13-permission-denied>
 
-************
-## nginx template config with notes
 
-```
-#-----------------------------------------------------------
-#  Mikes  nginx template config with notes
-#-----------------------------------------------------------
-#
-
-# for details on logging see:
-# https://www.digitalocean.com/community/tutorials/how-to-configure-logging-and-log-rotation-in-nginx-on-an-ubuntu-vps
-# Note, as per article, error logging and access logging are reporting on categorically different activity and therefore are 
-# structured quite differently
-
-```
 *********
 ## Debugging configs
 
