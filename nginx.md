@@ -40,12 +40,27 @@ recommended reading from inside `/etc/nginx/sites-available/default`
     * How To Optimize Nginx Configuration
     * Understanding the Nginx Configuration File Structure and Configuration Contexts
 
-*************
-## nginx template configs
+********
 
-* [nginx templates](nginx-templates.md)
+## General overview explanations of how nginx evaluates requests
+
+* DO article - understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>.  
+Note: this page breaks up into the following sections, but the article is really meant to be read as a whole
+    * Introduction
+    * How Nginx Decides Which Server Block Will Handle a Request
+    * How Nginx Matches Location Blocks
+    * When Does Location Block Evaluation Jump to Other Locations?
+
+* Official nginx docs - how does nginx process a request? - <http://nginx.org/en/docs/http/request_processing.html>
 
 **********
+## Location directive
+
+
+
+Official docs on `location` - <http://nginx.org/en/docs/http/ngx_http_core_module.html#location> 
+
+********
 ## Talking to PHP -  http_fastcgi_module, php5-fpm and fastcgi protocol
 
 * [php5-fpm and http_fastcgi_module](nginx-fastcgi-php.md)
@@ -134,15 +149,9 @@ how does it work?
 * serverfault question - <http://serverfault.com/questions/329592/how-does-try-files-work>
 * official docs - <http://nginx.org/en/docs/http/ngx_http_core_module.html#try_files>
 
-********
+*************
+## nginx template configs
 
-## General overview explanations of how nginx evaluates requests
+* [nginx templates](nginx-templates.md)
 
-* DO article - understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>.  
-Note: this page breaks up into the following sections, but the article is really meant to be read as a whole
-    * Introduction
-    * How Nginx Decides Which Server Block Will Handle a Request
-    * How Nginx Matches Location Blocks
-    * When Does Location Block Evaluation Jump to Other Locations?
 
-* Official nginx docs - how does nginx process a request? - <http://nginx.org/en/docs/http/request_processing.html>
