@@ -4,10 +4,22 @@
 # "Taking to PHP" - (php5-fpm using the fastcgi protocol)
 
 **************
+## Introduction
 
-## building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
+* <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx>
 
-* Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
+
+
+
+********
+## Parameters Passed to a FastCGI Server
+
+HTTP request header fields are passed to a FastCGI server as parameters. In applications and scripts running as FastCGI servers, these parameters are usually **made available as environment variables**. For example, the “User-Agent” header field is passed as the HTTP_USER_AGENT parameter. In addition to HTTP request header fields, it is possible to pass arbitrary parameters using the fastcgi_param directive.  
+refer: <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#variables>
+
+*********
+##  Directive: `fastcgi_index`
+<http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
 The actually give a good explanation of this: (from docs)
 
 > Syntax:	fastcgi_index name;  
@@ -29,7 +41,3 @@ Takeaway:
 * `SCRIPT_FILENAME` is a parameter sent to php5-fpm that dictates what file php will read?
 * `$fastcgi_index` only gets used when a request is for a directory - in which case it is assigned to the variable [$fastcgi_scriptname] -  otherwise `$fastcgi_index` is ignored?
 
-#### Parameters Passed to a FastCGI Server
-
-HTTP request header fields are passed to a FastCGI server as parameters. In applications and scripts running as FastCGI servers, these parameters are usually **made available as environment variables**. For example, the “User-Agent” header field is passed as the HTTP_USER_AGENT parameter. In addition to HTTP request header fields, it is possible to pass arbitrary parameters using the fastcgi_param directive.  
-refer: <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#variables>
