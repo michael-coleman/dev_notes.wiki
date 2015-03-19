@@ -59,11 +59,6 @@ Note: this page breaks up into the following sections, but the article is really
 
 Official docs on `location` - <http://nginx.org/en/docs/http/ngx_http_core_module.html#location> 
 
-********
-## Talking to PHP -  http_fastcgi_module, php5-fpm and fastcgi protocol
-
-* [php5-fpm and http_fastcgi_module](nginx-fastcgi-php.md)
-
 ***********
 ## try_files directive
 Note: `try_files` directive is part of nginx `http_core_module`
@@ -130,6 +125,12 @@ The core module supports built-in variables, whose names correspond with the nam
 
 First of all, there are variables which represent header lines in the client request, for example, $http_user_agent, $http_cookie, and so forth. Note that because these correspond to what the client actually sends, they are not guaranteed to exist and their meaning is defined elsewhere (e.g. in relevant standards).
 Official  variables docs - <http://nginx.org/en/docs/varindex.html> 
+
+********
+## Talking to PHP -  http_fastcgi_module, php5-fpm and fastcgi protocol
+
+* [php5-fpm and http_fastcgi_module](nginx-fastcgi-php.md)
+
 
 ************
 ## Nginx extras, gotchas
