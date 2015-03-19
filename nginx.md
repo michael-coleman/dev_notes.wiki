@@ -94,12 +94,6 @@ Need to finishing reading this:
 
 #### Other directives used in themotorreport.com.au nginx config
 
-*********
-#### Parameters Passed to a FastCGI Server
-
-HTTP request header fields are passed to a FastCGI server as parameters. In applications and scripts running as FastCGI servers, these parameters are usually **made available as environment variables**. For example, the “User-Agent” header field is passed as the HTTP_USER_AGENT parameter. In addition to HTTP request header fields, it is possible to pass arbitrary parameters using the fastcgi_param directive.  
-refer: <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#variables>
-
 *******
 ## "Taking to PHP" (php5-fpm)
 #### building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
@@ -125,6 +119,20 @@ Takeaway:
 
 * `SCRIPT_FILENAME` is a parameter sent to php5-fpm that dictates what file php will read?
 * `$fastcgi_index` only gets used when a request is for a directory - in which case it is assigned to the variable [$fastcgi_scriptname] -  otherwise `$fastcgi_index` is ignored?
+
+#### Parameters Passed to a FastCGI Server
+
+HTTP request header fields are passed to a FastCGI server as parameters. In applications and scripts running as FastCGI servers, these parameters are usually **made available as environment variables**. For example, the “User-Agent” header field is passed as the HTTP_USER_AGENT parameter. In addition to HTTP request header fields, it is possible to pass arbitrary parameters using the fastcgi_param directive.  
+refer: <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#variables>
+
+*******
+## Server variables
+from nginx wiki:  
+The core module supports built-in variables, whose names correspond with the names of variables in Apache.
+
+First of all, there are variables which represent header lines in the client request, for example, $http_user_agent, $http_cookie, and so forth. Note that because these correspond to what the client actually sends, they are not guaranteed to exist and their meaning is defined elsewhere (e.g. in relevant standards).
+Official  variables docs - <http://nginx.org/en/docs/varindex.html> 
+
 
 *********
 
