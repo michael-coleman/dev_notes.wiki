@@ -143,3 +143,18 @@ fastcgi_param CONTENT_LENGTH  $content_length;
 If a value is not provided in the local context, I think nginx look back up the parent contexts for the values.
 
 <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>
+
+
+***********
+## try_files directive
+
+********
+
+## General overview explanations of how nginx evaluates requests
+
+* understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>.  
+Note: this page breaks up into the following sections:
+    * Introduction
+    * How Nginx Decides Which Server Block Will Handle a Request
+    * How Nginx Matches Location Blocks
+    * When Does Location Block Evaluation Jump to Other Locations?
