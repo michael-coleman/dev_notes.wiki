@@ -55,8 +55,7 @@ Note: this page breaks up into the following sections, but the article is really
 
 **********
 ## Location directive
-
-
+`location` directive, or as nginx wiki puts it: *the most important aspect of nginx*
 
 Official docs on `location` - <http://nginx.org/en/docs/http/ngx_http_core_module.html#location> 
 
