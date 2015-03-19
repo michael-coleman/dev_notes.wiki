@@ -111,8 +111,8 @@ Need to finishing reading this:
 *********
 #### Parameters Passed to a FastCGI Server
 
-HTTP request header fields are passed to a FastCGI server as parameters. In applications and scripts running as FastCGI servers, these parameters are usually made available as environment variables. For example, the “User-Agent” header field is passed as the HTTP_USER_AGENT parameter. In addition to HTTP request header fields, it is possible to pass arbitrary parameters using the fastcgi_param directive.
-
+HTTP request header fields are passed to a FastCGI server as parameters. In applications and scripts running as FastCGI servers, these parameters are usually **made available as environment variables**. For example, the “User-Agent” header field is passed as the HTTP_USER_AGENT parameter. In addition to HTTP request header fields, it is possible to pass arbitrary parameters using the fastcgi_param directive.  
+refer: <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#variables>
 
 *******
 
@@ -145,4 +145,3 @@ Takeaway:
 #### `fastcgi_param`
 
 <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>
-
