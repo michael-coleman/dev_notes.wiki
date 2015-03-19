@@ -41,3 +41,25 @@ Takeaway:
 * `SCRIPT_FILENAME` is a parameter sent to php5-fpm that dictates what file php will read?
 * `$fastcgi_index` only gets used when a request is for a directory - in which case it is assigned to the variable [$fastcgi_scriptname] -  otherwise `$fastcgi_index` is ignored?
 
+
+
+*********
+
+#### `fastcgi_param` - (part of t)
+Note: `fastcgi param` directive is part of the nginx [http_fastcgi_module](http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html)
+
+This is a **important** common directive - it is essentially saying:  
+> "variable to be sent to PHP/fast-cgi  | variablename | variable value"
+e.g. 
+(For scripts that process POST requests, the following three parameters are also required:)
+
+```
+fastcgi_param REQUEST_METHOD  $request_method;
+fastcgi_param CONTENT_TYPE    $content_type;
+fastcgi_param CONTENT_LENGTH  $content_length;
+```
+If a value is not provided in the local context, I think nginx look back up the parent contexts for the values.
+
+<http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>
+
+
