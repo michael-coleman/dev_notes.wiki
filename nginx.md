@@ -163,7 +163,7 @@ This statement explains `try_files` "philosophy" from nginx developers point of 
 
 
 ![apache rewrite](http://httpd.apache.org/docs/2.4/images/rewrite_backreferences.png)
-
+Source: - <http://httpd.apache.org/docs/2.4/rewrite/intro.html>
 
  It is supposed to be more efficient than using if* - see [IfIsEvil ](http://wiki.nginx.org/IfIsEvil)
 > Syntax:	try_files file ... uri;  
