@@ -44,7 +44,8 @@ Takeaway:
 ## Directive: `fastcgi_param` + **sendin POST requests to php5-fpm**
 
 * `fastcgi param` directive is part of the nginx [http_fastcgi_module](http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html)
-* Official docs on `fastcgi_param` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>
+* Official docs on `fastcgi_param` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>  
+
 This is a **important** common directive - it is essentially saying:  
 
 > "variable to be sent to PHP/fast-cgi  | variablename | variable value"
