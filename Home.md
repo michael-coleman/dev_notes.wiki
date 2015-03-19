@@ -15,7 +15,8 @@
     * [/etc/hosts](etc-hosts.md) - Configuring `/etc/hosts`  with example
     * Note: `namei -l <path>` is good for debugging 403 forbidden errors.
     * Managing user permissions
-        * creating a user and adding to a group
+        * creating a user and adding to a group - <https://youtu.be/TIaBrUo2944?t=2m27s>
+        * giving a group permissions on a web directory - <https://youtu.be/CV8k3vHO9VM?t=54s>
 
 **********
 
