@@ -46,6 +46,15 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 * Basic apache to nginx URL rewrite converter (havent tried but may be ok) - <http://www.anilcetin.com/convert-apache-htaccess-to-nginx/> 
 * primer on converting apache rewrites to nginx - <http://nginx.org/en/docs/http/converting_rewrite_rules.html>
 
+#### Debugging URL rewrite
+
+apparently nginx will report on rewrite errors
+need:
+```
+rewrite on;
+error_log /path/to/log notice;
+```
+per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
 
 ************
 ## Nginx extras, gotchas
@@ -77,15 +86,6 @@ test/report on nginx config
 ```
 sudo nginx -t
 ```
-#### Debugging URL rewrite
-
-apparently nginx will report on rewrite errors
-need:
-```
-rewrite on;
-error_log /path/to/log notice;
-```
-per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
 
 *************
 # nginx - getting nginx to work with PHP problems
