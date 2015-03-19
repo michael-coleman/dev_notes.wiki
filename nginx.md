@@ -46,7 +46,7 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 * [nginx templates](nginx-templates.md)
 
 **********
-## Talking to PHP -  php5-fpm and fastcgi protocol
+## Talking to PHP -  http_fastcgi_module, php5-fpm and fastcgi protocol
 
 * [php5-fpm and http_fastcgi_module](nginx-fastcgi-php.md)
 
