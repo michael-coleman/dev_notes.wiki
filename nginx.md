@@ -144,4 +144,16 @@ Takeaway:
 
 #### `fastcgi_param`
 
+This is a **important** common directive - it is essentially saying:  
+> "variable to be sent to PHP/fast-cgi  | variablename | variable value"
+e.g. 
+(For scripts that process POST requests, the following three parameters are also required:)
+
+```
+fastcgi_param REQUEST_METHOD  $request_method;
+fastcgi_param CONTENT_TYPE    $content_type;
+fastcgi_param CONTENT_LENGTH  $content_length;
+```
+If a value is not provided in the local context, I think nginx look back up the parent contexts for the values.
+
 <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>
