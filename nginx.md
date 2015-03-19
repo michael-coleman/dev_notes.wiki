@@ -152,9 +152,11 @@ If a value is not provided in the local context, I think nginx look back up the 
 
 ## General overview explanations of how nginx evaluates requests
 
-* understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>.  
-Note: this page breaks up into the following sections:
+* DO article - understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>.  
+Note: this page breaks up into the following sections, but the article is really meant to be read as a whole
     * Introduction
     * How Nginx Decides Which Server Block Will Handle a Request
     * How Nginx Matches Location Blocks
     * When Does Location Block Evaluation Jump to Other Locations?
+
+* Official nginx docs - how does nginx process a request? - <http://nginx.org/en/docs/http/request_processing.html>
