@@ -101,7 +101,7 @@ HTTP request header fields are passed to a FastCGI server as parameters. In appl
 refer: <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#variables>
 
 *******
-
+## "Taking to PHP" (php5-fpm)
 #### building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
 
 * Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
