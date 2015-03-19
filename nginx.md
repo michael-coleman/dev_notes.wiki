@@ -150,7 +150,22 @@ If a value is not provided in the local context, I think nginx look back up the 
 ## try_files directive
 Note: `try_files` directive is part of nginx `http_core_module`
 This statement explains `try_files` "philosophy" from nginx developers point of viiew: 
-*try_files is basically a replacement for the typical mod_rewrite style file/directory existence check. It is supposed to be more efficient than using if* - see [IfIsEvil ](http://wiki.nginx.org/IfIsEvil)
+*try_files is basically a replacement for the typical mod_rewrite style file/directory existence check.
+(e.g. this type of thing)
+
+    # If the request is not for a valid directory
+    RewriteCond %{REQUEST_FILENAME} !-d
+    # If the request is not for a valid file
+    RewriteCond %{REQUEST_FILENAME} !-f
+    # If the request is not for a valid link
+    RewriteCond %{REQUEST_FILENAME} !-l
+    RewriteRule ^project/([^/.]+)/?$ index.php?view=project&project=$1 [L,NC,QSA]
+
+
+![apache rewrite](http://httpd.apache.org/docs/2.4/images/rewrite_backreferences.png)
+
+
+ It is supposed to be more efficient than using if* - see [IfIsEvil ](http://wiki.nginx.org/IfIsEvil)
 > Syntax:	try_files file ... uri;  
 > try_files file ... =code;  
 > Default:	—  
