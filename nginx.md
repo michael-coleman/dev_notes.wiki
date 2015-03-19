@@ -147,6 +147,27 @@ If a value is not provided in the local context, I think nginx look back up the 
 
 ***********
 ## try_files directive
+Note: `try_files` directive is part of nginx `http_core_module`
+
+> Syntax:	try_files file ... uri;  
+> try_files file ... =code;  
+> Default:	—  
+> Context:	server, location
+
+from docs:
+Checks the existence of files in the specified order and uses the first found file for request processing; the processing is performed in the current context. The path to a file is constructed from the file parameter according to the root and alias directives. It is possible to check directory’s existence by specifying a slash at the end of a name, e.g. “$uri/”. If none of the files were found, an internal redirect to the uri specified in the last parameter is made. For example:
+
+```
+location / {
+    try_files $uri $uri/index.html $uri.html =404;
+}
+```
+
+how does it work?
+
+* There is an explnation of how this work in the "**When Does Location Block Evaluation Jump to Other Locations**" section of this article - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
+* serverfault question - <http://serverfault.com/questions/329592/how-does-try-files-work>
+* official docs - <http://nginx.org/en/docs/http/ngx_http_core_module.html#try_files>
 
 ********
 
