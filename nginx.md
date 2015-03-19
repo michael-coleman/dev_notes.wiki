@@ -2,7 +2,9 @@
 
 # nginx
 
-**Note**: Nginx official documentation seems to have 2 locations:
+*************
+### Official docs
+Note: Nginx official documentation seems to have 2 locations:
 
 * Nginx main site - <http://nginx.org> 
 * Nginx wiki - on subdomain of main site - <http://wiki.nginx.org/Main>
@@ -20,31 +22,22 @@ recommended reading from inside `/etc/nginx/sites-available/default`
 * how to install nginx ubuntu 14.04 - <https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts>
 * how to configure nginx virtual server
 * migrate to nginx from apache - <https://www.digitalocean.com/community/tutorials/how-to-migrate-from-an-apache-web-server-to-nginx-on-an-ubuntu-vps>
-
-***********
-## List / index of all digital ocean nginx on Ubuntu tutorials!
-
-#### Includes
-* How To Install Linux, nginx, MySQL, PHP (LEMP) stack on Ubuntu 14.04
-* Apache vs Nginx: Practical Considerations
-* Understanding Nginx HTTP Proxying, Load Balancing, Buffering, and Caching
-* How To Set Up Nginx Server Blocks (Virtual Hosts) on Ubuntu 14.04 LTS
-* How to Install Laravel with an Nginx Web Server on Ubuntu 14.04
-* How To Install an SSL Certificate from a Commercial Certificate Authority
-* How To Install WordPress with Nginx on Ubuntu 14.04
-* How To Install and Secure phpMyAdmin with Nginx on an Ubuntu 14.04 Server
-* How To Set Up nginx Virtual Hosts (Server Blocks) on Ubuntu 12.04 LTS
-* How To Install Linux, nginx, MySQL, PHP (LEMP) stack on Ubuntu 12.04
-* How To Create an SSL Certificate on Nginx for Ubuntu 14.04
-* How To Install Nginx on Ubuntu 14.04 LTS
-* How To Optimize Nginx Configuration
-* Understanding the Nginx Configuration File Structure and Configuration Contexts
- 
-<https://www.digitalocean.com/community/tags/nginx>
-
-### Other Digital Ocean nginx tutorials
-
 * understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
+* List / index of all digital ocean nginx on Ubuntu tutorials! - <https://www.digitalocean.com/community/tags/nginx> 
+    * How To Install Linux, nginx, MySQL, PHP (LEMP) stack on Ubuntu 14.04
+    * Apache vs Nginx: Practical Considerations
+    * Understanding Nginx HTTP Proxying, Load Balancing, Buffering, and Caching
+    * How To Set Up Nginx Server Blocks (Virtual Hosts) on Ubuntu 14.04 LTS
+    * How to Install Laravel with an Nginx Web Server on Ubuntu 14.04
+    * How To Install an SSL Certificate from a Commercial Certificate Authority
+    * How To Install WordPress with Nginx on Ubuntu 14.04
+    * How To Install and Secure phpMyAdmin with Nginx on an Ubuntu 14.04 Server
+    * How To Set Up nginx Virtual Hosts (Server Blocks) on Ubuntu 12.04 LTS
+    * How To Install Linux, nginx, MySQL, PHP (LEMP) stack on Ubuntu 12.04
+    * How To Create an SSL Certificate on Nginx for Ubuntu 14.04
+    * How To Install Nginx on Ubuntu 14.04 LTS
+    * How To Optimize Nginx Configuration
+    * Understanding the Nginx Configuration File Structure and Configuration Contexts
 
 *************
 ## URL Rewriting
