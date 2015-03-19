@@ -1,8 +1,11 @@
 [Back to home](Home.md) | [Back to nginx](nginx.md)
 
 
-## "Taking to PHP" - (php5-fpm using the fastcgi protocol)
-#### building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
+# "Taking to PHP" - (php5-fpm using the fastcgi protocol)
+
+**************
+
+## building and intepreting of requests made by nginx to fast_cgi / PHP-FPM
 
 * Directive: `fastcgi_index` - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
 The actually give a good explanation of this: (from docs)
