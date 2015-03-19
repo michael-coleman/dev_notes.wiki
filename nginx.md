@@ -85,24 +85,6 @@ test/report on nginx config
 sudo nginx -t
 ```
 
-*************
-# nginx - getting nginx to work with PHP problems
-### Things I still need to read and understand
-i.e. how to fix the problems associated with getting a local instance of *themotorreport.com.au* to work with nginx
-
-#### Error reporting
-
-probably should have a terminal/s `tail`ing error logs - at all times
-
-Need to finishing reading this:
-
-* understanding-nginx-server-and-location-block - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
-
-#### Other directives used in themotorreport.com.au nginx config
-
-*******
-
-
 *******
 ## Server variables
 from nginx wiki:  
@@ -110,26 +92,6 @@ The core module supports built-in variables, whose names correspond with the nam
 
 First of all, there are variables which represent header lines in the client request, for example, $http_user_agent, $http_cookie, and so forth. Note that because these correspond to what the client actually sends, they are not guaranteed to exist and their meaning is defined elsewhere (e.g. in relevant standards).
 Official  variables docs - <http://nginx.org/en/docs/varindex.html> 
-
-
-*********
-
-#### `fastcgi_param` - (part of t)
-Note: `fastcgi param` directive is part of the nginx [http_fastcgi_module](http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html)
-
-This is a **important** common directive - it is essentially saying:  
-> "variable to be sent to PHP/fast-cgi  | variablename | variable value"
-e.g. 
-(For scripts that process POST requests, the following three parameters are also required:)
-
-```
-fastcgi_param REQUEST_METHOD  $request_method;
-fastcgi_param CONTENT_TYPE    $content_type;
-fastcgi_param CONTENT_LENGTH  $content_length;
-```
-If a value is not provided in the local context, I think nginx look back up the parent contexts for the values.
-
-<http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_param>
 
 
 ***********
