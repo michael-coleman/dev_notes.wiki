@@ -7,7 +7,8 @@
 Note: Nginx official documentation seems to have 2 locations:
 
 * Nginx main site - <http://nginx.org> 
-* Nginx wiki - on subdomain of main site - <http://wiki.nginx.org/Main>
+* Nginx wiki - on subdomain of main site - <http://wiki.nginx.org/Main>  
+The wiki seems **old deprecated official docs** which will refer you to main site, but also seems to contain general more informal resources, links to blogs etc
 
 recommended reading from inside `/etc/nginx/sites-available/default`
 
