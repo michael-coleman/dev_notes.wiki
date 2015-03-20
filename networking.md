@@ -24,9 +24,10 @@ route -n
 ```
 DESCRIPTION: route
 
-       Route manipulates the kernel's IP routing tables.  Its primary use is to set up static routes  to  specific
-       hosts or networks via an interface after it has been configured with the ifconfig(8) program.
-
-       When the add or del options are used, route modifies the routing tables.  Without these options, route dis‐
-       plays the current contents of the routing tables.
-
+> Route manipulates the kernel's IP routing tables.  Its primary use is to set up static routes  to  specific
+> hosts or networks via an interface after it has been configured with the ifconfig(8) program.   
+> When the add or del options are used, route modifies the routing tables.  Without these options, route dis‐  
+> plays the current contents of the routing tables.
+>  
+> -n  show numerical addresses instead of trying to determine symbolic host names. This is useful  if  you
+              are trying to determine why the route to your nameserver has vanished
