@@ -1,6 +1,6 @@
 [Back to home](Home.md)
 
-# Netwokring
+# Networkring
 
 
 * [Router - Thompson TG585v7](thompson-tg585v7.md) - configuring router
