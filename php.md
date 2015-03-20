@@ -24,7 +24,7 @@ Note: this is just my understanding, but I believe <http://pecl.php.net/>  is a 
 So basically the packages at PHP.net could be in the following states
 
 * they are already available - i.e. built into the PHP core
-* they are part of an extension/module that is present on your system and has been installed, and `php enmodded` i.e. a symlink has been created between `/etc/php5/<fpm|apache2>/conf.d/mod-enabled` and `/etc/php5/mods-available` e.g. like if you ran  `sudo apt-get install mcrypt`.  
+* they are part of an extension/module that is present on your system and has been installed, and `php5enmod` (`php5 dismod` to remove )i.e. a symlink has been created between `/etc/php5/<fpm|apache2>/conf.d/mod-enabled` and `/etc/php5/mods-available` e.g. like if you ran  `sudo apt-get install mcrypt`.  
 *  they are part of an extension/module that is present on your system, but needs to be added dynamically at runtime by uncommented a section  of the relevant `php.ini` file
 * whether or not a particular module needs to be installed and activated with PECL
 
