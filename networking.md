@@ -15,3 +15,10 @@
 ```
 sudo iw dev wlan0 scan | grep SSID
 ```
+
+***********
+## How to detect the configured gateway
+
+```
+route -n
+```
