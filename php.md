@@ -2,6 +2,12 @@
 
 #  Everything PHP - installation, programming , debugging and troubleshooting
 
+********
+## Extending PHP - concepts and overviews
+
+* there is a good explanation of the relationship between PEAR, PECL and "other" third party extension (I assume  ubuntu packages would fall into this category) - [here](https://books.google.co.nz/books?id=dm2_jgULbBUC&pg=PT37&lpg=PT37&dq=what+is+the+difference+between+pecl+and+other+extensions&source=bl&ots=0jHZXdXlnE&sig=qqnurcsYZ0jwtYqFkznHSGrVMM4&hl=en&sa=X&ei=uFwMVY6FMaHxmAXg3YH4DQ&redir_esc=y#v=onepage&q=what%20is%20the%20difference%20between%20pecl%20and%20other%20extensions&f=false)
+
+
 *********
 
 ## **Installing,  configuring managing extensions , troubleshooting PHP installs**
