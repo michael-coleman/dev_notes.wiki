@@ -31,6 +31,10 @@
 * [notes on my specific iptables configs](iptables-config-notes.md) - note on my specifc ip config for my server setup
 * [iptables rules template code](iptables-template.md) - example template code for iptables config
 
+#### Staging - items to possibly use in the future
+
+[iptables - future to do items](iptables-staging.md) - stuff to implement in the future
+
 ***************
 ## Fail2ban
 
