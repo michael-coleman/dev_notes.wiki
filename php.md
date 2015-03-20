@@ -13,7 +13,7 @@
     * how PHP extensions are configured in Ubuntu
 
 *******
-## **PECL - PHP Extension Library?**
+## **PECL - PHP Extension Community Library**
 
 * **Official website** - <http://pecl.php.net/> 
 * basic intro -  PECL - <https://www.youtube.com/watch?v=u_8Kha8iNCY>
