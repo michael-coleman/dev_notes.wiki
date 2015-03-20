@@ -16,8 +16,14 @@
 ## **PECL - PHP Extension Community Library**
 
 * **Official website** - <http://pecl.php.net/> 
-* basic intro -  PECL - <https://www.youtube.com/watch?v=u_8Kha8iNCY>
+* VERY GOOD intro to PECL - <https://www.youtube.com/watch?v=u_8Kha8iNCY>
+explains the relationship between PECL extensions, PHP core extensions i.e.
 
+* Note: this is just my understanding, but I believe <http://pecl.php.net/>  is a repo containing packages, but that actually
+* <php.net> is where you would probably browse the PECL extensions, because PHP.net contains
+    * list of PECL packages - from the point of view of the API, e.g. functions and classes and how you would interact with the packages in the run time environment
+    * whether or not a particular package needs to be installed with PECL or whether its part of the PHP core
+    * installation intructions for PECL packages - <http://php.net/manual/en/install.pecl.php>
 
 ***********
 
