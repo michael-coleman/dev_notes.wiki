@@ -62,3 +62,31 @@ Note: in theory `zcat`'ing multiple files then piping into `less` should also ac
 ```
 sudo zless -S access.log.3.gz access.log.2.gz access.log.1 access.log
 ```
+will give the format
+```
+---------------------
+# log file 3
+oldest entries
+
+newest
+--------------------
+# log file 2
+oldest entries
+
+newest
+--------------------
+# log file 1
+oldest entries
+
+newest
+--------------------
+# current log file
+oldest entries
+
+newest (current / right now newest)
+--------------------
+```
+
+
+
+
