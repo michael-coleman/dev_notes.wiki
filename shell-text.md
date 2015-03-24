@@ -57,7 +57,7 @@ Note: in theory `zcat`'ing multiple files then piping into `less` should also ac
 * when paging multiple files `zless` will give  display `<current file name> - file x of X`
 * previous file: `:p`
 * next file: `:n`
-* note order of files - you want to provide highest number to lowest (oldest to newest)
+* note order of files - you want log file numbers **highest** to **lowest** (to display oldest at top,  newest/current at the bottom)
 
 ```
 sudo zless -S access.log.3.gz access.log.2.gz access.log.1 access.log
