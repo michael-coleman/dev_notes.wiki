@@ -66,6 +66,8 @@
     * `grep` , `egrep`
     * `awk` - no entries yet but they should go here
     * `sed` - no entries yet but they should go here
+    * **Pagers**
+    * `less`, `zless` - including using `zless` to view mulitple files
 
 *************
 ## Ubuntu (How to's etc)
