@@ -47,4 +47,10 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 
 ```
 
+********
+## less, zless
+
+#### How to use **zless** to view multiple log files at once
+Note: in theory `zcat`'ing multiple files then piping into `less` should also accomplish a similar result
+
 
