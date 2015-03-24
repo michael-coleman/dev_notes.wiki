@@ -54,9 +54,11 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 Note: in theory `zcat`'ing multiple files then piping into `less` should also accomplish a similar result, but `zcat` seems to have a problem processing mulitple non-zipped files.  
 `zless` works great, note:
 
-* when paging multiple files `zless` will report in `<current file name> - file x of X`
+* when paging multiple files `zless` will display `<current file name> - file x of X`
 * previous file: `:p`
 * next file: `:n`
+* note order of files - you want to provide highest number to lowest (oldest to newest)
 
-
-
+```
+sudo zless -S access.log.3.gz access.log.2.gz access.log.1 access.log
+```
