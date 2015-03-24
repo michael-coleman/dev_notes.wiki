@@ -52,9 +52,9 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 
 #### How to use **zless** to view multiple log files at once
 Note: in theory `zcat`'ing multiple files then piping into `less` should also accomplish a similar result, but `zcat` seems to have a problem processing mulitple non-zipped files.  
-`zless` works great, note:
+`zless` works fantastic, note:
 
-* when paging multiple files `zless` will display `<current file name> - file x of X`
+* when paging multiple files `zless` will give  display `<current file name> - file x of X`
 * previous file: `:p`
 * next file: `:n`
 * note order of files - you want to provide highest number to lowest (oldest to newest)
