@@ -84,6 +84,7 @@
 ## Text editors / IDE's
 
 * [Vim](vim.md)
+* [Phpstorm](phpstorm.md)
 
 ***********
 ## Miscellaneous
