@@ -3,13 +3,15 @@
 # nginx
 
 *************
-### Official docs
+## Official docs
 Note: Nginx official documentation seems to have 2 locations:
 
 * Nginx main site - <http://nginx.org> 
 * Nginx wiki - on subdomain of main site - <http://wiki.nginx.org/Main>  
 The wiki seems **old deprecated official docs** which will refer you to main site, but also seems to contain general more informal resources, links to blogs etc
 
+**********
+## recommended reading
 recommended reading from inside `/etc/nginx/sites-available/default` , these docs basically outline what the nginx team consider "minimum essential knowledge"
 
 * <http://wiki.nginx.org/Pitfalls>
@@ -17,6 +19,10 @@ recommended reading from inside `/etc/nginx/sites-available/default` , these doc
 note most of the links here lead to the wiki docs which are obsoleted, and you therefore need to then search for the corresponding section in the <nginx.org> doc.
 * <http://wiki.nginx.org/Configuration>
 
+## My recommended reading
+
+* the  "When Does Location Block Evaluation Jump to Other Locations?"  section of this article - <When Does Location Block Evaluation Jump to Other Locations?>
+*  Good DO article understanding fast cgi proxying in nginx - <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx> 
 
 *********
 ## Nginx tutorials
