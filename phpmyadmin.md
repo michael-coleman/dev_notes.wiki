@@ -8,3 +8,8 @@
 
 ## How to disable login for local development installs of phpmyadmin (on ubuntu)
 
+
+
+#### Resources related to disabling login on ubuntu
+
+* official install docs - <http://docs.phpmyadmin.net/en/latest/setup.html#linux-distributions>
