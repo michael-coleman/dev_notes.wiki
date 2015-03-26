@@ -3,6 +3,7 @@
 # phpmyadmin
 
 * official website - <http://www.phpmyadmin.net/home_page/index.php>
+* from best I can tell - this is their **main official docs** - <http://docs.phpmyadmin.net/en/latest/>
 ***************
 
 ## How to disable login for local development installs of phpmyadmin (on ubuntu)
