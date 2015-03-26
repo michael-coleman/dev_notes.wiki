@@ -8,8 +8,13 @@
 
 ## How to disable login for local development installs of phpmyadmin (on ubuntu)
 
+#### Important !
+On Ubuntu phpmyadmin config file is located at `/etc/phpmyadmin/config.inc.php`
+
+
 
 
 #### Resources related to disabling login on ubuntu
 
-* official install docs - <http://docs.phpmyadmin.net/en/latest/setup.html#linux-distributions>
+* official install docs - <http://docs.phpmyadmin.net/en/latest/setup.html>
+* heading/section related to `config.inc.php` - <http://docs.phpmyadmin.net/en/latest/setup.html#manually-creating-the-file>
