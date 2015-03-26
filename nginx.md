@@ -21,7 +21,7 @@ note most of the links here lead to the wiki docs which are obsoleted, and you t
 
 ## My recommended reading
 
-* the  "When Does Location Block Evaluation Jump to Other Locations?"  section of this article - <When Does Location Block Evaluation Jump to Other Locations?>
+* the  "When Does Location Block Evaluation Jump to Other Locations?"  section of this article - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
 *  Good DO article understanding fast cgi proxying in nginx - <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx> 
 
 *********
