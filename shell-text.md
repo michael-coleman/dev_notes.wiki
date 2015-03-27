@@ -87,6 +87,10 @@ newest (current / right now newest)
 --------------------
 ```
 
+**********
+
+## How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
+
 
 
 
