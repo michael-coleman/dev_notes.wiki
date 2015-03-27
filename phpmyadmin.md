@@ -33,7 +33,8 @@ This [modify phpmyadmin config on ubuntu guide](https://docs.oseems.com/general/
 
 /* Configure according to dbconfig-common if enabled */
 if (!empty($dbname)) {
-    /* Authentication type  - CHANGE ORIGINAL CONFIG TO  THIS */
+    /* Authentication type  - THIS NEEDS TO BE CHANGED AS PER BELOW */
+    // $cfg['Servers'][$i]['auth_type'] = 'cookie'; // original setting
     $cfg['Servers'][$i]['auth_type'] = 'config';
 
     if (!empty($dbport) || $dbserver != 'localhost') {
