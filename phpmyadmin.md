@@ -23,7 +23,8 @@ notes contained in comments of `/etc/phpmyadmin/config.inc.php`
 ```
 Note: also, this file seems ** to get read on every page load** - so no need to restart any servers after changes
 
-To disable  login make to following changes to `/etc/phpmyadmin/config.inc.php`
+To disable  login make to following changes to `/etc/phpmyadmin/config.inc.php` - noting the structure of the blocks - especially the fact the code needs to go in the `if (!empty($dbname)) { //.... }` block.  
+This [modify phpmyadmin config on ubuntu guide](https://docs.oseems.com/general/web/phpmyadmin/enable-login-without-password) mentions that sometimes - additional blocks need to be updated, for me the changes below were all that was required.
 
 ```
 <?php 
@@ -41,46 +42,15 @@ if (!empty($dbname)) {
 
         // ..............
 
-        // Mikes chages to disable login
+        // Mikes changes to disable login - need to add these lines - start
         $cfg['Servers'][$i]['user'] = 'root';
         $cfg['Servers'][$i]['password'] = '********';
+         // Mikes changes to disable login - end
 
-        // ..............
+        // more other stuff..............
 }
 
 ```
-
-
-
-```
-#!php
-
-<?php 
-
-// other global stuff .............
-
-/* Configure according to dbconfig-common if enabled */
-if (!empty($dbname)) {
-    /* Authentication type  - CHANGE ORIGINAL CONFIG TO  THIS */
-    $cfg['Servers'][$i]['auth_type'] = 'config';
-
-    if (!empty($dbport) || $dbserver != 'localhost') {
-        // ...........
-    }
-
-        // ..............
-
-        // Mikes chages to disable login
-        $cfg['Servers'][$i]['user'] = 'root';
-        $cfg['Servers'][$i]['password'] = '********';
-
-        // ..............
-}
-
-```
-
-
-
 
 
 
