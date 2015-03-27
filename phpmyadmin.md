@@ -13,9 +13,42 @@ from <http://docs.phpmyadmin.net/en/latest/config.html#config>
 
 > On Ubuntu phpmyadmin config file is located at `/etc/phpmyadmin/config.inc.php`
 
+notes contained in comments of `/etc/phpmyadmin/config.inc.php`
+```
+/**
+ * Debian local configuration file
+ *
+ * This file overrides the settings made by phpMyAdmin interactive setup
+ * utility.
+```
+Note: also, this file seems ** to get read on every page load** - so no need to restart any servers after changes
 
+To disable  login make to following changes to `/etc/phpmyadmin/config.inc.php`
 
+```
+<?php 
 
+// other global stuff .............
+
+/* Configure according to dbconfig-common if enabled */
+if (!empty($dbname)) {
+    /* Authentication type  - CHANGE ORIGINAL CONFIG TO  THIS */
+    $cfg['Servers'][$i]['auth_type'] = 'config';
+
+    if (!empty($dbport) || $dbserver != 'localhost') {
+        // ...........
+    }
+
+        // ..............
+
+        // Mikes chages to disable login
+        $cfg['Servers'][$i]['user'] = 'root';
+        $cfg['Servers'][$i]['password'] = '********';
+
+        // ..............
+}
+
+```
 
 #### Resources related to disabling login on ubuntu
 
