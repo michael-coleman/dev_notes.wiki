@@ -69,6 +69,7 @@
     * `sed` - no entries yet but they should go here
     * **Pagers**
     * `less`, `zless` - including using `zless` to view mulitple files
+    * How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
 
 *************
 ## Ubuntu (How to's etc)
