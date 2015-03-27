@@ -91,6 +91,8 @@ newest (current / right now newest)
 
 ## How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
 
-
-
+```
+find <directory/path> -name '*.php' | xargs wc --lines
+```
+this will `find` the files in the specified path/directory with the specified name, then take those filenames and then pass them to `xargs` which will call the program `wc` (word count) passing the file names as arguments
 
