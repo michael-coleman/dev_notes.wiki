@@ -29,7 +29,7 @@ This [modify phpmyadmin config on ubuntu guide](https://docs.oseems.com/general/
 ```
 <?php 
 
-// other global stuff .............
+// other existing global stuff .............
 
 /* Configure according to dbconfig-common if enabled */
 if (!empty($dbname)) {
@@ -37,10 +37,10 @@ if (!empty($dbname)) {
     $cfg['Servers'][$i]['auth_type'] = 'config';
 
     if (!empty($dbport) || $dbserver != 'localhost') {
-        // ...........
+        // existing stuff ...........
     }
 
-        // ..............
+        // existing stuff..............
 
         // Mikes changes to disable login - need to add these lines - start
         $cfg['Servers'][$i]['user'] = 'root';
