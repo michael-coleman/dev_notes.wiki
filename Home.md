@@ -18,9 +18,9 @@ Note: ideally this list is ordered alphabetically
     * `sed` - no entries yet but they should go here
     * **Pagers**
     * `less`, `zless` - including using `zless` to view mulitple files
-    * How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
-
-* [Bash](bash.md) - Bash resources, example code snippets etc
+    * How to count number of lines of code in a directory - using `find`, `xargs` and `wc`  
+.
+* [Bash scripting](bash-scripting.md) - Bash scripting resources, example code snippets etc
 
 **********
 
@@ -64,11 +64,6 @@ Note: ideally this list is ordered alphabetically
 
 * [security](security.md)
 
-*************
-## Ubuntu (How to's etc)
-
-* [Ubuntu](ubuntu.md)
-
 **************
 ## Server
 
@@ -80,6 +75,11 @@ Note: ideally this list is ordered alphabetically
 
 * [Vim](vim.md)
 * [Phpstorm](phpstorm.md)
+
+*************
+## Ubuntu (How to's etc)
+
+* [Ubuntu](ubuntu.md)
 
 ********
 
