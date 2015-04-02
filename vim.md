@@ -134,3 +134,8 @@ Good overall tut., covers things like
 Select all 
 `g` `g` `"` `+` `y` `G` - on keyboard is `g` , `g`, `shift + '`, `shift + =`, `y`, `shift + g`
 
+***********
+## Autocompletion (on local variables)
+
+`ctrl +x` then `ctrl + p`
+
