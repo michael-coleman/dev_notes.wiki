@@ -17,7 +17,7 @@ Note: ideally this list is ordered alphabetically
     * `awk` - no entries yet but they should go here
     * `sed` - no entries yet but they should go here
     * **Pagers**
-    * `less`, `zless` - including using `zless` to view mulitple files
+    * `less`, `zless` - including using `zless` to view mulitple log files in a single screen
     * How to count number of lines of code in a directory - using `find`, `xargs` and `wc`  
 .
 * [Bash scripting](bash-scripting.md) - Bash scripting resources, example code snippets etc
