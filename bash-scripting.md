@@ -1,4 +1,4 @@
-[Back to home](home.md)
+[Back to home](Home.md)
 
 # Bash Scripting
 
