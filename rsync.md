@@ -64,7 +64,9 @@ See man page for more details
 
 ***********
 
-## Using rsync to synch files from a remote server (from tutorial - I havent tried this yet)
+## Usage examples
+
+#### Using rsync to synch files from a remote server (from tutorial - I havent tried this yet)
 
 
 To try rsync out create a new directory where you’d like to store your backup files and pump in the following:
