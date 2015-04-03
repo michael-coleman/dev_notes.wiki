@@ -5,4 +5,5 @@
 ************
 ## For loops
 
-Good example list - <http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-7.html>
+Good example introduction to for loops - <http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-7.html>
+Good video tut of examples - <https://www.youtube.com/watch?v=_8E4xpgAKv8>
