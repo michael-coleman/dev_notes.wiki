@@ -2,9 +2,11 @@
 
 # rsync
 
+* rsync official website - <http://rsync.samba.org/>
+
 ### Introduction - what is rsync - how and where would you use it?
 as the name r**sync** implies, its a synchroniser, i.e. its able to analyse and compare the remote folder/files against the local - then copy over **only** the difference - including *deleting* files on the remote folder if they were deleted on the local.  
-In the case of a one off file transfer its extra complexity would likely make rsync a poor choice, and for development projects GIT already has this incremental changes only ability - when transferring over a network.  
+
 Where rsync may be useful is in the context of **scheduled, automated backups from a remote server**.   
 as per this tutorial:
 
