@@ -5,7 +5,7 @@
 *************
 ## Multiline editing - `-- VISUAL BLOCK --` mode
  
-`ctrl + v` then `shift + i` to enter "special enter mode"
+`ctrl + v` then `shift + i` to enter "special --INSERT-- mode"
 * <http://vimcasts.org/episodes/selecting-columns-with-visual-block-mode/>
 
 *************
