@@ -6,7 +6,7 @@ Note: ideally this list is ordered alphabetically
 ## Bash utilities and scripting
 
 * [General Shell Tools / commands](shell-tools.md) - including
-    * `rsync`
+    * [rsync](rsync.md) 
     * `nmap`
     * `netstat`
     * `find`  
