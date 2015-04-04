@@ -22,7 +22,8 @@ In your jail.conf  (usually in /etc/fail2ban/) add
  filter = apache-post
  action = iptables[name=httpd, port=80, protocol=tcp]
  sendmail-whois[name=post_block, dest=yourmail@example.com]
- logpath = /var/log/httpd/access_log
+# log path needs to be configured for apache on Ubuntu
+ logpath = /var/log/apache2/access.log
  findtime = 10
  bantime = 183600
  maxretry = 10
