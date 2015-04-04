@@ -67,8 +67,7 @@ Note: ideally this list is ordered alphabetically
 **************
 ## Server
 
-* [Checklist for new server "base" builds](server-checklist.md) - Considerations and to do list of items when building a new server
-* [LAMP install](lamp-install.md) - the apache, mysql php installs
+* [Server Administration](server.md) - General administration of the server **core** components, e.g. networking, webserver, PHP, MySQL, BASH scripting etc, even Ubuntu will likely still have their own sections/pages)
 
 ************
 ## Text editors / IDE's
