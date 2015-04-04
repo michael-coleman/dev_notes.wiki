@@ -159,19 +159,7 @@ sudo apt-get update
 
 By default logrotate for apache will create a new log file every week - for a busier server this is probably ok, but on a smaller server it can mean more files to have to deal with
 
-you can update settings in
-
-* Main/global logrotate settings - `/etc/logrotate`
-* apache logrotate config - `/etc/logrotate.d/apache`
-
-possible settings
-
-```
-monthly
-size 1000k
-```
-logrotate will give priority to file size, and, in this case - if file size is reached before month is up - log rotate will fire.  
-To me this makes more sense as basically the log file sizes will be consistent even if the traffic is not -e.g. if the site is taken offline logrotate wont keep generating empty log files each week as is the default config.
+See [server core admin page](server.md) (current location of logrotate docs) - for more details
 
 ****************
 ### *take a Digital Ocean snapshot**
