@@ -5,6 +5,9 @@
 ***************
 ## add-apache-post-flood-rule
 
+**Note: I suspect this POST flood rule probably isnt what Im after - from my research POST flood attacks seem to have an intention similar to DOS/DDOS attacks, i.e. overwhelm the server as opposed to intrusion**
+I suspect the standard apache "jail", defined in `/etc/fail2ban/jail.conf[local]`  - using the filter `[apache-auth]` is a better fit for  my authentication issues. 
+
 * <http://admintweets.com/fail2ban-add-apache-post-flood-rule/>
 
 from author
