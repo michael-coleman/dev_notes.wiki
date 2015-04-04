@@ -24,6 +24,7 @@
     * how PHP extensions are configured in Ubuntu
 
 *******
+## PECL
 
 * [PECL](pecl.md) - PHP Extension Community Library
 
