@@ -40,10 +40,10 @@ egrep -nR 'location|server' nginx/
 ## Awk
 
 unzip file "on the fly" so it can be passed into a program that cant deal with compression
-(command shows the 3 column of text from <file>)
+(command shows the 3rd, 5th, 13th column of text from <file>)
 Note: doesnt seem to work if `gzip` used instead of `gunzip`
 ```
-sudo gunzip -c access.log.14.gz | awk '{print $3}'
+sudo gunzip -c access.log.14.gz | awk '{print $3, $5, $13}'
 
 ```
 
