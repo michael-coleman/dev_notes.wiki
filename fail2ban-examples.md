@@ -2,10 +2,17 @@
 
 # Examples / Specific fail2ban how tos
 
+**************
+
+# General Apache specific how to 
+
+* Good article **Importantly it contains instructions on how to enable standard apache jail** <http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban>
+
+
 ***************
 ## add-apache-post-flood-rule
 
-**Note: I suspect this POST flood rule probably isnt what Im after - from my research POST flood attacks seem to have an intention similar to DOS/DDOS attacks, i.e. overwhelm the server as opposed to intrusion**
+**Note: I suspect this POST flood rule probably isnt what Im after - from my research POST flood attacks seem to have an intention similar to DOS/DDOS attacks, i.e. overwhelm the server as opposed to intrusion**  
 I suspect the standard apache "jail", defined in `/etc/fail2ban/jail.conf[local]`  - using the filter `[apache-auth]` is a better fit for  my authentication issues. 
 
 * <http://admintweets.com/fail2ban-add-apache-post-flood-rule/>
@@ -58,14 +65,5 @@ And add new filter apache-post.conf in filter.d directory
 
 ```
 Then  /etc/init.d/fail2ban restart and you are ready to go.
-
-
-
-**************
-
-# General Apache specific how to 
-
-* <http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban>
-
 
 
