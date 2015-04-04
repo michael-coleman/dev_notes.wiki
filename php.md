@@ -1,6 +1,12 @@
 [Back to home](Home.md)
 
-#  Everything PHP - installation, programming , debugging and troubleshooting
+#  Everything PHP
+
+**********
+## PHP resources
+
+* <php.net>
+* **Excellent** Online Book  "practical PHP" - <http://www.tuxradar.com/practicalphp>
 
 ********
 ## Extending PHP - concepts and overviews
@@ -78,7 +84,3 @@ configuring `php5-fpm` to listen on `127.0.0.1` (by default ubuntu not setup for
 
 * <http://stackoverflow.com/questions/13777017/using-php5-fpm-and-nginx-in-a-debian-machine>
 
-**********
-## PHP resources
-
-* Online Book  "practical PHP" - <http://www.tuxradar.com/practicalphp>
