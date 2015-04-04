@@ -14,7 +14,7 @@ Note: ideally this list is ordered alphabetically
 
 * [Shell text manipulators](shell-text.md) - including
     * `grep` , `egrep`
-    * `awk` - no entries yet but they should go here
+    * `awk`
     * `sed` - no entries yet but they should go here
     * **Pagers**
     * `less`, `zless` - including using `zless` to view mulitple log files in a single screen
