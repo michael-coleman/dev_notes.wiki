@@ -7,7 +7,7 @@
 
 * <http://php.net>
 * **Excellent** Online Book  "practical PHP" - <http://www.tuxradar.com/practicalphp>  
-Note on "practical PHP's" - not so obvious - navigation
+Note on "practical PHP's" - not so obvious and badly labelled - navigation
 I would describe the "online book" to be categorised into
     * **Sections** - viewable from the top level table of contents, e.g. *9. Databases* and *10. Cookies and Sessions*
     * **chapter groups**  - e.g. *9. Databases -> 1. Introduction*
