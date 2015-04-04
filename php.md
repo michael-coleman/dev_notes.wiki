@@ -13,8 +13,8 @@ I would describe the "online book" to be categorised into
     * **chapter groups**  - e.g. *9. Databases -> 1. Introduction*
     * **Chapters** - **WHICH ARE BASICALLY A SINGLE WEBPAGE**  e.g.  *9. Databases -> 1. Introduction -> 9. Referential integrity*  
 
-Note, the URL structure basically reflects this categorisation e.g.  *9. Databases -> 1. Introduction -> 9. Referential integrity* would be shown at the URL <http://tuxradar.com/practicalphp/9/1/9>
-the navigations links `<< previous chapter` and `next chapter >>` are a little like php.net's navigation in that repeatedly clicking the navigation links will recursively cycle down   
+**URL structure** basically reflects this categorisation e.g.  *9. Databases -> 1. Introduction -> 9. Referential integrity* would be shown at the URL <http://tuxradar.com/practicalphp/9/1/9>  
+**navigations links** `<< previous chapter` and `next chapter >>` are a little like php.net's navigation in that repeatedly clicking the navigation links will recursively cycle down and iterate through the sections, chapter groups then chapters (single pages), such that every web page will be visited 
 
 ********
 ## Extending PHP - concepts and overviews
