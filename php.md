@@ -66,7 +66,7 @@ installation intructions for PECL packages - <http://php.net/manual/en/install.p
 
 
 *************
-## **PHP extensions**
+## **PHP Process managers**
 
 #### php5-fpm
 
