@@ -8,6 +8,11 @@
 * <http://xdebug.org/docs/>
 * <http://xdebug.org/docs/remote>
 
+**********
+## Diagram of Xdbug in action
+
+![](http://xdebug.org/images/docs/dbgp-setup.gif)
+
 **************
 Note: on "zend_extension" issue.  
 When you install xdebug from command line, you will likely get a message along the lines: 
