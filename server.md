@@ -13,8 +13,15 @@
 you can update settings in
 
 * Main/global logrotate settings - `/etc/logrotate.conf`
-* Program specific settings,  `/etc/logrotate.d/`
-    * e.g. apache logrotate config - `/etc/logrotate.d/apache`
+* Program specific settings (which override global/system conf) in folder:  `/etc/logrotate.d/` e.g.
+    * `/etc/logrotate.d/apache` - apache logrotate config 
+    * `/etc/logrotate.d/rsyslog` - **This contains the /var/log/syslog (main system log file)** logrotate config 
+        * (The fact it has the same name as rsyslog application seems to be coincidence as that is the config that comes with default Ubuntu install)
+        * This config seems to contain log rotate for quite a few other application log files like
+            * `/var/log/auth.log` (ssh service)
+            * `/var/log/kern`
+            * `/var/log/debug`
+            * `/var/log/mail`
 
 possible settings
 
