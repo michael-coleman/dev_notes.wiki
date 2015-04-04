@@ -6,7 +6,15 @@
 ## PHP resources
 
 * <http://php.net>
-* **Excellent** Online Book  "practical PHP" - <http://www.tuxradar.com/practicalphp>
+* **Excellent** Online Book  "practical PHP" - <http://www.tuxradar.com/practicalphp>  
+Note on "practical PHP's" - not so obvious - navigation
+I would describe the "online book" to be categorised into
+    * Sections - viewable from the top level table of contents, e.g. *9. Cookies and Sessions* and *10. Databases*
+    * chapter groups  - e.g. *10. Databases -> 1. Introduction*
+    * Chapters **WHICH ARE BASICALLY A SINGLE WEBPAGE**  
+e.g.  *10. Databases -> 1. Introduction -> 9. Referential integrity*
+
+the navigations links `<< previous chapter` and `next chapter >>` are a little like php.net's navigation in that repeatedly clicking the navigation links will recursively cycle down   
 
 ********
 ## Extending PHP - concepts and overviews
