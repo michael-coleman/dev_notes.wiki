@@ -6,7 +6,12 @@
 
 # General Apache specific how to 
 
-* Good article **Importantly it contains instructions on how to enable standard apache jail** <http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban>
+* Good article - <http://linuxaria.com/howto/how-to-protect-apache-with-fail2ban>  
+**Importantly it contains instructions pretty much on the exact items I want to get sorted** i.e.
+
+* enable standard apache jail `[apache]`
+* enable [apache-noscript]
+* enable [phpmyadmin] - although this isnt in `/etc/fail2ban/fail2ban.conf[.local]` or `/etc/fail2ban/filter.d` so I suspect its a custom filter written?
 
 
 ***************
