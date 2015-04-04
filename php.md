@@ -23,7 +23,7 @@ I would describe the "online book" to be categorised into
 
 *********
 
-## **Installing,  configuring managing extensions , troubleshooting PHP installs**
+## Installing,  configuring managing extensions , troubleshooting PHP installs
 
 * [PHP Installing,  configuring managing extensions , troubleshooting PHP installs](php-installation.md)
     * **GENERALLY USEFUL** commands to tell how php is configured e.g. `$ php --ini`  
@@ -38,13 +38,14 @@ I would describe the "online book" to be categorised into
 
 ***********
 
-## **Display PHP Errors**  (for use in development environment only)
+## Display PHP Errors
+(for use in development environment only)
 
 * [Display Errors in PHP to screen](php-errors.md) - Display PHP Errors to screen
 
 ************
 
-## **Debugging PHP scripts and applications - (Xdebug)**
+## Debugging PHP scripts and applications - (Xdebug)
 
 * [xdebug introduction and installation](xdebug-setup.md) - install xdebug package on Ubuntu, load xdebug module into PHP with the correct configuration settings.
 * [Setting up Debugging with Phpstorm](phpstorm-debugging.md) - How to's, SETTING UP standard and remote Debugging with phpstorm
@@ -52,7 +53,7 @@ I would describe the "online book" to be categorised into
 * [xdebug-remote-debugging - Of physically remote machines](xdebug-remote-debugging.md)
 
 *************
-## **PEAR**
+## PEAR
 
 * basic concepts of PEAR - <https://www.youtube.com/watch?v=ywuR6k6s-18>
 * basic install and usage intro - <https://www.youtube.com/watch?v=dKO4MfOpDVs>
@@ -61,7 +62,7 @@ I would describe the "online book" to be categorised into
 
 
 *************
-## **PHP Process managers**
+## PHP Process managers
 
 #### php5-fpm
 
