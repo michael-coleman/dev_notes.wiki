@@ -9,11 +9,11 @@
 * **Excellent** Online Book  "practical PHP" - <http://www.tuxradar.com/practicalphp>  
 Note on "practical PHP's" - not so obvious - navigation
 I would describe the "online book" to be categorised into
-    * Sections - viewable from the top level table of contents, e.g. *9. Cookies and Sessions* and *10. Databases*
-    * chapter groups  - e.g. *10. Databases -> 1. Introduction*
-    * Chapters **WHICH ARE BASICALLY A SINGLE WEBPAGE**  
-e.g.  *10. Databases -> 1. Introduction -> 9. Referential integrity*
-
+    * **Sections** - viewable from the top level table of contents, e.g. *9. Databases* and *10. Cookies and Sessions*
+    * **chapter groups**  - e.g. *9. Databases -> 1. Introduction*
+    * **Chapters** - **WHICH ARE BASICALLY A SINGLE WEBPAGE**  
+e.g.  *9. Databases -> 1. Introduction -> 9. Referential integrity*
+Note, the URL structure basically reflects this categorisation e.g.  *9. Databases -> 1. Introduction -> 9. Referential integrity* would be shown at the URL <http://tuxradar.com/practicalphp/9/1/9>
 the navigations links `<< previous chapter` and `next chapter >>` are a little like php.net's navigation in that repeatedly clicking the navigation links will recursively cycle down   
 
 ********
