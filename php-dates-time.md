@@ -48,17 +48,6 @@ From <http://php.net/manual/en/intro.datetime.php>
 > The date and time information is internally stored as a 64-bit number so all conceivably useful dates (including  
 > negative years) are supported. The range is from about 292 billion years in the past to the same in the future.
 
-************
-
-#### Introductory tutorials datetime
-
-
-Provides basic intro to:  
-    * `date()` function - note date function seems to 
-    * 
-
-* 
-
 ***********
 ## Timezones  and locale
 
