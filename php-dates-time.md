@@ -1,7 +1,7 @@
 [Back to home](Home.md) | [Back to PHP](php.md)
 
-# Dealing with Dates and Time in PHP
-
+# Dealing with Dates and Time in PHP - including timezone and locale info
+ 
 **********
 ## Documentation Learning material
 
