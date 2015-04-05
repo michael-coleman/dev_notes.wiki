@@ -3,7 +3,7 @@
 #  Everything PHP
 
 **********
-## PHP resources
+## PHP learning and reference resources
 
 * <http://php.net>
 * **Excellent** Online Book  "practical PHP" - <http://www.tuxradar.com/practicalphp>  
@@ -16,6 +16,7 @@ I would describe the "online book" to be categorised into
     * **URL structure** basically reflects this categorisation e.g.  *9. Databases -> 1. Introduction -> 9. Referential integrity* would be shown at the URL <http://tuxradar.com/practicalphp/9/1/9>  
 .
     * **navigations links** `<< previous chapter` and `next chapter >>` are a little like php.net's navigation in that repeatedly clicking the navigation links will recursively cycle down and iterate through the sections, chapter groups then chapters (single pages), such that every web page will be visited 
+* Also see chrome book marks for resources
 
 ********
 ## Extending PHP - concepts and overviews
