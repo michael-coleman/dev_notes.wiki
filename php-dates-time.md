@@ -18,15 +18,24 @@ Here are some particular useful items
 (Date Time chapters are within the **functions** section)  
 Notably this covers the basic PHP time / date functions  
 .  
-return Unix timestamp - <http://php.net/manual/en/function.time.php>
+return Unix timestamp
+
+* <http://php.net/manual/en/function.time.php>
+* <http://www.tuxradar.com/practicalphp/4/5/1>
 ```
 int time ( void )
 ```
-Converting from a (human readable) string to Unix epoch time - <http://php.net/manual/en/function.strtotime.php>
+Converting from a (human readable) string to Unix epoch time 
+
+* <http://php.net/manual/en/function.strtotime.php>
+* <http://www.tuxradar.com/practicalphp/4/5/2>
 ```
 int strtotime ( string $time [, int $now = time() ] )
 ```
-Converting to a (Human readable string) - <http://php.net/manual/en/function.date.php>
+Converting to a (Human readable string)
+
+* <http://php.net/manual/en/function.date.php>
+* <http://www.tuxradar.com/practicalphp/4/5/3>
 ```
 string date ( string $format [, int $timestamp = time() ] )
 ```
