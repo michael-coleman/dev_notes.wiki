@@ -43,7 +43,7 @@ string date ( string $format [, int $timestamp = time() ] )
 
 From <http://php.net/manual/en/intro.datetime.php>
 
-> These functions allow you to get the date and time from the server where your PHP scripts are running.  
+> These functions allow you to get the date and time **from the server where your PHP scripts are running**.  
 > You can use these functions to format the date and time in many different ways.  
 > The date and time information is internally stored as a 64-bit number so all conceivably useful dates (including  
 > negative years) are supported. The range is from about 292 billion years in the past to the same in the future.
