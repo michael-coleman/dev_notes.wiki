@@ -2,20 +2,10 @@
 
 # Dealing with Dates and Time in PHP - including timezone and locale info
 
-*******
-
-
-
-
 **********
 ## Date time
 
-#### php.net API reference - datetime
-<http://php.net/manual/en/book.datetime.php>  
-Obviously this is the main API reference guide (even though it's light on concept /begginer introductory material)  
-Here are some particular useful items
-
-* List of timezones supported by PHP - <http://php.net/manual/en/timezones.php>  
+* php.net API reference - datetime - <http://php.net/manual/en/book.datetime.php>  
 
 #### Tux radar Practical PHP - Date time section
 
@@ -70,7 +60,9 @@ Provides basic intro to:
 * 
 
 ***********
-## Dealing with Timezones  and locale in PHP
+## Timezones  and locale
+
+* List of timezones supported by PHP - <http://php.net/manual/en/timezones.php>  
 
 #### Question: What is the relationship between Date Time and Locale - what has precedence?
 e.g. I know from Simple Invoices that when I change the following settings in `/config/config.php`
