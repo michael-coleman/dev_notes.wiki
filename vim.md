@@ -2,6 +2,16 @@
 
 # Vim
 
+*********
+## Vim learning and reference materials
+
+#### Vim tutor
+to launch type `vimtutor` into BASH
+
+#### Vim help files
+Still need to work out how to use !
+
+
 *************
 ## Multiline editing - `-- VISUAL BLOCK --` mode
  
