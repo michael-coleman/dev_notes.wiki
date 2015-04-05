@@ -3,7 +3,7 @@
 # Dealing with Dates and Time in PHP - including timezone and locale info
 
 **********
-## Datea and time
+## Dates and time
 
 * php.net API reference - datetime - <http://php.net/manual/en/book.datetime.php>  
 
