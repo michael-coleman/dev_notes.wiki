@@ -82,7 +82,7 @@ configuring `php5-fpm` to listen on `127.0.0.1` (by default ubuntu not setup for
 * introduction to CURL - <http://www.tuxradar.com/practicalphp/15/10/0>
 
 ***********
-## Dealing with Dates and Time in PHP
+## Dealing with Dates and Time in PHP - including timezone and locale info
 
 * [php-dates-time](php-dates-time.md) - Currently also includes **locale** and **timezone** info
 
