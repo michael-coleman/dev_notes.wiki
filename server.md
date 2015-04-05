@@ -9,6 +9,10 @@
 * [LAMP install](lamp-install.md) - the apache, mysql php installs
 
 ***********
-## Server programs / systems / services
+## Server programs / sub-systems / services
 
 * [logrotate](logrotate.md) 
+
+**********
+## Scaling
+
