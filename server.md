@@ -16,3 +16,4 @@
 **********
 ## Scaling
 
+*  Good DO article understanding fast cgi proxying in nginx - <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx> 
