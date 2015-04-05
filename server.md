@@ -23,4 +23,4 @@ Includes
     * Buffering
     * Caching
 *   understanding fast cgi proxying in nginx (not 100% sure if this is useful/relevant to topic of scaling - can be removed if not) - <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx>
-* DO tutorials tagged "scaling" - <https://www.digitalocean.com/community/tags/scaling?type=tutorials>
+* List of DO tutorials tagged "scaling" - <https://www.digitalocean.com/community/tags/scaling?type=tutorials>
