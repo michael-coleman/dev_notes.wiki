@@ -81,8 +81,14 @@ set laststatus=2
 ```
 
 *********
-## vim plugin's
+# vim plugin's
 
+## How to generally install vim plugins
+i.e. how the plugins vim interaction and install process works
+
+Note: the "nginx config file highlighting"  plugin guide below could be used as a general how to guide, however I couldn't work out exactly how the plugins vim interaction and install process works, so this is a section that still needs to be filled out
+
+## Specific plugin how to install guide
 * nginx config file highlighting - <http://zduck.com/2012/syntax-highlighting-for-nginx-in-vim/>
 Note: need to change the following from the tutorial (to allow the plugin to pickup on all files and subdirectories)
 File: `~/.vim/filetype.vim`
