@@ -122,13 +122,15 @@ Good overall tut., covers things like
 *********
 ## moving around
 
-#### Move cursor to last line of file in vim  
-`<ESC>G` - which translates to `ESC` then `Shift+g` on  keyboard layout (`$` or `shift +4` is end of line - but simply using the "end" key on keyboard is easier)
+Move cursor to last line of file in vim  
+`<ESC>G` - which translates to `ESC` then `Shift+g` on  keyboard layout
 
 #### Move cursor back to first line
 
 `gg`
 
+#### Move to end of Line 
+`$` or `shift +4` is end of line - but simply using the "end" key on keyboard is easier
  
 **********
 ## Cuting, Copying and pasting
@@ -140,4 +142,11 @@ Select all
 ## Autocompletion (on local variables)
 
 `ctrl +x` then `ctrl + p`
+
+*********
+## Search and Replace
+
+As per this tutorial - <https://youtu.be/FqphRxOPuF8?t=1m53s>
+
+
 
