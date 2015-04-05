@@ -61,7 +61,7 @@ e.g. I know from Simple Invoices that when I change the following settings in `/
 *******
 ## Timezones - usage
 
-NOTE: If no timezone is specified in PHP, I believe PHP will fall back to whatever has been assigned on the server.  
+NOTE: If no timezone is specified in PHP, I believe PHP will fall back to **the configuration of the server itself**.  
 Otherwise, I believe there are 2 ways you can set timezone in PHP 
 
 1. uncomment (by default its commented and unassigned) and assign value to `date.timezone` parameter in `php.ini` file. 
