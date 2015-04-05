@@ -5,12 +5,31 @@
 **********
 ## Documentation Learning material
 
-* Official Docs , PHP API reference - <http://php.net/manual/en/book.datetime.php> - Obviously this is the main API reference guide (even though it's light on concept /begginer introductory material)  
+#### Official Docs , PHP API reference 
+<http://php.net/manual/en/book.datetime.php>  
+Obviously this is the main API reference guide (even though it's light on concept /begginer introductory material)  
 Here are some particular useful items
-    * List of timezones supported by PHP - <http://php.net/manual/en/timezones.php>  
-.
-* Tux radar Practical PHP - <http://www.tuxradar.com/practicalphp/4/5/0>  
-(Date Time chapters are within the **functions** section)
+
+* List of timezones supported by PHP - <http://php.net/manual/en/timezones.php>  
+
+#### Tux radar Practical PHP - Date time section
+
+<http://www.tuxradar.com/practicalphp/4/5/0>  
+(Date Time chapters are within the **functions** section)  
+Notably this covers the basic PHP time / date functions
+
+return Unix timestamp - <http://php.net/manual/en/function.time.php>
+```
+int time ( void )
+```
+Converting from a (human readable) string to Unix epoch time - <http://php.net/manual/en/function.strtotime.php>
+```
+int strtotime ( string $time [, int $now = time() ] )
+```
+Converting to a (Human readable string)
+```
+string date ( string $format [, int $timestamp = time() ] )
+```
 
 *************
 
