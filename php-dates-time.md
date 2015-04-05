@@ -10,8 +10,8 @@
 #### Tux radar Practical PHP - Date time section
 
 <http://www.tuxradar.com/practicalphp/4/5/0>  
-(Date Time chapters are within the **functions** section)  
-Notably this covers the basic PHP time / date functions  
+(Date Time chapters are within the **functions** section) , notably this covers the below basic PHP time / date functions  
+(and others not mentioned below)  
 .  
 return Unix timestamp
 
