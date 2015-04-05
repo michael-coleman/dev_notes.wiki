@@ -84,7 +84,7 @@ configuring `php5-fpm` to listen on `127.0.0.1` (by default ubuntu not setup for
 ***********
 ## Dealing with Dates and Time in PHP
 
-* [php-dates-time](php-dates-time.md) - Currently also includes locale and timezone info
+* [php-dates-time](php-dates-time.md) - Currently also includes **locale** and **timezone** info
 
 ***********
 ## Running PHP from the command line
