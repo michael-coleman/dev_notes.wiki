@@ -1,12 +1,15 @@
 [Back to home](Home.md) | [Back to PHP](php.md)
 
-## Dealing with Dates and Time in PHP
+# Dealing with Dates and Time in PHP
 
 **********
+## Documentation Learning material
 
 * Official Docs , PHP API reference - <http://php.net/manual/en/book.datetime.php>
 * Tux radar Practical PHP - <http://www.tuxradar.com/practicalphp/4/5/0>  
 (Date Time chapters are within the **functions** section)
+
+*************
 
 ### Date time Concepts overview
 
@@ -18,6 +21,8 @@ e.g. I know from Simple Invoices that when I change the following settings in `/
 
 * `local.locale = en_GB` or `en_NZ` or whatever - this doesn't change anything when it comes to, smarty->now() function  anyway.  
 * `phpSettings.date.timezone = Europe/London` to `Pacific/Auckland` - YES definitely changes the smarty->now() function
+
+************
 
 #### Introductory tutorials
 
