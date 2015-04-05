@@ -16,8 +16,8 @@ Here are some particular useful items
 
 <http://www.tuxradar.com/practicalphp/4/5/0>  
 (Date Time chapters are within the **functions** section)  
-Notably this covers the basic PHP time / date functions
-
+Notably this covers the basic PHP time / date functions  
+.  
 return Unix timestamp - <http://php.net/manual/en/function.time.php>
 ```
 int time ( void )
@@ -26,7 +26,7 @@ Converting from a (human readable) string to Unix epoch time - <http://php.net/m
 ```
 int strtotime ( string $time [, int $now = time() ] )
 ```
-Converting to a (Human readable string)
+Converting to a (Human readable string) - <http://php.net/manual/en/function.date.php>
 ```
 string date ( string $format [, int $timestamp = time() ] )
 ```
