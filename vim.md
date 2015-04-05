@@ -152,8 +152,8 @@ Select all
 *********
 ## Search and Replace
 
-As per this tutorial - <https://youtu.be/FqphRxOPuF8?t=1m53s> (forwarded to relevant section)
-note:
+As per this tutorial - <https://youtu.be/FqphRxOPuF8?t=1m53s> (forwarded to relevant section)  
+note: vim search and replace uses **regular expressions**
 
 * `s` substitute
 * `%` means "applies to the whole file" (I think)
