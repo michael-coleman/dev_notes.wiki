@@ -16,10 +16,11 @@
 **********
 ## Scaling
 
-* Conceptual introduction into scaling concepts - <https://www.digitalocean.com/community/tutorials/understanding-nginx-http-proxying-load-balancing-buffering-and-caching>  
+* Conceptual introduction into scaling concepts (in the context of nginx) - <https://www.digitalocean.com/community/tutorials/understanding-nginx-http-proxying-load-balancing-buffering-and-caching>  
 Includes
     * HTTP proxying
     * Load balancing
     * Buffering
     * Caching
-*  Good DO article understanding fast cgi proxying in nginx - <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx> 
+*   understanding fast cgi proxying in nginx (not 100% sure if this is useful/relevant to topic of scaling - can be removed if not) - <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx>
+* DO tutorials tagged "scaling" - <https://www.digitalocean.com/community/tags/scaling?type=tutorials>
