@@ -152,7 +152,16 @@ Select all
 *********
 ## Search and Replace
 
-As per this tutorial - <https://youtu.be/FqphRxOPuF8?t=1m53s>
+As per this tutorial - <https://youtu.be/FqphRxOPuF8?t=1m53s> (forwarded to relevant section)
+note:
+
+* `s` substitute
+* `%` means "applies to the whole file" (I think)
+* `g` global - check all instances - as per normal regular expression
+* `c` check/confirm that you do want to perform replace
+```
+:%s/<string-to-find>/<string-to-replace-with>/gc
+```
 
 
 
