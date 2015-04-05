@@ -84,27 +84,7 @@ configuring `php5-fpm` to listen on `127.0.0.1` (by default ubuntu not setup for
 ***********
 ## Dealing with Dates and Time in PHP
 
-* Official Docs , PHP API reference - <http://php.net/manual/en/book.datetime.php>
-* Tux radar Practical PHP - <http://www.tuxradar.com/practicalphp/4/5/0>  
-(Date Time chapters are within the **functions** section)
+* [php-dates-time](php-dates-time.md) - Currently locale info would go in here also
 
-### Date time Concepts overview
 
-#### Question: Where does PHP get its time from?
-And therefore how do I change the default
-
-#### What is the relationship between Date Time and Locale - what has precedence?
-e.g. I know from Simple Invoices that when I change the following settings in `/config/config.php`
-
-* `local.locale = en_GB` or `en_NZ` or whatever - this doesn't change anything when it comes to, smarty->now() function  anyway.  
-* `phpSettings.date.timezone = Europe/London` to `Pacific/Auckland` - YES definitely changes the smarty->now() function
-
-#### Introductory tutorials
-
-* How to tutorial - PHP Timezone Function - Display time of a different country - <https://www.youtube.com/watch?v=f36ISX0YITs>  
-Provides basic intro to:  
-    * `date()` function - note date function seems to 
-    * 
-
-* 
 
