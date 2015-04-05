@@ -81,7 +81,7 @@ configuring `php5-fpm` to listen on `127.0.0.1` (by default ubuntu not setup for
 
 * introduction to CURL - <http://www.tuxradar.com/practicalphp/15/10/0>
 * php.net - <http://php.net/manual/en/book.curl.php>
-* curl website - <http://curl.haxx.se/>
+* curl website - **Important - READ THIS** info on PHP binding and relationship between curl PHP developers (i.e. php.net main website for PHP version of curl) - <http://curl.haxx.se/libcurl/php/>
 
 ***********
 ## Dealing with Dates and Time in PHP - including timezone and locale info
