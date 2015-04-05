@@ -5,7 +5,10 @@
 **********
 ## Documentation Learning material
 
-* Official Docs , PHP API reference - <http://php.net/manual/en/book.datetime.php>
+* Official Docs , PHP API reference - <http://php.net/manual/en/book.datetime.php> - Obviously this is the main API reference guide (even though it's light on concept /begginer introductory material)  
+Here are some particular useful items
+    * List of timezones supported by PHP - <http://php.net/manual/en/timezones.php>  
+.
 * Tux radar Practical PHP - <http://www.tuxradar.com/practicalphp/4/5/0>  
 (Date Time chapters are within the **functions** section)
 
@@ -13,8 +16,15 @@
 
 ### Date time Concepts overview
 
-#### Question: Where does PHP get its time from?
-And therefore how do I change the default?
+**Question:** Where does PHP source the 'root' time from?
+
+From <http://php.net/manual/en/intro.datetime.php>
+
+> These functions allow you to get the date and time from the server where your PHP scripts are running.  
+> You can use these functions to format the date and time in many different ways.  
+> The date and time information is internally stored as a 64-bit number so all conceivably useful dates (including  
+> negative years) are supported. The range is from about 292 billion years in the past to the same in the future.
+
 
 #### What is the relationship between Date Time and Locale - what has precedence?
 e.g. I know from Simple Invoices that when I change the following settings in `/config/config.php`
