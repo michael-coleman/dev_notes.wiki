@@ -52,10 +52,7 @@ From <http://php.net/manual/en/intro.datetime.php>
 # Timezones  and locale
 
 ## Conceptual overview
-
- 
-
-#### Question: What is the relationship between Date Time and Locale - what has precedence?
+**Question**: What is the relationship between Date Time and Locale - what has precedence?
 e.g. I know from Simple Invoices that when I change the following settings in `/config/config.php`
 
 * `local.locale = en_GB` or `en_NZ` or whatever - this doesn't change anything when it comes to, smarty->now() function  anyway.  
@@ -63,7 +60,9 @@ e.g. I know from Simple Invoices that when I change the following settings in `/
 
 *******
 ## Timezones - usage
-I believe there are 2 ways you can set timezone in PHP 
+
+NOTE: If no timezone is specified in PHP, I believe PHP will fall back to whatever has been assigned on the server.  
+Otherwise, I believe there are 2 ways you can set timezone in PHP 
 
 1. uncomment (by default its commented and unassigned) and assign value to `date.timezone` parameter in `php.ini` file. 
 2. `date_default_timezone_set()` function (tutorial below) - <http://php.net/manual/en/function.date-default-timezone-set.php>  
@@ -86,5 +85,4 @@ Covers
 ```
 bool date_default_timezone_set ( string $timezone_identifier )
 ```
-
 
