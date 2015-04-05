@@ -62,5 +62,14 @@ e.g. I know from Simple Invoices that when I change the following settings in `/
 ********
 ## Timezone tutorials 
 
-* How to tutorial - PHP Timezone Function - Display time of a different country - <https://www.youtube.com/watch?v=f36ISX0YITs>  
+#### How to tutorial - PHP Timezone Function - Display time of a different country 
+<https://www.youtube.com/watch?v=f36ISX0YITs>  
+Covers  
+
+* function#date_default_timezone_set - <http://php.net/manual/en/function.date-default-timezone-set.php>
+
+```
+bool date_default_timezone_set ( string $timezone_identifier )
+```
+
 
