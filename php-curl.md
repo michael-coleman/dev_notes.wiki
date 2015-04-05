@@ -2,9 +2,9 @@
 
 # Curl 
 
-
-
-
+* introduction to CURL - <http://www.tuxradar.com/practicalphp/15/10/0>
+* php.net - <http://php.net/manual/en/book.curl.php>
+* curl website - **Important - READ THIS** info on PHP binding and relationship between curl PHP developers (i.e. php.net main website for PHP version of curl) - <http://curl.haxx.se/libcurl/php/>
 
 From curl website
 
