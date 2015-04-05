@@ -3,7 +3,7 @@
 # Dealing with Dates and Time in PHP - including timezone and locale info
 
 **********
-## Date time
+## Datea and time
 
 * php.net API reference - datetime - <http://php.net/manual/en/book.datetime.php>  
 
@@ -49,7 +49,7 @@ From <http://php.net/manual/en/intro.datetime.php>
 > negative years) are supported. The range is from about 292 billion years in the past to the same in the future.
 
 ***********
-## Timezones  and locale
+# Timezones  and locale
 
 * List of timezones supported by PHP - <http://php.net/manual/en/timezones.php>  
 
