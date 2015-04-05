@@ -66,7 +66,8 @@ e.g. I know from Simple Invoices that when I change the following settings in `/
 I believe there are 2 ways you can set timezone in PHP 
 
 1. uncomment (by default its commented and unassigned) and assign value to `date.timezone` parameter in `php.ini` file. 
-2. `date_default_timezone_set()` function (tutorial below) - <http://php.net/manual/en/function.date-default-timezone-set.php>
+2. `date_default_timezone_set()` function (tutorial below) - <http://php.net/manual/en/function.date-default-timezone-set.php>  
+Note: this accepts, as a parameter, any instance of the timezones specified in the list of PHP supported timezones below.
 
 *****
 ## Timezone resources
