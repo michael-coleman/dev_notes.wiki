@@ -86,5 +86,17 @@ configuring `php5-fpm` to listen on `127.0.0.1` (by default ubuntu not setup for
 
 * [php-dates-time](php-dates-time.md) - Currently locale info would go in here also
 
+***********
+## Running PHP from the command line
 
+* [php from command line](php-cli.md)
 
+Note:
+specifying `php -f <filename>` from command line 
+
+* dont need to add  `#! /bin/php` in file
+* and dont need to make file executable - like a shell script
+
+If you DO want to run similar to a shell script you will need `#! /bin/php` as well as `chmod +x <file>`
+ 
+* PHP command line tutorial here - <https://www.youtube.com/watch?v=MqjPFD0R3BQ>
