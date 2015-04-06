@@ -43,6 +43,10 @@
 ## Mass blocking "bad" countries
 
 * [Blocking countries](blocking-countries.md) - Country level blocking "overview" type info that is applicable to fail2ban AND apache 
+**Notably information about "IP address to geo location" services lives here** e.g.
+    * maxmind
+    * iplocation
+    * etc
 
 
 ****************
