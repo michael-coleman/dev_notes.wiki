@@ -1,6 +1,11 @@
 [Back to home](Home.md) | [back to security](security.md)
 
-## configuring iptables rules
+## Using and configuring iptables rules
+
+Note: for help on a specific issue (showing example for --match iprange)
+```
+iptables --match iprange --help
+```
 
 Here is a good [article on how to configure iptables](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04)
 
