@@ -7,7 +7,8 @@
 * [offical fail2ban site overview]()
 
 ## Manual - MUST READ - 
-dont do any else with fail to ban until you have read and understand the following which is covered in the manual here:
+This is a very good resource and I believe represents a base "minimum understanding" and a very good introductory learning and primer resource.  
+Other guides may extend beyond this, e.g. 
 
 * <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8>
 
