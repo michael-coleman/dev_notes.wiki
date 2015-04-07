@@ -1,8 +1,11 @@
 [Back to home](Home.md) | [back to security](security.md)
 
-## Using and configuring iptables rules
+# Using and configuring iptables rules
 
-Note: for help on a specific issue (showing example for --match iprange)
+*****************
+## Obtaining help for a specific command
+showing example for --match iprange
+
 ```
 iptables --match iprange --help
 ```
