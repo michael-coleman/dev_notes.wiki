@@ -86,6 +86,11 @@ oldest entries
 newest (current / right now newest)
 --------------------
 ```
+**Note:** this command could be potentially improved by using brace expansion to handle a larger range of files  
+something like
+```
+sudo zless -S access.log.{5..2}.gz access.log.1 access.log
+```
 
 **********
 
