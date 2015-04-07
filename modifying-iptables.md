@@ -19,6 +19,9 @@ Here is a good [article on how to configure iptables](https://www.digitalocean.c
 
 ~~Note: If you have changed iptables rules via the commands below and iptables doesn't update, then running the following may help: $ sudo service iptables restart~~ this may apply on other linux distros - but dont think so on ubuntu
 
+***************
+## Usage command examples
+
 
 To see current iptable rules
 ```
