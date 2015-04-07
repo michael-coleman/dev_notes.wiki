@@ -36,7 +36,11 @@
 
 * [Fail2ban](fail2ban.md) - primers, general notes and resources on fail2ban
 * [fail2ban testing and troubleshooting](fail2ban-testing.md)
-* [specific examples for using fail2ban](fail2ban-examples.md)
+* [specific examples for using fail2ban](fail2ban-examples.md)  
+Notably, it contains the linuxaria.com article covering:
+    * enable standard apache jail `[apache]`
+    * enable [apache-noscript]
+    * enable [phpmyadmin] 
 
 
 *****************
