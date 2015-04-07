@@ -1,6 +1,13 @@
 # Personal dev docs
 
-Note: ideally this list is ordered alphabetically
+Notes: 
+
+* ideally this list is ordered alphabetically
+* When a topic is split into multiple pages with the links to those pages on a parent menu, it can become obscured about what is in each child page, when that happens child list items on the parent menu below each link should be used to show the actual topics covered in the page (as the way BASH utilities and scripting section is currently)
+* To minimise the time spent on these documents and to make maximum use of any good quality documentation these documents should only be used when the parent documentation is lacking.  
+To that end.
+    * each topic should have a prominently labelled and easily accessable section noting official and good quality resource as much as possible
+    * where a more specific topic is covered elsewhere links should be made to the topic, but a link just placed in the middle of a page is often not sufficient enough to convince its worth checking out the topic, so similar to putting labels on the parent menu of a topic split over multiple pages, info about what is actually contained at the link destination should be provided so you have some idea whether you are wasting your time clicking to the resource or not. 
 
 ********
 ## Bash utilities and scripting
