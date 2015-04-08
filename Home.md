@@ -13,7 +13,7 @@ To that end.
 ## Bash utilities and scripting
 
 * [General Shell Tools / commands](shell-tools.md) - including
-    * [rsync](rsync.md) ..| `wget` 
+    * [rsync](rsync.md) ......| `wget` 
     * `nmap`
     * `netstat`
     * `find`  
