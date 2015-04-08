@@ -43,6 +43,11 @@ without any options curl with output to std out (e.g. thats how the composer ins
 ```
 curl -sS https://getcomposer.org/installer | php
 ```
+note
+
+* -s, --silent
+*  -S, --show-error  
+When used with -s it makes curl show an error message if it fails
 other examples from the manual/tutorial:  
 .  
 DOWNLOAD TO A FILE  
