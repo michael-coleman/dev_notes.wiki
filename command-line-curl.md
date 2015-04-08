@@ -48,6 +48,7 @@ note
 * -s, --silent
 *  -S, --show-error  
 When used with -s it makes curl show an error message if it fails
+
 other examples from the manual/tutorial:  
 .  
 DOWNLOAD TO A FILE  
