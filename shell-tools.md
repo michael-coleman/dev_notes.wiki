@@ -62,3 +62,13 @@ find -name <filename>
 ```
 * Find tutorial - <https://www.youtube.com/watch?v=VbxDP9Ck3sc>
 
+**************
+## wget
+
+wget how to direct output to `/dev/null` ? - in case I dont want to save downloaded files ?
+
+
+**********
+## curl (command line curl)
+
+where is docs for command line curl?
