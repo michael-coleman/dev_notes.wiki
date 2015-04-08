@@ -35,7 +35,29 @@ from <http://curl.haxx.se/docs/faq.html>
 
 #### Usage
 
-without any options curl with output to std out
+The cURL manual/tutorial page give lots of usage examples - <http://curl.haxx.se/docs/manual.html>
 
+Including (but many more on curl tutorial page)
 
+without any options curl with output to std out (e.g. thats how the composer install script works)
+```
+curl -sS https://getcomposer.org/installer | php
+```
+other examples from the manual/tutorial:  
+.  
+DOWNLOAD TO A FILE  
+.  
+Get a web page and store in a local file with a specific name:
+ 
+        curl -o thatpage.html http://www.netscape.com/
+ 
+  Get a web page and store in a local file, make the local file get the name
+  of the remote document (if no file name part is specified in the URL, this
+  will fail):
+ 
+        curl -O http://www.netscape.com/index.html
+ 
+  Fetch two files and store them with their remote names:
+ 
+        curl -O www.haxx.se/index.html -O curl.haxx.se/download.html
 
