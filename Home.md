@@ -14,9 +14,9 @@ To that end.
 
 * [General Shell Tools / commands](shell-tools.md) - including
     * [rsync](rsync.md) .........................| `wget` 
-    * `nmap`..........................| `curl` (command line - see php
-    * `netstat`.....................| section for PHP version)
-    * `find`  
+    * `nmap`.........................| `curl` (command line - see php
+    * `netstat`...................| section for PHP version)
+    * `find`........................| `/dev/null`  
 .  
 
 * [Shell text manipulators](shell-text.md) - including
