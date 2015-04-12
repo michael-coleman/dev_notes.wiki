@@ -2,6 +2,13 @@
 
 # Bash Scripting
 
+**********
+## Documentations / Learning resources
+
+* Bash man pages (official / Organised by chpater/category) - <>
+* TLDP - bash learning guide - (Comprehensive - seems to be organised - but how?!) - <http://tldp.org/LDP/abs/html/index.html>
+* Jame Panalucci advanced bash scripting - youtube video
+
 ************
 ## For loops
 
