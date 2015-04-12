@@ -74,7 +74,7 @@ To that end.
 **************
 ## Server
 
-* [Server Administration](server.md) - General administration of the server **core** components, e.g. networking, webserver, PHP, MySQL, BASH scripting etc, even Ubuntu will likely still have their own sections/pages)
+* [Server Administration](server.md) - General administration and installation of the **core/base** server components. More specific components e.g. Apache/Nginx, PHP, MySQL, BASH scripting etc, even Ubuntu will likely still have their own sections/pages)
 
 ************
 ## Text editors / IDE's
