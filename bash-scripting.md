@@ -1,6 +1,6 @@
 [Back to home](Home.md)
 
-# Bash Scripting
+# Bash 
 
 **********
 ## Documentations / Learning resources
@@ -9,6 +9,14 @@
 Gnu bash man pages / docs should be considered canonical - and TLDP guide referred to only if bash man pages dont explain fully proper.
 * TLDP - bash learning guide - (Comprehensive - seems to be organised - but how?!) - <http://tldp.org/LDP/abs/html/index.html>
 * Jame Panalucci advanced bash scripting - youtube video
+
+***********
+## Bash builtins
+
+#### pushd, popd and dirs
+
+* for docs on `pushd` and `popd` use `man bash` and run search e.g. `/popd`
+* for docs on `dirs` - <https://www.gnu.org/software/bash/manual/html_node/Directory-Stack-Builtins.html>
 
 ************
 ## For loops
