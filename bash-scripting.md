@@ -31,7 +31,7 @@ dirs -v
 Note: seems there is a tilde expansion problem when `popd` a directory with a `~` in it (i.e. any home directory).  
 I was able to work out from 
 
-* My unix.stackexchange question - <http://unix.stackexchange.com/questions/195812/how-can-i-popd-to-a-specific-directory/195813?noredirect=1#comment328247_195813>
+* My unix.stackexchange question - <http://unix.stackexchange.com/questions/195812/how-can-i-popd-to-a-specific-directory>
 * and also this article <http://www.thegeekstuff.com/2010/06/bash-tilde-expansion/> 
 
 that you can use:  
