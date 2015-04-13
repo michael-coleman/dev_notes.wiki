@@ -4,10 +4,13 @@
 
 Note: remember not to have any extensions after script name you want to run in cron
 more detail can be found by running
-# man run-parts
-# 
-# Also if you want to check what files/scripts are accepted and scheduled to run:
-# sudo run-parts --test /etc/cron.daily
+```
+ man run-parts
+``` 
+ Also if you want to check what files/scripts are accepted and scheduled to run:
+```
+ sudo run-parts --test /etc/cron.daily
+```
 
 ************
 
