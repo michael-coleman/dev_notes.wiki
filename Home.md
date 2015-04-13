@@ -30,6 +30,7 @@ To that end.
 * [Bash](bash-scripting.md) - items related to bash command language interpreter itself, e.g.
     * Bash scripting - resources, example code snippets etc
     * bash builtin's - e.g. `pushd`,`popd`, `dirs`, `type` etc 
+    * * [Using Cron](cron.md) - this may be better somewhere else e.g. *server* - I just have it here because cron is usually used in conjunction with writing a script
 
 **********
 
@@ -41,8 +42,7 @@ To that end.
 ***********
 ## Miscellaneous
 
-* [Using Cron - esp for running backups](cron.md)
-* [Backing up files/DB's on a remote server](server-backup.md)  -  i.e. scheduled script which backs up files and / or databases and then getting those backup files off server
+* [Backing up files/DB's on a remote server](server-backup.md)  -  i.e. scheduled script which backs up files and / or databases and then getting those backup files off server **Maybe this should be in server section?**
 * Bitbucket - markdown guide **GOOD - ULTIMATE GUIDE** - <https://bitbucket.org/tutorials/markdowndemo>
 
 ********
