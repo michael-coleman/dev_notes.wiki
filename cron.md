@@ -36,7 +36,7 @@ Unless you need granular control over when your backups will be made, you might 
 ## edit using crontab
 
 NOTE: 
-I think when editing cron its best to use `crontab -e command then use nano to edit cronjob file, the other is to directly edit cronjob file - ** THINK THIS IS A BAD IDEA** I think I had trouble with this though as the file kept jumping around or something as the OS was creating it on the fly or something? 
+I think when editing cron its best to use `crontab -e command then use vim to edit cronjob file, the other is to directly edit cronjob file - ** THINK THIS IS A BAD IDEA** I think I had trouble with this though as the file kept jumping around or something as the OS was creating it on the fly or something? 
 
 
 USING nano 
@@ -45,8 +45,14 @@ open terminal type
 ```
 $ crontab -e 
 ```
-Whatever it is that works this is the basic information that needs to be entered into cron 
-as per the comments below - I think cron will execute this command 47m past 12pm everyday(of week) every month and year. 
+I think this will open a crontab specific to your user, alternatively (I guess if you need to run a cron as root user) use:
+```
+sudo crontab -e # although I havent tried this
+```
+Martin K used (during Auckland Linux talk)
+```
+sudo crontab -l -u root
+```
 
 Obviously change script name and path as needed 
 
@@ -57,8 +63,6 @@ MAKING SURE TO POINT IT TO THE PROPER /home/"username"/bin folder script file
 30 12 * * * /home/michael/Desktop/database_mysql_backup_script.sh 
 ```
 (this will run a backup at 30mins past 12pm every day, every week , every month, forever)
-once updated, hit ctrl+o (to write changes to file) 
-ctrl + x (to exit)
 
 *********
 
