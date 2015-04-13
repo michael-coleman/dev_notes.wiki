@@ -66,5 +66,38 @@ MAKING SURE TO POINT IT TO THE PROPER /home/"username"/bin folder script file
 
 Then either run a  few test runs of cron, or simply periodically check the file folder where the backups should be appearing to make sure the backups are occuring as they should be. 
 
+#### ENV variable issues
+
+As Martin K said during his talk a shell launched by cron user will have a different (quite sparse) environment than the user you wrote the script as, to test create a script as follows, and run in a minutes time
+
+```
+#! /bin/bash
+
+env
+```
+you will get output like this
+```
+LC_PAPER=en_NZ.UTF-8
+LC_ADDRESS=en_NZ.UTF-8
+LC_MONETARY=en_NZ.UTF-8
+SHELL=/bin/sh
+LC_NUMERIC=en_NZ.UTF-8
+LC_TELEPHONE=en_NZ.UTF-8
+PATH=/usr/bin:/bin
+LC_IDENTIFICATION=en_NZ.UTF-8
+PWD=/home/michael
+LANG=en_NZ.UTF-8
+LC_MEASUREMENT=en_NZ.UTF-8
+SHLVL=1
+HOME=/home/michael
+LANGUAGE=en_NZ:en_AU:en_GB:en
+LOGNAME=michael
+LC_TIME=en_NZ.UTF-8
+LC_NAME=en_NZ.UTF-8
+_=/usr/bin/env
+
+```
+
+
 
 
