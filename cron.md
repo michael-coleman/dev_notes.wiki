@@ -2,6 +2,13 @@
 
 # Using Cron 
 
+Note: remember not to have any extensions after script name you want to run in cron
+more detail can be found by running
+# man run-parts
+# 
+# Also if you want to check what files/scripts are accepted and scheduled to run:
+# sudo run-parts --test /etc/cron.daily
+
 ************
 
 ## intro to cron
@@ -10,7 +17,10 @@ for long version intro to cron see - <http://en.wikipedia.org/wiki/Cron>
 ******
 
 ## Crontab vs cron `daily`, `weekly`, `monthly`
-Unless you need granular control over when your backups will be made, you might as well go with an entry to the weekly, daily or hourly cron which are set up by default in Ubuntu.  
+Unless you need granular control over when your backups will be made, you might as well go with an entry to the weekly, daily or hourly cron which are set up by default in Ubuntu.  e.g.
+```
+/etc/cron.d
+```
 
 ***********
 
@@ -20,11 +30,10 @@ Unless you need granular control over when your backups will be made, you might 
 
 ********
 
-## edit using crontab - this works but its probably better/easier to use cron `daily`, `weekly`, `monthly`
-
+## edit using crontab
 
 NOTE: 
-I think when editing cron its best to use crontab -e command then use nano to edit cronjob file, the other is to directly edit cronjob file - ** THINK THIS IS A BAD IDEA** I think I had trouble with this though as the file kept jumping around or something as the OS was creating it on the fly or something? 
+I think when editing cron its best to use `crontab -e command then use nano to edit cronjob file, the other is to directly edit cronjob file - ** THINK THIS IS A BAD IDEA** I think I had trouble with this though as the file kept jumping around or something as the OS was creating it on the fly or something? 
 
 
 USING nano 
