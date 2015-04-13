@@ -2,6 +2,21 @@
 
 # Using Cron 
 
+
+************
+
+## intro to cron
+for long version intro to cron see - <http://en.wikipedia.org/wiki/Cron>
+
+***********
+
+## Edit cron using  `daily`, `weekly`, `monthly`
+
+location `/etc` e.g.
+```
+/etc/cron.d
+```
+
 Note: remember not to have any extensions after script name you want to run in cron
 more detail can be found by running
 ```
@@ -11,25 +26,6 @@ more detail can be found by running
 ```
  sudo run-parts --test /etc/cron.daily
 ```
-
-************
-
-## intro to cron
-for long version intro to cron see - <http://en.wikipedia.org/wiki/Cron>
-
-******
-
-## Crontab vs cron `daily`, `weekly`, `monthly`
-Unless you need granular control over when your backups will be made, you might as well go with an entry to the weekly, daily or hourly cron which are set up by default in Ubuntu.  e.g.
-```
-/etc/cron.d
-```
-
-***********
-
-## Edit cron using  `daily`, `weekly`, `monthly`
- I havent set up a script using `daily`, `weekly`, `monthly` versions yet
- but there a tutorial here - <http://theme.fm/2011/06/a-shell-script-for-a-complete-wordpress-backup-4/>
 
 ********
 
