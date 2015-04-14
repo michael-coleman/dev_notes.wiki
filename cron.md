@@ -68,7 +68,8 @@ Then either run a  few test runs of cron, or simply periodically check the file 
 
 #### ENV variable issues
 
-As Martin K said during his talk a shell launched by cron user will have a different (quite sparse) environment than the user you wrote the script as, to test create a script as follows, and run in a minutes time
+As Martin K said during his talk a shell launched by cron user will have a different (quite sparse) environment than the user you wrote the script as, to test create a script as follows, and run in a minutes time  
+note: in this example script was run via a command added using `crontab -e` - which I believe is My user's "personal" cron.
 
 ```
 #! /bin/bash
