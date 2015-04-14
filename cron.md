@@ -35,6 +35,15 @@ more detail can be found by running
 
 NOTE: 
 I think when editing cron I have found its best to use `crontab -e` command then use vim to edit cronjob file, the other is to directly edit cronjob file - ** THINK THIS IS A BAD IDEA** I think I had trouble with this though as the file kept jumping around or something as the OS was creating it on the fly or something? 
+i.e. 
+
+Per `crontab` man page:
+
+> Each  user  can  have their    own    crontab,    and    though  
+> these    are    files   in `/var/spool/cron/crontabs`,  they are not  
+> intended to be edited directly.
+
+Files under `/var/spool` are considered temporary/working
 
 
 USING nano 
