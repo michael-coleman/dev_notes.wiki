@@ -35,6 +35,7 @@ I was able to work out from
 * and also this article <http://www.thegeekstuff.com/2010/06/bash-tilde-expansion/> 
 
 to change working dir to a  numbered directory from dirs stack  when directory contains a tilde, you can use:  
+**Note:** when you do this, you will LOSE the last directory you `pushd` onto the stack!
 ```
 cd ~+<number>
 ```
