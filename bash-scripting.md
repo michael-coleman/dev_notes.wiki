@@ -17,8 +17,7 @@ Gnu bash man pages / docs should be considered canonical - and TLDP guide referr
 * Delete from cursor position to **end** of line - `ctrl + k`
 * Delete word to the left - `alt + backspace`
 * Delete word to the right - `alt + d` 
-
-
+* Paste last deletion - `ctrl + y`
 
 ***********
 ## Bash builtins
