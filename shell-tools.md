@@ -51,12 +51,22 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 
 help: `find -help`
 
+Note: if trying to search for a specific file where you only use *part* of the name, e.g. looking for `brscanconfig<version number>` but you dont  know the last part with the version number, if you try 
+```
+find / -name brscanconfig
+```
+and `brscanconfig4` exists, `find` wont return anything, you need to provide
+```
+find / -name brscanconfig*
+```
+
+
 Note: a good way to see the behaviour of find is to simply run find without filters etc, e.g. simply type
 ```
 find
 ```
 and it will list all files in the current directory and also subdirectories.  
-A good command to find a file is
+Basic usage is
 ```
 find -name <filename>
 ```
