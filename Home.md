@@ -13,7 +13,7 @@ To that end.
 ## Bash utilities and scripting
 
 * [General Shell Tools / commands](shell-tools.md) - including
-    * [rsync](rsync.md) .........................| `wget` .............................| `cp`, `mv`
+    * [rsync](rsync.md) .........................| `wget` ...............................................| `cp`, `mv`
     * `nmap`.........................| `curl` (command line - see php
     * `netstat`....................| section for PHP version)
     * `find`..........................| `/dev/null`  
