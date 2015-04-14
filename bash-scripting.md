@@ -38,7 +38,8 @@ to change working dir to a  numbered directory from dirs stack  when directory c
 ```
 cd ~+<number>
 ```
-to remove a specific directory from the stack - without changing the working directory
+to remove a specific directory from the stack - without changing the working directory.  
+WORKS even if the directory contains a tilde
 ```
 popd -n +<number>
 ```
