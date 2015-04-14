@@ -92,7 +92,17 @@ something like
 sudo zless -S access.log.{5..2}.gz access.log.1 access.log
 ```
 
+###  quickly page through a folders files and sub-folders
+
+as per my [unix.stackexchange question](http://unix.stackexchange.com/questions/196094/is-it-possible-to-open-files-in-subdirectories-with-less) 
+
+```
+find . -type f -print0 | xargs -0 less
+```
+
+
 **********
+## wc (word count)
 
 ## How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
 
