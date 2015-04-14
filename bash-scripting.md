@@ -34,12 +34,15 @@ I was able to work out from
 * My unix.stackexchange question - <http://unix.stackexchange.com/questions/195812/how-can-i-popd-to-a-specific-directory>
 * and also this article <http://www.thegeekstuff.com/2010/06/bash-tilde-expansion/> 
 
-that you can use:  
+to change working dir to a  numbered directory from dirs stack  when directory contains a tilde, you can use:  
 ```
 cd ~+<number>
 ```
-to change working dir to a  numbered directory from dirs stack  when directory contains a tilde
- 
+to remove a specific directory from the stack - without changing the working directory
+```
+popd -n +<number>
+```
+
 
 ************
 ## For loops
