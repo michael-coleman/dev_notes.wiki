@@ -12,9 +12,9 @@ for long version intro to cron see - <http://en.wikipedia.org/wiki/Cron>
 
 ## Edit cron using  `daily`, `weekly`, `monthly`
 
-location `/etc` e.g.
+location, all cron files located in corresponding folders within `/etc` e.g.
 ```
-/etc/cron.d
+/etc/cron.daily/<script>
 ```
 
 Note: remember not to have any extensions after script name you want to run in cron
@@ -22,7 +22,7 @@ more detail can be found by running
 ```
  man run-parts
 ``` 
- Also if you want to check what files/scripts are accepted and scheduled to run:
+ Also if you want to check what files/scripts are accepted and scheduled to run: (checks all scripts in the `/etc/cron.daily` folder`)
 ```
  sudo run-parts --test /etc/cron.daily
 ```
