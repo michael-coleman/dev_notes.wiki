@@ -14,12 +14,14 @@
 
 ## Edit cron using  `daily`, `weekly`, `monthly`
 
-location, all cron files located in corresponding folders within `/etc` e.g.
+#### location
+All pre-timed cron files located in corresponding folders within `/etc` e.g.
 ```
+/etc/cron.hourly/<script>
 /etc/cron.daily/<script>
+etc
 ```
-
-Note: remember not to have any extensions after script name you want to run in cron
+**Note: remember not to have any extensions after script name you want to run in cron**  
 more detail can be found by running
 ```
  man run-parts
