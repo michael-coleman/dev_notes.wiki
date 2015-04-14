@@ -66,7 +66,7 @@ find -name <filename>
 avoid cluttering up STDOUT result lines.  
 This is a very simple pattern (but works)
 ```
-find . 2> /dev/null
+find . [options, params etc] 2> /dev/null
 ```
 For more details see <http://stackoverflow.com/questions/762348/how-can-i-exclude-all-permission-denied-messages-from-find>
 
