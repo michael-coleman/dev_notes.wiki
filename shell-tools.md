@@ -62,6 +62,14 @@ find -name <filename>
 ```
 * Find tutorial - <https://www.youtube.com/watch?v=VbxDP9Ck3sc>
 
+#### exclude all “permission denied” messages from “find”
+avoid cluttering up STDOUT result lines.  
+This is a very simple pattern (but works)
+```
+find . 2> /dev/null
+```
+For more details see <http://stackoverflow.com/questions/762348/how-can-i-exclude-all-permission-denied-messages-from-find>
+
 **************
 ## wget
 
