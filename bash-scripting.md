@@ -11,6 +11,14 @@ Gnu bash man pages / docs should be considered canonical - and TLDP guide referr
 * Jame Panalucci advanced bash scripting - youtube video
 
 ***********
+## command line shortcuts keys
+
+* Delete from cursor position to start of line - `ctrl + w`
+
+
+
+
+***********
 ## Bash builtins
 
 #### pushd, popd and dirs
