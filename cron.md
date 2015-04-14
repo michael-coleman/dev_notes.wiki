@@ -5,8 +5,10 @@
 
 ************
 
-## intro to cron
-for long version intro to cron see - <http://en.wikipedia.org/wiki/Cron>
+## Reference docs
+
+* ubuntu cron - how to - <https://help.ubuntu.com/community/CronHowto>
+* Cron wikipedia - <http://en.wikipedia.org/wiki/Cron>
 
 ***********
 
