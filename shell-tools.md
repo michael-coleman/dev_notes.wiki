@@ -134,3 +134,23 @@ find <dir-path> -type f | wc -l
 Identify differences between files in a directory e.g. to determine if a copy command was successful or to compare code differences between projects etc
 
 <https://www.youtube.com/watch?v=5_dyVrvbWjc&feature=iv&src_vid=TcJkLV1EeuU&annotation_id=annotation_773444063>
+
+Note: colordiff pretty nice  
+(just replace diff command with `colordiff`)
+```
+sudo apt-get install colordiff
+```
+
+**************
+# Alias 
+
+Usage - put this command  `.bashrc`
+```
+alias <term-you-want-to-use-on-daily-basis>='<term-you-want-to-be-captured>'
+```
+e.g.
+```
+# create a margin/padding
+alias margin='echo; echo; echo -e "\e[33m------------------------------------------------------------------\e[0m"; echo '
+```
+
