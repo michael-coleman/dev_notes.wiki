@@ -2,6 +2,17 @@
 
 # Shell tools
 
+********
+# File manipulation - **rm**, **mv**, **cp**
+
+Note: `cp` could probably just be replaced with `rsync`
+
+#### **mv**
+
+`mv` command is pretty trivally easy when `mv`'ing a single file, but when moving a directory and its contents:  
+I dont know if this is technically correct, but it seems to be inline with what I find when I run `mv <directory-with-subdirectories>`, is that command is basically *moving the `$PATH` reference to the directory object*, and has no effect on the stuff underneath it  
+
+
 
 ***************
 # rsync
