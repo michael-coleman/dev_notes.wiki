@@ -131,7 +131,12 @@ find <dir-path> -type f | wc -l
 ************
 # diff
 
-Identify differences between files in a directory e.g. to determine if a copy command was successful or to compare code differences between projects etc
+Note: git and its `.git` directory seems to interfere with the `diff -r` output i.e. EXIT status is 2.
+
+#### diff resources 
+
+* `info diff` in addition to `man diff`
+* <https://www.mkssoftware.com/docs/man1/diff.1.asp>
 
 <https://www.youtube.com/watch?v=5_dyVrvbWjc&feature=iv&src_vid=TcJkLV1EeuU&annotation_id=annotation_773444063>
 
