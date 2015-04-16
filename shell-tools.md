@@ -13,7 +13,7 @@ Note: `cp` could probably just be replaced with `rsync`
 I dont know if this is technically correct, but it seems to be inline with what I find when I run `mv <directory-with-subdirectories>`, is that command is basically *moving/renaming the filepath reference to the directory object*, and has no effect on the stuff underneath it.  
 It seems to parallel what is happening on the physical disk itself, which is that the "directory object" and all of its contents essentially dont move, all that moves is the *pointer* to that object, and hence the operation is successful and the directory **and its contents** are retained into the "new" directory and no complicated use of options like "recursive", "copy symlinks " etc are necessary.  
 .  
-Regarding *"what happens if I specify a directory that exists, or doesnt exist etc"*?  
+Regarding *"what happens if I specify a new, target directory that exists, or doesnt exist etc"*?  
 `mv` is smart and pretty much always make the right decision when it comes to making a new directory etc and there (in my experience) will have no nasty surprises there
 
 
