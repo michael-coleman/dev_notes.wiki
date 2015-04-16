@@ -47,7 +47,7 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 
 ```
 **********
-## Find
+# Find
 
 ### Docs
 help: `find -help`
@@ -86,18 +86,18 @@ find . [options, params etc] 2> /dev/null
 For more details see <http://stackoverflow.com/questions/762348/how-can-i-exclude-all-permission-denied-messages-from-find>
 
 **************
-## wget
+# wget
 
 wget how to direct output to `/dev/null` ? - in case I dont want to save downloaded files ?
 
 
 **********
-## curl (command line curl)
+# curl (command line curl)
 
 * [command line curl](command-line-curl.md)
 
 **************
-## Using /dev/null
+# Using /dev/null
 
 a common practice is to pipe bash shell output to a command line like this 
 ```
@@ -117,7 +117,7 @@ But the combined result is redirect standard error stream to the same place as S
 
 ### Count number of files in a directory
 
-Easiest est way
+Easiest way
 ```
 tree -a <directory>  # after the tree itself displays this will give a  result like: 62 directories, 89 files
 ```
@@ -127,3 +127,7 @@ Because input is being fed into `wc` via. STDIN (and not args) `find -print0 | x
 ```
 find <dir-path> -type f | wc -l
 ```
+
+************
+# diff
+
