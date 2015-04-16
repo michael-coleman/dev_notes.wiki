@@ -113,9 +113,9 @@ Im guessing the '&1' is a backreference which may be a generic shell thing or ma
 But the combined result is redirect standard error stream to the same place as STDOUT which was just specified
 
 **********
-## Helpful tips and tricks
+# Helpful tips and tricks
 
-### Count number of files in a directory
+## Count number of files in a directory
 
 Easiest way
 ```
@@ -131,3 +131,6 @@ find <dir-path> -type f | wc -l
 ************
 # diff
 
+Identify differences between files in a directory e.g. to determine if a copy command was successful or to compare code differences between projects etc
+
+<https://www.youtube.com/watch?v=5_dyVrvbWjc&feature=iv&src_vid=TcJkLV1EeuU&annotation_id=annotation_773444063>
