@@ -9,7 +9,7 @@ Note: `cp` could probably just be replaced with `rsync`
 
 #### **mv**
 
-`mv` command is pretty trivally easy when `mv`'ing a single file, but when moving a directory and its contents:  (and *importantly* understanding whether or not if you do `mv` a directory and its contents - that the resulting structure - will be essentially the same, just with a different name for the top level directory - because any changes made to files in the shell are permanent - **there is no trash bin in the shell!**)
+`mv` command is pretty trivally easy when `mv`'ing a single file, but when moving a directory and its contents:  (and *importantly* understanding whether or not if you do `mv` a directory and its contents - that the resulting structure - will be essentially the same, just with a different name for the top level directory - because any changes made to files in the shell are permanent - **there is no trash bin in the shell!**)  
 I dont know if this is technically correct, but it seems to be inline with what I find when I run `mv <directory-with-subdirectories>`, is that command is basically *moving the `$PATH` reference to the directory object*, and has no effect on the stuff underneath it.  
 It seems to parallel what is happening on the physical disk itself, which is that the "directory object" and all of its contents essentially dont move, all that moves is the *pointer* to that object, and hence the operation is successful and the directory **and its contents** are retained into the "new" directory and no complicated use of options like "recursive", "copy symlinks " etc are necassary
 
