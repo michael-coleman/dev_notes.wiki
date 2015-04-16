@@ -37,7 +37,8 @@ Gnu bash man pages / docs should be considered canonical - and TLDP guide referr
 
 #### Usage
 
-when you run `pushd <directory-to-move-to>` it will push **current** directory to the top of the stack (its like saying *bash, remember where I am , because I might want to come back to it later* ) then bash will change to specified working directory
+when you run `pushd <directory-to-move-to>` it will push **current** directory to the top of the stack (its like saying *bash, remember where I am , because I might want to come back to it later* ) then bash will change to specified working directory.  
+The `pushd` 'ed dir will then be accessable from the `dirs` stack.
 
 add current directory to stack - *without changing directory*
 ```
