@@ -137,8 +137,7 @@ Note: git and its `.git` directory seems to interfere with the `diff -r` output 
 
 * `info diff` in addition to `man diff`
 * <https://www.mkssoftware.com/docs/man1/diff.1.asp>
-
-<https://www.youtube.com/watch?v=5_dyVrvbWjc&feature=iv&src_vid=TcJkLV1EeuU&annotation_id=annotation_773444063>
+* Introduction to basics - <https://www.youtube.com/watch?v=5_dyVrvbWjc&feature=iv&src_vid=TcJkLV1EeuU&annotation_id=annotation_773444063>
 
 Note: colordiff pretty nice  
 (just replace diff command with `colordiff`)
