@@ -139,7 +139,12 @@ Note: git and its `.git` directory seems to interfere with the `diff -r` output 
 * <https://www.mkssoftware.com/docs/man1/diff.1.asp>
 * Introduction to basics - <https://www.youtube.com/watch?v=5_dyVrvbWjc&feature=iv&src_vid=TcJkLV1EeuU&annotation_id=annotation_773444063>
 
-Note: colordiff pretty nice  
+#### diff usage
+Note:  the output of the command `diff <file1> <file2>`, is like `diff` is saying *here are the changes to need to do to make the first file-<file1> the same as the second file - <file2>*
+
+#### diff output with colors
+
+colordiff pretty nice  
 (just replace diff command with `colordiff`)
 ```
 sudo apt-get install colordiff
