@@ -30,7 +30,8 @@ To that end.
 * [Bash](bash-scripting.md) - items related to bash command language interpreter itself, e.g.
     * Bash scripting - resources, example code snippets etc
     * bash builtin's - e.g. `pushd`,`popd`, `dirs`, `type` etc 
-    * * [Using Cron](cron.md) - this may be better somewhere else e.g. *server* - I just have it here because cron is usually used in conjunction with writing a script
+    * [Using Cron](cron.md) - this may be better somewhere else e.g. *server* - I just have it here because cron is usually used in conjunction with writing a script
+    * command line shortcut keys
 
 **********
 
