@@ -4,17 +4,17 @@
 
 
 ***************
-## rsync
+# rsync
 
 * [rsync](rsync.md) 
 
 **********
-## netstat
+# netstat
 
 `netstat -plunt` - this captures a good collection of data and formats it in a good way
 
 ***********
-## nmap
+# nmap
 
 good summary of commands
 ```
@@ -37,7 +37,7 @@ nmap -p 1000-3000 <target IP>
 
 *********
 
-## gzipped files
+# gzipped files
 
 unzip file "on the fly" so it can be passed into a program that cant deal with compression
 (command shows the 3 column of text from <file>)
