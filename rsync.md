@@ -119,11 +119,21 @@ e.g. if fetching from a  remote machine
 rsync -avh --progress -e 'ssh -p <port#>' <user>@<REMOTE-IPadress>:/<remote/filepath/including/dir/of/project/to/be/copied> /<localpath-to-backup-storage-dir>/
 ```
 
+***********
+
+## Using rsync to copy/synch files from a **local directory** to  ** a remote server directory**
+
+rsync -avh  QuoteNOW -e 'ssh -p 1978' michael@104.131.128.63:/tmp/mikes
+
+
+
 *************
 
 ## using SSH private keys
  
-You may also configure rsync so that it doesn’t ask you for your SSH credentials when launching but to use a password file or an RSA key for SSH in general. There’s a great post on Oracle on how to do it, and this way you can use rsync in your task scheduler on your local machine, so that backups are downloaded automatically. I personally like to use an ssh-rsa key for password-less access to all servers I manage via an RSA key pair, but it’s up to you on which method to use.
+It seems if you already have a private SSH key setup on your server, rsync will automatically use that when you use the `-e 'ssh -p 1234' remote_user@remoteIPaddress:/<directory>` command
+
+* this way you can use rsync in your task scheduler on your local machine, so that backups are downloaded automatically. 
 
 * Also here is digital ocean **how-to-copy-files-with-rsync-over-ssh tutorial**- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>
 
