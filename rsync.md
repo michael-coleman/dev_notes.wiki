@@ -19,11 +19,12 @@ including their setting of the attributes of /dest/foo:
        rsync -av /src/foo/ /dest/foo  # I guess this is like "take contents of foo", create a NEW "foo" folder in "/dest" and then put contents into it
 
 #### anothoer path directory slash example
+If you have a typical directory with subdirectories and you want to simply rename the parent level folder,  
 this command:
 ```
 rsync -a personal-shell-scripts-git-repo personal-shell-scripts-rsynced
 ```
-will create a new destination/target directory `personal-shell-scripts-rsynced` (if it doesnt yet exist) BUT because `personal-shell-scripts-git-repo` has no `/` on the end, shell/rsync interpret this as you saying *I want to keep the `personal-shell-scripts-git-repo` as is, as a "directory object" *, so then the `personal-shell-scripts-git-repo` will be copied, as a "directory object" and put into the newly created `personal-shell-scripts-rsynced`  target directory as an "extra" sub-directory inside the newly created target `personal-shell-scripts-rsynced` directory.  
+will create a new destination/target directory `personal-shell-scripts-rsynced` (if it doesnt yet exist) BUT because `personal-shell-scripts-git-repo` has no `/` on the end, shell/rsync interpret this as you saying *I want to keep the `personal-shell-scripts-git-repo` as is, as a "directory object" *, so then the `personal-shell-scripts-git-repo` will be copied, as a "directory object" and put into the newly created `personal-shell-scripts-rsynced`  target directory as an "extra" sub-directory inside the newly created target `personal-shell-scripts-rsynced` directory.  **Which is typically not desired**
 e.g. 
 ```
 personal-shell-scripts-rsynced/
@@ -49,6 +50,17 @@ personal-shell-scripts-rsynced/
         └── install_fail2ban.sh
 
 ``` 
+**The correct way to do this is**  
+use: 
+```
+rsync -a personal-shell-scripts-git-repo/ personal-shell-scripts-rsynced
+```
+Which is saying: *make a new unix file object ` personal-shell-scripts-rsynced` and put the CONTENTS of `personal-shell-scripts-git-repo` directory in it*
+#### Test
+```
+colordiff -r personal-shell-scripts-git-repo/ personal-shell-scripts-rsynced/; echo $?
+```
+returns EXIT code `0` (contents and/or directory structures are identical)
 
 
 
@@ -98,7 +110,6 @@ You may also configure rsync so that it doesn’t ask you for your SSH credentia
 * here is a beginner tutorial on it - <https://www.digitalocean.com/community/tutorials/how-to-use-rsync-to-sync-local-and-remote-directories-on-a-vps>
 * another beginner video - tut - <https://www.youtube.com/watch?v=pQsv-47iEzc>
 * tutorial: <http://theme.fm/2011/06/a-shell-script-for-a-complete-wordpress-backup-4/>
-
 
 
 
