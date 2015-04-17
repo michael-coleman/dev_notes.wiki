@@ -23,7 +23,7 @@ this command:
 ```
 rsync -a personal-shell-scripts-git-repo personal-shell-scripts-rsynced
 ```
-will create a new directory `personal-shell-scripts-rsynced` (if it doesnt yet exist) BUT will copy the `personal-shell-scripts-git-repo` "directory object"  and put this "extra directory" inside the newly created target `personal-shell-scripts-rsynced` directory.  
+will create a new destination/target directory `personal-shell-scripts-rsynced` (if it doesnt yet exist) BUT will copy the `personal-shell-scripts-git-repo` "directory object"  and put this "extra directory" inside the newly created target `personal-shell-scripts-rsynced` directory.  
 e.g. 
 ```
 personal-shell-scripts-rsynced/
