@@ -49,6 +49,16 @@ total size is 144,798  speedup is 0.93
 
 #### --progress
 
+Note: Without using any kind of  `--progress` option you will see a list of all the files as they are being transferred (if you use `-v` option) - but not a general overview progress % indicator
+
+* `--progress` ONLY give a % completion status on individual files
+
+The `--info=progress2` option shows statistics based on the whole transfer, rather than individual files. 
+Note: Use this flag without outputting a filename (e.g. avoid -v or specify --info=name0 if you want to see how the transfer is doing without scrolling the screen with a lot of names.
+e.g.
+```
+rsync -a --info=progress2  QuoteNOW -e 'ssh -p <port#>' remote-user@104.131.128.63:/tmp/mikes
+```
 
 **********
 # Usage examples
@@ -127,17 +137,6 @@ Basic command
 
 ```
 rsync -avh  <local-directory> -e 'ssh -p <port#>' remote_user@remoteIPaddress:/<directory>
-```
-
-Note: Without using any kind of  `--progress` option you will see a list of all the files as they are being transferred - but not a general overview progress % indicator
-
-* `--progress` ONLY give a % completion status on individual files
-
-The `--info=progress2` option shows statistics based on the whole transfer, rather than individual files. 
-Note: Use this flag without outputting a filename (e.g. avoid -v or specify --info=name0 if you want to see how the transfer is doing without scrolling the screen with a lot of names.
-
-```
-rsync -a --info=progress2  QuoteNOW -e 'ssh -p <port#>' remote-user@104.131.128.63:/tmp/mikes
 ```
 
 *************
