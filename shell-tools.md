@@ -1,5 +1,5 @@
-[Back to home](Home.md)
-
+[Back to home](Home.md) | [Navigate direct to bash-scripting](bash-scripting.md)
+ 
 # Shell tools
 
 ********
@@ -187,4 +187,3 @@ e.g.
 # create a margin/padding
 alias margin='echo; echo; echo -e "\e[33m------------------------------------------------------------------\e[0m"; echo '
 ```
-
