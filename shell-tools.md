@@ -5,7 +5,8 @@
 ********
 # File manipulation - **rm**, **mv**, **cp**
 
-Note: `cp` could probably just be replaced with `rsync`
+#### **cp**
+Note: `cp` could probably just be replaced with `rsync -avh`
 
 #### **mv**
 
@@ -15,6 +16,15 @@ It seems to parallel what is happening on the physical disk itself, which is tha
 .  
 Regarding *"what happens if I specify a new, target directory that exists, or doesnt exist etc"*?  
 `mv` is smart and pretty much always make the right decision when it comes to making a new directory etc and there (in my experience) will have no nasty surprises there
+
+#### Confirming new folders/files are same as previous
+
+Can use
+
+* `diff -r`
+* `tree -a` - to count files and directories
+* may be able to use some derivative of `find . | wc -l` - if need to get fancy
+See the sections on those commands for more details
 
 
 ***************
