@@ -7,8 +7,9 @@
 * rsync official website - <http://rsync.samba.org/>
 
 *********
+## Conceptual overview / introduction
 
-## Usage overview - with explanation of `-a` (--archive) option and also how/why/when the directory name you are copying from gets included in the new path or not 
+ - with explanation of `-a` (--archive) option and also how/why/when the directory name you are copying from gets included in the new path or not 
 
 You use rsync in the same way you use rcp. You must specify a source and a destination, one of which may be remote.  
 .  
@@ -18,8 +19,13 @@ including their setting of the attributes of /dest/foo:
        rsync -av /src/foo /dest         # i guess this is like take folder "foo" and put "foo" and its contents into "src" directory
        rsync -av /src/foo/ /dest/foo  # I guess this is like "take contents of foo", create a NEW "foo" folder in "/dest" and then put contents into it
 
-#### anothoer path directory slash example
-If you have a typical directory with subdirectories and you want to simply rename the parent level folder,  
+**********
+# Usage examples
+
+**************
+
+## you have a typical directory with subdirectories and you want to simply rename the parent level folder
+
 this command:
 ```
 rsync -a personal-shell-scripts-git-repo personal-shell-scripts-rsynced
@@ -62,26 +68,9 @@ colordiff -r personal-shell-scripts-git-repo/ personal-shell-scripts-rsynced/; e
 ```
 returns EXIT code `0` (contents and/or directory structures are identical)
 
-
-
 ***********
 
-Note also that host and module references don’t require a trailing slash to copy the contents of  the  default  direc‐
-tory.  For example, both of these copy the remote directory’s contents into "/dest":
-
-      rsync -av host: /dest
-      rsync -av host::module /dest
-
-You can also use rsync in local-only mode, where both the source and destination don’t have a ’:’ in the name. In this
-case it behaves like an improved copy command.
-
-See man page for more details
-
-***********
-
-## Usage examples
-
-#### Using rsync to synch files from a remote server (from tutorial - I havent tried this yet)
+## Using rsync to synch files from a remote server (from tutorial - I havent tried this yet)
 
 
 To try rsync out create a new directory where you’d like to store your backup files and pump in the following:
