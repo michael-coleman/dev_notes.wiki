@@ -32,7 +32,21 @@ including their setting of the attributes of /dest/foo:
 rsync -a personal-shell-scripts-git-repo personal-shell-scripts-rsynced
 ```
 will work fine and a diff of the source and target/destination directories will return EXIT 0 (contents are identical).  
-If you 
+But, with no explanation of what is happening.  
+If you verbose output:
+```
+rsync -avh source/ destination
+```
+where
+
+* `-v` alia `--verbose` is effectively the same as verbose with `cp`, `rm` etc
+*  `-h` = human readable (note if you just use `-ah` this does nothing as `-h` has no output to format)  
+Produces
+```
+sent 154.24K bytes  received 2.04K bytes  312.55K bytes/sec
+total size is 144.80K  speedup is 0.93
+```
+ 
 
 
 **************
