@@ -9,6 +9,8 @@
 *********
 ## Conceptual overview / introduction
 
+### source directory - with and without trailing slash
+
  - with explanation of `-a` (--archive) option and also how/why/when the directory name you are copying from gets included in the new path or not 
 
 You use rsync in the same way you use rcp. You must specify a source and a destination, one of which may be remote.  
@@ -19,8 +21,19 @@ including their setting of the attributes of /dest/foo:
        rsync -av /src/foo /dest         # i guess this is like take folder "foo" and put "foo" and its contents into "src" directory
        rsync -av /src/foo/ /dest/foo  # I guess this is like "take contents of foo", create a NEW "foo" folder in "/dest" and then put contents into it
 
+### Options
+
+
+
+
 **********
 # Usage examples
+```
+rsync -a personal-shell-scripts-git-repo personal-shell-scripts-rsynced
+```
+will work fine and a diff of the source and target/destination directories will return EXIT 0 (contents are identical).  
+If you 
+
 
 **************
 
