@@ -108,7 +108,10 @@ as per my [unix.stackexchange question](http://unix.stackexchange.com/questions/
 ```
 find . -type f -print0 | xargs -0 less
 ```
-
+or (exclude files that contain `.idea` or `.git` in the pathname)
+```
+find personal-shell-scripts/ -type f | egrep -v '(.git|.idea)' | xargs less
+```
 
 **********
 # wc (word count)
