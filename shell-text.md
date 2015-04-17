@@ -31,10 +31,19 @@ as per this - <http://unix.stackexchange.com/questions/37313/how-do-i-grep-for-m
 
 > First, you need to protect the pattern from expansion by the shell. The easiest way to do that is to put single quotes around > it. Single quotes prevent expansion of anything between them (including backslashes).
 
-**Note:** egrep must also be used to enable "extended regular expressions"
+## egrep
+
+egrep must also be used to enable "extended regular expressions"
+such as the `OR` `|`
 ```
 egrep -nR 'location|server' nginx/
 ```
+also (exclude any files which contain `.git` or `.idea` in the pathname)
+```
+find personal-shell-scripts/ | egrep -v '(.git|.idea)'
+
+```
+
 
 ********
 # Awk
