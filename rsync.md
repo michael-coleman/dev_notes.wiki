@@ -46,7 +46,11 @@ Produces
 sent 154.24K bytes  received 2.04K bytes  312.55K bytes/sec
 total size is 144.80K  speedup is 0.93
 ```
- 
+without `-h` i.e. `rsync -av`
+```
+sent 154,244 bytes  received 2,035 bytes  312,558.00 bytes/sec
+total size is 144,798  speedup is 0.93
+```
 
 
 **************
