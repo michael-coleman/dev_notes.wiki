@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home.md) | [Navigate direct to shell-tools](shell-tools.md)
 
 # Bash 
 
