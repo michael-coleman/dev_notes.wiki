@@ -127,7 +127,7 @@ e.g.  have a file like this
 # I suspect this rule is generally applied by default config - if not, use:
 -A OUTPUT -j ACCEPT
 ```
-and want to add `iptables` to start of  lines (substitute `-A` with `iptables -A`) can use
+and want to add `iptables` to start of  lines (substitute `-A` with `iptables -A`)  but **dont** want to preform if line starts with `#` can use
 
 ```
 sed -i '/^#/! s/-A/iptables -A/g' 02_configure-iptables-rules.sh.bak 
