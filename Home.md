@@ -15,14 +15,14 @@ To that end.
 * [General Shell Tools / commands](shell-tools.md) - including
     * [rsync](rsync.md) .........................| `wget` ............................................................| `cp`, `mv`, `rm`
     * `nmap`.........................| `curl` (command line - see php....................| Also - Helpful Tricks and Tips
-    * `netstat`....................| section for PHP version)..................................| `diff`
+    * `netstat`....................| section for PHP version)...............................| `diff`
     * `find`..........................| `/dev/null`  ...................................................| `alias` command
 .  
 
 * [Shell text manipulators](shell-text.md) - including
     * `grep` , `egrep`
     * `awk`
-    * `sed` - no entries yet but they should go here
+    * `sed` 
     * **Pagers**
     * `less`, `zless` - including using `zless` to view mulitple log files in a single screen
     * How to count number of lines of code in a directory - using `find`, `xargs` and `wc`  
