@@ -101,32 +101,36 @@ returns EXIT code `0` (contents and/or directory structures are identical)
 
 ***********
 
-## Using rsync to synch files from a remote server (from tutorial - I havent tried this yet)
+## Using rsync to copy/synch files **from a remote server directory** to a **local directory**
 
+Basic functioning -i.e. I have tested it and it works - rsync command - fetch file from remote to local 
+When using rsync - ssh public/private key is required to be setup to 
+allow for script to run unattended
 
-To try rsync out create a new directory where you’d like to store your backup files and pump in the following:
+Options
 
-
+*  -a, is well known archive option (needed 90% of the time especially as it provides copy directory recursively and preserves all files and their attributesq)
+* -v, report verbosely
+* --progress, show progress of trasnfer
+* -h, --human-readable, Output numbers in a more human-readable format
+* -`e`, I believe this means (to bash itself) "execute this snippet between single quotes" - but not totally sure, I treat it that way and its worked without problems so far, e.g. when need to specify a  directory on a remote machine (whether its source or target) just use `-e 'ssh -p <port #>' <user>@<remote IP address:/<directory>`
+e.g. if fetching from a  remote machine
 ```
-#!
-
-$ mkdir my_backups && cd my_backups
-$ rsync example.org:/home/username/backups/* .
+rsync -avh --progress -e 'ssh -p <port#>' <user>@<REMOTE-IPadress>:/<remote/filepath/including/dir/of/project/to/be/copied> /<localpath-to-backup-storage-dir>/
 ```
 
-* If this command is to be run - prob need to specify the port # for SSH
+*************
 
-
-
-Of course replace the example.org domain with your own, and the full path according to your setup. Rsync will receive an incremental file list from the server and will download the files that don’t exist in the directory where you’re pushing these files, in our case it’s the “dot”, meaning current directory, i.e. my_backups.
-
-Try running this from time to time as more backups are created. For testing purposes you may set the backup cron to launch hourly or fine-tune it to once every few minutes just to see how the backup files are then downloaded to your local machine via rsync.
-
+## using SSH private keys
+ 
 You may also configure rsync so that it doesn’t ask you for your SSH credentials when launching but to use a password file or an RSA key for SSH in general. There’s a great post on Oracle on how to do it, and this way you can use rsync in your task scheduler on your local machine, so that backups are downloaded automatically. I personally like to use an ssh-rsa key for password-less access to all servers I manage via an RSA key pair, but it’s up to you on which method to use.
 
 * Also here is digital ocean **how-to-copy-files-with-rsync-over-ssh tutorial**- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>
+
 *************
+
 ## Resources
+
 * here is a beginner tutorial on it - <https://www.digitalocean.com/community/tutorials/how-to-use-rsync-to-sync-local-and-remote-directories-on-a-vps>
 * another beginner video - tut - <https://www.youtube.com/watch?v=pQsv-47iEzc>
 * tutorial: <http://theme.fm/2011/06/a-shell-script-for-a-complete-wordpress-backup-4/>
