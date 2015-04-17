@@ -25,7 +25,7 @@ Can use
 * `tree -a` - to count files and directories
 * may be able to use some derivative of `find . | wc -l` - if need to get fancy
 See the sections on those commands for more details
-
+* also Phpstorm can do this with `compare  directories` - note: if it doesnt work try reloading, as I have had to do that in the past 
 
 ***************
 # rsync
