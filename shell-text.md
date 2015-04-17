@@ -16,7 +16,7 @@ awk and sed are completly different than grep. awk and sed are text processors. 
 
 ************
 
-##  grep, egrep
+#  grep, egrep
 
 to grep into a directory recursively (and show the line numbers) :
 ~~~~
@@ -37,7 +37,7 @@ egrep -nR 'location|server' nginx/
 ```
 
 ********
-## Awk
+# Awk
 
 unzip file "on the fly" so it can be passed into a program that cant deal with compression
 (command shows the 3rd, 5th, 13th column of text from <file>)
@@ -48,7 +48,7 @@ sudo gunzip -c access.log.14.gz | awk '{print $3, $5, $13}'
 ```
 
 ********
-## less, zless
+# less, zless
 
 #### How to use **zless** to view multiple log files at once
 Note: in theory `zcat`'ing multiple files then piping into `less` should also accomplish a similar result, but `zcat` seems to have a problem processing mulitple non-zipped files.  
@@ -102,7 +102,7 @@ find . -type f -print0 | xargs -0 less
 
 
 **********
-## wc (word count)
+# wc (word count)
 
 ## How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
 
@@ -110,4 +110,27 @@ find . -type f -print0 | xargs -0 less
 find <directory/path> -name '*.php' | xargs wc --lines
 ```
 this will `find` the files in the specified path/directory with the specified name, then take those filenames and then pass them to `xargs` which will call the program `wc` (word count) passing the file names as arguments
+
+************
+# sed
+
+## negative substitution
+
+e.g.  have a file like this
+```
+# Allow all loopback traffic (lo0)
+-A INPUT -i lo -j ACCEPT
+
+# Accept all established inbound connections
+-A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+
+# I suspect this rule is generally applied by default config - if not, use:
+-A OUTPUT -j ACCEPT
+```
+and want to add `iptables` to start of  lines (substitute `-A` with `iptables -A`) can use
+
+```
+sed -i '/^#/! s/-A/iptables -A/g' 02_configure-iptables-rules.sh.bak 
+```
+idea from stackoverflow <http://stackoverflow.com/questions/4953738/how-to-globally-replace-strings-in-lines-not-starting-with-a-certain-pattern>
 
