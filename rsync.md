@@ -27,7 +27,7 @@ will create a new destination/target directory `personal-shell-scripts-rsynced` 
 e.g. 
 ```
 personal-shell-scripts-rsynced/
-└── **personal-shell-scripts-git-repo**
+└── personal-shell-scripts-git-repo  # "extra directory"
     ├── examples
     │   ├── admin-scripts
     │   │   ├── add-db.sh
