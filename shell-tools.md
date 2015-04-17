@@ -155,7 +155,8 @@ find <dir-path> -type f | wc -l
 ************
 # diff
 
-Note: git and its `.git` directory seems to interfere with the `diff -r` output i.e. EXIT status is 2.
+Note: Need to read output carefully as the formatting (or lack thereof) of the output is such that it does not draw much attention to things like where binary files are different or where one directory does not contain files the other has, it will create alot of text where "diffable" files are different, then one liners, with no spacing when reporting on these other, also important changes.  
+can contain git and its `.git` directory seems to interfere with the `diff -r` output i.e. EXIT status is 2.
 
 #### diff resources 
 
