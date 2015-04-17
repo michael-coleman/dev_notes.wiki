@@ -23,7 +23,7 @@ Gnu bash man pages / docs should be considered canonical - and TLDP guide referr
 
 ### Miscellaneous
 
-* incremental backwards history search - `ctrl +r`
+* incremental backwards history search - `ctrl +r` (if first match isn't what you were wanting press `ctrl + r` again to cycle through the matches)
 * undo - `ctrl + /`
 
 
