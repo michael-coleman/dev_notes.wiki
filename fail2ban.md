@@ -69,7 +69,10 @@ Notably it covers the following sections:
 ```
 
 **************
-## Quick commands
+## Commands
+
+Official **Good** commands docs - <http://www.fail2ban.org/wiki/index.php/Commands>
+#### Quick commands
 
 Check fail to ban **client** is running
 ```
