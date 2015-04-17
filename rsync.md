@@ -23,7 +23,7 @@ this command:
 ```
 rsync -a personal-shell-scripts-git-repo personal-shell-scripts-rsynced
 ```
-will create a new destination/target directory `personal-shell-scripts-rsynced` (if it doesnt yet exist) BUT because `personal-shell-scripts-git-repo` has no `/` on the end, the `personal-shell-scripts-git-repo` "directory object" will be copied and put into the newly created `personal-shell-scripts-rsynced`  target directory as an "extra" sub-directory inside the newly created target `personal-shell-scripts-rsynced` directory.  
+will create a new destination/target directory `personal-shell-scripts-rsynced` (if it doesnt yet exist) BUT because `personal-shell-scripts-git-repo` has no `/` on the end, shell/rsync interpret this as you saying *I want to keep the `personal-shell-scripts-git-repo` as is, as a "directory object" *, so then the `personal-shell-scripts-git-repo` will be copied, as a "directory object" and put into the newly created `personal-shell-scripts-rsynced`  target directory as an "extra" sub-directory inside the newly created target `personal-shell-scripts-rsynced` directory.  
 e.g. 
 ```
 personal-shell-scripts-rsynced/
