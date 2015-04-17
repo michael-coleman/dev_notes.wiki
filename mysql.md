@@ -48,3 +48,6 @@ see this <http://stackoverflow.com/questions/8332338/autocompletion-in-the-mysql
 
 * <https://dev.mysql.com/doc/workbench/en/wb-database-synchronization.html>
 
+#### How to authenticate user on DB
+
+* <http://stackoverflow.com/questions/29700276/how-to-use-mysqldiff-when-the-database-user-requires-a-password>
