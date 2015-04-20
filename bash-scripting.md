@@ -10,6 +10,10 @@ Gnu bash man pages / docs should be considered canonical - and TLDP guide referr
 * TLDP - bash learning guide - (Comprehensive - seems to be organised - but how?!) - <http://tldp.org/LDP/abs/html/index.html>
 * Jame Panalucci advanced bash scripting - youtube video
 
+**********
+## reading in (sourcing?) the environment at shell launch
+
+* good diagram here - <https://shreevatsa.wordpress.com/2008/03/30/zshbash-startup-files-loading-order-bashrc-zshrc-etc/>
 ***********
 ## command line shortcuts keys
 
