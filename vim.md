@@ -54,7 +54,7 @@ or
 
 ***********
 
-## Window splits
+## Spliting Windows (and resizing splits)
 
 split window
 ```
@@ -68,6 +68,9 @@ ctrl + w
 ```
  then simply use arrow keys
 
+#### Resizing windows
+
+* explanation for **horizontal resizing**- <http://vim.wikia.com/wiki/Resize_splits_more_quickly>
 *********
 ## Syntax highlighting
 
