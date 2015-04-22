@@ -16,7 +16,7 @@ To that end.
     * [rsync](rsync.md) .........................| `wget` ............................................................| `cp`, `mv`, `rm`
     * `nmap`.........................| `curl` (command line - see php....................| Also - Helpful Tricks and Tips
     * `netstat`....................| section for PHP version)...............................| `diff`
-    * `find`..........................| `/dev/null`  ...................................................| `alias` command
+    * `find`..........................| `/dev/null`  ...................................................| `alias` command  
 .  
 
 * [Shell text manipulators](shell-text.md) - including
