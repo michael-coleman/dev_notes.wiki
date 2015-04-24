@@ -21,6 +21,11 @@ to launch type `vimtutor` into BASH
 
 * For more detail see:  <http://vimcasts.org/episodes/selecting-columns-with-visual-block-mode/>
 
+#### Append to the end of many lines
+Note, starting middle of line may make easier to visualise
+`ctrl + v`, `$` (shift + 4),  `shift + a` (append), then <text you want to append>
+
+* see - <https://www.youtube.com/watch?v=Ugop-lMFl9o>
 *************
 
 ## Using Tabs (screen tabs - not indentation)
