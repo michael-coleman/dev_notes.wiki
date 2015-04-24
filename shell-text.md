@@ -142,10 +142,13 @@ e.g.  have a file like this
 # I suspect this rule is generally applied by default config - if not, use:
 -A OUTPUT -j ACCEPT
 ```
-and want to add `iptables` to start of  lines (substitute `-A` with `iptables -A`)  but **dont** want to preform if line starts with `#` can use
+and want to add `iptables` to start of  lines (substitute `-A` with `iptables -A`)  but **dont** want to perform if line starts with `#` can use
 
 ```
 sed -i '/^#/! s/-A/iptables -A/g' 02_configure-iptables-rules.sh.bak 
 ```
 idea from stackoverflow <http://stackoverflow.com/questions/4953738/how-to-globally-replace-strings-in-lines-not-starting-with-a-certain-pattern>
 
+## insert string into a new line/s  **after** a pattern match  
+
+* <http://stackoverflow.com/questions/11694980/using-sed-insert-a-line-below-or-above-the-pattern>
