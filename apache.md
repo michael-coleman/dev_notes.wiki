@@ -60,7 +60,11 @@ view what apache has parsed and configured as the default virtualhost
 ```
 sudo apache2ctl -D DUMP_VHOSTS
 ```
-
+list of directives that have been parsed, and brief explnation of where they are allowed
+```
+apachectl -L
+```
+Source of these option (plus others) - <http://www.terminalinflection.com/debugging-apache-dump-list-configured-virtual-hosts/>
 
 ************
 # Scenario specific how to's
