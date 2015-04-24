@@ -23,7 +23,7 @@ to launch type `vimtutor` into BASH
 
 #### Append to the end of many lines
 Note, starting middle of line may make easier to visualise
-`ctrl + v`, `$` (shift + 4),  `shift + a` (append), then <text you want to append>
+`ctrl + v`, `$` (shift + 4),  `shift + a` (append), then <text you want to append>, `esc`
 
 * see - <https://www.youtube.com/watch?v=Ugop-lMFl9o>
 *************
