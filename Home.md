@@ -109,5 +109,6 @@ To that end.
     * Managing user permissions
         * creating a user `deployer` and adding to a group `admin` - <https://youtu.be/TIaBrUo2944?t=2m27s>
         * giving a group permissions on a web directory - <https://youtu.be/CV8k3vHO9VM?t=54s>
+        * **(Fancy way to do it)** - <http://serverfault.com/questions/6895/whats-the-best-way-of-handling-permissions-for-apache2s-user-www-data-in-var>
 
 
