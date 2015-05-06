@@ -10,7 +10,7 @@
 **Importantly it contains instructions pretty much on the exact items I want to get sorted** i.e.
 
     * enable standard apache jail `[apache]`
-    * enable [apache-noscript]
-    * enable [phpmyadmin] - although this isnt in `/etc/fail2ban/fail2ban.conf[.local]` or `/etc/fail2ban/filter.d` so I suspect its a custom filter written?
+    * enable `[apache-noscript]`
+    * enable `[phpmyadmin]` this is a custom fail2ban filter written by Gina Haussage as per this blog post - <http://www.foosel.org/blog/2008/04/banning_phpmyadmin_bots_using_fail2ban>
 
 
