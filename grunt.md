@@ -9,95 +9,96 @@ As much as I would prefer to use the official documentation of Grunt and its plu
 
 ```js
 /**
- * Regarding setting up development specific tasks and production specific tasks, see:
- * http://stackoverflow.com/questions/13800205/alternate-grunt-js-tasks-for-dev-prod-environments
- * e.g.
- * // on the dev server, only concat
- * grunt.registerTask('default', ['concat']);
- * // on production, concat and minify
- * grunt.registerTask('prod', ['concat', 'min']);
+ * -------------------------------------------------------------------------------
+ *  Setting up development specific tasks and production specific tasks,
+ * -------------------------------------------------------------------------------
+ * see less task config (Ive tested this and it works so far) i.e.
  *
- * You can setup finer grain targets per task as well:
- *
- * grunt.initConfig({
- *   min: {
+ *   less: {
  *      dev: {
- *       // dev server minify config
+ *       // dev config
  *      },
  *      prod: {
- *       // production server minify config
+ *       // production server config
  *      }
  *   }
- * });
- *    grunt.registerTask('default', ['min:dev']);
- *    grunt.registerTask('prod', ['min:prod']);
+ *
+ * calling the specfic tasks
+ * grunt.registerTask('deploy', ['less:prod']);
+ *
+ * ------------------------------------------------------------
+ *  Task sub-configurations (e.g. "less:dev" or "less:prod")
+ * ------------------------------------------------------------
+ * I initially thought that the grunt config objects were like most
+ * configurations where directives defined higher up will apply to everything underneath
+ * and the same directives, re-defined at a lower level, will override the more global
+ * definition due to higher "specificity", but it seems grunt is not that sophisticated
+ * and each config needs to be redefined in its entirety
  *
  */
-
 module.exports = function(grunt) {
 
-    /**
-     * Here we define the configuration for each of the tasks. The configuration
-     * object for a task lives as a property on the grunt configuration object,
-     */
     grunt.initConfig({
 
-        less: {
+        pkg: grunt.file.readJSON('package.json'),
 
-            development: {
+        /**
+         * define the configuration object for the less task, you would run this task with:
+         * 'grunt less:dev' or
+         * 'grunt less:prod'
+         *
+         * --------------------------------------------------------
+         * Debugging less source map problems
+         * -------------------------------------------------------
+         * Sourcemap seems to require 2 things to be right
+         * 1. location of sourcemap file
+         * 2. where is the browser expecting to find the sourcemap
+         * (not sure what config data the browser is listening to regarding sourcemap location)
+         * Tip - check in developer tools browser will usually throw an error - with useful info
+         *
+         * sourceMapFilename - this can be used to determine what the file name is
+         * AND the path leading up to it
+         * THE PROBLEM IS... that when you prepend a folder to the sourcemap file
+         * the prepended folder seems to be inserted into the path that the browser
+         * uses to find the sourcemap file
+         * ----------------------------------------------------------------------
+         * WORKAROUND / HACK - JUST REMOVE ALL PATH FOLDER PREFIXES AND PUT
+         * compiled css AND sourcemap files in the root directory
+         * -----------------------------------------------------------------
+         *
+         * for more info see:
+         * https://bitbucket.org/MichaelColeman/personal-dev-documentation/wiki/grunt
+         *
+         */
+        // mikes-todo: add custom less style sheets, and update less task configuration
+        less: {
+            dev: {
                 options: {
-                    compress: true,
+                    compress: false,
                     sourceMap: true,
-                    /** 
-                     * --------------------------------------------------------
-                     * Debugging source map problems
-                     * -------------------------------------------------------
-                     *
-                     * Sourcemap seems to require 2 things to be right
-                     * 1. location of sourcemap file
-                     * 2. where is the browser expecting to find the sourcemap
-                     * (not sure what config data the browser is listening to regarding sourcemap location)
-                     * Tip - check in developer tools browser will usually throw an error - with useful info
-                     *
-                     * sourceMapFilename - this can be used to determine what the file name is
-                     * AND the path leading up to it
-                     * THE PROBLEM IS... that when you prepend a folder to the sourcemap file
-                     * the prepended folder seems to be inserted into the path that the browser
-                     * uses to find the sourcemap file
-                     * ----------------------------------------------------------------------
-                     * WORKAROUND / HACK - JUST REMOVE ALL PATH FOLDER PREFIXES AND PUT
-                     * compiled css AND sourcemap files in the root directory
-                     * -----------------------------------------------------------------
-                     */  
-                    sourceMapFilename: "deploy.css.map"
+                    sourceMapFilename: "./public/deploy.css.map"
                     // sourceMapBasepath: ""
                     // sourceMapURL: "deploy/main.css.map"
                 },
                 files: {
                     // compile: destination << source
                     // i.e. frontend.css FROM main.less
-                    "deploy.css" :"./less/main.less"
+                    "./public/deploy.css": "./bower_components/bootstrap/less/bootstrap.less"
+                }
+            },
+            prod: {
+                options: {
+                    compress: true,
+                    sourceMap: false
+                },
+                files: {
+                    // compile: destination << source
+                    // i.e. frontend.css FROM main.less
+                    "./public/deploy.css": "./bower_components/bootstrap/less/bootstrap.less"
                 }
             }
         },
 
-        markdown: {
-            all: {
-                files: [
-                    {
-                        expand: true,
-                        // These are the .md files which will be converted to HTML
-                        src: 'markdown/*.md',
-                        dest: '',
-                        ext: '.html'
-                    }
-                ]
-            },
-            options: {
-                template: 'markdown/template/template.html'
-            }
-        },
-        
         /**
          * When registering watch task can specify multiple task and also sub tasks
          * e.g. ['concat:js_backend','uglify:backend']
@@ -108,32 +109,20 @@ module.exports = function(grunt) {
                     //'index.html',
                 ],
                 tasks: ['less']
-            },
-            js: {
-                files: [
-                    // watched files
-                    './custom/javascript/**/*.js'
-                ],
-                tasks: ['concat']
-            },
-            markdown: {
-                files: ['markdown/**/*.*'],
-                tasks: ['markdown']
             }
-
         }
 
     }); //  grunt.initConfig() end
 
     // Load grunt plugins
     grunt.loadNpmTasks('grunt-contrib-less');
-    grunt.loadNpmTasks('grunt-contrib-concat');
     grunt.loadNpmTasks('grunt-contrib-watch');
-    grunt.loadNpmTasks('grunt-markdown');
 
-    // Register our own custom task alias.
-    grunt.registerTask('build', ['concat','less']);
-    // The task "default" is the one that will be executed when we run only grunt in the terminal.
+    // Task to be run when deploying to production server
+    //
+    grunt.registerTask('deploy', ['less:prod']);
+
+    // The task to be executed when we run only grunt in the terminal.
     grunt.registerTask('default', ['watch']);
 
 };
