@@ -8,14 +8,12 @@ As much as I would prefer to use the official documentation of Grunt and its plu
 ## Sample gruntfile
 
 ```js
-//Grunt is just JavaScript running in node, after all...
 module.exports = function(grunt) {
 
-    // All upfront config goes in a massive nested object.
-    // within this config You can set key-value pairs.
-
-Now we can define configuration for each of the tasks we have. The configuration object for a task lives as a property on the configuration object,
-
+    /**
+     * Here we define the configuration for each of the tasks. The configuration
+     * object for a task lives as a property on the grunt configuration object,
+     */
     grunt.initConfig({
 
         // within this object you can reference any grunt config property you want.
