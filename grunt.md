@@ -7,7 +7,7 @@ As much as I would prefer to use the official documentation of Grunt and its plu
 ********
 ## Sample gruntfile
 
-```
+```js
 //Grunt is just JavaScript running in node, after all...
 module.exports = function(grunt) {
 
