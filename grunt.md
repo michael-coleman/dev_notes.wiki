@@ -147,3 +147,9 @@ module.exports = function(grunt) {
 #### Sourcemap issue
 
 * possibly useful? <http://stackoverflow.com/questions/21743160/how-to-configure-sourcemaps-for-less-using-grunt>
+
+from stackoverflow answer
+
+> It was imporant to update to grunt-contrib-less v0.9.0 It was also important to use  
+> "XXX.css.map" not "XXX.map". And it worked after gave a proper sourcebasepath. Further  
+> below i will post excerpts from resulting .map files.
