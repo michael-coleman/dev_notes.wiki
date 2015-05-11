@@ -136,6 +136,8 @@ module.exports = function(grunt) {
 #### Sourcemap issue
 
 * possibly useful? <http://stackoverflow.com/questions/21743160/how-to-configure-sourcemaps-for-less-using-grunt>
+* <http://stackoverflow.com/questions/21172418/how-to-configure-grunt-contrib-less-to-generate-source-maps-compatible-with-chro>
+
 
 from stackoverflow answer
 
