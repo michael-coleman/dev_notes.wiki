@@ -194,5 +194,10 @@ note: vim search and replace uses **regular expressions**
 *********
 ## Cutting, pasting tip tricks etc
 
-* duplicate a line - <http://stackoverflow.com/questions/73319/duplicate-a-whole-line-in-vim>
+duplicate a line - <http://stackoverflow.com/questions/73319/duplicate-a-whole-line-in-vim>  
+go to line to be duped:`yyp`
 
+***********
+## Installing NERDTree !
+
+<https://www.youtube.com/watch?v=-GdaZ-Fuk9w>
