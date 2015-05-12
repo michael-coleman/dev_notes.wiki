@@ -201,3 +201,6 @@ go to line to be duped:`yyp`
 ## Installing NERDTree !
 
 <https://www.youtube.com/watch?v=-GdaZ-Fuk9w>
+
+* install pathogen (think its like a plugin manager/installer) - <https://github.com/tpope/vim-pathogen>
+* get NERDTree - <https://github.com/scrooloose/nerdtree>
