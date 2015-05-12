@@ -227,7 +227,8 @@ preventing "opening new files in a split" behaviour - as per <https://groups.goo
 *************
 ## managing variables
 
-show the value of a variable  as per - <http://stackoverflow.com/questions/2078271/get-current-value-of-a-setting-in-vim>
+show the value of a variable  as per - <http://stackoverflow.com/questions/2078271/get-current-value-of-a-setting-in-vim>  
+just add a `?` - this will get the current value - and not change it
 ```
 :set <variable>?
 ```
