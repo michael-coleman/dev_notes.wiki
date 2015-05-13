@@ -17,6 +17,13 @@ It seems to parallel what is happening on the physical disk itself, which is tha
 Regarding *"what happens if I specify a new, target directory that exists, or doesnt exist etc"*?  
 `mv` is smart and pretty much always make the right decision when it comes to making a new directory etc and there (in my experience) will have no nasty surprises there
 
+#### moving files and folders from a subdirectory to its parent directory
+
+```
+find . -mindepth 1 -maxdepth 1 -exec mv -t.. -- {} +
+```
+as per - <http://superuser.com/questions/62141/how-to-move-all-files-from-current-directory-to-upper-directory>
+
 #### Confirming new folders/files are same as previous
 
 Can use
