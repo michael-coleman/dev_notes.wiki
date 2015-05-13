@@ -43,6 +43,12 @@ module.exports = function(grunt) {
         pkg: grunt.file.readJSON('package.json'),
 
         /**
+         * Note about configuring defining the plugin, config objects
+         * The file paths seem to be relative to either, the working directory that grunt is
+         * being run from, or the Gruntfile.js itself
+         */
+
+        /**
          * define the configuration object for the less task, you would run this task with:
          * 'grunt less:dev' or
          * 'grunt less:prod'
@@ -70,7 +76,6 @@ module.exports = function(grunt) {
          * https://bitbucket.org/MichaelColeman/personal-dev-documentation/wiki/grunt
          *
          */
-        // mikes-todo: add custom less style sheets, and update less task configuration
         less: {
             dev: {
                 options: {
