@@ -40,14 +40,4 @@ see this <http://stackoverflow.com/questions/8332338/autocompletion-in-the-mysql
 ***********
 ## mysqldiff
 
-#### Docs - command line utility version
-
-* <http://dev.mysql.com/doc/mysql-utilities/1.3/en/mysqldiff.html>
-
-#### Docs - workbench version
-
-* <https://dev.mysql.com/doc/workbench/en/wb-database-synchronization.html>
-
-#### How to authenticate user on DB
-
-* <http://stackoverflow.com/questions/29700276/how-to-use-mysqldiff-when-the-database-user-requires-a-password>
+* [mysqldiff](mysqldiff.md)
