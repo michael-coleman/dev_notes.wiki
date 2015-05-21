@@ -13,7 +13,8 @@ Locations for logging
 
 ### /var/log/mysql folder
 
-* `/var/log/mysql/mysql.log` - (confirmed) **YES !!** by default no **both query and error logging**
+* `/var/log/mysql/mysql.log` - (confirmed) **YES !!** by default no **both query and error logging**  
+Note: 
 this is the log file specified in `/etc/mysql/my.cnf`
 * `/var/log/mysql/mysql.err` - no logging  by default - but if you comment out the following:
 
