@@ -32,6 +32,11 @@ To that end.
     * bash builtin's - e.g. `pushd`,`popd`, `dirs`, `type` etc 
     * [Using Cron](cron.md) - this may be better somewhere else e.g. *server* - I just have it here because cron is usually used in conjunction with writing a script
     * command line shortcut keys
+.  
+* **tmux**
+    * Introduction - <https://www.youtube.com/watch?v=BHhA_ZKjyxo>
+    * Introduction - <https://www.youtube.com/watch?v=ZNM1KfqpyGo>
+
 
 **********
 
