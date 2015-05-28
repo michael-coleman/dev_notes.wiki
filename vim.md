@@ -126,7 +126,7 @@ au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 ```
 
 *********
-## Managing how characters are displayed
+## Showing invisibles
 
 help
 ```
@@ -237,3 +237,8 @@ e.g.
 ```
 :set hidden?
 ``` 
+
+**********
+## Colorschemes
+
+* explanation / outline of vims colorscheme system - <http://andrewradev.com/2011/08/06/making-vim-pretty-with-custom-colors/>
