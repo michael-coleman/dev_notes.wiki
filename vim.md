@@ -86,13 +86,13 @@ e.g. to make current window edge move 10 cols to the right
 
 
 *********
-## Syntax highlighting
+## File detection for syntax highlighting
 
 to check how vim is detecting the current filetype
 ```
 :set ft?
 ```
-to set a filetype (and therefore enable syntax highlighting for it)
+to manually set a filetype (and therefore enable syntax highlighting for it)
 e.g. to set as a `.conf`
 ```
 :setf conf
