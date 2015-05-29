@@ -1,6 +1,8 @@
 [Back to home](Home.md) | [Back to vim](vim.md)
 
- ## Using Tabs (screen tabs - not indentation)
+## Using Tabs (screen tabs - not indentation)
+
+******
 
 new tab
 ```
