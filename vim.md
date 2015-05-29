@@ -31,6 +31,8 @@ Note, starting middle of line may make easier to visualise
 
 ## Using Tabs (screen tabs - not indentation)
 
+* [Using tabs](vim-managing-tabs.md)
+
 new tab
 ```
 :tabnew
