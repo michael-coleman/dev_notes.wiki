@@ -71,17 +71,9 @@ set laststatus=2
 
 Includes
 
-* NERDTree
+* [NERDTree](vim-nerdtree.md)
 * nginx config file highlighting plugin
 
-********
-## nginx config file highlighting plugin
-<http://zduck.com/2012/syntax-highlighting-for-nginx-in-vim/>
-Note: need to change the following from the tutorial (to allow the plugin to pickup on all files and subdirectories)
-File: `~/.vim/filetype.vim`
-```
-au BufRead,BufNewFile /etc/nginx/* set ft=nginx
-```
 
 *********
 ## Showing invisibles
@@ -150,12 +142,6 @@ go to line to be duped:`yyp`
 
 ***********
 
-## NERDTree
-
-[NERDTree](vim-nerdtree.md)
-
-
-*************
 ## managing variables
 
 show the value of a variable  as per - <http://stackoverflow.com/questions/2078271/get-current-value-of-a-setting-in-vim>  
