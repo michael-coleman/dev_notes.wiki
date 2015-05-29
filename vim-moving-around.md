@@ -20,13 +20,16 @@ Move cursor to last line of file in vim
 * `M`, middle of screen
 * `L`, bottom (i.e. low)
 
-#### Moving page - **without moving cursor**
+******
+
+#### Moving contents of page itself - **without moving cursor**
 
 * `Ctrl + E` i.e. (`ctrl + shift + E`)  **this is EXTREMELY usefull for moving the bottom of the page upwards when you are typing near the bottom of the screen/page**
 * `ctrl + Y` move page contents down
 
 
 #### Move the current line with cursor to top, middle, bottom of screen
+i.e. move/reposition the contents of the page **and** the cursor
 
  - `z`,`z` - move current line to the middle
    of the screen 
