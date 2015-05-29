@@ -158,25 +158,6 @@ Good overall tut., covers things like
 ## moving around
 
 * [Moving around](vim-moving-around.md)
-
-
-Move cursor to last line of file in vim  
-`<ESC>G` - which translates to `ESC` then `Shift+g` on  keyboard layout
-
-#### Move cursor back to first line
-
-`gg`
-
-#### Move to end of Line 
-`$` or `shift +4` is end of line - but simply using the "end" key on keyboard is easier
-
-#### Moving cursor to top, middle bottom of screen 
-
-* `H`, move cursor to top of screen (i.e. high)
-* `M`, middle of screen
-* `L`, bottom (i.e. low)
-
-
  
 **********
 ## Cuting, Copying and pasting
