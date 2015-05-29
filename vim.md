@@ -52,17 +52,6 @@ e.g. to set as a `.conf`
 :setf conf
 ```
 
-************
-## vimrc 
-
-this block can be placed in a `/home/<user>/.vimrc`
-```
-" Mikes vim config
- 
-set number
-set laststatus=2
-```
-
 *********
 
 ## Plugins
