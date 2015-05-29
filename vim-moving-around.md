@@ -28,10 +28,10 @@ Move cursor to last line of file in vim
 
 #### Move the current line with cursor to top, middle, bottom of screen
 
- - <kbd>z</kbd><kbd>z</kbd> - move current line to the middle
+ - `z`,`z` - move current line to the middle
    of the screen 
- - <kbd>z</kbd><kbd>t</kbd> - move current line
+ - `z`,`t` - move current line
    to the top of the screen 
- - <kbd>z</kbd><kbd>b</kbd> - move
+ - `z`,`b` - move
    current line to the bottom of the
    screen
