@@ -157,6 +157,9 @@ Good overall tut., covers things like
 *********
 ## moving around
 
+* [Moving around](vim-moving-around.md)
+
+
 Move cursor to last line of file in vim  
 `<ESC>G` - which translates to `ESC` then `Shift+g` on  keyboard layout
 
