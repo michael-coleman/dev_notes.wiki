@@ -5,9 +5,6 @@
 *********
 ## Vim learning and reference materials
 
-#### Vim tutor
-to launch type `vimtutor` into BASH
-
 #### Vim help files
 
 * Basic navigating vim help - <http://unix.stackexchange.com/questions/197203/vim-what-is-the-correct-way-to-access-a-specific-help-file>
