@@ -98,8 +98,7 @@ Good overall tut., covers things like
 **********
 ## Cuting, Copying and pasting
 
-Select all 
-`g` `g` `"` `+` `y` `G` - on keyboard is `g` , `g`, `shift + '`, `shift + =`, `y`, `shift + g`
+[cut-copy-paste](cut-copy-paste-vim.md)
 
 ***********
 ## Autocompletion (on local variables)
