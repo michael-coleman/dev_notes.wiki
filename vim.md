@@ -62,25 +62,6 @@ Includes
 
 
 *********
-## Showing invisibles
-
-help
-```
-:help listchars
-```
-Note: to enable use of these custom characters, first need run `:set list`
-
-* show vertical lines for tabs - <http://vim.wikia.com/wiki/See_the_tabs_in_your_file>
-```
-:set listchars=tab:\|\<a spacebar goes here>,eol:$
-```
-
-to turn off fancy characters
-```
-:set nolist
-```
-
-*********
 ## Managing indentation
 
 * <http://vimcasts.org/episodes/indentation-commands/>  
