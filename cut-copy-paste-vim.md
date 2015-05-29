@@ -2,3 +2,7 @@
 
 ## cut-copy-paste-vim
 
+Select all 
+`g` `g` `"` `+` `y` `G` - on keyboard is `g` , `g`, `shift + '`, `shift + =`, `y`, `shift + g`
+
+******
