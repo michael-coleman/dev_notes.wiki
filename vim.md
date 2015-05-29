@@ -37,6 +37,8 @@ Note, starting middle of line may make easier to visualise
 
 ## Spliting Windows (and resizing splits)
 
+* [spliting windows](vim-split-windows.md)
+
 split window
 ```
 [ctrl+w] then 
