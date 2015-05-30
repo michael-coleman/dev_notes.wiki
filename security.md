@@ -10,10 +10,17 @@ Great good overview, including:
     * IDS's (Intrusion detection systems)
     * Links out to more resources on each topic
 
-******
-## SSH
+***************
+## Fail2ban
 
-* [SSH-keys](ssh-keys.md) - How to setup SSH keys
+* [Fail2ban](fail2ban.md) - primers, general notes and resources on fail2ban
+* [fail2ban testing and troubleshooting](fail2ban-testing.md)
+* [specific examples for using fail2ban](fail2ban-examples.md)  
+Notably, it contains the linuxaria.com article covering:
+    * enable standard apache jail `[apache]`
+    * enable [apache-noscript]
+    * enable [phpmyadmin] 
+
 
 ********
 
@@ -39,19 +46,9 @@ Great good overview, including:
 * [notes on my specific iptables configs](iptables-config-notes.md) - note on my specifc ip config for my server setup
 * [iptables rules template code](iptables-template.md) - example template code for iptables config
 
-***************
-## Fail2ban
-
-* [Fail2ban](fail2ban.md) - primers, general notes and resources on fail2ban
-* [fail2ban testing and troubleshooting](fail2ban-testing.md)
-* [specific examples for using fail2ban](fail2ban-examples.md)  
-Notably, it contains the linuxaria.com article covering:
-    * enable standard apache jail `[apache]`
-    * enable [apache-noscript]
-    * enable [phpmyadmin] 
-
 
 *****************
+
 ## Mass blocking "bad" countries
 
 * [Blocking countries](blocking-countries.md) - Country level blocking "overview" type info that is applicable to fail2ban AND apache 
@@ -60,6 +57,11 @@ Notably, it contains the linuxaria.com article covering:
     * iplocation
     * etc
 
+******
+
+## SSH
+
+* [SSH-keys](ssh-keys.md) - How to setup SSH keys
 
 ****************
 
@@ -71,7 +73,6 @@ Notably, it contains the linuxaria.com article covering:
 ### Notes on setting up SSL
 
 * Apache needs ssl module i.e. run `a2enmod ssl` + **restart apache**
-
 
 ******************
 # Vulnerability Testing
