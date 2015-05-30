@@ -4,11 +4,22 @@
 
 ******
 
-a common practice is to pipe bash shell output to a command line like this 
+### to pipe STDOUT to dev null
+ 
 ```
 <command>  > /dev/null  # STDOUT sent to /dev/null
 ```
-or
+
+### to pipe STDERR to `/dev/null` (I think this is correct - not 100%)
+
+```
+<command> 2> /dev/null
+```
+
+******
+
+#### Another option - I dont understand what this does though
+
 ```
 <command> > /dev/null 2>&1 
 ```
