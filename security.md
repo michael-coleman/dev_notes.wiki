@@ -31,8 +31,7 @@ Options below are recommended from [Digital Ocean Server Security Introduction](
 
 ## Tripwire
 
-* <https://www.digitalocean.com/community/tutorials/how-to-use-tripwire-to-detect-server-intrusions-on-an-ubuntu-vps>
-    * Come in Ubuntu Repos by default
+* [tripwire](tripwire.md)
 
 ## Aide
 
