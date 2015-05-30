@@ -204,6 +204,16 @@ diff -r /home/michael/www/02_experiments/02_PHP/native-php/PDO/pdo.php /home/mic
 ```
 
 
+```
+#!bash
+
+michael@trusty-ssd:~$ colordiff -r ~/www/02_experiments/02_PHP/native-php/PDO ~/Dropbox/www/02_experiments/02_PHP/native-php/PDO
+diff -r /home/michael/www/02_experiments/02_PHP/native-php/PDO/pdo.php /home/michael/Dropbox/www/02_experiments/02_PHP/native-php/PDO/pdo.php
+2a3,4
+> # THis is an edit
+> 
+```
+
 
 
 #### diff output with colors
