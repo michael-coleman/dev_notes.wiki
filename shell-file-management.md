@@ -1,3 +1,34 @@
 [back to home](Home.md) | [Back to shell tools](shell-tools.md)
 
 shell-file-management
+
+# File manipulation - **rm**, **mv**, **cp**
+
+#### **cp**
+Note: `cp` could probably just be replaced with `rsync -avh`
+
+#### **mv**
+
+`mv` command is pretty trivally easy when `mv`'ing a single file, but when moving a directory and its contents:  (and *importantly* understanding whether or not if you do `mv` a directory and its contents - that the resulting structure - will be essentially the same, just with a different name for the top level directory - because any changes made to files in the shell are permanent - **there is no trash bin in the shell!**)  
+I dont know if this is technically correct, but it seems to be inline with what I find when I run `mv <directory-with-subdirectories>`, is that command is basically *moving/renaming the filepath reference to the directory object*, and has no effect on the stuff underneath it.  
+It seems to parallel what is happening on the physical disk itself, which is that the "directory object" and all of its contents essentially dont move, all that moves is the *pointer* to that object, and hence the operation is successful and the directory **and its contents** are retained into the "new" directory and no complicated use of options like "recursive", "copy symlinks " etc are necessary.  
+.  
+Regarding *"what happens if I specify a new, target directory that exists, or doesnt exist etc"*?  
+`mv` is smart and pretty much always make the right decision when it comes to making a new directory etc and there (in my experience) will have no nasty surprises there
+
+#### moving files and folders from a subdirectory to its parent directory
+
+```
+find . -mindepth 1 -maxdepth 1 -exec mv -t.. -- {} +
+```
+as per - <http://superuser.com/questions/62141/how-to-move-all-files-from-current-directory-to-upper-directory>
+
+#### Confirming new folders/files are same as previous
+
+Can use
+
+* `diff -r`
+* `tree -a` - to count files and directories
+* may be able to use some derivative of `find . | wc -l` - if need to get fancy
+See the sections on those commands for more details
+* also Phpstorm can do this with `compare  directories` - note: if it doesnt work try reloading, as I have had to do that in the past 
