@@ -13,6 +13,16 @@ alias -p will print all the assigned aliases - this will show the format, for if
 alias -p
 ```
 
+**********
+# curl (command line curl)
+
+* [command line curl](command-line-curl.md)
+
+**************
+# /dev/null
+
+* [using /dev/null](dev-null.md)
+
 ************
 
 # diff
@@ -54,17 +64,6 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 ## nmap
 
 * [nmap](nmap.md)
-
-
-**********
-# curl (command line curl)
-
-* [command line curl](command-line-curl.md)
-
-**************
-# /dev/null
-
-* [using /dev/null](dev-null.md)
 
 ***************
 # rsync
