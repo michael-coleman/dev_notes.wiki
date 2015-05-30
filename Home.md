@@ -14,7 +14,7 @@ To that end.
 
 * [General Shell Tools / commands](shell-tools.md) - including
     * [rsync](rsync.md) .........................| `wget` ............................................................| `cp`, `mv`, `rm`
-    * `nmap`.........................| `curl` (command line - see php....................| Also - Helpful Tricks and Tips
+    * `nmap`.........................| `curl` (command line - see php....................|
     * `netstat`....................| section for PHP version)...............................| `diff`
     * `find`..........................| `/dev/null`  ...................................................| `alias` command  
 .  
@@ -33,6 +33,8 @@ To that end.
     * [Using Cron](cron.md) - this may be better somewhere else e.g. *server* - I just have it here because cron is usually used in conjunction with writing a script
     * command line shortcut keys
 .  
+* [Shell combination commands](shell-combos.md) - common and useful commands which combine multiple shell programs  
+.
 * **tmux**
     * Introduction - <https://www.youtube.com/watch?v=BHhA_ZKjyxo>
     * Introduction - <https://www.youtube.com/watch?v=ZNM1KfqpyGo>
