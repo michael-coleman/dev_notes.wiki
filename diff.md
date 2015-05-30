@@ -74,8 +74,10 @@ git and its `.git` directory seems to interfere with the `diff -r` output i.e. E
 
 #### diff resources 
 
-* `info diff` in addition to `man diff`
-* <https://www.mkssoftware.com/docs/man1/diff.1.asp>
+* `info diff` in addition to `man diff`  
+.
+* <https://www.mkssoftware.com/docs/man1/diff.1.asp>  
+.
 * Introduction to basics - <https://www.youtube.com/watch?v=5_dyVrvbWjc&feature=iv&src_vid=TcJkLV1EeuU&annotation_id=annotation_773444063>  
 Explains:
     * how to interpret the diff output in the context of patching i.e. `a`, `c`, `d` meanings and also `<,>` meanings 
