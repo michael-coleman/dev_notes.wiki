@@ -2,6 +2,8 @@
  
 # Shell tools
 
+Note: keep alphabetical order when adding new items
+
 ********
 
 # Alias 
@@ -23,16 +25,12 @@ alias -p
 
 * [shell-file-management](shell-file-management.md)
 
+
 **********
-# netstat
 
-`netstat -plunt` - this captures a good collection of data and formats it in a good way
+# Find
 
-***********
-
-## nmap
-
-* [nmap](nmap.md)
+* [find](find.md)
 
 *********
 
@@ -47,12 +45,16 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 ```
 
 **********
+# netstat
 
-# Find
+`netstat -plunt` - this captures a good collection of data and formats it in a good way
 
-* [find](find.md)
+***********
 
-******
+## nmap
+
+* [nmap](nmap.md)
+
 
 **********
 # curl (command line curl)
@@ -60,7 +62,9 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 * [command line curl](command-line-curl.md)
 
 **************
-# Using /dev/null
+# /dev/null
+
+* [using /dev/null](dev-null.md)
 
 a common practice is to pipe bash shell output to a command line like this 
 ```
