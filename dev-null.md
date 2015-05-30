@@ -9,6 +9,7 @@
 ```
 <command>  > /dev/null  # STDOUT sent to /dev/null
 ```
+.  
 
 ### to pipe STDERR to `/dev/null` (I think this is correct - not 100%)
 
