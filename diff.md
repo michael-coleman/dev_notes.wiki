@@ -59,7 +59,7 @@ Only in composer: libs
 
 ```
 .  
-#### differences in text (code) between 2 files 
+### differences in text (code) between 2 files 
 
 This output is very clear and verbose, when two text based files are `diff`'ed and each has different text, this will create alot of text where every single character difference is output to terminal.  
 .  
