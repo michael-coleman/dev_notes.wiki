@@ -3,6 +3,14 @@
 # Security
 
 ******
+## Introduction 
+
+* Great security overview - <https://www.digitalocean.com/community/tutorials/an-introduction-to-securing-your-linux-vps>  
+Great good overview, including:
+    * IDS's (Intrusion detection systems)
+    * Links out to more resources on each topic
+
+******
 ## SSH
 
 * [SSH-keys](ssh-keys.md) - How to setup SSH keys
