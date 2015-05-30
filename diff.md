@@ -37,12 +37,16 @@ diff -r /home/michael/www/02_experiments/02_PHP/native-php/PDO/pdo.php /home/mic
 
 ******
 
-## Interpreting the output of diff
+## **Interpreting the output of diff**
 
 Need to read output carefully as the formatting (or lack thereof) of certain "differences" will often just have a one liner, with no margin or formatting to alert attention to the difference.
 
 ### where binary files are different  
-
+there is only a small one liner - with no padding etc, e.g. something like
+```
+<file> not present
+```
+.  
 
 ### when a `diff`'ed directory does not contain files or **entire directories** - that the other does
 
@@ -54,12 +58,7 @@ michael@trusty-ssd:~/www/02_experiments/02_PHP/php-libraries-standalone-componen
 Only in composer: libs
 
 ```
-
-
-
-
-
-
+.  
 #### differences in text (code) between 2 files 
 
 This output is very clear and verbose, when two text based files are `diff`'ed and each has different text, this will create alot of text where every single character difference is output to terminal.  
