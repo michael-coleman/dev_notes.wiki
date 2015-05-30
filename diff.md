@@ -1,28 +1,36 @@
 [Back to home](Home.md) | [Back to shell tools](shell-tools.md)
 
-## Introductory notes
+# diff and colordiff
 
-#### Structure/nature of diff
-the output of the command `diff obj1 obj1`, is like `diff` saying 
+******
 
-> here are the changes to need to do to make **obj1** the same as **obj2**
+## colordiff
 
-#### Paying careful attention to the output of diff
+```
+sudo apt-get install colordiff
+```
+
+#### Usage
+
+(just replace diff command with `colordiff`)
+
+******
+
+## Paying careful attention to the output of diff
 Need to read output carefully as the formatting (or lack thereof) of certain "differences" will often just have a one liner, with no margin or formatting to alert attention to the difference. e.g.
 
 * where binary files are different  
-* where one directory does not contain files the other has, in which case **this is an entire file that is missing!** - possibly thousands of lines of code.
+ where one directory does not contain files the other has, in which case **this is an entire file that is missing!** - possibly thousands of lines of code.
 
 On the other hand, when two text based files are `diff`'ed and each has different text, this will create alot of text where every single character difference is output to terminal.  
 
-#### Issues "diffing" directories containing git repos
+
+
+### Issues "diffing" directories containing git repos
 git and its `.git` directory seems to interfere with the `diff -r` output i.e. EXIT status is 2.
+.  
 
-#### diff resources 
 
-* `info diff` in addition to `man diff`
-* <https://www.mkssoftware.com/docs/man1/diff.1.asp>
-* Introduction to basics - <https://www.youtube.com/watch?v=5_dyVrvbWjc&feature=iv&src_vid=TcJkLV1EeuU&annotation_id=annotation_773444063>
 
 #### diff usage
 
@@ -42,12 +50,10 @@ diff -r /home/michael/www/02_experiments/02_PHP/native-php/PDO/pdo.php /home/mic
 > 
 ```
 
+******
 
+#### diff resources 
 
-#### diff output with colors
-
-colordiff pretty nice  
-(just replace diff command with `colordiff`)
-```
-sudo apt-get install colordiff
-```
+* `info diff` in addition to `man diff`
+* <https://www.mkssoftware.com/docs/man1/diff.1.asp>
+* Introduction to basics - <https://www.youtube.com/watch?v=5_dyVrvbWjc&feature=iv&src_vid=TcJkLV1EeuU&annotation_id=annotation_773444063>
