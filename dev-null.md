@@ -16,7 +16,7 @@
 ```
 <command> 2> /dev/null
 ```
-
+.  
 ******
 
 #### Another option - I dont understand what this does though
