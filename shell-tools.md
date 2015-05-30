@@ -74,7 +74,7 @@ But the combined result is redirect standard error stream to the same place as S
 
 # diff
 
-[diff](diff.md)
+* [diff](diff.md)
 
 **************
 # Alias 
