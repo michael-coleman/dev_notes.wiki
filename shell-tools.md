@@ -4,14 +4,24 @@
 
 ********
 
-## File manipulation - **rm**, **mv**, **cp**
+# Alias 
+
+alias -p will print all the assigned aliases - this will show the format, for if you want to create aliases 
+```
+alias -p
+```
+
+************
+
+# diff
+
+* [diff](diff.md)
+
+******
+
+# File manipulation - **rm**, **mv**, **cp**
 
 * [shell-file-management](shell-file-management.md)
-
-***************
-# rsync
-
-* [rsync](rsync.md) 
 
 **********
 # netstat
@@ -42,12 +52,7 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 
 * [find](find.md)
 
-
-**************
-# wget
-
-wget how to direct output to `/dev/null` ? - in case I dont want to save downloaded files ?
-
+******
 
 **********
 # curl (command line curl)
@@ -70,16 +75,13 @@ STDOUT has the assigned number 1 and STDERR has the assigned number 2.
 Im guessing the '&1' is a backreference which may be a generic shell thing or may only apply in this specific scenario (I dont yet know).  
 But the combined result is redirect standard error stream to the same place as STDOUT which was just specified
 
-************
+***************
+# rsync
 
-# diff
+* [rsync](rsync.md) 
 
-* [diff](diff.md)
+***********
 
-**************
-# Alias 
+# wget
 
-alias -p will print all the assigned aliases - this will show the format, for if you want to create aliases 
-```
-alias -p
-```
+wget how to direct output to `/dev/null` ? - in case I dont want to save downloaded files ?
