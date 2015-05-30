@@ -14,29 +14,14 @@ sudo apt-get install colordiff
 
 (just replace diff command with `colordiff`)
 
+
 ******
 
-## Paying careful attention to the output of diff
-Need to read output carefully as the formatting (or lack thereof) of certain "differences" will often just have a one liner, with no margin or formatting to alert attention to the difference. e.g.
+## usage
 
-* where binary files are different  
- where one directory does not contain files the other has, in which case **this is an entire file that is missing!** - possibly thousands of lines of code.
+#### diffing a project folder + subfolders (or collection of project folders + subfolders)
 
-On the other hand, when two text based files are `diff`'ed and each has different text, this will create alot of text where every single character difference is output to terminal.  
-
-
-
-### Issues "diffing" directories containing git repos
-git and its `.git` directory seems to interfere with the `diff -r` output i.e. EXIT status is 2.
-.  
-
-
-
-#### diff usage
-
-#### diffing a project
-
-Note a common use case will be diffing a folder and all of its contents
+a common use case will be diffing a folder and all of its contents
 e.g. a folder containing a web project or a collection of web projects etc
 example:
 
@@ -49,6 +34,42 @@ diff -r /home/michael/www/02_experiments/02_PHP/native-php/PDO/pdo.php /home/mic
 > # THis is an edit
 > 
 ```
+
+******
+
+## Interpreting the output of diff
+
+Need to read output carefully as the formatting (or lack thereof) of certain "differences" will often just have a one liner, with no margin or formatting to alert attention to the difference.
+
+### where binary files are different  
+
+
+### when a `diff`'ed directory does not contain files or **entire directories** - that the other does
+
+in which case **this is an entire file or directory that is missing!** - possibly thousands of lines of code.  
+e.g. in the example below, where I removed and **entire directory** the only evidence is `Only in composer: libs`
+
+```bash
+michael@trusty-ssd:~/www/02_experiments/02_PHP/php-libraries-standalone-components/composer$ colordiff -r composer composer-copy/
+Only in composer: libs
+
+```
+
+
+
+
+
+
+#### differences in text (code) between 2 files 
+
+This output is very clear and verbose, when two text based files are `diff`'ed and each has different text, this will create alot of text where every single character difference is output to terminal.  
+.  
+
+******
+
+### Issues "diffing" directories containing git repos
+git and its `.git` directory seems to interfere with the `diff -r` output i.e. EXIT status is 2.
+.  
 
 ******
 
