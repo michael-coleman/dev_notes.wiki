@@ -22,6 +22,22 @@ Notably, it contains the linuxaria.com article covering:
     * enable [phpmyadmin] 
 
 
+******
+## IDS's - Intrusion Detection Systems
+
+Need to research and implement
+
+Options below are recommended from [Digital Ocean Server Security Introduction](https://www.digitalocean.com/community/tutorials/an-introduction-to-securing-your-linux-vps)
+
+## Tripwire
+
+* <https://www.digitalocean.com/community/tutorials/how-to-use-tripwire-to-detect-server-intrusions-on-an-ubuntu-vps>
+    * Come in Ubuntu Repos by default
+
+## Aide
+
+
+
 ********
 
 ## Iptables (netfilter)
