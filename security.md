@@ -36,7 +36,8 @@ Options below are recommended from [Digital Ocean Server Security Introduction](
 
 ## Aide
 
-
+* <http://www.snekul.com/wordpress/blog/2012/09/27/using-aide-on-ubuntu-12-04-lts-precise-pangolin-and-debian-7-wheezy/>  
+Aide can also be installed on Ubuntu through apt-get
 
 ********
 
