@@ -30,3 +30,9 @@ idea from stackoverflow <http://stackoverflow.com/questions/4953738/how-to-globa
 ### insert string into a new line/s  **after** a pattern match  
 
 * <http://stackoverflow.com/questions/11694980/using-sed-insert-a-line-below-or-above-the-pattern>
+
+******
+
+## sed learning 
+
+* Conner mcdaniel youtube lessons - <https://www.youtube.com/watch?v=1k7_7e5ugrY&list=PLUQzXLQ6jvHL-Kw9I5H6dvFHal-ynWSTA>
