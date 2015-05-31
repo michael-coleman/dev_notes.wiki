@@ -1,13 +1,14 @@
 [back to home](Home.md) | [Back to text manipulators](shell-text.md)
 
-# less amd zless
+# less and zless
 
 ******
 
-* Enable syntax highlighting in less - <http://blog.tersmitten.nl/how-to-enable-syntax-highlighting-in-less.html>  
+### Enable syntax highlighting in less 
+<http://blog.tersmitten.nl/how-to-enable-syntax-highlighting-in-less.html>  
+.  
 
-
-#### How to use **zless** to view multiple log files at once
+### How to use **zless** to view multiple log files at once
 Note: in theory `zcat`'ing multiple files then piping into `less` should also accomplish a similar result, but `zcat` seems to have a problem processing mulitple non-zipped files.  
 `zless` works fantastic, note:
 
@@ -48,6 +49,7 @@ something like
 ```
 sudo zless -S access.log.{5..2}.gz access.log.1 access.log
 ```
+.  
 
 ###  quickly page through a folders files and sub-folders
 
