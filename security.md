@@ -21,6 +21,10 @@ Notably, it contains the linuxaria.com article covering:
     * enable [apache-noscript]
     * enable [phpmyadmin] 
 
+******
+## Hacked Server/website - how to deal
+
+* how to deal with being hacked - what to do next - <http://security.stackexchange.com/a/9259/73523>
 
 ******
 ## IDS's - Intrusion Detection Systems
