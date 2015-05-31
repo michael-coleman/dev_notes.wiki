@@ -24,7 +24,7 @@ Notably, it contains the linuxaria.com article covering:
 ******
 ## Hacked Server/website - how to deal
 
-* how to deal with being hacked - what to do next - <http://security.stackexchange.com/a/9259/73523>
+* Some techniques for trying to find how your attacker got in- <http://security.stackexchange.com/a/9259/73523>
 
 ******
 ## IDS's - Intrusion Detection Systems
