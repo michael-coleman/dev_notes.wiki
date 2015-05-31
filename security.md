@@ -22,9 +22,11 @@ Notably, it contains the linuxaria.com article covering:
     * enable [phpmyadmin] 
 
 ******
+
 ## Hacked Server/website - how to deal
 
 * Some techniques for trying to find how your attacker got in- <http://security.stackexchange.com/a/9259/73523>
+* Checklist to follow, if been hacked - <http://security.stackexchange.com/a/9710/73523>
 
 ******
 ## IDS's - Intrusion Detection Systems
