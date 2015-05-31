@@ -2,13 +2,6 @@
 
 # Shell text manipulation
 
-************
-
-#  grep, egrep
-
-* [grep, egrep](grep.md)
-
-
 ********
 # Awk
 
@@ -26,22 +19,18 @@ e.g. colorize the `DPT=3128` output on iptables
 sudo tail -f iptables.log | awk '/DROPPED/ {print $1,$2, $3, $7, $8, $11, $18, "\033]33m" $20 "\033]39m"}' 
 ```
 
+************
+
+#  grep, egrep
+
+* [grep, egrep](grep.md)
+
 ********
 
 # less, zless
 
 * [less, zless](less.md)
 
-**********
-
-# wc (word count)
-
-## How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
-
-```
-find <directory/path> -name '*.php' | xargs wc --lines
-```
-this will `find` the files in the specified path/directory with the specified name, then take those filenames and then pass them to `xargs` which will call the program `wc` (word count) passing the file names as arguments
 
 ************
 
