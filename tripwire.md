@@ -11,6 +11,8 @@ Note: tripwire is availabe in Ubuntu repo e.g. `apt-get tripwire`
 ******
 ## Video Tut. intrduction
 
-* <https://www.youtube.com/watch?v=XtPKQLsAAAI>
+* Running a HID - 26mins Tripwire intro - <https://www.youtube.com/watch?v=XtPKQLsAAAI>  
+.
+* Running a HID - 26mins Tripwire intro - <https://www.youtube.com/watch?v=MvMnwDeXvZo>
 
 
