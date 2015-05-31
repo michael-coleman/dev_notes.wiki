@@ -4,8 +4,6 @@
 
 *******
 
-# Helpful tips and tricks
-
 ## Count number of files in a directory
 
 Easiest way
@@ -18,3 +16,12 @@ Because input is being fed into `wc` via. STDIN (and not args) `find -print0 | x
 ```
 find <dir-path> -type f | wc -l
 ```
+
+**********
+
+## How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
+
+```
+find <directory/path> -name '*.php' | xargs wc --lines
+```
+this will `find` the files in the specified path/directory with the specified name, then take those filenames and then pass them to `xargs` which will call the program `wc` (word count) passing the file names as arguments
