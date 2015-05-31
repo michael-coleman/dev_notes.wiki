@@ -4,7 +4,9 @@
 
 ******
 
-## negative substitution
+## Example use cases
+
+### negative substitution
 
 e.g.  have a file like this
 ```
@@ -23,7 +25,8 @@ and want to add `iptables` to start of  lines (substitute `-A` with `iptables -A
 sed -i '/^#/! s/-A/iptables -A/g' 02_configure-iptables-rules.sh.bak 
 ```
 idea from stackoverflow <http://stackoverflow.com/questions/4953738/how-to-globally-replace-strings-in-lines-not-starting-with-a-certain-pattern>
+.  
 
-## insert string into a new line/s  **after** a pattern match  
+### insert string into a new line/s  **after** a pattern match  
 
 * <http://stackoverflow.com/questions/11694980/using-sed-insert-a-line-below-or-above-the-pattern>
