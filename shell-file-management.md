@@ -51,9 +51,32 @@ Another one would be to use `find`'s `-exec` option or pipe to `xargs` (below):
 find dontDeleteMe/* -print0  | xargs -0  rm -rv
 ```
 
-sources
+source
 
 * <http://askubuntu.com/questions/72446/how-to-remove-all-files-and-subdirectories-in-a-directory-without-deleting-the-d>
+
+Another option is:
+
+```
+rm -r images/*
+```
+But this wont delete hidden files, to delete hidden files, you have to specify:
+
+    rm -r images/* images/.*
+
+This will lead to an error like
+
+    rm: cannot remove `.' directory `images/.'
+    rm: cannot remove `..' directory `images/..'
+
+source - <http://unix.stackexchange.com/questions/12593/how-to-remove-all-the-files-in-a-directory/12610#12610>
+
+but it will delete hidden files. To achieve without the errors, you need to use the (most complicated) command mentioned above, i.e.
+
+```
+find dontDeleteMe/* -print0  | xargs -0  rm -rv
+```
+
 
 ******
 
