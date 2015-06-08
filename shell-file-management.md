@@ -1,6 +1,6 @@
 [back to home](Home.md) | [Back to shell tools](shell-tools.md)
 
-# shell File manipulation - **rm**, **mv**, **cp**
+# shell File manipulation
 
 ******
 
@@ -46,13 +46,18 @@ Realistically I think the easiest option is:
 ```
 rm -rfv <directory_name> && mkdir <directory_name>
 ```
+Another one would be to use `find`'s `-exec` option or pipe to `xargs` (below):
+```
+find dontDeleteMe/* -print0  | xargs -0  rm -rv
+```
+
 sources
 
-* <>
+* <http://askubuntu.com/questions/72446/how-to-remove-all-files-and-subdirectories-in-a-directory-without-deleting-the-d>
 
 ******
 
-#### Confirming new folders/files are same as previous
+## Confirming new folders/files are same as previous
 
 Can use
 
