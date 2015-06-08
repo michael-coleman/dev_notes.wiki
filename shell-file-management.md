@@ -86,7 +86,9 @@ This will lead to an error like
 
 source - <http://unix.stackexchange.com/questions/12593/how-to-remove-all-the-files-in-a-directory/12610#12610>
 
-but it will delete hidden files.
+but it will delete hidden files. An approach without errormessage is, to use find/delete with mindepth. This is gnu-find. 
+
+    find images -mindepth 1 -delete
 
 yet another option again is
 ```
