@@ -45,4 +45,8 @@ Can use
 See the sections on those commands for more details
 * also Phpstorm can do this with `compare  directories` - note: if it doesnt work try reloading, as I have had to do that in the past 
 
+******
 
+## Recovering deleted files
+
+* An stackexchange question using `foremost` utility - <http://unix.stackexchange.com/questions/207928/recover-deleted-files-using-foremost>
