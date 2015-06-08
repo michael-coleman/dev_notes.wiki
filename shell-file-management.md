@@ -30,8 +30,15 @@ as per - <http://superuser.com/questions/62141/how-to-move-all-files-from-curren
 ******
 ## **rm** - removing/deleting files and folders
 
-### How to delete all files in a subdirectory
+### How to delete all files in a directory but leave the directory itself
 
+Realistically I think the easiest option is:
+```
+rm -rfv <directory_name> && mkdir <directory_name>
+```
+sources
+
+* <>
 
 ******
 
