@@ -86,12 +86,12 @@ This will lead to an error like
 
 source - <http://unix.stackexchange.com/questions/12593/how-to-remove-all-the-files-in-a-directory/12610#12610>
 
-but it will delete hidden files. To achieve without the errors, you need to use the (most complicated) command mentioned above, i.e.
+but it will delete hidden files.
 
+yet another option again is
 ```
-find dontDeleteMe/* -print0  | xargs -0  rm -rv
+rm -rf .* *
 ```
-
 
 ******
 
