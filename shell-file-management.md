@@ -42,6 +42,13 @@ as per - <http://superuser.com/questions/62141/how-to-move-all-files-from-curren
 
 ### How to delete all files in a directory but leave the directory itself
 
+This is actually quite difficult, issues that need to be solved are:
+
+* delete **recursively** down into subdirectories
+* suppress any complains about non-existent filenames and arguments i.e. `rm -f`
+* delete **hidden** files
+* delete files that have spaces in them
+
 Realistically I think the easiest option is:
 ```
 rm -rfv <directory_name> && mkdir <directory_name>
@@ -50,7 +57,14 @@ Another one would be to use `find`'s `-exec` option or pipe to `xargs` (below):
 ```
 find dontDeleteMe/* -print0  | xargs -0  rm -rv
 ```
-I believe the `-0` option allows for the occurrences of filename with spaces in them 
+**NOTE:** I have tested the command `find dirname/*` this doesnt capture hidden files**
+You can delete hidden files with
+```
+find dontDeleteMe -print0  | xargs -0  rm -rv
+```
+But this will throw alot or errors **and** it will also delete the directory itself.
+
+Note: I believe the `-0` option allows for the occurrences of filename with spaces in them 
 
 source
 
