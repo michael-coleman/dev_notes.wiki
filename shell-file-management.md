@@ -50,6 +50,7 @@ Another one would be to use `find`'s `-exec` option or pipe to `xargs` (below):
 ```
 find dontDeleteMe/* -print0  | xargs -0  rm -rv
 ```
+I believe the `-0` option allows for the occurrences of filename with spaces in them 
 
 source
 
