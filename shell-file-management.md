@@ -11,7 +11,7 @@ Note: `cp` could probably just be replaced with `rsync -avh`
 
 **Confirmed** I have tested the following command and found it works:
 ```
- rsync -avh 02_experiments /tmp/mikes/
+ rsync -avh ~/www/02_experiments /tmp/mikes/
 ```
 and checked result with:
 ```
