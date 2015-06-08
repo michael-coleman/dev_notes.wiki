@@ -1,12 +1,11 @@
 [back to home](Home.md) | [Back to shell tools](shell-tools.md)
 
-shell-file-management
-
-# File manipulation - **rm**, **mv**, **cp**
+# shell File manipulation - **rm**, **mv**, **cp**
 
 ******
 
-#### **cp**
+## cp (or rsync)
+
 Note: `cp` could probably just be replaced with `rsync -avh`
 
 **Confirmed** I have tested the following command and found it works:
@@ -22,7 +21,7 @@ $ echo $?
 
 ******
 
-#### **mv**
+## mv
 
 `mv` command is pretty trivally easy when `mv`'ing a single file, but when moving a directory and its contents:  (and *importantly* understanding whether or not if you do `mv` a directory and its contents - that the resulting structure - will be essentially the same, just with a different name for the top level directory - because any changes made to files in the shell are permanent - **there is no trash bin in the shell!**)  
 I dont know if this is technically correct, but it seems to be inline with what I find when I run `mv <directory-with-subdirectories>`, is that command is basically *moving/renaming the filepath reference to the directory object*, and has no effect on the stuff underneath it.  
@@ -31,7 +30,7 @@ It seems to parallel what is happening on the physical disk itself, which is tha
 Regarding *"what happens if I specify a new, target directory that exists, or doesnt exist etc"*?  
 `mv` is smart and pretty much always make the right decision when it comes to making a new directory etc and there (in my experience) will have no nasty surprises there
 
-#### moving files and folders from a subdirectory to its parent directory
+### moving files and folders from a subdirectory to its parent directory
 
 ```
 find . -mindepth 1 -maxdepth 1 -exec mv -t.. -- {} +
@@ -39,7 +38,7 @@ find . -mindepth 1 -maxdepth 1 -exec mv -t.. -- {} +
 as per - <http://superuser.com/questions/62141/how-to-move-all-files-from-current-directory-to-upper-directory>
 
 ******
-## **rm** - removing/deleting files and folders
+## rm - removing/deleting files and folders
 
 ### How to delete all files in a directory but leave the directory itself
 
