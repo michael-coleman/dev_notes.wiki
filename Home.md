@@ -32,6 +32,12 @@
 
 **********
 
+## Browser Dev Tools
+
+* [chrome](chrome.md)
+
+******
+
 ## Database
 
 * [MySQL](mysql.md)
@@ -62,7 +68,7 @@
     * Wifi
 
 *******
-## Paypal
+## Payment Processing (online)
 
 * [Paypal](paypal.md)
 
