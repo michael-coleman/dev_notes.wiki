@@ -9,7 +9,14 @@
 * Screen vs tmux - <https://www.youtube.com/watch?v=QxTse5Elq8s>
 
 ******
+## How to read the tmux man keybindings
 
+e.g. this command:  
+`C-o` - Rotate the panes in the current window forwards, is actually  
+prefix key (`ctrl + b`), `ctrl + o`
+
+
+******
 ## Pane management
 
 * Reorient panes - `ctrl+b`, `space`
