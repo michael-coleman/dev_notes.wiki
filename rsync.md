@@ -149,6 +149,14 @@ It seems if you already have a private SSH key setup on your server, rsync will 
 
 * Also here is digital ocean **how-to-copy-files-with-rsync-over-ssh tutorial**- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>
 
+******
+
+## How to exclude directories
+
+* Exclude example using a file containing a list of excludes - <http://askubuntu.com/questions/349613/how-to-exclude-a-folder-from-rsync>
+* <http://www.thegeekstuff.com/2011/01/rsync-exclude-files-and-folders/>
+
+
 *************
 
 ## Resources
