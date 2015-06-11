@@ -61,11 +61,11 @@ rsync -a --info=progress2  QuoteNOW -e 'ssh -p <port#>' remote-user@104.131.128.
 ```
 
 **********
-# Usage examples
+## Usage examples
 
-**************
+******
 
-## you have directory: `<project-original_name>` with subdirectories and you want to simply rename the parent level folder as you copy it.
+### you have directory: `<project-original_name>` with subdirectories and you want to simply rename the parent level folder as you copy it.
 
 this command:
 ```
@@ -89,7 +89,7 @@ Which is saying: *make a new unix file object `<project-new_name>` and put the *
 
 ***********
 
-## Using rsync to copy/synch files **from a remote server directory** to a **local directory**
+### Copy/synch files from a remote server directory to a local directory
 
 Basic functioning -i.e. I have tested it and it works - rsync command - fetch file from remote to local 
 When using rsync - ssh public/private key is required to be setup to 
@@ -104,7 +104,7 @@ Options
 * -`e`, I believe this means (to bash itself) "execute this snippet between single quotes" - but not totally sure, I treat it that way and its worked without problems so far, e.g. when need to specify a  directory on a remote machine (whether its source or target) just use `-e 'ssh -p <port #>' <user>@<remote IP address:/<directory>`
 e.g. if fetching from a  remote machine
 ```
-rsync -avh --progress -e 'ssh -p <port#>' <user>@<REMOTE-IPadress>:/<remote/filepath/including/dir/of/project/to/be/copied> /<localpath-to-backup-storage-dir>/
+rsync -avh --info=progress2 -e 'ssh -p <port#>' <user>@<REMOTE-IPadress>:/<remote/filepath/including/dir/of/project/to/be/copied> /<localpath-to-backup-storage-dir>/
 ```
 
 ***********
