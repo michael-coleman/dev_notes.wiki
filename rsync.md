@@ -65,38 +65,18 @@ rsync -a --info=progress2  QuoteNOW -e 'ssh -p <port#>' remote-user@104.131.128.
 
 **************
 
-## you have a typical directory with subdirectories and you want to simply rename the parent level folder
+## you have directory: `<project-original_name>` with subdirectories and you want to simply rename the parent level folder as you copy it.
 
 this command:
 ```
-rsync -a personal-shell-scripts-git-repo personal-shell-scripts-rsynced
+rsync -a <project-original_name> <project-new_name>
 ```
-will create a new destination/target directory `personal-shell-scripts-rsynced` (if it doesnt yet exist) BUT because `personal-shell-scripts-git-repo` has no `/` on the end, shell/rsync interpret this as you saying *I want to keep the `personal-shell-scripts-git-repo` as is, as a "directory object" *, so then the `personal-shell-scripts-git-repo` will be copied, as a "directory object" and put into the newly created `personal-shell-scripts-rsynced`  target directory as an "extra" sub-directory inside the newly created target `personal-shell-scripts-rsynced` directory.  **Which is typically not desired**
-e.g. 
-```
-personal-shell-scripts-rsynced/
-└── personal-shell-scripts-git-repo  # "extra" directory
-    ├── examples
-    │   ├── admin-scripts
-    │   │   ├── add-db.sh
-    │   │   ├── add-site.sh
-    │   │   ├── add-sudoer.sh
-    │   │   ├── add-user.sh
-    │   │   └── rm-site.sh
-    │   ├── auto-update-maxmind-geolite2.sh
-    │   ├── install-fail2ban.sh
-    │   └── server-build.sh
-    ├── readme.md
-    └── staging
-        ├── backup-scripts
-        │   ├── backup_db.sh
-        │   ├── restore_db.sh
-        │   └── test-rsync-back-up
-        ├── complete_build_server_core_base.sh
-        ├── configure_iptables.sh
-        └── install_fail2ban.sh
+will create a new destination/target directory `<project-new_name>` (if it doesnt yet exist).  
+BUT because `<project-original_name>` has no `/` on the end, rsync interprets this as  
 
-``` 
+> "I want to keep the `<project-original_name>` as is, as a "directory object"
+So the `<project-original_name>` will be copied, as a "directory object" and put into the newly created `<project-new_name>`  target directory as an "extra" sub-directory inside the newly created target `<project-original_name>` directory.  **Which is typically not desired**
+
 **The correct way to do this is**  
 use: 
 ```
