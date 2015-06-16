@@ -6,20 +6,7 @@
 
 * rsync official website - <http://rsync.samba.org/>
 
-*********
-## Conceptual overview / introduction
-
-### source directory - with and without trailing slash
-
- - with explanation of `-a` (--archive) option and also how/why/when the directory name you are copying from gets included in the new path or not 
-
-You use rsync in the same way you use rcp. You must specify a source and a destination, one of which may be remote.  
-.  
-A trailing slash on the source changes behavior to avoid creating an additional directory level at  the  destination.   You can think of a trailing / on a source as meaning "copy the contents of this directory" as opposed to "copy  the directory by name", but in both cases the attributes of the containing directory are transferred to the containing directory  on  the  destination.   In  other  words,  each of the following commands copies the files in the same way,
-including their setting of the attributes of /dest/foo:
-
-       rsync -av /src/foo /dest         # i guess this is like take folder "foo" and put "foo" and its contents into "src" directory
-       rsync -av /src/foo/ /dest/foo  # I guess this is like "take contents of foo", create a NEW "foo" folder in "/dest" and then put contents into it
+******
 
 ### Options
 
