@@ -19,13 +19,13 @@ where
 
 * `-v`, `--verbose` is effectively the same as verbose with `cp`, `rm` etc
 *  `-h` = human readable (note if you just use `-ah` this does nothing as `-h` has no output to format)  
-e.g. `-h` converts this `154,244 bytes` to this `154.24K bytes`
+e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`
 
 #### --progress
 
 Note: Without using any kind of  `--progress` option you will see a list of all the files as they are being transferred (if you use `-v` option) - but not a general overview progress % indicator
 
-* `--progress` ONLY give a % completion status on individual files
+* `--progress` ONLY gives a % completion status on individual files
 
 The `--info=progress2` option shows statistics based on the whole transfer, rather than individual files. 
 Note: Use this flag without outputting a filename (e.g. avoid -v or specify --info=name0 if you want to see how the transfer is doing without scrolling the screen with a lot of names.
