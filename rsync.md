@@ -19,20 +19,28 @@ where
 
 * `-v`, `--verbose` is effectively the same as verbose with `cp`, `rm` etc
 *  `-h` = human readable (note if you just use `-ah` this does nothing as `-h` has no output to format)  
-e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`
+e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`  
+.  
 
 #### --progress
 
-Note: `--progress` ONLY gives a % completion status on **individual** files  
-i.e. Without using any kind of  `--progress` option you will see a list of all the files as they are being transferred (if you use `-v` option) - but not a general overview progress % indicator 
+#### Useful commands
 
-`--info=progress2` option shows statistics based on the whole transfer, rather than individual files.  
+* `--info=progress2`
+This option shows statistics based on the whole transfer, rather than individual files.  
 Note: If for any reason rsync prints output to screen it will break the fixed position output of `--info=progress2`.  
 e.g. avoid `-v` or try suppressing output with `--info=name0`  
 example usage:
 ```
 rsync -a --info=progress2  QuoteNOW -e 'ssh -p <port#>' remote-user@104.131.128.63:/tmp/mikes
 ```
+
+#### Commonly mentions - but not so useful commands
+
+* `--progress` 
+
+ONLY gives a % completion status on **individual** files  
+i.e. Without using any kind of  `--progress` option you will see a list of all the files as they are being transferred (if you use `-v` option) - but not a general overview progress % indicator 
 
 **********
 ## Usage examples
