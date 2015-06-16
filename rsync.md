@@ -8,31 +8,18 @@
 
 ******
 
-### Options
+## Usage
 
-```
-rsync -a personal-shell-scripts-git-repo personal-shell-scripts-rsynced
-```
-will work fine and a diff of the source and target/destination directories will return EXIT 0 (contents are identical).  
-But, with no explanation of what is happening.  
-If you verbose output:
+### Verbose output:
+
 ```
 rsync -avh source/ destination
 ```
 where
 
-* `-v` alia `--verbose` is effectively the same as verbose with `cp`, `rm` etc
+* `-v`, `--verbose` is effectively the same as verbose with `cp`, `rm` etc
 *  `-h` = human readable (note if you just use `-ah` this does nothing as `-h` has no output to format)  
-Converts this `154,244 bytes` to this `154.24K bytes`
-```
-sent 154.24K bytes  received 2.04K bytes  312.55K bytes/sec
-total size is 144.80K  speedup is 0.93
-```
-e.g. without `-h` i.e. `rsync -av`
-```
-sent 154,244 bytes  received 2,035 bytes  312,558.00 bytes/sec
-total size is 144,798  speedup is 0.93
-```
+e.g. `-h` converts this `154,244 bytes` to this `154.24K bytes`
 
 #### --progress
 
