@@ -22,7 +22,7 @@ where
 e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`  
 .  
 
-#### --progress
+### --progress
 
 #### Useful commands
 
