@@ -23,7 +23,7 @@ e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`
 
 #### --progress
 
-Note: `--progress` ONLY gives a % completion status on **individual** files
+Note: `--progress` ONLY gives a % completion status on **individual** files  
 i.e. Without using any kind of  `--progress` option you will see a list of all the files as they are being transferred (if you use `-v` option) - but not a general overview progress % indicator 
 
 `--info=progress2` option shows statistics based on the whole transfer, rather than individual files. 
