@@ -35,7 +35,7 @@ example usage:
 rsync -a --info=progress2  QuoteNOW -e 'ssh -p <port#>' remote-user@104.131.128.63:/tmp/mikes
 ```
 
-#### Commonly mentioned - but not so useful commands
+#### Commonly mentioned - but not so useful progress commands
 
 * `--progress` 
 
@@ -43,7 +43,7 @@ ONLY gives a % completion status on **individual** files
 i.e. Without using any kind of  `--progress` option you will see a list of all the files as they are being transferred (if you use `-v` option) - but not a general overview progress % indicator 
 
 **********
-## Usage examples
+## Specific use case examples
 
 ******
 
