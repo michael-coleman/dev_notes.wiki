@@ -35,7 +35,7 @@ example usage:
 rsync -a --info=progress2  QuoteNOW -e 'ssh -p <port#>' remote-user@104.131.128.63:/tmp/mikes
 ```
 
-#### Commonly mentions - but not so useful commands
+#### Commonly mentioned - but not so useful commands
 
 * `--progress` 
 
