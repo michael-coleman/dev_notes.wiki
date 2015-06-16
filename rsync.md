@@ -24,7 +24,7 @@ e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`
 
 ### --progress
 
-#### Useful commands
+#### Useful commands for showing progress
 
 * `--info=progress2`
 This option shows statistics based on the whole transfer, rather than individual files.  
