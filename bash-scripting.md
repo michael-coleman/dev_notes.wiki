@@ -87,23 +87,23 @@ bash -xu ./<script-name>
 ******
 ## shell options
 
-to list shell options (at a command prompt)
-
-* `set +o` for list of options applied by `set` command
-* `shopt` for options set by `shopt`
-
- 'sets' (or turns on) the bash $SHELLOPT option 'errexit'¬
- the bash interpreter has options, like any other program.¬
- these options are accessed with special switches to the set command¬
- (its possible 'set' will also set regular variables)¬
- for more info see 'man bash', search 'shell-builtin', then use 'pgdn'¬
- an explanation of 'set' is there¬
- you can view current $SHELLOPT settings will 'set -o'¬
+the bash interpreter has options, similar to how PHP options are set in `.ini` files.  
+these options are accessed with special switches to the set command  
+ 
+ you can view current 
  NOTE: bash has an unusual syntax for setting options¬
  set -o means the option is ON¬
  set +o means the option is OFF¬
  e.g. another way to set errexit option is: set -o errexit¬
  to turn off: set +o errexit¬
+
+
+#### to list shell options (at a command prompt)
+
+* `echo $SHELLOPT` 'set -o'
+* `set +o` for list of options applied by `set` command
+* `shopt` for options set by `shopt`
+
 
 
 
