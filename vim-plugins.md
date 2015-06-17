@@ -2,6 +2,11 @@
 
 ## Vim plugins
 
+******
+## vim airline
+
+* How to use themes with vim airline - <http://choorucode.com/2015/03/18/how-to-use-themes-in-airline/>
+
 ********
 ## nginx config file highlighting plugin
 <http://zduck.com/2012/syntax-highlighting-for-nginx-in-vim/>
