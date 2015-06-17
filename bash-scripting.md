@@ -94,8 +94,22 @@ NOTE: bash has an unusual syntax for setting options
 * set -o means the option is ON  
 * set +o means the option is OFF  
 
- e.g. another way to set errexit option is: set -o errexit  
- to turn off: set +o errexit  
+for example one way to set errexit option is: 
+
+* `set -o errexit`
+* to turn off: set +o errexit  
+
+You could then verify with:
+```
+michael@trusty-ssd:/usr/share/man$ set +o
++ set +o
+set +o allexport
+set -o braceexpand
+set -o emacs
+set +o errexit
+set +o errtrace
+...
+```
 
 
 ### to list shell options (at a command prompt)
@@ -104,6 +118,30 @@ NOTE: bash has an unusual syntax for setting options
 
 #### 'set -o' or `set +o` 
 for list of options applied by `set` command
+e.g. 
+```
+michael@trusty-ssd:/usr/share/man$ set -o
++ set -o
+allexport       off
+braceexpand     on
+emacs           on
+errexit         off
+errtrace        off
+
+```
+or
+```
+michael@trusty-ssd:/usr/share/man$ set +o
++ set +o
+set +o allexport
+set -o braceexpand
+set -o emacs
+set +o errexit
+set +o errtrace
+set +o functrace
+set -o hashall
+
+```
 
 #### `shopt` 
  for options set by `shopt`
