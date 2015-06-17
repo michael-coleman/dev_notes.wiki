@@ -4,6 +4,8 @@
 
 ## Bash utilities and scripting
 
+* [Using Documentation](shell-docs.md) - using documentation for shell based programs, i.e. `man`, `less` and `info`  
+.  
 * [General Shell Tools / commands](shell-tools.md) - including
     * [rsync](rsync.md) .........................| `wget` ............................................................| `cp`, `mv`, `rm`
     * `nmap`.........................| `curl` (command line - see php....................|
