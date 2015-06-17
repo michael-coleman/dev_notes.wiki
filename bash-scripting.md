@@ -147,11 +147,9 @@ set -o hashall
  for options set by `shopt`
 
 
-
-
 #### Resources
 
-* 
+* Urban penguin "shell variables" - <https://youtu.be/3BZzFRPYU_I?t=6m6s>
 * <http://unix.stackexchange.com/questions/210158/how-can-i-list-bashs-options-for-the-current-shell>
 
 
