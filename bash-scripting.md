@@ -97,7 +97,7 @@ NOTE: bash has an unusual syntax for setting options
 for example one way to set errexit option is: 
 
 * `set -o errexit`
-* to turn off: set +o errexit  
+* to turn off: `set +o errexit`  
 
 You could then verify with:
 ```
