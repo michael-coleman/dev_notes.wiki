@@ -78,3 +78,7 @@ Note: havent tried or tested any of this
 ******
 
 ## Showing git branch on tmux statusline
+Havent worked out how to do this, but would be nice to have - or possibly to have within vim?
+
+* <https://www.google.com/search?q=git+tmux+statusbar&oq=git+tmux+statusbar&aqs=chrome..69i57j69i64.6210j0j7&sourceid=chrome&es_sm=93&ie=UTF-8>
+
