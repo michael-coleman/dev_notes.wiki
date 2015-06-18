@@ -59,7 +59,7 @@ idea from stackoverflow <http://stackoverflow.com/questions/4953738/how-to-globa
 * <http://stackoverflow.com/questions/11694980/using-sed-insert-a-line-below-or-above-the-pattern>
 
 ******
-### perform search within a range
+### perform search and/or print all text within a range
 e.g.
 ```
 sed -n '/foo/, +12p' <file>
