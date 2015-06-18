@@ -70,7 +70,7 @@ heres how she set up tmuxline
 
 ## Directly editing/applying color config commands to `.tmux.conf` 
 
-This is simpler, probably more reliable and better for learning how to configure tmux 
+This is simpler, probably more reliable and better for learning how to configure tmux  
 Note: havent tried or tested any of this
 
 * solorized theme for tmux statusline - <https://github.com/seebi/tmux-colors-solarized>
