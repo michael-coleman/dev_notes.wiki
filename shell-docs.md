@@ -19,7 +19,7 @@ info sed | less
 
 A few ways to do this
 
-1. `man -P 'less -s -M +Gg' man`
+1. `man -P 'less -s -M +Gg' <man page you want>`
     * source - <http://stackoverflow.com/questions/1049350/unable-to-make-less-to-indicate-location-in-percentage>  
 .
 2. Go to the end of the man page with `Shift + g` then return to the beginning with `g`.  
