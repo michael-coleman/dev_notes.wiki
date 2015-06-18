@@ -55,12 +55,6 @@ e.g. to set as a `.conf`
 
 * [plugins](vim-plugins.md)
 
-Includes
-
-* [NERDTree](vim-nerdtree.md)
-* nginx config file highlighting plugin
-
-
 *********
 ## Managing indentation
 
