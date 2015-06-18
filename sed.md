@@ -59,7 +59,7 @@ idea from stackoverflow <http://stackoverflow.com/questions/4953738/how-to-globa
 * <http://stackoverflow.com/questions/11694980/using-sed-insert-a-line-below-or-above-the-pattern>
 
 ******
-### perform search and/or print all text within a range
+### print all text within a range
 e.g.
 ```
 sed -n '/foo/, +12p' <file>
@@ -69,6 +69,8 @@ this will setup a range
 * starting (I believe) the first instance? of the string 'foo' through to:
 * `+12` 12 more lines
 * `p` (print) everything in the range
+
+Note: I have tried to find a way to setup a range (either based on a regex or straight numbers) and then perform a `grep` style text match on it - but havent yet found a way
 
 ******
 
