@@ -10,6 +10,23 @@
 * Greymoire.com <http://www.grymoire.com/Unix/Sed.html#uh-48>
 
 ******
+## Basic foundational concepts of sed
+
+this command will make `sed` behave like `cat`
+```
+sed '' <file>
+```
+This command will make `sed` behave like `grep`
+```
+sed -n '/foo/p' <file>
+```
+i.e. 
+
+* `-n` *no* automatic printing of the pattern space
+* `/foo/` search for foo
+* `p` print the pattern space - Im guessing where there are matches?
+
+******
 
 ## Example use cases
 
