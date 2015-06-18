@@ -62,3 +62,7 @@ or (exclude files that contain `.idea` or `.git` in the pathname)
 ```
 find personal-shell-scripts/ -type f | egrep -v '(.git|.idea)' | xargs less
 ```
+
+### Show current position as a percentage 
+
+see [using docs for shell programs](shell-docs.md)
