@@ -70,7 +70,15 @@ this will setup a range
 * `+12` 12 more lines
 * `p` (print) everything in the range
 
-Note: I have tried to find a way to setup a range (either based on a regex or straight numbers) and then perform a `grep` style text match on it - but havent yet found a way
+******
+
+## setup a range then perform a `grep` style text match within it
+
+Note: by playing around I, this seems to work - but I dont understand why:
+```
+cat -n <file> | sed -n '/foo/I, +25{/alias/p}'
+```
+per my question here - <http://unix.stackexchange.com/questions/206897/why-are-these-curly-braces-necessary-in-sed>
 
 ******
 
