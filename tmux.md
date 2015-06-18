@@ -91,8 +91,16 @@ Instructions are basically:
 ```
 git clone git://github.com/drmad/tmux-git.git ~/.tmux-git
 ```
+> Then, execute this line in a shell to add the script in the Bash initialization file  
+> (usually .bashrc, replace if needed):
 
+```
+echo "if [[ \$TMUX ]]; then source ~/.tmux-git/tmux-git.sh; fi" >> ~/.bashrc
+```
+
+> Run tmux, cd to a Git repo, and enjoy :)
 
 else google search
-* <https://www.google.com/search?q=git+tmux+statusbar&oq=git+tmux+statusbar&aqs=chrome..69i57j69i64.6210j0j7&sourceid=chrome&es_sm=93&ie=UTF-8>
+
+* <https://www.google.com/search?q=git+tmux+statusbar&oq=git+tmux+statusbar&aqs=chrome..69i57j69i64.6210j0j7&sourceid=chrome&es_sm=93&ie=UTF-8#q=git+branch+tmux+statusbar>
 
