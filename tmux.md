@@ -47,7 +47,16 @@ at this point the colors of the currently chosen **vim airline** theme will be a
 
 * launch tmux `$ tmux`  
 At this point you still have the default tmux status line
-* launch vim `$ vim`
+* launch vim `$ vim`  
+The `tmuxline.vim` plugin should now have applied the currently selected color scheme of vim airline
+* You can now exit vim (or continue using vim) and the `tmuxline` colors will persist
+
+#### Getting this behaviour to get applied automatically to `.tmux.conf`
+
+according to this blogger - <http://www.rousette.org.uk/blog/archives/tmuxline-and-promptline/>
+heres how she set up tmuxline
+
+tmuxline.vim tackles ~~point~~ 3 by setting the tmux status line to the same colour scheme that you are using with airline within Vim (it’s also compatible with lightline if you use that). You can also configure the tmux status line more easily with ‘segments’ which get automatically styled, which helps a lot with point 2. The odd thing is that you do this within Vim. You can either use the included themes and presets (layouts), or you can use simple configuration within your .vimrc to set the theme and/or the layout to your preference. You then run a command (again within Vim) that generates a file with the code tmux needs to configure itself. All you need to do then is source the generated file in your .tmux.conf to have everything set up the way you want it even before you have launched Vim. It feels a little odd doing it this way, but in practice, it works well and keeps the configuration neat and easy to modify. I’m really happy with my new status bar, which gives me all the information I need without being over the top, and is very fast and light, solving point 1.
 
 ******
 
