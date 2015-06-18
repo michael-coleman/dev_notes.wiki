@@ -13,6 +13,8 @@
 
 ## Example use cases
 
+******
+
 ### negative substitution
 
 e.g.  have a file like this
@@ -33,6 +35,7 @@ sed -i '/^#/! s/-A/iptables -A/g' 02_configure-iptables-rules.sh.bak
 ```
 idea from stackoverflow <http://stackoverflow.com/questions/4953738/how-to-globally-replace-strings-in-lines-not-starting-with-a-certain-pattern>  
 .  
+******
 
 ### insert string into a new line/s  **after** a pattern match  
 
