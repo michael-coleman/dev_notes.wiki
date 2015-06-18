@@ -60,7 +60,23 @@ idea from stackoverflow <http://stackoverflow.com/questions/4953738/how-to-globa
 
 ******
 ### perform search within a range
+e.g.
+```
+sed -n '/foo/, +12p' <file>
+```
+this will setup a range 
 
+* starting (I believe) the first instance? of the string 'foo' through to:
+* `+12` 12 more lines
+* `p` (print) everything in the range
+
+******
+
+## Print line numbers on a text match
+
+use `cat -n`, i.e.
 ```
-sed -n '/foo/, +2p' <file>
+cat -n <file> | sed -n '/foo/I, +15p'
 ```
+note: `I` means case **i**nsensitive
+
