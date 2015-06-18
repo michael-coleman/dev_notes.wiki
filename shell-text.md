@@ -38,3 +38,23 @@ sudo tail -f iptables.log | awk '/DROPPED/ {print $1,$2, $3, $7, $8, $11, $18, "
 
 * [sed](sed.md)
 
+******
+
+## source-highlight
+
+this program is capable of reading a code/text file applying syntax highlighting to it.  
+It seems to have alot of options, e.g. it is used to give `less` syntax highlighting
+
+
+## Use `source-highlight` to printout syntax highlighted code to the terminal
+this is basically like `cat <file>` but syntax highlighted
+```
+source-highlight -s bash -o STDOUT -i <input-file> --out-format=esc
+```  
+where
+
+* `-i <file>` is input file
+* `-s` specifies file type (for when `source-highlight` cant work it out itself) 
+* `-o STDOUT` is necessay else it produces and html file
+
+* Source - <http://unix.stackexchange.com/questions/122284/how-can-i-get-less-or-cat-to-use-color-in-the-output-from-cat-of-my-bashrc-si>
