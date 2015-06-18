@@ -40,7 +40,9 @@ sudo tail -f iptables.log | awk '/DROPPED/ {print $1,$2, $3, $7, $8, $11, $18, "
 
 ******
 
-## source-highlight
+# source-highlight
+
+*[source-highlight](source-highlight.md)
 
 this program is capable of reading a code/text file applying syntax highlighting to it.  
 It seems to have alot of options, e.g. it is used to give `less` syntax highlighting, see [personal less wiki page](less.md) for more info on this
