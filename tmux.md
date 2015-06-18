@@ -28,7 +28,9 @@ This section is under WINDOWS AND PANES in man pages
 
 ******
 
-## tmuxline - changing the color of tmux's statusbar
+## changing the color of tmux's statusbar
+
+## Using tmuxline
 
 * Repo - <https://github.com/edkolev/tmuxline.vim>
 
@@ -53,7 +55,7 @@ The `tmuxline.vim` plugin should now have applied the currently selected color s
 
 #### Getting this behaviour to get applied automatically to `.tmux.conf`
 
-according to this blogger - <http://www.rousette.org.uk/blog/archives/tmuxline-and-promptline/>
+according to this blogger - <http://www.rousette.org.uk/blog/archives/tmuxline-and-promptline/>  
 heres how she set up tmuxline
 
 > tmuxline.vim sets the tmux status line to the same colour scheme that you are using with airline  
@@ -65,6 +67,13 @@ heres how she set up tmuxline
 > source the generated file in your .tmux.conf to have everything set up the way you want it even  
 > before you have launched Vim. It feels a little odd doing it this way, but in practice, it works  
 > well and keeps the configuration neat and easy to modify. 
+
+## Directly editing/applying color config commands to `.tmux.conf` 
+
+This is simpler, probably more reliable and better for learning how to configure tmux 
+Note: havent tried or tested any of this
+
+* solorized theme for tmux statusline - <https://github.com/seebi/tmux-colors-solarized>
 
 ******
 
