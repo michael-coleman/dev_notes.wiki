@@ -4,6 +4,13 @@
 
 ******
 
+## sed learning 
+
+* Conner mcdaniel youtube lessons - <https://www.youtube.com/watch?v=1k7_7e5ugrY&list=PLUQzXLQ6jvHL-Kw9I5H6dvFHal-ynWSTA>
+* Greymoire.com <http://www.grymoire.com/Unix/Sed.html#uh-48>
+
+******
+
 ## Example use cases
 
 ### negative substitution
@@ -32,7 +39,8 @@ idea from stackoverflow <http://stackoverflow.com/questions/4953738/how-to-globa
 * <http://stackoverflow.com/questions/11694980/using-sed-insert-a-line-below-or-above-the-pattern>
 
 ******
+### perform search within a range
 
-## sed learning 
-
-* Conner mcdaniel youtube lessons - <https://www.youtube.com/watch?v=1k7_7e5ugrY&list=PLUQzXLQ6jvHL-Kw9I5H6dvFHal-ynWSTA>
+```
+sed -n '/foo/, +2p' <file>
+```
