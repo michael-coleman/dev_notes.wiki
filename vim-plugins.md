@@ -3,6 +3,12 @@
 ## Vim plugins
 
 ******
+
+## NERDTree
+
+* [NERDTree](vim-nerdtree.md)
+
+******
 ## vim airline
 
 * How to use themes with vim airline - <http://choorucode.com/2015/03/18/how-to-use-themes-in-airline/>
