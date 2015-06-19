@@ -22,7 +22,7 @@ where
 e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`  
 .  
 Note: the command `-vvv` supposedly give very verbose output.  
-For example if you rsync'ed a project folder and some files were not copied due to permissions reasons, rsync would return a `exit 23` code, the `-vvv` option apparently would give an explanation of the code and save having to look up in `man rsync` what that means, I have found this command causes rsync to freeze/hang during the copy operation.  
+For example if you rsync'ed a project folder and some files were not copied due to permissions reasons, rsync would return a `exit 23` code (partial transfer due to error), the `-vvv` option apparently would give an explanation of the code and save having to look up the "EXIT CODES" section in `man rsync`. However, I have found this command causes rsync to freeze/hang during the copy operation.  
 
 
 ### --progress
