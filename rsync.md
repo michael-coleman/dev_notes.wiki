@@ -23,11 +23,10 @@ e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`
 .  
 Note: the command `-vvv` supposedly give very verbose output.  
 For example if you rsync'ed a project folder and some files were not copied due to permissions reasons, rsync would return a `exit 23` code (partial transfer due to error), the `-vvv` option apparently would give an explanation of the code and save having to look up the "EXIT CODES" section in `man rsync`. However, I have found this command causes rsync to freeze/hang during the copy operation.  
+.  
+.  
 
-
-### --progress
-
-#### Useful commands for showing progress
+### Progress - useful commands for showing progress
 
 * `--info=progress2`
 This option shows statistics based on the whole transfer, rather than individual files.  
@@ -47,8 +46,6 @@ i.e. Without using any kind of  `--progress` option you will see a list of all t
 
 **********
 ## Specific use case examples
-
-******
 
 ### you have directory: `<project-original_name>` with subdirectories and you want to simply rename the parent level folder as you copy it.
 
@@ -70,9 +67,10 @@ There are 2 options
 ```
 rsync -a <project-original_name> <project-new_name>
 ```
-Which is saying: *make a new unix file object `<project-new_name>` and put the **CONTENTS** of `<project-original_name>` directory in it*
+Which is saying: *make a new unix file object `<project-new_name>` and put the **CONTENTS** of `<project-original_name>` directory in it*  
+.  
+.  
 
-***********
 
 ### Copy/synch files from a remote server directory to a local directory
 
@@ -91,8 +89,8 @@ e.g. if fetching from a  remote machine
 ```
 rsync -avh --info=progress2 -e 'ssh -p <port#>' <user>@<REMOTE-IPadress>:/<remote/filepath/including/dir/of/project/to/be/copied> /<localpath-to-backup-storage-dir>/
 ```
-
-***********
+.  
+.  
 
 ## Using rsync to copy/synch files from a **local directory** to  ** a remote server directory**
 
@@ -101,21 +99,29 @@ Basic command
 ```
 rsync -avh  <local-directory> -e 'ssh -p <port#>' remote_user@remoteIPaddress:/<directory>
 ```
+.  
+.  
 
-*************
-
-## using SSH private keys
+### using SSH private keys
  
 It seems if you already have a private SSH key setup on your server, rsync will automatically use that when you use the `-e 'ssh -p 1234' remote_user@remoteIPaddress:/<directory>` command
 
 * this way you can use rsync in your task scheduler on your local machine, so that backups are downloaded automatically. 
 
-* Also here is digital ocean **how-to-copy-files-with-rsync-over-ssh tutorial**- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>
+* Also here is digital ocean **how-to-copy-files-with-rsync-over-ssh tutorial**- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>  
+.  
+.  
 
-******
 
-## How to exclude directories
 
+### How to exclude directories
+
+If you had web project and you didnt want to include the `tmp` folders, e.g. with simple invoices, this command nicely leaves all the file and folders underneath the `/tmp` folder, but leaves the `tmp` folder itself.
+```
+rsync -a --exclude 'tmp/*' 06_simple_invoices_prod /tmp/mikes/
+```
+
+Sources
 * Exclude example using a file containing a list of excludes - <http://askubuntu.com/questions/349613/how-to-exclude-a-folder-from-rsync>
 * <http://www.thegeekstuff.com/2011/01/rsync-exclude-files-and-folders/>
 
