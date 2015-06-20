@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to bash](bash.md)
+[Back to home](Home.md) | [Back to bash](bash-scripting.md)
 
 # COMPOUND COMMANDS
 
