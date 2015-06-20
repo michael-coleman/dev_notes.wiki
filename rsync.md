@@ -120,6 +120,12 @@ If you had web project and you didnt want to include the `tmp` folders, e.g. wit
 ```
 rsync -a --exclude 'tmp/*' 06_simple_invoices_prod /tmp/mikes/
 ```
+If you wanted to exclude the `tmp` directory itself as well as everything underneath it, this works:
+(Note that the `/` is used on the end of `tmp` e.g. `--exclude 'tmp/'` according to the rsync man page this is significant as it tells rsync it is a directory, especially because this particular command is not "anchored" with a prefixed `/`. I think this may mean that anytime the string "tmp" appears **anywhere** in a path - that file/path is excluded)
+```
+rsync -a --exclude 'tmp/' 06_simple_invoices_prod /tmp/mikes/
+```
+
 
 Sources
 
