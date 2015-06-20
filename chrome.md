@@ -18,7 +18,7 @@ I seem to have found a way to get this to work, first need to check the followin
 1. **Make sure the block of js you are trying to edit actually would be interpreted by the browser**  
 i.e. make sure:  
     * file is not a precompiled - and unused - js  file that the browser detected and is displaying in the "source" tabs
-    * execution flow is actually going to run into the js you are looking at , especially if you are editing a block of code which will be called by some framework - in a manner you dont understand.
+    * execution flow is actually going to run into the js you are looking at , especially if you are editing a block of code which will be called by some framework -where you dont understand how, when or even  *if* the code is called.
 2. **It seems you need the ability to save to disk.**  
 Not sure why this is, but it seems once you edit the source maybe chrome runs from your saved file.
 I was able to do this by right-clicking in the source tab, and clicking save, and then specifing a file name and path to save the file to.
