@@ -125,7 +125,7 @@ If you wanted to exclude the `tmp` directory itself as well as everything undern
 ```
 rsync -a --exclude 'tmp/' 06_simple_invoices_prod /tmp/mikes/
 ```
-
+Notes on relative paths of `--exclude` option - <http://askubuntu.com/questions/349613/how-to-exclude-a-folder-from-rsync> 
 
 Sources
 
