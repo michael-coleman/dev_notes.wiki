@@ -30,8 +30,8 @@ Apparently these bindings are provided by the readline library, which is maintai
 
 ### Miscellaneous
 
-* incremental backwards history search - `ctrl +r` (if first match isn't what you were wanting press `ctrl + r` again to cycle through the matches)
-* undo - `ctrl + /`
+* **search previous commands** backwards history search - `ctrl +r` (if first match isn't what you were wanting press `ctrl + r` again to cycle through the matches)
+* **undo** - `ctrl + /`
 
 * GOOD resource for more command line shortcuts - <http://teohm.com/blog/2012/01/04/shortcuts-to-move-faster-in-bash-command-line/>  
 Note: 
