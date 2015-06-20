@@ -15,7 +15,10 @@ Gnu bash man pages / docs should be considered canonical - and TLDP guide referr
 
 * good diagram here - <https://shreevatsa.wordpress.com/2008/03/30/zshbash-startup-files-loading-order-bashrc-zshrc-etc/>
 ***********
-## command line shortcuts keys
+
+## command line shortcut keys
+
+Apparently these bindings are provided by the readline library, which is maintained by bash maintainer Chet Ramey, but I m not sure of the relationship between `bash` and `readline`
 
 #### Editing
 
@@ -30,7 +33,13 @@ Gnu bash man pages / docs should be considered canonical - and TLDP guide referr
 * incremental backwards history search - `ctrl +r` (if first match isn't what you were wanting press `ctrl + r` again to cycle through the matches)
 * undo - `ctrl + /`
 
+* GOOD resource for more command line shortcuts - <http://teohm.com/blog/2012/01/04/shortcuts-to-move-faster-in-bash-command-line/>  
+Note: 
 
+* It seems `alt` is the "meta" key for Gnome terminal on Ubuntu, and also
+* need to escape/bypass the meta key using `super/windows` key, e.g.
+    * Move forward a word is: `super + alt + f`
+    * Move backwards a word is `alt + b`
 ***********
 ## Bash builtins
 
