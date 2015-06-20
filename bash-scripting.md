@@ -22,11 +22,11 @@ Apparently these bindings are provided by the readline library, which is maintai
 
 #### Editing
 
-* Delete from cursor position to **start** of line - `ctrl + w`
-* Delete from cursor position to **end** of line - `ctrl + k`
-* Delete word to the left - `alt + backspace`
-* Delete word to the right - `alt + d` 
-* Paste last deletion - `ctrl + y`
+* **cut** from cursor position to **start** of line - `ctrl + w`
+* **cut** from cursor position to **end** of line - `ctrl + k`
+* **cut** from cursor to start of word - `alt + backspace`
+* **cut** from cursor to end of word - `alt + d` 
+* Paste - `ctrl + y`
 
 ### Miscellaneous
 
