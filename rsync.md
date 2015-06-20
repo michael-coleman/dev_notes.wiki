@@ -74,7 +74,7 @@ Which is saying: *make a new unix file object `<project-new_name>` and put the *
 .  
 .  
 
-### Copy/synch files from a remote server directory to a local directory
+### Copy/synch files from a **remote** server directory to a local directory
 
 Basic functioning -i.e. I have tested it and it works - rsync command - fetch file from remote to local 
 When using rsync - ssh public/private key is required to be setup to 
@@ -94,7 +94,7 @@ rsync -avh --info=progress2 -e 'ssh -p <port#>' <user>@<REMOTE-IPadress>:/<remot
 .  
 .  
 .  
-## Using rsync to copy/synch files from a **local directory** to  ** a remote server directory**
+### Copy/synch files from a **local directory** to  ** a remote server directory**
 
 Basic command
 
