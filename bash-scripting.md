@@ -42,7 +42,7 @@ Note:
     * Move forward a word is: `super + alt + f`
     * Move backwards a word is `alt + b`
 ***********
-## Bash builtins
+## SHELL BUILTIN COMMANDS
 
 #### pushd, popd and dirs
 
@@ -82,30 +82,9 @@ popd -n +<number>
 ************
 
 ## COMPOUND COMMANDS 
-i.e. structures which can perform a command multiple times 
 
-### Looping Constructs
+* [COMPOUND COMMANDS](bash-compound-commands.md) 
 
-#### For loops
-
-* Good example introduction to for loops - <http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-7.html>
-* Good video tut of examples - <https://www.youtube.com/watch?v=_8E4xpgAKv8>
-.  
-.  
-
-### Conditional Constructs
-
-#### Case statements
-structure of a case statement
-
-```
-CASE in **word**
-    pattern )
-        list;;
-    pattern )
-        list;;
-ESAC
-```
 
 ********
 ## Testing / Debugging
