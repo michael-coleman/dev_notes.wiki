@@ -23,7 +23,7 @@ i.e. structures which can perform a command multiple times
 structure of a case statement
 
 ```
-case **word** in
+case word in
     pattern1 )
         list;;
     pattern2 | pattern3 )
