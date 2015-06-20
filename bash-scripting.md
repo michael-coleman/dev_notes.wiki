@@ -26,7 +26,7 @@ Apparently these bindings are provided by the readline library, which is maintai
 * **cut** from cursor position to **end** of line - `ctrl + k`
 * **cut** from cursor to start of word - `alt + backspace`
 * **cut** from cursor to end of word - `alt + d` 
-* Paste - `ctrl + y`
+* **Paste** - `ctrl + y`
 
 ### Miscellaneous
 
