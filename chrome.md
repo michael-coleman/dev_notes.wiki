@@ -35,7 +35,7 @@ click `save as` and specify somewhere that chrome has write access to (I tested 
 2. set a breakpoint at a point in the script **before** your code edits.  
 3. **Reload** the page - so that debugger stops at your breakpoint.  
 4. go and **make your edits**
-5. **save the file locally**
+5. **save the file locally** `ctrl + s`
 6. **click resume** to release the debugger
 
 Your code should now be run on the page.  
