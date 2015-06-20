@@ -13,12 +13,12 @@
 * MY SO question - <http://stackoverflow.com/questions/30744802/how-can-i-recompile-and-update-javascript-in-chrome-dev-tools> 
 * Another potential answer - <https://community.sugarcrm.com/sugarcrm/topics/testing_changes_in_js_is_excruciatingly_slow_is_there_a_workaround_to_repair_rebuild>
 
-I seem to have found a way to get this to work, need to check the following items:
+I seem to have found a way to get this to work, first need to check the following items:
 
 1. **Make sure the block of js you are trying to edit actually would be interpreted by the browser**  
 i.e. make sure:  
-* file is not a precompiled - and unused - js  file that the browser detected and is displaying in the "source" tabs
-* execution flow is actually going to run into the js you are looking at , especially if you are editing a block of code which will be called by some framework - in a manner you dont understand.
+    * file is not a precompiled - and unused - js  file that the browser detected and is displaying in the "source" tabs
+    * execution flow is actually going to run into the js you are looking at , especially if you are editing a block of code which will be called by some framework - in a manner you dont understand.
 2. **It seems you need the ability to save to disk.**  
 Not sure why this is, but it seems once you edit the source maybe chrome runs from your saved file.
 I was able to do this by right-clicking in the source tab, and clicking save, and then specifing a file name and path to save the file to.
