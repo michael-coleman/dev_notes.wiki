@@ -8,6 +8,7 @@
 * Bash man pages (official / Organised by chpater/category) - <http://www.gnu.org/software/bash/manual/>  
 Gnu bash man pages / docs should be considered canonical - and TLDP guide referred to only if bash man pages dont explain fully proper.
 * TLDP - bash learning guide - (Comprehensive - seems to be organised - but how?!) - <http://tldp.org/LDP/abs/html/index.html>
+* Recommended by hi-rep SO user - <http://mywiki.wooledge.org/BashGuide>
 * Jame Panalucci advanced bash scripting - youtube video
 
 **********
