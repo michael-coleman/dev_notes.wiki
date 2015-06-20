@@ -36,7 +36,7 @@
 
 ## Browser Dev Tools
 
-* [chrome](chrome.md)
+* [chrome dev tools](chrome.md)
 
 ******
 
