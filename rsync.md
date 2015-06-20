@@ -23,6 +23,8 @@ e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`
 .  
 Note: the command `-vvv` supposedly give very verbose output.  
 For example if you rsync'ed a project folder and some files were not copied due to permissions reasons, rsync would return a `exit 23` code (partial transfer due to error), the `-vvv` option apparently would give an explanation of the code and save having to look up the "EXIT CODES" section in `man rsync`. However, I have found this command causes rsync to freeze/hang during the copy operation.  
+
+.  
 .  
 .  
 
@@ -70,7 +72,7 @@ rsync -a <project-original_name> <project-new_name>
 Which is saying: *make a new unix file object `<project-new_name>` and put the **CONTENTS** of `<project-original_name>` directory in it*  
 .  
 .  
-
+.  
 
 ### Copy/synch files from a remote server directory to a local directory
 
@@ -91,7 +93,7 @@ rsync -avh --info=progress2 -e 'ssh -p <port#>' <user>@<REMOTE-IPadress>:/<remot
 ```
 .  
 .  
-
+.  
 ## Using rsync to copy/synch files from a **local directory** to  ** a remote server directory**
 
 Basic command
@@ -101,7 +103,7 @@ rsync -avh  <local-directory> -e 'ssh -p <port#>' remote_user@remoteIPaddress:/<
 ```
 .  
 .  
-
+.
 ### using SSH private keys
  
 It seems if you already have a private SSH key setup on your server, rsync will automatically use that when you use the `-e 'ssh -p 1234' remote_user@remoteIPaddress:/<directory>` command
@@ -111,9 +113,7 @@ It seems if you already have a private SSH key setup on your server, rsync will 
 * Also here is digital ocean **how-to-copy-files-with-rsync-over-ssh tutorial**- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>  
 .  
 .  
-
-
-
+.  
 ### How to exclude directories
 
 If you had web project and you didnt want to include the `tmp` folders, e.g. with simple invoices, this command nicely leaves all the file and folders underneath the `/tmp` folder, but leaves the `tmp` folder itself.
@@ -122,6 +122,7 @@ rsync -a --exclude 'tmp/*' 06_simple_invoices_prod /tmp/mikes/
 ```
 
 Sources
+
 * Exclude example using a file containing a list of excludes - <http://askubuntu.com/questions/349613/how-to-exclude-a-folder-from-rsync>
 * <http://www.thegeekstuff.com/2011/01/rsync-exclude-files-and-folders/>
 
