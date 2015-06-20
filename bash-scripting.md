@@ -44,6 +44,24 @@ Note:
     * Move forward a word is: `super + alt + f`
     * Move backwards a word is `alt + b`
 
+************
+
+## COMPOUND COMMANDS 
+
+* [COMPOUND COMMANDS](bash-compound-commands.md)  
+Includes
+    * Looping constructs
+        * `for`
+        * `while`
+        * etc  
+.
+    * Conditional Constructs
+        * `case`
+        * `if` - see `man bash` has a reasonable documentation/example for using if
+        * etc  
+.
+    * Grouping Commands
+
 ***********
 
 ## SHELL BUILTIN COMMANDS
@@ -54,13 +72,6 @@ includes
 
 * `pushd`, `popd` and `dirs`
 * `set`
-
-
-************
-
-## COMPOUND COMMANDS 
-
-* [COMPOUND COMMANDS](bash-compound-commands.md) 
 
 
 ********
