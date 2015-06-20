@@ -4,6 +4,8 @@
 
 i.e. structures which can perform a command multiple times 
 
+******
+
 ### Looping Constructs
 
 #### For loops
@@ -12,6 +14,8 @@ i.e. structures which can perform a command multiple times
 * Good video tut of examples - <https://www.youtube.com/watch?v=_8E4xpgAKv8>
 .  
 .  
+
+******
 
 ### Conditional Constructs
 
