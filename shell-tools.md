@@ -18,11 +18,6 @@ alias -p
 
 * [command line curl](command-line-curl.md)
 
-**************
-# /dev/null
-
-* [using /dev/null](dev-null.md)
-
 ************
 
 # diff
