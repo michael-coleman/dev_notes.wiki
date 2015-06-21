@@ -6,8 +6,6 @@
 
 ## dev null
 
-******
-
 ### to pipe STDOUT to dev null
  
 ```
