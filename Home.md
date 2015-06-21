@@ -13,8 +13,8 @@
     * `find`..........................|   ...................................................| `alias` command  
 .  
 
-Right     | Left   | Center 
----------:| :----- |:-----:
+Includes     | Left   | Center 
+:---------:| :-----: |:-----:
 rsync  |  find | one
 nmap     |    wget | three
 netstat      |     cp`, `mv`, `rm | eleven
