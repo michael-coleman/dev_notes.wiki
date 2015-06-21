@@ -13,6 +13,12 @@
     * `find`..........................|   ...................................................| `alias` command  
 .  
 
+Right     | Left   | Center 
+---------:| :----- |:-----:
+rsync  |  find | one
+nmap     |    wget | three
+netstat      |     cp`, `mv`, `rm | eleven
+
 * [Shell text manipulators](shell-text.md) - including
     * `grep` , `egrep`
     * `awk`
