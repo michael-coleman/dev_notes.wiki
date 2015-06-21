@@ -1,6 +1,6 @@
 [Back to home](Home.md)
 
-# Networkring
+# Networking
 
 
 * [Router - Thompson TG585v7](thompson-tg585v7.md) - configuring router
@@ -15,6 +15,15 @@
 ```
 sudo iw dev wlan0 scan | grep SSID
 ```
+
+******
+
+## vnstat - track session specific data usage on a network interface
+
+```
+vnstat --live 1 -i wlan0
+```
+I also asked a question about this on superuser? (or one of the staxckexchange sites)
 
 ***********
 ## How to detect the configured gateway
