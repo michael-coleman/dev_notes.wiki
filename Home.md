@@ -9,6 +9,11 @@
 * [General Shell Tools / commands](shell-tools.md) - including
     * [rsync](rsync.md) | `wget` | `cp`, `mv`, `rm` | `nmap` | `curl` (command line - see php for "curl for PHP") | `netstat` | `diff` | `find` | `alias` command  
 .  
+    * .     | .   | . 
+---------:| :----- |:-----:
+Computer  |  $1600 | one
+Phone     |    $12 | three
+Pipe      |     $1 | eleven
 * [Shell text manipulators](shell-text.md) - including
     * `grep` , `egrep`
     * `awk`
