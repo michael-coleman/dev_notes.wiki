@@ -7,18 +7,8 @@
 * [Using Documentation](shell-docs.md) - using documentation for shell based programs, i.e. `man`, `less` and `info`  
 .  
 * [General Shell Tools / commands](shell-tools.md) - including
-    * [rsync](rsync.md) .........................| `wget` ............................................................| `cp`, `mv`, `rm`
-    * `nmap`.........................| `curl` (command line - see php....................|
-    * `netstat`....................| section for PHP version)...............................| `diff`
-    * `find`..........................|   ...................................................| `alias` command  
+    * [rsync](rsync.md) | `wget` | `cp`, `mv`, `rm` | `nmap` | `curl` (command line - see php for "curl for PHP") | `netstat` | `diff` | `find` | `alias` command  
 .  
-
-
-:---------:| :-----: |:-----:
-rsync  |  find | one
-nmap     |    wget | three
-netstat      |     cp`, `mv`, `rm | eleven
-
 * [Shell text manipulators](shell-text.md) - including
     * `grep` , `egrep`
     * `awk`
