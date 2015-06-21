@@ -64,6 +64,16 @@ Includes
 
 ***********
 
+## REDIRECTION
+
+* [bash-redirection](bash-redirection.md)  
+Includes
+    * Redirecting `STDOUT` and `STDERR`
+    * Redirecting to `/dev/null`
+    * `HERE documents`
+
+******
+
 ## SHELL BUILTIN COMMANDS
 
 * [ bash-shell-builtin-commands]( bash-shell-builtin-commands.md)
