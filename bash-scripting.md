@@ -71,7 +71,7 @@ Includes
 includes
 
 * `pushd`, `popd` and `dirs`
-* `set`
+* `set` - also managing shell options using `set`
 
 
 ********
