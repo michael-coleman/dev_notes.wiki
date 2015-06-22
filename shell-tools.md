@@ -70,3 +70,14 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 # wget
 
 wget how to direct output to `/dev/null` ? - in case I dont want to save downloaded files ?
+
+******
+
+## youtube-dl
+
+download audio (havent tested this)
+```
+youtube-dl --extract-audio --audio-format mp3 <url to playlist>
+```
+
+* source - <http://askubuntu.com/questions/564567/how-to-download-playlist-from-youtube-dl>
