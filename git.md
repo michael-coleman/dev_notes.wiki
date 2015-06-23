@@ -14,5 +14,6 @@ When you work on changes in your working directory, you're preparing a change se
 .  
 ### git tree
 
+* official online docs - <https://git-scm.com/book/en/v2/Git-Internals-Git-Objects> 
 * git guys - <http://www.gitguys.com/topics/git-object-tree/>
 
