@@ -3,12 +3,10 @@
 # find
 
 ********
+  
+## **Remember!** 
 
-### Docs
-help: `find -help`
-.  
-.  
-**Remember: with find the glob pattern you provide has to be a complete match, its not good enough to specify a partial match like you can with a regex!**  
+**with find the glob pattern you provide has to be a complete match, its not good enough to specify a partial match like you can with a regex!**  
 e.g. if using `find -name <pattern>` and you only use *part* of the name, e.g. looking for `brscanconfig<version number>` but you dont know the last part with the version number, if you try 
 ```
 find / -name brscanconfig
