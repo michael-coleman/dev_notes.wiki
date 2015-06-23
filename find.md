@@ -4,19 +4,21 @@
 
 ********
 
-
 ### Docs
 help: `find -help`
-
-### Part match searches
-if trying to search for a specific file where you only use *part* of the name, e.g. looking for `brscanconfig<version number>` but you dont  know the last part with the version number, if you try 
+.  
+.  
+**Remember: with find the glob pattern you provide has to be a complete match, its not good enough to specify a partial match like you can with a regex!**  
+e.g. if using `find -name <pattern>` and you only use *part* of the name, e.g. looking for `brscanconfig<version number>` but you dont know the last part with the version number, if you try 
 ```
 find / -name brscanconfig
 ```
-and `brscanconfig4` exists, `find` wont return anything, you need to provide
+and `brscanconfig4` exists, `find` **wont return anything!!**, you need to provide
 ```
 find / -name brscanconfig*
 ```
+.  
+.  
 ### good way to see the behaviour of find
 Note: a good way to see the behaviour of find is to simply run find without filters etc, e.g. simply type
 ```
