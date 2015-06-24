@@ -47,5 +47,7 @@ e.g. to paste from the "default" register
 * `ctrl + r`, `"` or
 * `ctr + r`, `0`
 
+or from inside `normal` mode (you probably wouldnt want to do this easier to just hit `p`, but useful for understanding registers)
 
+* `"`,`0` or `"` for default register, `p`
 
