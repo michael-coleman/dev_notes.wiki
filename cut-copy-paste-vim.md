@@ -28,4 +28,24 @@ To then paste that register.
 * from inside `insert` mode - `ctrl + r`, `<register letter>`
 * from inside `normal` mode - `"`, `<register_letter>`, `p`
 
- 
+#### List of some special registers
+
+```
+"	the default register
+%	the current file name
+#	the alternate file name
+*	the clipboard contents (X11: primary selection)
++	the clipboard contents
+/	the last search pattern
+:	the last command-line
+.	the last inserted text
+-	the last small (less than a line) delete
+``` 
+e.g. to paste from the "default" register  
+(from `insert` mode) 
+
+* `ctrl + r`, `"` or
+* `ctr + r`, `0`
+
+
+
