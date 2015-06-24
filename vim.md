@@ -73,8 +73,8 @@ Good overall tut., covers things like
 **********
 ## Cuting, Copying and pasting
 
-* [cut-copy-paste](cut-copy-paste-vim.md)  
-Includes info about registers
+* [cut-copy-paste](cut-copy-paste-vim.md)
+    * registers
 
 
 ***********
