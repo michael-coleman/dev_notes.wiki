@@ -25,10 +25,13 @@ Apparently these bindings are provided by the readline library, which is maintai
 
 #### Editing
 
-* **cut** from cursor position to **start** of line - `ctrl + w`
-* **cut** from cursor position to **end** of line - `ctrl + k`
-* **cut** from cursor to start of word - `alt + backspace`
+* **cut** from cursor position to **beginning of WORD** - `ctrl + w` or `alt + backspace`  
+These sometimes behave differently under different circumstances, but seem to be basically the same
 * **cut** from cursor to end of word - `alt + d` 
+* **cut** from cursor position to **end** of line - `ctrl + k`
+* **cut** from cursor position to **start** of line: `ctrl + u`
+* Clear entire line - simply `ctrl + c` (best option I have found so far)  
+
 * **Paste** - `ctrl + y`
 
 ### Miscellaneous
