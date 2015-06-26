@@ -32,8 +32,11 @@ These sometimes behave differently under different circumstances, but seem to be
 * **cut** from cursor position to **start** of line: `ctrl + u`
 * **Clear entire line** - 2 options
     * simply  cancel `ctrl + c` - but this clutters up screen with extra "wasted line"
-    * two commands - either 
-        * `end` key, `ctrl + u` **best**, easiest to get to on keyboard and often you will be at the end of the line anyway
+    * use two commands - either 
+        * `end` key, `ctrl + u` **best** for 3 reasons
+            1. `home` is easiest to get to on keyboard (top right corner)
+            2.  if you change your mind you can paste the line back with `ctrl + y`
+            3. often you will be at the end of the line anyway
         * `home`, `ctrl + k`
         * or could even `ctrl + u`, `ctrl +k`
     * Note: it seems there just isnt a command to clear the contents of the entire line in one go, e.g. even high rep SO users couldnt give an answer in [this SO question](http://stackoverflow.com/questions/9679776/how-do-i-clear-delete-the-current-line-in-terminal)  
