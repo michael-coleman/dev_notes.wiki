@@ -27,11 +27,11 @@ Apparently these bindings are provided by the readline library, which is maintai
 
 * **cut** from cursor position to **beginning of WORD** - `ctrl + w` or `alt + backspace`  
 These sometimes behave differently under different circumstances, but seem to be basically the same
-* **cut** from cursor to end of word - `alt + d` 
+* **cut** from cursor to **end of WORD** - `alt + d` 
 * **cut** from cursor position to **end** of line - `ctrl + k`
 * **cut** from cursor position to **start** of line: `ctrl + u`
 * Clear entire line - simply `ctrl + c` (best option I have found so far)  
-
+* turn line into comment and cancel command (i.e. put a `#` in front of statement then break to a new prompt)
 * **Paste** - `ctrl + y`
 
 ### Miscellaneous
