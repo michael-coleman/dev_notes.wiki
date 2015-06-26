@@ -30,14 +30,14 @@ These sometimes behave differently under different circumstances, but seem to be
 * **cut** from cursor to **end of WORD** - `alt + d` 
 * **cut** from cursor position to **end** of line - `ctrl + k`
 * **cut** from cursor position to **start** of line: `ctrl + u`
-* Clear entire line - 2 options
+* **Clear entire line** - 2 options
     * simply  cancel `ctrl + c` - but this clutters up screen with extra "wasted line"
     * two commands - either 
-        * "end" key (easiest to get to on keyboard), `ctrl + u`
-        * "home", `ctrl + k`
+        * **best** `end` key (easiest to get to on keyboard), `ctrl + u`
+        * `home`, `ctrl + k`
         * or could even `ctrl + u`, `ctrl +k`
     * Note: it seems there just isnt a command to clear the contents of the entire line in one go, e.g. even high rep SO users couldnt give an answer in [this SO question](http://stackoverflow.com/questions/9679776/how-do-i-clear-delete-the-current-line-in-terminal)  
-* turn line into comment and cancel command (i.e. put a `#` in front of statement then break to a new prompt)
+* **comment line and cancel command** (i.e. put a `#` in front of statement then break to a new prompt)
 * **Paste** - `ctrl + y`
 
 ### Miscellaneous
