@@ -38,6 +38,9 @@ This section is under WINDOWS AND PANES in man pages
 ******
 
 ## Showing git branch on tmux statusline
+
+* [Showing git branch on tmux statusline](tmux-git-branch-statusline.md)
+
 Havent worked out how to do this, but would be nice to have - or possibly to have within vim?  
 .  
 This looks promising
