@@ -14,6 +14,10 @@ it seems this command sets the remote branch as "tracked" as a "side effect"/ext
 
 I also asked this question on SO - <http://stackoverflow.com/questions/31089059/how-do-i-get-a-new-git-branch-to-show-its-state-relative-to-its-remote/31089325#31089325>
 
+#### Resources
+
+The supposedly canonical SO post - <http://stackoverflow.com/questions/520650/make-an-existing-git-branch-track-a-remote-branch>
+
 ******
 
 ### Tracking
