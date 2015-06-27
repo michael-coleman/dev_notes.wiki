@@ -10,7 +10,7 @@ this seems to work after I initially pushed a branch using `git push remote new_
 ```
 git push --set-upstream origin new_branch
 ```
-it seems this command sets the remote branch as "tracked" as a "side effect of a push" per this SO answer - <http://stackoverflow.com/a/12694311/4668401>
+it seems this command sets the remote branch as "tracked" as a "side effect"/extra command during a push. per this SO answer - <http://stackoverflow.com/a/12694311/4668401>
 
 ******
 
