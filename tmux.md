@@ -13,7 +13,6 @@
 ## Colour management
 
 * [colour management](tmux-colour-management.md)  
-Includes
     * colour reference list
     * changing the color of tmux's statusbar
 
