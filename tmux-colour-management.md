@@ -3,6 +3,11 @@
 ## Colour management
 
 ******
+## Brief Introduction/explanation of how tmux uses colours
+
+* <https://github.com/mixu/tmux-colors#specifying-colors-in-tmux>
+
+******
 
 ## Reference list of tmux colours
 
