@@ -9,6 +9,12 @@
 * Screen vs tmux - <https://www.youtube.com/watch?v=QxTse5Elq8s>
 
 ******
+
+## Colour management
+
+* [colour management](tmux-colour-management.md)
+
+******
 ## How to read the tmux man keybindings
 
 e.g. this command:  
