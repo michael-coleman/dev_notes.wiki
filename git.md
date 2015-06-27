@@ -4,6 +4,12 @@
 
 ******
 
+## Branching
+
+* [git branching](git-branching.md)
+
+******
+
 ## Useful defintions
 
 ### What is the Working Tree?
