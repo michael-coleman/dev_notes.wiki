@@ -35,11 +35,11 @@ sudo apt-get install dkms
     * location `/usr/share/virtualbox/VBoxGuestAdditions.iso` 
  
 
-
-* Then set x86 virtualization settings (again inside the guest OS)
+In the past I have set this and it **didnt work**  
+~~* Then set x86 virtualization settings (again inside the guest OS)
     1. Go to System settings → Software and Updates → Additional drivers
     2. Use x86 virtualization solutions...
-    3. then reboot VirtualBox
+    3. then reboot VirtualBox~~
 
 Then what am I supposed to do - from there?
 
