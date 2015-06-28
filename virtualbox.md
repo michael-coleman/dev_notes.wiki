@@ -10,6 +10,27 @@
 sudo apt-get install virtualbox
 ```
 
+#### Get a usable screen resolution inside Ubuntu 14.04 Guest OS
+
+here is what I have tried already
+
+starting with a brand new install of Ubuntu 14.04 "inside" the VM
+
+Install and configure the virtualbox guest additions
+* `sudo apt-get install virtualbox-guest-additions-iso` - (run from inside the guest OS)  
+this seemed to attempt to modify/build kernel modules, and there were some failures.
+* Then set x86 virtualization settings (again inside the guest OS)
+    1. Go to System settings → Software and Updates → Additional drivers
+    2. Use x86 virtualization solutions...
+    3. then reboot VirtualBox
+
+Then what am I supposed to do - from there?
+
+I have tried going into (from the host) virtualbox application -> file -> preferences -> display, then apply a "hint" of say 800x600.  
+But when I start the virtual box the res. is still something like 640 x 480 
+If I go into the guest OS'es display settings - there is still no option
+
+here is a blog - which claims to have a fix - <http://sharadchhetri.com/2014/10/07/ubuntu-14-04-install-virtualbox-guest-additions-also-create-videos/>
 
 ******
 
