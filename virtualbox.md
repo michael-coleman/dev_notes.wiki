@@ -31,7 +31,7 @@ sudo apt-get install dkms
 * Mount the iso - on the HOST virtualbox VM window (that the guest is running inside)
     * instructions from [official docs mounting iso](https://www.virtualbox.org/manual/ch04.html#mountingadditionsiso)
     * start VM and goto the window the guest VM is running in
-    * from the file menu, select `'devices` -> `cd/dvd devices` -> `mount iso`
+    * from the file menu, select `'devices` -> `cd/dvd devices` -> `choose a virtual dvd/cd disk file`
     * location `/usr/share/virtualbox/VBoxGuestAdditions.iso` 
  
 
