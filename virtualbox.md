@@ -16,10 +16,16 @@ here is what I have tried already
 
 starting with a brand new install of Ubuntu 14.04 "inside" the VM
 
-Install and configure the virtualbox guest additions
+#### Install and configure the virtualbox guest additions
 
-* `sudo apt-get install virtualbox-guest-additions-iso` - (run from inside the guest OS)  - **THIS NEEDS TO BE INSTALLED INSIDE THE HOST MACHINE!** - according to this [askubuntu - how to install virtualbox guest additions](http://askubuntu.com/questions/22743/how-do-i-install-guest-additions-in-a-virtualbox-vm)
-this seemed to attempt to modify/build kernel modules, and there were some failures.
+* `sudo apt-get install virtualbox-guest-additions-iso` - **INSTALLED ON THE HOST MACHINE!**  
+according to this [askubuntu - how to install virtualbox guest additions](http://askubuntu.com/questions/22743/how-do-i-install-guest-additions-in-a-virtualbox-vm)
+this seemed to attempt to modify/build kernel modules, and there were some failures.  
+.  
+For more info on this process see the official virtualbox docs [installing guest additions on linux](https://www.virtualbox.org/manual/ch04.html#idp95340944)
+
+
+
 * Then set x86 virtualization settings (again inside the guest OS)
     1. Go to System settings → Software and Updates → Additional drivers
     2. Use x86 virtualization solutions...
