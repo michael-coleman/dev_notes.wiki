@@ -18,7 +18,7 @@ starting with a brand new install of Ubuntu 14.04 "inside" the VM
 
 #### Install and configure the virtualbox guest additions
 
-* `sudo apt-get install virtualbox-guest-additions-iso` - **INSTALLED ON THE HOST MACHINE!**  
+* `sudo apt-get install virtualbox-guest-additions-iso` - **INSTALL THIS ON THE HOST MACHINE!**  
 according to this [askubuntu - how to install virtualbox guest additions](http://askubuntu.com/questions/22743/how-do-i-install-guest-additions-in-a-virtualbox-vm)
 this seemed to attempt to modify/build kernel modules, and there were some failures.  
 .  
@@ -28,6 +28,12 @@ According to the official docs linked to above `dkms` needs to be installed, so 
 ```
 sudo apt-get install dkms
 ```
+* Mount the iso - on the HOST virtualbox VM window (that the guest is running inside)
+    * instructions from [official docs mounting iso](https://www.virtualbox.org/manual/ch04.html#mountingadditionsiso)
+    * start VM and goto the window the guest VM is running in
+    * from the file menu, select `'devices` -> `cd/dvd devices` -> `mount iso`
+    * location `/usr/share/virtualbox/VBoxGuestAdditions.iso` 
+ 
 
 
 * Then set x86 virtualization settings (again inside the guest OS)
