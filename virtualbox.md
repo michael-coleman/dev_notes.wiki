@@ -24,6 +24,10 @@ this seemed to attempt to modify/build kernel modules, and there were some failu
 .  
 For more info on this process see the official virtualbox docs [installing guest additions on linux](https://www.virtualbox.org/manual/ch04.html#idp95340944)
 
+According to the official docs linked to above `dkms` needs to be installed, so I ran  
+```
+sudo apt-get install dkms
+```
 
 
 * Then set x86 virtualization settings (again inside the guest OS)
