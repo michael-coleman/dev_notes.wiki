@@ -18,7 +18,7 @@ starting with a brand new install of Ubuntu 14.04 "inside" the VM
 
 Install and configure the virtualbox guest additions
 
-* `sudo apt-get install virtualbox-guest-additions-iso` - (run from inside the guest OS)  
+* `sudo apt-get install virtualbox-guest-additions-iso` - (run from inside the guest OS)  - **THIS NEEDS TO BE INSTALLED INSIDE THE HOST MACHINE!** - according to this [askubuntu - how to install virtualbox guest additions](http://askubuntu.com/questions/22743/how-do-i-install-guest-additions-in-a-virtualbox-vm)
 this seemed to attempt to modify/build kernel modules, and there were some failures.
 * Then set x86 virtualization settings (again inside the guest OS)
     1. Go to System settings → Software and Updates → Additional drivers
