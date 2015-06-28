@@ -28,6 +28,11 @@ To then paste that register.
 * from inside `insert` mode - `ctrl + r`, `<register letter>`
 * from inside `normal` mode - `"`, `<register_letter>`, `p`
 
+#### highlight some text in visual mode, than replace (paste) with text **from a register**
+similar to above
+
+* go into visual mode `v`, make your selection, `"`(inform vim you want to reference a register), `<register letter>`,`p` to replace with text from `<register letter>`.
+ 
 #### List of some special registers
 
 ```
