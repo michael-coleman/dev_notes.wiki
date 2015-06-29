@@ -36,7 +36,7 @@ This section is under WINDOWS AND PANES in man pages
 
 ******
 
-## Showing git branch on tmux statusline
+## Example ~/.tmux.conf files
 
-* [Showing git branch on tmux statusline](tmux-git-branch-statusline.md)
+* <https://bitbucket.org/jasonwryan/centurion/src/2c63835765d143fe36cfa0c077882dfecc3267d7/.tmux/conf?at=default>
 
