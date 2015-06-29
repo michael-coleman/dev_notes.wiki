@@ -7,7 +7,9 @@
 
 * Bash man pages (official / Organised by chpater/category) - <http://www.gnu.org/software/bash/manual/>  
 .
-* TLDP - bash learning guide - (Comprehensive - seems to be organised - but how?!) - <http://tldp.org/LDP/abs/html/index.html>  
+* TLDP - The Linux Documentation Project
+    * Beginners bash learning guide - <http://www.tldp.org/LDP/Bash-Beginners-Guide/html/> 
+    * Advanced bash learning guide - <http://tldp.org/LDP/abs/html/index.html>  
 .
 * Recommended by hi-rep SO user - <http://mywiki.wooledge.org/BashGuide>  
 .
