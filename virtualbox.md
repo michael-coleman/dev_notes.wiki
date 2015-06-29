@@ -10,6 +10,15 @@
 sudo apt-get install virtualbox
 ```
 
+#### Setup of Guest OS
+
+Once virtualbox installed on host machine, need 
+
+* **ubuntu iso for guest OS**
+* load iso and install on VM
+* **Update the guest OS**  
+This will be a big update approx. 300MBs
+
 #### Get a usable screen resolution inside Ubuntu 14.04 Guest OS
 
 here is what I have tried already
