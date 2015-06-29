@@ -1,13 +1,21 @@
 [Back to home](Home.md) | [Back to vim](vim.md)
 
-## Using Tabs (screen tabs - not indentation)
+# Using Tabs (screen tabs - not indentation)
 
 ******
+
+## Opening tabs 
 
 new tab
 ```
 :tabnew
 ```
+
+edit a file in a new tab
+```
+:tabe <file>
+```
+
 launch vim (from a command prompt - not inside vim itself) open **all** files in a directory with many tabs
 ```
 $ vim -p *
@@ -16,7 +24,11 @@ launch vim (from a command prompt) **mulitple specified** files in a directory w
 ```
 $ vim -p <file1> <file2> <file3> <file4> ....
 ```
-To navigate between tabs:
+
+******
+
+## Navigate between tabs:
+
 either use 
 
 * `[ctrl] + <pg up>` 
