@@ -16,8 +16,10 @@ Once virtualbox installed on host machine, need
 
 * **ubuntu iso for guest OS**
 * load iso and install on VM
-* **Update the guest OS**  
-This will be a big update approx. 300MBs
+* **Perform major post-install update of guest OS**  
+This will be a big update approx. 300MBs **and could take hours due to the VM running pathetically slow until virtualbox guest additions installed** 
+* install guest additions  
+`sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11`
 
 #### Get a usable screen resolution inside Ubuntu 14.04 Guest OS
 
@@ -33,15 +35,15 @@ this seemed to attempt to modify/build kernel modules, and there were some failu
 .  
 For more info on this process see the official virtualbox docs [installing guest additions on linux](https://www.virtualbox.org/manual/ch04.html#idp95340944)
 
-According to the official docs linked to above `dkms` needs to be installed, so I ran  
-```
+**none of this worked** 
+ 
+~~According to the official docs linked to above `dkms` needs to be installed, so I ran  
 sudo apt-get install dkms
-```
 * Mount the iso - on the HOST virtualbox VM window (that the guest is running inside)
     * instructions from [official docs mounting iso](https://www.virtualbox.org/manual/ch04.html#mountingadditionsiso)
     * start VM and goto the window the guest VM is running in
     * from the file menu, select `'devices` -> `cd/dvd devices` -> `choose a virtual dvd/cd disk file`
-    * location `/usr/share/virtualbox/VBoxGuestAdditions.iso` 
+    * location `/usr/share/virtualbox/VBoxGuestAdditions.iso`~~
  
 
 In the past I have set this and it **didnt work**  
