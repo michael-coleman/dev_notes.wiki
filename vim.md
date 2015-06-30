@@ -14,16 +14,53 @@
 
 ******
 
-# Note: Items in this section are organised in the same way as the vim docs
+# Items in this section are organised in the same way as the vim docs
+
+Note, vim seems to break its documentation up into 2 main sections  
+According to vim docs:
+
+* USER MANUAL: These files explain how to accomplish an editing task.
+* REFERENCE MANUAL: These files explain every detail of Vim.
 
 ******
 
+## **USER MANUAL**
+
 ## Getting Started
 
-## |usr_04.txt| Making small changes
+### |usr_04.txt| Making small changes
 
 * [|04.4|  Visual mode](vim-visual-mode.md)
     * Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
+
+
+******
+
+## Editing effectively
+
+
+******
+
+
+
+***********
+
+## **REFERENCE MANUAL**
+
+******
+
+## General subjects
+
+
+******
+
+## Basic editing
+
+### |insert.txt|    Insert and Replace mode
+
+## Autocompletion (on local variables)
+
+`ctrl +x` then `ctrl + p`
 
 
 ******
@@ -82,12 +119,6 @@ Good overall tut., covers things like
 
 * [cut-copy-paste](cut-copy-paste-vim.md)
     * registers
-
-
-***********
-## Autocompletion (on local variables)
-
-`ctrl +x` then `ctrl + p`
 
 *********
 ## Regex + Searching + Replace
