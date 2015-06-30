@@ -13,7 +13,14 @@
     * to move to previous match `:cp`
 
 *************
-## Multiline editing - `-- VISUAL BLOCK --` mode
+
+## Making small changes - section |usr_04.txt|
+
+* [visual-mode](vim-visual-mode.md)
+
+### |04.4|  Visual mode
+
+#### Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
  
 `ctrl + v` then `shift + i` to enter "special" -- INSERT -- mode
 
