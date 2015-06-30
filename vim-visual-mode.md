@@ -2,7 +2,9 @@
 
 # |04.4|  Visual mode
 
-#### Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
+******
+
+## Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
  
 `ctrl + v` then `shift + i` to enter "special" -- INSERT -- mode
 
