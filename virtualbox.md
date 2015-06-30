@@ -12,8 +12,11 @@ sudo apt-get install virtualbox
 
 #### Setup of Guest OS
 
+> Notes for dealing with small screen size  
 > If you have trouble managing windows inside the guest OS, because the installer window does  
-> not fit the low resolution screen size, you can move the window with `Alt+F7`.
+> not fit the low resolution screen size, you can move the window with `Alt+F7`.  
+> .  
+> You can reduce terminal text size with `left-ctrl + -`
 
 Once virtualbox installed on host machine, need 
 
