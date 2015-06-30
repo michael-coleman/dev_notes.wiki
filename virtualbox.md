@@ -27,19 +27,15 @@ This will be a big update approx. 300MBs **and could take hours due to the VM ru
 
 #### Install guest additions via ubuntu repository
 
+Getting the headers solves a build error when trying to run the script
 ```
 sudo apt-get install -y dkms build-essential linux-headers-generic linux-headers-$(uname -r)
 ```
-
-```
+~~```
 sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11`
-```
+```~~
 
 #### Get a usable screen resolution inside Ubuntu 14.04 Guest OS
-
-here is what I have tried already
-
-starting with a brand new install of Ubuntu 14.04 "inside" the VM
 
 #### Install virtualbox guest additions - by loading `.iso` image on a virtual drive
 
