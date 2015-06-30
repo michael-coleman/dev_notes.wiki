@@ -16,7 +16,7 @@ sudo apt-get install virtualbox
 > If you have trouble managing windows inside the guest OS, because the installer window does  
 > not fit the low resolution screen size, you can move the window with `Alt+F7`.  
 > .  
-> You can reduce terminal text size with `left-ctrl + -`
+> You can reduce terminal text size with `left_ctrl + -`
 
 Once virtualbox installed on host machine, need 
 
@@ -24,8 +24,18 @@ Once virtualbox installed on host machine, need
 * load iso and install on VM
 * **Perform major post-install update of guest OS**  
 This will be a big update approx. 300MBs **and could take hours due to the VM running pathetically slow until virtualbox guest additions installed** 
-* install guest additions  
-`sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11`
+
+### install guest additions  
+
+#### Heres what Ive tried **AND DOESNT WORK**
+
+Note: none of these methods work even if the OS is updated
+
+#### Install guest additions via repository
+
+```
+sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11`
+```
 
 #### Get a usable screen resolution inside Ubuntu 14.04 Guest OS
 
@@ -33,7 +43,7 @@ here is what I have tried already
 
 starting with a brand new install of Ubuntu 14.04 "inside" the VM
 
-#### Install and configure the virtualbox guest additions
+#### Install virtualbox guest additions - by loading `.iso` image on a virtual drive
 
 * `sudo apt-get install virtualbox-guest-additions-iso` - **INSTALL THIS ON THE HOST MACHINE!**  
 according to this [askubuntu - how to install virtualbox guest additions](http://askubuntu.com/questions/22743/how-do-i-install-guest-additions-in-a-virtualbox-vm)
