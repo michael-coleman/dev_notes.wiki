@@ -12,6 +12,9 @@ sudo apt-get install virtualbox
 
 #### Setup of Guest OS
 
+> If you have trouble managing windows inside the guest OS, because the installer window does  
+> not fit the low resolution screen size, you can move the window with `Alt+F7`.
+
 Once virtualbox installed on host machine, need 
 
 * **ubuntu iso for guest OS**
@@ -60,9 +63,5 @@ If I go into the guest OS'es display settings - there is still no option
 
 here is a blog - which claims to have a fix - <http://sharadchhetri.com/2014/10/07/ubuntu-14-04-install-virtualbox-guest-additions-also-create-videos/>
 
-******
 
-## Post Install notes
-
-If you have trouble managing windows inside the guest OS, because the installer window does not fit the low resolution screen size, you can move the window with `Alt+F7`.
 
