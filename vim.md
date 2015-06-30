@@ -12,12 +12,23 @@
     * to move to next match `:cn`
     * to move to previous match `:cp`
 
-*************
+******
 
-## Making small changes - section |usr_04.txt|
+# Note: Items in this section are organised in the same way as the vim docs
 
-* [visual-mode - docs: |04.4|  Visual mode](vim-visual-mode.md)
+******
+
+## Getting Started
+
+## |usr_04.txt| Making small changes
+
+* [|04.4|  Visual mode](vim-visual-mode.md)
     * Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
+
+
+******
+
+# Note: Items in this section are **NOT** organised in the same way as the vim docs
 
 
 *************
