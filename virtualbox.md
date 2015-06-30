@@ -25,13 +25,11 @@ Once virtualbox installed on host machine, need
 * **Perform major post-install update of guest OS**  
 This will be a big update approx. 300MBs **and could take hours due to the VM running pathetically slow until virtualbox guest additions installed** 
 
-### install guest additions  
+#### Install guest additions via ubuntu repository
 
-#### Heres what Ive tried **AND DOESNT WORK**
-
-Note: none of these methods work even if the OS is updated
-
-#### Install guest additions via repository
+```
+sudo apt-get install -y dkms build-essential linux-headers-generic linux-headers-$(uname -r)
+```
 
 ```
 sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11`
