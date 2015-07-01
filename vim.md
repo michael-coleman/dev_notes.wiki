@@ -54,7 +54,9 @@ According to vim docs:
 ### |insert.txt|    Insert and Replace mode
 
 
-* 7 [Insert mode completion |ins-completion|](vim-autocompletion.md) - **Autocompletion**
+* 7 [Insert mode completion |ins-completion|](vim-autocompletion.md) - 
+    * **Autocompletion**
+    * **INSERT COMPLETION POPUP MENU** - popupmenu-completion
 
 
 ******
