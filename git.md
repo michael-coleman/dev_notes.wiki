@@ -37,3 +37,9 @@
 ## remotes
 
 * [git-remotes](git-remotes.md)
+
+******
+
+## Bare repositories
+
+* [bare repos](git-bare-repositories.md)
