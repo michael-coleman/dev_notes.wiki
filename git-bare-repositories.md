@@ -4,6 +4,8 @@
 
 ******
 
+in a bare repo there is no `.git` directory created. Instead, the files normally in the `.git` directory are placed in the top-level directory where the working directory would normally be.
+
 ## What is the point of bare repos?
 
 > In Mercurial and Bazaar when you initialize a repository it can serve as a remote repository  
