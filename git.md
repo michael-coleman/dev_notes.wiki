@@ -40,3 +40,9 @@ When you work on changes in your working directory, you're preparing a change se
 ### Dealing with merge conflicts
 
 * random article - not sure if any good - <http://www.git-tower.com/learn/git/ebook/command-line/advanced-topics/merge-conflicts#start>
+
+******
+
+## remotes
+
+* [git-remotes](git-remotes.md)
