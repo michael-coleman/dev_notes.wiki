@@ -14,10 +14,14 @@ Basically if you are sharing a repository with others, if it is not a `--bare` r
 
 Another explnation from - <https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-init>
 
-```
-The --bare flag creates a repository that doesn’t have a working directory, making it impossible to edit files and commit changes in that repository. Central repositories should always be created as bare repositories because pushing branches to a non-bare repository has the potential to overwrite changes. Think of --bare as a way to mark a repository as a storage facility, opposed to a development environment. This means that for virtually all Git workflows, the central repository is bare, and developers local repositories are non-bare.
-```
+>The --bare flag creates a repository that doesn’t have a working directory, making it impossible  
+> to edit files and commit changes in that repository. Central repositories should always be  
+> created as bare repositories because pushing branches to a non-bare repository has the potential  
+> to overwrite changes. Think of --bare as a way to mark a repository as a storage facility,  
+> opposed to a development environment. This means that for virtually all Git workflows, the  
+> central repository is bare, and developers local repositories are non-bare.
 
+another definition
 
 > In Mercurial and Bazaar when you initialize a repository it can serve as a remote repository  
 > by default, and anyone with write access to the repository can push changes into it.  
