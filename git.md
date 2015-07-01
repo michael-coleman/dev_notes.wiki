@@ -4,7 +4,11 @@
 
 ******
 
-## Git concepts and defintions
+## Git concepts and definitions
+
+* [Git concepts and definitions](git-concepts-definitions.md)
+    * git tree
+    * Working Tree
 
 ### git tree
 
