@@ -58,9 +58,8 @@ According to vim docs:
 
 ### |insert.txt|    Insert and Replace mode
 
-## Autocompletion (on local variables)
 
-`ctrl +x` then `ctrl + p`
+7. [Insert mode completion |ins-completion|](vim-autcompletion.md) - Autocompletion
 
 
 ******
