@@ -38,11 +38,6 @@ According to vim docs:
 
 ## Editing effectively
 
-
-******
-
-
-
 ***********
 
 ## **REFERENCE MANUAL**
