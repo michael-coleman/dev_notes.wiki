@@ -12,7 +12,7 @@
 
 ## fast forwarding and rebase
 
-* Michael Marner tutorial - Ep3 pt4
+* Michael Marner tutorial explanation - Ep4 
 
 ******
 
