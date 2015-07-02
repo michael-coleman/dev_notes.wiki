@@ -16,7 +16,10 @@ git checkout -b new_branch
 * Create the branch and checkout to it
 * Add your commits to it
 * **Push the branch to the remote for the first time**  
-Note: when you do it the first time - the remote branch wont exist (not even master) - so you will have to specify the complete name for the `remote/branch` name, as opposed to the normal `git push` you normally do when pushing a tracked branch
+Note: when you do it the first time - the remote branch wont exist (not even master)  
+e.g. if you ran `git branch`- inside an initialised `--bare` repo you will get nothing  
+so you will have to specify the complete name for the `remote/branch` - which I beleive will create the local branch on the remote.  
+as opposed to the normal `git push` you normally do when pushing a tracked branch
 
 ```
 git push <remote_name> <branch_name>
