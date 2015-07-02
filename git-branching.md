@@ -44,6 +44,8 @@ this seems to work after I initially pushed a branch using `git push remote new_
 ```
 git push --set-upstream origin new_branch
 ```
+The git-scm.com/book actually covers it pretty well - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches>
+
 it seems this command sets the remote branch as "tracked" as a "side effect"/extra command during a push. per this SO answer - <http://stackoverflow.com/a/12694311/4668401>
 
 ### Resources
