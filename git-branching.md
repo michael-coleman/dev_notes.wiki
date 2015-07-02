@@ -1,6 +1,6 @@
 [Back to home](Home.md) | [Back to git](git.md)
 
-## Git branching
+# Git branching
 
 ******
 
@@ -9,9 +9,9 @@
 ```
 git checkout -b new_branch
 ```
+******
 
-
-### push a local branch to a remote + add tracking between the remote and local
+## push a local branch to a remote + add tracking between the remote and local
 
 * Create the branch and checkout to it
 * Add your commits to it - in the normal way
