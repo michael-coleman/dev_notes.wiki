@@ -30,6 +30,9 @@ from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (
 
 > “Take my serverfix and make it the remote’s serverfix.”
 
+#### Notes
+From my experiments using a `--bare`  local repo, when you push a branch (to a `--bare` repo) that repo will initially **not contain the working directory** - if you were to create a third repo and then pull from the repo you pushed to - that third repo also  - would **not contain the working directory files** , but if you then ran `git merge <repo_that_you_pushed_branch_to> master` within the third repo, then **you would get the files you were after**.  
+In other words, when you push the branch it doesnt seem to create working copies of the files on the remote - but IT DOES provide the git objects/blobs from which files can be created  (not sure about binaries though) 
 
 ******
 
