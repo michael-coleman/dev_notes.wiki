@@ -11,16 +11,20 @@ git checkout -b new_branch
 ```
 ******
 
-## push a local branch to a remote + add tracking between the remote and local
+## push a local branch to a remote + 
 
 * Create the branch and checkout to it
-* Add your commits to it - in the normal way
+* Add your commits to it
 * **Push the branch to the remote for the first time**  
-Note: when you do it the first time you will have to specify the complete name for the `remote/branch` name, as opposed to the normal `git push` you normally do when pushing a tracked branch
+Note: when you do it the first time - the remote branch wont exist (not even master) - so you will have to specify the complete name for the `remote/branch` name, as opposed to the normal `git push` you normally do when pushing a tracked branch
 
 ```
-git push origin
+git push <remote_name> <branch_name>
 ```
+
+******
+
+## add tracking between the remote and local branches
 
 this seems to work after I initially pushed a branch using `git push remote new_branch` - which didnt track properly
 ```
@@ -28,14 +32,14 @@ git push --set-upstream origin new_branch
 ```
 it seems this command sets the remote branch as "tracked" as a "side effect"/extra command during a push. per this SO answer - <http://stackoverflow.com/a/12694311/4668401>
 
-#### Resources
+### Resources
 
 * The supposedly canonical SO post - <http://stackoverflow.com/questions/520650/make-an-existing-git-branch-track-a-remote-branch>
 * I also asked this question on SO - <http://stackoverflow.com/questions/31089059/how-do-i-get-a-new-git-branch-to-show-its-state-relative-to-its-remote/31089325#31089325>
 
 ******
 
-### Tracking
+## Showing branch tracking status
 
 to report out what the state of tracking is between local and remote branches
 
