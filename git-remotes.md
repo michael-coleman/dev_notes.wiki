@@ -19,4 +19,10 @@ where path to remote could be:
 
 ## Setting up remote on local filesystem
 
-* see michaelmarner git tut's - Ep. 3 part 2 (about 4 mins in) 
+* see michaelmarner git tut's - Ep. 3 part 2 
+
+steps
+
+* Create folder to house local repo, and `cd` into it
+* run `git init --bare`
+
