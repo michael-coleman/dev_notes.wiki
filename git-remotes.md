@@ -4,6 +4,19 @@
 
 ******
 
+## Listing remotes
+
+```
+git remote [-vv]
+```
+
+details/more info on remote
+```
+git remote show <remote_name>
+```
+
+******
+
 ## adding a remote
 
 ```
@@ -25,4 +38,5 @@ steps
 
 * Create folder to house local repo, and `cd` into it
 * run `git init --bare`
-
+* add remote as normal - passing **file path - instead of URL**, i.e.  
+`git remote add <remote_name> <path_to_remote>`
