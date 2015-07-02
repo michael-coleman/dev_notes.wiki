@@ -8,6 +8,13 @@
 
 * git-scm.com / book - <https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging>
 
+******
+
+## fast forwarding and rebase
+
+* Michael Marner tutorial - Ep3 pt4
+
+******
 
 ### Dealing with merge conflicts
 
