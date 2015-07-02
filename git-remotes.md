@@ -40,3 +40,13 @@ steps
 * run `git init --bare`
 * add remote as normal - passing **file path - instead of URL**, i.e.  
 `git remote add <remote_name> <path_to_remote>`
+
+Note: whilst you can create a reference to a remote repo location in your local repo, that remote must be a initialised git repo - in order to be able to communicate with it (and you will need to have write access).  
+If the repo is not estalished in the remote location you will get errors, e.g.
+
+> ubuntu@ubuntu:/tmp/mikes/test_branches$ git push test master  
+> fatal: '/home/ubuntu/test_remote/' does not appear to be a git repository  
+> fatal: Could not read from remote repository.  
+>  
+> Please make sure you have the correct access rights and the repository exists.
+
