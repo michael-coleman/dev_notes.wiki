@@ -37,9 +37,11 @@
 ## remotes
 
 * [git-remotes](git-remotes.md)
+    * setting up remote on local filesystem
 
 ******
 
 ## Bare repositories
 
 * [bare repos](git-bare-repositories.md)
+
