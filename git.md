@@ -15,6 +15,7 @@
 ## Branching
 
 * [git branching](git-branching.md)
+    * pushing branches to remotes (+ adding tracking)
 
 ******
 
