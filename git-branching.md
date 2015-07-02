@@ -30,7 +30,17 @@ from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (
 
 > “Take my serverfix and make it the remote’s serverfix.”
 
-Even though I tend to associate the command `git push` with pushing changes to an existing remote branch - I guess? when you run it initially - it will create it on the remote, if it doesnt already exist - i.e. you dont have to explicitly run a *"create a branch on the remote"* command
+Even though I tend to associate the command `git push` with pushing changes to an existing remote branch - it seems when you run it initially - it will create it on the remote, if it doesnt already exist.  
+i.e. you dont have to explicitly run a *"create a branch on the remote"* command  
+e.g. git gives this output:
+```
+ubuntu@ubuntu:/tmp/mikes/test_branches$ git push milkshake test_remote_branch_tracking 
+...
+To /home/ubuntu/milkshake/
+ * [new branch]      test_remote_branch_tracking -> test_remote_branch_tracking
+
+```
+
 
 #### Notes
 From my experiments using a `--bare`  local repo, when you push a branch (to a `--bare` repo) that repo will initially **not contain the working directory** - if you were to clone the `--bare` repo into a third repo - that third repo also  - would **not contain the working directory files** (because you cloned from a bare repo?), but if you then ran `git merge <repo_that_you_pushed_branch_to> master` within the third repo, then **you would get the files you were after**.  
