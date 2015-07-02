@@ -49,7 +49,7 @@ The git-scm.com/book actually covers it pretty well - <http://git-scm.com/book/e
 from the git-scm.com/book
 
 > [if you] want to change the upstream branch you’re tracking, you can use the 
-> `-u` or `--set-upstream-to`  option to git branch to explicitly set it at any time.
+> `-u` or `--set-upstream-to`  option to `git branch` to explicitly set it at any time.
 
 ```
 $ git branch -u origin/serverfix
