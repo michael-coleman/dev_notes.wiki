@@ -1,0 +1,14 @@
+[back to home](Home.md) | [back to git](git.md)
+
+# merging
+
+******
+
+## Basic merging
+
+* git-scm.com / book <https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging>
+
+
+### Dealing with merge conflicts
+
+* random article - not sure if any good - <http://www.git-tower.com/learn/git/ebook/command-line/advanced-topics/merge-conflicts#start>
