@@ -11,7 +11,7 @@ git checkout -b new_branch
 ```
 ******
 
-## push a local branch to a remote + 
+## push a local branch to a remote
 
 * Create the branch and checkout to it
 * Add your commits to it
@@ -24,6 +24,7 @@ as opposed to the normal `git push` you normally do when pushing a tracked branc
 ```
 git push <remote_name> <branch_name>
 ```
+* **git-scm.com/book/** has pretty good explanation - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Pushing>
 
 ******
 
