@@ -26,6 +26,11 @@ git push <remote_name> <branch_name>
 ```
 * **git-scm.com/book/** has pretty good explanation - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Pushing>
 
+from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (basically) says, 
+
+> “Take my serverfix and make it the remote’s serverfix.”
+
+
 ******
 
 ## add tracking between the remote and local branches
