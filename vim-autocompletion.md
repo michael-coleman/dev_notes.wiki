@@ -21,3 +21,10 @@ NOTE: the fastest way to continue grabbing words using context aware autocomplet
 * `Ctrl+E` to cancel the menu and leave your text as it was before you invoked it.
 
 * source <http://unix.stackexchange.com/questions/162528/select-an-item-in-vim-autocomplete-list-without-inserting-line-break>
+
+******
+
+## File autocompletion
+
+`ctrl + x`, `ctrl + f` - For file autocomplete to find matches your partial match text needs to be aligned to the shells working directory
+
