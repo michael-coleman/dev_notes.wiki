@@ -96,8 +96,6 @@ to report out what the state of tracking is between local and remote branches
 ```
 git branch -vv
 ```
+This command `git remote show <remote_name>` does give branch tracking info, but only for that specific remote
 
-
-```
-git remote show (remote)
-```
+see [git-scm.com/book docs for more details](<http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
