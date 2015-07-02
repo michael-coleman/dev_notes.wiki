@@ -51,7 +51,10 @@ from the git-scm.com/book
 > [if you] want to change the upstream branch you’re tracking, you can use the 
 > `-u` or `--set-upstream-to`  option to git branch to explicitly set it at any time.
 
-
+```
+$ git branch -u origin/serverfix
+Branch serverfix set up to track remote branch serverfix from origin.
+```
 it seems this command sets the remote branch as "tracked" as a "side effect"/extra command during a push. per this SO answer - <http://stackoverflow.com/a/12694311/4668401>
 
 ### Resources
