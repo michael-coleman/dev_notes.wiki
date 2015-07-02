@@ -98,4 +98,4 @@ git branch -vv
 ```
 This command `git remote show <remote_name>` does give branch tracking info, but only for that specific remote
 
-see [git-scm book docs for more details](<http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
+see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
