@@ -12,7 +12,7 @@
 
 ## fast forwarding and rebase
 
-* Michael Marner tutorial explanation - Ep4 
+* Michael Marner tutorial explanation - Ep4 start at minute 6 (first 6 minutes - mostly irrelevant)
 
 ******
 
