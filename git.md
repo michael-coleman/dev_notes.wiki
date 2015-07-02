@@ -29,9 +29,8 @@
 
 ## Merging
 
-### Dealing with merge conflicts
+* [merging](git-merging.md)
 
-* random article - not sure if any good - <http://www.git-tower.com/learn/git/ebook/command-line/advanced-topics/merge-conflicts#start>
 
 ******
 
