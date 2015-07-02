@@ -6,7 +6,7 @@
 
 ## Basic merging
 
-* git-scm.com / book <https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging>
+* git-scm.com / book - <https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging>
 
 
 ### Dealing with merge conflicts
