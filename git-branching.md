@@ -4,18 +4,20 @@
 
 ******
 
-### How to create a new branch locally, push it to a remote + add tracking between the remote and local
-
-**Create the branch and checkout to it**
+## Create a branch
 
 ```
 git checkout -b new_branch
 ```
 
-* **Add your commits to it** - in the normal way
 
-**Push the branch to the remote for the first time**  
+### push a local branch to a remote + add tracking between the remote and local
+
+* Create the branch and checkout to it
+* Add your commits to it - in the normal way
+* **Push the branch to the remote for the first time**  
 Note: when you do it the first time you will have to specify the complete name for the `remote/branch` name, as opposed to the normal `git push` you normally do when pushing a tracked branch
+
 ```
 git push origin
 ```
