@@ -27,9 +27,9 @@ It seems that the command
 ```
 git diff --name-status branch1..branch2
 ```
-is saying -
+is like asking:
 
-> what has to happen to **branch2** (on right) to make it look like the **branch1** on the **left**?
+> hey git, what has to happen to **branch1** (on left) to make it look like the **branch2** on the **right**?
 
 ******
 
