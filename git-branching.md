@@ -99,3 +99,9 @@ git branch -vv
 This command `git remote show <remote_name>` does give branch tracking info, but only for that specific remote
 
 see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
+
+******
+
+## Git commit to wrong branch fix
+
+* <https://gist.github.com/adomasbc/95b3d049dd9884cc1b8b> 
