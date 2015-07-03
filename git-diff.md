@@ -20,3 +20,16 @@ git diff --name-status branch1..branch2
 ```
 
 * source - <http://blog.firsthand.ca/2011/05/compare-git-branches-compare-two-files.html>
+
+******
+
+## Viewing diffs with vimdiff
+
+### configure git to use `vimdiff` for diffs
+
+* <https://technotales.wordpress.com/2009/05/17/git-diff-with-vimdiff/>
+
+Once configured, to use regular `diff`
+```
+git diff --no-ext-diff <target>
+```
