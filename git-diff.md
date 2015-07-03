@@ -21,6 +21,16 @@ git diff --name-status branch1..branch2
 
 * source - <http://blog.firsthand.ca/2011/05/compare-git-branches-compare-two-files.html>
 
+#### ordering of branches being diff'ed
+
+It seems that the command
+```
+git diff --name-status branch1..branch2
+```
+is saying -
+
+> what has to happen to **branch2** (on right) to make it look like the **branch1** on the **left**?
+
 ******
 
 ## Viewing diffs with vimdiff
