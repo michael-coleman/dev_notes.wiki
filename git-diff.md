@@ -33,3 +33,7 @@ Once configured, to use regular `diff`
 ```
 git diff --no-ext-diff <target>
 ```
+If git is configured to use `vimdiff` as shown above, this command works if you want to see a "normal" diff output
+```
+git diff --no-ext-diff --color=always <target> | less
+```
