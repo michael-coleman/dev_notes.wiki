@@ -43,3 +43,10 @@ If git is configured to use `vimdiff` as shown above, this command works if you 
 ```
 git diff --no-ext-diff --color=always <target> | less
 ```
+or put in `.bashrc`
+```
+# provide "normal" diff functionality
+function gdiff() {
+    git diff --no-ext-diff --color=always "$@" | less
+}
+```
