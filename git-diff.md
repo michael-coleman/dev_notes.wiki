@@ -29,10 +29,6 @@ git diff --name-status branch1..branch2
 
 * <https://technotales.wordpress.com/2009/05/17/git-diff-with-vimdiff/>
 
-Once configured, to use regular `diff`
-```
-git diff --no-ext-diff <target>
-```
 If git is configured to use `vimdiff` as shown above, this command works if you want to see a "normal" diff output
 ```
 git diff --no-ext-diff --color=always <target> | less
