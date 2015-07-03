@@ -18,3 +18,5 @@ to get a "overview" type diff - showing the files and `A`, `M`, & `D` prefixes
 ```
 git diff --name-status branch1..branch2
 ```
+
+* source - <http://blog.firsthand.ca/2011/05/compare-git-branches-compare-two-files.html>
