@@ -1,0 +1,9 @@
+[back to home](Home.md) | [back to git](git.md)
+
+# git diff
+
+******
+
+* How to read a diff - general concepts - <http://www.git-tower.com/learn/git/ebook/command-line/advanced-topics/diffs>
+* Interpreting chunk headers (i.e. the `@@ -1,4 +1,5 @@` parts) -  
+**Note I suspect the reason the numbers dont always add up properly is because the changeset will have typically have caused the number of lines to have changed!!** - <http://stackoverflow.com/a/8558896>
