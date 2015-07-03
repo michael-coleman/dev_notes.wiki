@@ -16,6 +16,7 @@
 
 * [git branching](git-branching.md)
     * pushing branches to remotes (+ adding tracking)
+    * fixing commits to the wrong branch
 
 ******
 
