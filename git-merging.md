@@ -19,3 +19,11 @@
 ### Dealing with merge conflicts
 
 * random article - not sure if any good - <http://www.git-tower.com/learn/git/ebook/command-line/advanced-topics/merge-conflicts#start>
+
+#### Configring and using vimdiff as git mergetool
+
+* - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>
+
+
+******
+
