@@ -58,6 +58,18 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 ls -l --color=always | grep ^d && ls -l --color=always | grep ^-
 ``` 
 
+or put into function in `~/.bashrc`
+```
+function gls() {
+    if [ $1 == "-a" ] 
+    then
+        ls -al --color=always | grep ^d && ls -al --color=always | grep ^-
+    else
+        ls -l --color=always | grep ^d && ls -l --color=always | grep ^-
+    fi
+}
+```
+
 **********
 # netstat
 
