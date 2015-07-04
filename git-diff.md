@@ -35,7 +35,13 @@ is like asking:
 
 ## Viewing diffs with vimdiff
 
-### configure git to use `vimdiff` for diffs
+There are a couple of ways you can configure this:
+
+* Configure git to use `vimdiff` as the *default* format for diffing
+* configure git so that `vimdiff` is only used with the `git difftool` command  
+(has the advantage that autocomplete functionality is retained in diff and dont have to hash together a bash function in `.bashrc` for viewing diffs in regular format)
+
+### Configure git to use `vimdiff` as the *default* format for diffing
 
 * <https://technotales.wordpress.com/2009/05/17/git-diff-with-vimdiff/>
 
@@ -50,3 +56,11 @@ function gdiff() {
     git diff --no-ext-diff --color=always "$@" | less
 }
 ```
+
+### configure git so that `vimdiff` is only used with the `git difftool` command
+
+simply run
+
+`git config difftool vimdiff`
+
+* source - <http://stackoverflow.com/a/3713803/4668401>
