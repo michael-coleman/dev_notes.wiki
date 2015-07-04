@@ -63,7 +63,7 @@ function gdiff() {
 
 simply run
 ```
-git config difftool vimdiff
+git config diff.tool vimdiff
 ```
 
 
