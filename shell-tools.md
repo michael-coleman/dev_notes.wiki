@@ -49,6 +49,15 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 
 ```
 
+******
+
+## ls
+
+### list out directory grouping by directory, files
+```
+ls -l --color=always | grep ^d && ls -l --color=always | grep ^-
+``` 
+
 **********
 # netstat
 
