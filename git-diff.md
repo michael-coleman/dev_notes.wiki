@@ -66,5 +66,6 @@ simply run
 git config diff.tool vimdiff
 ```
 
-
 * source - <http://stackoverflow.com/a/3713803/4668401>
+
+To invoke: `git difftool` and use in the same way you would otherwise use `git diff`
