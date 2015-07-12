@@ -62,3 +62,7 @@ ln -s node_modules/chromedriver/bin/chromedriver chromedriver
 ******
 
 ## Usage
+
+Begginers how to / Intro that works!
+
+* <http://www.codechewing.com/library/beginners-guide-to-selenium-webdriverjs>
