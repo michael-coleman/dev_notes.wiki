@@ -11,6 +11,7 @@
 ******
 
 ## Installation
+.  
 
 ### selenium / webdriver
 
@@ -33,7 +34,14 @@ $tree -L 3
 .
 .etc (lots more files)
 ```
+.  
+.  
+### Chromedriver
 
+* <http://makandracards.com/makandra/29465-install-chromedriver-on-linux>
+* ask ubuntu question - intersting but seems more related to python
+
+**NOTE:** need to be sure its chromedriver-for-chrome *not chromium*
 
 ******
 
