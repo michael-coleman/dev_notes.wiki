@@ -14,6 +14,10 @@
 
 * <https://sites.google.com/a/chromium.org/chromedriver/>
 
+#### Jasmine
+
+* <jasmine wedbsite>
+
 ******
 
 ## Installation
@@ -57,12 +61,23 @@ as per usual this puts binary into sub-dir of `node_modules` so probably need to
 ```
 ln -s node_modules/chromedriver/bin/chromedriver chromedriver
 ```
+.  
+.  
+### Jasmine
+
+
+*
+
 
 
 ******
 
 ## Usage
 
-Begginers how to / Intro that works!
+### Webdriver/Nodejs Begginers how to / Intro that works!
 
-* <http://www.codechewing.com/library/beginners-guide-to-selenium-webdriverjs>
+* WEbdriver <http://www.codechewing.com/library/beginners-guide-to-selenium-webdriverjs>
+
+### Jasmine
+
+* working example - <https://github.com/ericminio/webdriverjs-with-jasmine>
