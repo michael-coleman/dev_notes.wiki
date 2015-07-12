@@ -43,6 +43,11 @@ $tree -L 3
 
 **NOTE:** need to be sure its chromedriver-for-chrome *not chromium*
 
+This seems to work
+```
+npm install chromedriver
+```
+
 ******
 
 ## Usage
