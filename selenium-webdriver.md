@@ -17,6 +17,7 @@
 #### Jasmine
 
 * <jasmine wedbsite>
+* `jasmine-node` - <https://github.com/mhevery/jasmine-node>
 
 ******
 
