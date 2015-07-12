@@ -21,7 +21,8 @@ npm install selenium webdriver
 i.e. will give
 
 ```
-tree -L 3
+$tree -L 3
+
 .
 └── node_modules
     └── selenium-webdriver
