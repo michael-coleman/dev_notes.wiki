@@ -14,10 +14,9 @@
 
 * <https://sites.google.com/a/chromium.org/chromedriver/>
 
-#### Jasmine
-
+#### Jasmine (node compatible version)
+ 
 * <jasmine wedbsite>
-* `jasmine-node` - <https://github.com/mhevery/jasmine-node>
 
 ******
 
@@ -67,7 +66,8 @@ ln -s node_modules/chromedriver/bin/chromedriver chromedriver
 ### Jasmine
 
 
-*
+*  This links into more resources in the comments **jasmine maybe too much hassle to implement at this point?** - <http://stackoverflow.com/questions/22127452/whats-the-correct-way-to-use-jasmine-from-node>
+
 
 
 
