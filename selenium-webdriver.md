@@ -15,11 +15,11 @@
 
 ### selenium / webdriver
 
-this seems to install a WHOLE lot of packages in the dire
+this seems to install a WHOLE lot of packages in the dir
 ```
 npm install selenium webdriver
 ```
-i.e. will give
+i.e. will produce
 
 ```
 $tree -L 3
@@ -39,7 +39,7 @@ $tree -L 3
 ### Chromedriver
 
 * <http://makandracards.com/makandra/29465-install-chromedriver-on-linux>
-* ask ubuntu question - intersting but seems more related to python
+* ask ubuntu question - intersting but seems more related to python - <http://askubuntu.com/questions/584950/how-is-chromium-chromedriver-package-used>
 
 **NOTE:** need to be sure its chromedriver-for-chrome *not chromium*
 
