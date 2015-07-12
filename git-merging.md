@@ -22,7 +22,7 @@
 
 #### Configring and using vimdiff as git mergetool
 
-* - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>
+* good beginner intro - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>
 
 
 ******
