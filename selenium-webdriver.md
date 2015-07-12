@@ -47,6 +47,11 @@ This seems to work
 ```
 npm install chromedriver
 ```
+as per usual this puts binary into sub-dir of `node_modules` so probably need to symlink
+```
+ln -s node_modules/chromedriver/bin/chromedriver chromedriver
+```
+
 
 ******
 
