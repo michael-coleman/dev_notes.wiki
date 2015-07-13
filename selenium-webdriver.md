@@ -66,7 +66,9 @@ ln -s node_modules/chromedriver/bin/chromedriver chromedriver
 ### Jasmine
 
 
-*  This links into more resources in the comments **jasmine maybe too much hassle to implement at this point?** - <http://stackoverflow.com/questions/22127452/whats-the-correct-way-to-use-jasmine-from-node>
+*  This links into more resources in the comments  - <http://stackoverflow.com/questions/22127452/whats-the-correct-way-to-use-jasmine-from-node>
+* step by step guide nodejs, webdriver-selnium, node-jasmine.  
+First shows running webdriverjs without jasmine - then running a spec with jasmine - <http://seleniumandtestng.blogspot.co.nz/2014/11/test-automation-using-nodejs-selenium.html>
 
 
 
