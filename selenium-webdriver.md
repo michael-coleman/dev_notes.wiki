@@ -10,7 +10,7 @@
 
 * "a guide to using the javascript bindings for Webdriver" <https://code.google.com/p/selenium/wiki/WebDriverJs#WebDriverJS_User’s_Guide>
 * sourcecode for javascript bindings - <https://github.com/SeleniumHQ/selenium/blob/8f988e07cc316a48e0ff94d8ff823c95142532e9/javascript/webdriver/webdriver.js>
-    * source (with an overview/explantion of the code) - <http://code.tutsplus.com/tutorials/an-introduction-to-webdriver-using-the-javascript-bindings--cms-21855>
+    * source (with a **worth reading** overview/explantion of the code) - <http://code.tutsplus.com/tutorials/an-introduction-to-webdriver-using-the-javascript-bindings--cms-21855>
 
 #### Chromedriver
 
