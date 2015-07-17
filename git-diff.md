@@ -35,37 +35,51 @@ is like asking:
 
 ## Viewing diffs with vimdiff
 
-There are a couple of ways you can configure this:
+Git will use vimdiff by default - with no config required, e.g. if you run
 
-* Configure git to use `vimdiff` as the *default* format for diffing
-* configure git so that `vimdiff` is only used with the `git difftool` command  
-(has the advantage that autocomplete functionality is retained in diff and dont have to hash together a bash function in `.bashrc` for viewing diffs in regular format)  
+```
+git difftool [--staged | --HEAD] 
+```
+it will default to using `vimdiff` anyway!  
+Note: if you are in a merge conflict above command wont do anything
+
+There are a couple of worthwhile additions to this setup however:
+
+
+* Configure git to use `vimdiff` as the *default* format for diffing 
+
 .  
 
-### Configure git to use `vimdiff` as the *default* format for diffing
+### explicitly configure git so that `vimdiff` is used when `git difftool` is run
 
-* <https://technotales.wordpress.com/2009/05/17/git-diff-with-vimdiff/>
+This may be useful if
 
-If git is configured to use `vimdiff` as shown above, this command works if you want to see a "normal" diff output
-```
-git diff --no-ext-diff --color=always <target> | less
-```
-or put in `.bashrc`
-```
-# provide "normal" diff functionality
-function gdiff() {
-    git diff --no-ext-diff --color=always "$@" | less
-}
-```
-.  
+* you need to explicitly configure git
+* **its possible that this command may remove the prompt to launch `vimdiff`**  
 
-### configure git so that `vimdiff` is only used with the `git difftool` command
 
 simply run
 ```
 git config diff.tool vimdiff
 ```
+or use the `--global` flag or whatever it is to update the user level setting
 
 * source - <http://stackoverflow.com/a/3713803/4668401>
 
 To invoke: `git difftool` and use in the same way you would otherwise use `git diff`
+
+
+******
+
+### Configure git to use `vimdiff` as the *default* format for diffing - **not recommended**
+this is only really here for reference purposes
+
+* how to guide - <https://technotales.wordpress.com/2009/05/17/git-diff-with-vimdiff/>
+
+Not recommended as 
+
+* its a bit hacky i.e. yuo need to rewrite to achieve syntax highlighting
+* you lose auto completion on options e.g. `git diff --stag`(pressing `tab` would normally autocomplete)
+* difficult to setup and implement in a build script
+* you simply get this with `git difftool` anyway!
+* you lose the regular diff option
