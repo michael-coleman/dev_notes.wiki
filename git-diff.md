@@ -43,7 +43,7 @@ git difftool [--staged | --HEAD]
 it will default to using `vimdiff` anyway!  
 Note: if you are in a merge conflict above command wont do anything
 
-There are a couple of worthwhile additions to this setup however:
+There are a couple of worthwhile additions to this setup however, e.g.:
 .  
 
 ### explicitly configure git so that `vimdiff` is used when `git difftool` is run
@@ -57,6 +57,12 @@ i.e. when you run `git difftool [--staged]` and you havent configured a difftool
 > This message is displayed because 'diff.tool' is not configured.
 > blah blah...
 
+but you will still be prompted 
+```
+Viewing (1/1): 'text.txt'
+Launch 'vimdiff' [Y/n]: 
+2 files to edit
+```
 
 
 simply run
