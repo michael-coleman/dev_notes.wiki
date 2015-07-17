@@ -56,6 +56,11 @@ This may be useful if
 
 * you need to explicitly configure git
 * **its possible that this command may remove the prompt to launch `vimdiff`**  
+i.e. when you run `git difftool [--staged]` and you havent configured a difftool, git gives you a prompt with a bunch of guff
+
+> This message is displayed because 'diff.tool' is not configured.
+> blah blah...
+
 
 
 simply run
