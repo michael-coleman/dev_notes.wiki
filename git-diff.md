@@ -44,10 +44,6 @@ it will default to using `vimdiff` anyway!
 Note: if you are in a merge conflict above command wont do anything
 
 There are a couple of worthwhile additions to this setup however:
-
-
-* Configure git to use `vimdiff` as the *default* format for diffing 
-
 .  
 
 ### explicitly configure git so that `vimdiff` is used when `git difftool` is run
