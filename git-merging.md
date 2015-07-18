@@ -29,7 +29,8 @@ Note, by default git is already configured to use `vimdiff` as a 4 way diff - yo
 Similar to the [git difftool situation](git-diff.md#markdown-header-viewing-diffs-with-vimdiff) You may want to explicitly configure a tool to get rid of the prompt and the "mergetool is not configured message" - but otherwise it works nicely by default!
  
  
-* good beginner intro into using vimdiff to resolve merge conflict - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>
+* good beginner intro into using vimdiff to resolve merge conflict - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>  
+This briefly explains the commands needed to "pull" the changes from one of the `BASE`, `REMOTE` or `LOCAL` buffers into the bottom buffer(i.e. the file sitting in your working directory - which will be staged into the index when you run git add - or save from inside vimdiff)
 
 ### Dealing with merge conflict itself
 
