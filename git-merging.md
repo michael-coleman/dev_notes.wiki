@@ -49,7 +49,8 @@ e.g. from [this SO answer](http://stackoverflow.com/a/14905137/4668401)
 
 as per rosipov.com article linked to above  
 
-> move to the MERGED file (Ctrl + w, j), move your cursor to a merge conflict area 
+> move to the MERGED file (Ctrl + w, j), move your cursor to a merge conflict area  
+
 I guess this is how vim knows which chunk you are targeting (when there are multiple conflicted chunks), then run
 
 ```
