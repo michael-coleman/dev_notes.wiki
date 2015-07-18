@@ -29,7 +29,15 @@ Similar to the [git difftool situation](git-diff.md#markdown-header-viewing-diff
  
 * good beginner intro - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>
 
+### Dealing with merge conflict itself
 
+When using `vimdiff` is a 4 way split the bottom pane represents the actual file in the working directory.  
+e.g. from [this SO answer](http://stackoverflow.com/a/14905137/4668401)
+
+>In any case, the bottom buffer contains the file you can actually edit—the one sitting in your working  
+> directory. You can make any changes you like; vim is showing you how it differs from each of the top   
+> views, which are the areas that the automatic merge couldn't not handle. Pull changes from LOCAL if you  > don't want the REMOTE changes. Pull changes from REMOTE if you prefer those to the LOCAL changes. Pull  
+> from BASE if you think both REMOTE and LOCAL are wrong. Do something completely different if you have a  > better idea! In the end, the changes you make here are the ones that will actually be committed.
 
 
 ******
