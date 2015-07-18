@@ -27,12 +27,14 @@ Note, by default git is already configured to use `vimdiff` as a 4 way diff - yo
 Similar to the [git difftool situation](git-diff.md#markdown-header-viewing-diffs-with-vimdiff) You may want to explicitly configure a tool to get rid of the prompt and the "mergetool is not configured message" - but otherwise it works nicely by default!
  
  
-* good beginner intro - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>
+* good beginner intro into using vimdiff to resolve merge conflict - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>
 
 ### Dealing with merge conflict itself
 
-When using `vimdiff` is a 4 way split the bottom pane represents the actual file in the working directory.  
-e.g. from [this SO answer](http://stackoverflow.com/a/14905137/4668401)
+When using `vimdiff` in a 4 way split mode, the bottom buffer represents the actual file in the working directory.  
+e.g. from [this SO answer](http://stackoverflow.com/a/14905137/4668401)  
+**Important Note:** If you need to exit out of the `vimdiff mergetool` but you havent fixed merge - **Dont save the file** - if you do git will automatically assume you fixed the conflict and stage the copy of the working directory file.  
+ 
 
 >In any case, the bottom buffer contains the file you can actually edit—the one sitting in your working  
 > directory. You can make any changes you like; vim is showing you how it differs from each of the top   
