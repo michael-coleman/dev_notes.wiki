@@ -40,9 +40,25 @@ e.g. from [this SO answer](http://stackoverflow.com/a/14905137/4668401)
  
 
 >In any case, the bottom buffer contains the file you can actually edit—the one sitting in your working  
-> directory. You can make any changes you like; vim is showing you how it differs from each of the top   
+> directory.  
+> You can make any changes you like; vim is showing you how it differs from each of the top   
 > views, which are the areas that the automatic merge couldn't not handle. Pull changes from LOCAL if you  > don't want the REMOTE changes. Pull changes from REMOTE if you prefer those to the LOCAL changes. Pull  
 > from BASE if you think both REMOTE and LOCAL are wrong. Do something completely different if you have a  > better idea! In the end, the changes you make here are the ones that will actually be committed.
+
+#### How to pull the changes specified by `BASE`, `REMOTE` or `LOCAL`  into working file
+
+as per rosipov.com article linked to above  
+
+> move to the MERGED file (Ctrl + w, j), move your cursor to a merge conflict area 
+I guess this is how vim knows which chunk you are targeting (when there are multiple conflicted chunks), then run
+
+```
+:diffg RE  " get from REMOTE
+:diffg BA  " get from BASE
+:diffg LO  " get from LOCAL
+```
+ as needed
+
 
 
 ******
