@@ -30,7 +30,7 @@
 ## Merging
 
 * [merging](git-merging.md)
-    * setting `vimdiff` as git mergetool
+    * using `vimdiff` as git mergetool
     * resolving merge conflicts
 
 ******
