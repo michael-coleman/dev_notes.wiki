@@ -34,9 +34,14 @@ For example if you rsync'ed a project folder and some files were not copied due 
 This option shows statistics based on the whole transfer, rather than individual files.  
 Note: If for any reason rsync prints output to screen it will break the fixed position output of `--info=progress2`.  
 e.g. avoid `-v` or try suppressing output with `--info=name0`  
-example usage:
+
+#### Also need to force rsync to not "incrementally recursive scan"
+
+* per this SO answer - <http://stackoverflow.com/a/22004775/4668401>
+
+example
 ```
-rsync -a --info=progress2  QuoteNOW -e 'ssh -p <port#>' remote-user@104.131.128.63:/tmp/mikes
+rsync -a --info=progress2 --no-inc-recursive QuoteNOW -e 'ssh -p <port#>' remote-user@104.131.128.63:/tmp/mikes
 ```
 
 #### Commonly mentioned - but not so useful progress commands
