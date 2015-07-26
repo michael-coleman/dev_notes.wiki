@@ -16,7 +16,10 @@ you need to configure NPM to copy package files to, and execute from a location 
 e.g. run `$ bower ` from anywhere.  
 Like any other script or program, need to update the `$PATH` variable that BASH looks to when determining what scripts/programs are available to run from a command prompt
 
-### First need to establish where node is currently configured to install global packages
+******
+
+### Configure NPM to install new packages into `/home/user` directory 
+First need to establish where node is currently configured to install global packages
 Based on  [NPM official config docs](https://docs.npmjs.com/cli/config) - as well as various other sources  
 run:
 
@@ -55,6 +58,6 @@ append (edit) the `.bashrc` file with:
 
 and run
 
-    $ source .bashrc
+    $ source ~/.bashrc
 
 to re-parse the `.bashrc` script
