@@ -29,7 +29,7 @@ git push <remote_name> <branch_name>
 
 from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (basically) says, 
 
-> “Take my serverfix and make it the remote’s serverfix.”
+> “Take my serverfix local branch (that I am currently checked out on) and push it to update the remote’s serverfix branch.”
 
 Even though I tend to associate the command `git push` with pushing changes to an existing remote branch - it seems when you run it initially - it will create it on the remote, if it doesnt already exist.  
 i.e. you dont have to explicitly run a *"create a branch on the remote"* command  
