@@ -92,11 +92,20 @@ note: `I` means case **i**nsensitive
 
 ******
 
-## Append to **end of file** and **insert after a particular line**
+## Append to **end of file** 
 
 use `$a`
 ```
 sed -i '$ased is nice!' <filename>
 ```
 
-* both techniques come from - <http://unix.stackexchange.com/a/16924/106525>
+******
+
+## insert after a particular line
+
+This seems to simply use a 1 line range, e.g. `<lineNumber>i`.  
+e.g. to target line #3
+
+```
+sed -i '3itext_to_be_inserted' <file>
+```
