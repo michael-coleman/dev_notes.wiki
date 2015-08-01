@@ -19,7 +19,7 @@
 * [Shell text manipulators](shell-text.md) - including
     * `grep` , `egrep`
     * `awk`
-    * `sed` 
+    * [sed](sed.md) 
     * **Pagers**
     * `less`, `zless` - including using `zless` to view mulitple log files in a single screen
     * How to count number of lines of code in a directory - using `find`, `xargs` and `wc`  
