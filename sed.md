@@ -92,9 +92,11 @@ note: `I` means case **i**nsensitive
 
 ******
 
-## Append to **end of file**
+## Append to **end of file** and **insert after a particular line**
 
 use `$a`
 ```
 sed -i '$ased is nice!' <filename>
 ```
+
+* both techniques come from - <http://unix.stackexchange.com/a/16924/106525>
