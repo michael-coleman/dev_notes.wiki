@@ -90,3 +90,11 @@ cat -n <file> | sed -n '/foo/I, +15p'
 ```
 note: `I` means case **i**nsensitive
 
+******
+
+## Append to **end of file**
+
+use `$a`
+```
+sed -i '$ased is nice!' <filename>
+```
