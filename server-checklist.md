@@ -91,6 +91,8 @@ adduser michael
 ```
 
 ## give the new user user ability to escalate to root priviledges using `sudo`
+
+To add these privileges to our new user, we need to add the new user to the "sudo" group. By default, on Ubuntu 14.04, users who belong to the "sudo" group are allowed to use the sudo command.  
 For more info see  
 <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-three-—-root-privileges>  
 For even more (good) background again, see:
@@ -188,4 +190,3 @@ See [server core admin page](server.md) (current location of logrotate docs) - f
 ### *take a Digital Ocean snapshot**
 This is probably a good point to take a snapshot - as it would be a good generic install - server is secured , but no sites installed yet
 *  as per "take a snapshot section of "[DO additional-recommended-steps-for-new-ubuntu-14-04-servers guide](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers#take-a-snapshot-of-your-current-configuration)  
-
