@@ -92,7 +92,7 @@ adduser michael
 
 ## give the new user user ability to escalate to root priviledges using `sudo`
 For more info see  
-<https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-three-—-root-privileges>
+<https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-three-—-root-privileges>  
 For even more (good) background again, see:
 <https://www.digitalocean.com/community/tutorials/how-to-edit-the-sudoers-file-on-ubuntu-and-centos>
 ```
