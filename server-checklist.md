@@ -82,12 +82,17 @@ the enter password that was email to you
 *********
 ## Create and setup new "regular" (non root) user 
 
-Create new user and **give the new user user ability to escalate to root priviledges using `sudo`** 
+Create new user and assign password
 
-This can be copied and pasted into a terminal (note: it will require a password to be entered at the prompt)  
+Note: **this is the point at which the password the newly created user is assigned**, i.e. that password that will be user henceforth - it is assigned by entering at the prompt.
 (assuming you are logged in as root)
 ```
-adduser michael; gpasswd -a michael sudo
+adduser michael; 
+```
+
+## give the new user user ability to escalate to root priviledges using `sudo`
+```
+gpasswd -a michael sudo
 ```
 
 ### Assign ssh key to regular user
