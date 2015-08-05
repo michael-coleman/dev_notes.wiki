@@ -46,11 +46,30 @@ One issue worth mention, is the fact that a DO droplet with the pre-installed  L
 
 ### option: "inject" public SSH key at droplet creation 
 
-**issue** : when *"use public key option"* is checked ssh key is passed to root rather than my regular user account.  
-This is a bit redundant as the first thing I do is to disable root login, and then I still have to assign public key to regular user anyway - so it doesnt really save any steps + plus the root user has the key assigned to it which might confuse SSH?
+When *"use public key option"* is checked ssh key is passed to root rather than my regular user account.  
+Obviously this is the only possible option - as any "regular" user accounts wont exist for receiving the public key.  
+**I believe this only applies to the SSH server access - and does not apply to the general use of the root account** e.g. because it is an SSH public key it is totally different format to a normal root password, that you might use with `sudo su` => password.  
+However the password they give you through an email may be used for logging into shells etc as root?  
 
-However, **current practice is to to use it anyway ** as it means - at no point is a password assigned to root , i.e.
-it shouldnt really matter - as you should be able to assign the public key to both the regular user and root*
+This is a bit redundant as the first thing I do is to disable root login on the SSH server, and then I still have to assign public key to regular user anyway - so it doesnt really save any steps ~~plus the root user has the key assigned to it which might confuse SSH?~~
+
+knowing it seems 6 one way, half a dozen the other, heres how to do both ways
+
+## using the "pass root SSH key" option
+Note: this means - at no point is a SSH (and regular?) password assigned to root
+simply login using root
+```
+ssh root@<droplet IP address>
+```
+SSH public key will be used - assuming private key is established on your local machine
+
+## Using the emailed root password
+simply login using root
+```
+ssh root@<droplet IP address>
+```
+the enter password that was email to you
+
  
 ***********
 ###  Connect To Your Droplet with SSH
@@ -155,6 +174,5 @@ See [server core admin page](server.md) (current location of logrotate docs) - f
 ### *take a Digital Ocean snapshot**
 This is probably a good point to take a snapshot - as it would be a good generic install - server is secured , but no sites installed yet
 *  as per "take a snapshot section of "[DO additional-recommended-steps-for-new-ubuntu-14-04-servers guide](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers#take-a-snapshot-of-your-current-configuration)  
-
 
 
