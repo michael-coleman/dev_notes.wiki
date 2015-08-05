@@ -10,7 +10,12 @@ The DO guides are heavily referred to in this document, because they are obvious
 * (assuming I have covered everything - pretty sure I have) - Saves the issue of possibly missing out steps/guides due to not knowing about or forgetting them - or at  least saves having to search for them  
 * Note: I have checked the DO guides to ensure that there isn't anything in them that is missing here - Im pretty sure Ive covered everything - so its not necessary to go through DO guides and treat them as "main" docs for rebuilds.  
 
-So basically this guide is the launching point for the new server build process
+### DO guides
+
+* <https://www.digitalocean.com/community/tutorials/how-to-connect-to-your-droplet-with-ssh>
+* <https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04>
+
+Otherwise, basically this guide is the launching point for the new server build process
 
 ************
 ## What If a hacker obtained access during the deployment/going online and being configured
