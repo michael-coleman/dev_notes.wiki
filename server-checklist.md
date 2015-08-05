@@ -85,12 +85,16 @@ the enter password that was email to you
 Create new user and assign password
 
 Note: **this is the point at which the password the newly created user is assigned**, i.e. that password that will be user henceforth - it is assigned by entering at the prompt.
-(assuming you are logged in as root)
+(assuming you are logged in as root). 
 ```
-adduser michael; 
+adduser michael
 ```
 
 ## give the new user user ability to escalate to root priviledges using `sudo`
+For more info see  
+<https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04#step-three-—-root-privileges>
+For even more (good) background again, see:
+<https://www.digitalocean.com/community/tutorials/how-to-edit-the-sudoers-file-on-ubuntu-and-centos>
 ```
 gpasswd -a michael sudo
 ```
@@ -184,5 +188,4 @@ See [server core admin page](server.md) (current location of logrotate docs) - f
 ### *take a Digital Ocean snapshot**
 This is probably a good point to take a snapshot - as it would be a good generic install - server is secured , but no sites installed yet
 *  as per "take a snapshot section of "[DO additional-recommended-steps-for-new-ubuntu-14-04-servers guide](https://www.digitalocean.com/community/tutorials/additional-recommended-steps-for-new-ubuntu-14-04-servers#take-a-snapshot-of-your-current-configuration)  
-
 
