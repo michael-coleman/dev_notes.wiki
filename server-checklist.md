@@ -13,23 +13,13 @@ The DO guides are heavily referred to in this document, because they are obvious
 So basically this guide is the launching point for the new server build process
 
 ************
+## What If a hacker obtained access during the deployment/going online and being configured
+does that actually mean that the instance could be hacked?  
 
-## New install from trusted sources = "secured server"
-The basic theory here is that when a server is created from newly installed and trusted components and source code e.g. operating system + applications/services + web apps then you can have some confidence that your server is free from attackers having access into your system and malware running on it.  
-
-### Using a pre-built and configured droplet as "base" for future deployments
-Knowing that this build will be used for multiple future instances, and that I will assume this deployment to be trusted (e.g. as a clean slate after a hack) how do I make sure that the server is created without  vulnerabilities and compromised before its secured?
-(is this even possible or likely? how could this happen? a random bot brute forcing ssh port - in the time between I deploy and secure?)
-
-
-Note:
-1. The "base" droplet will only have a limited lifespan (2 yrs) before a new LTS comes out and you may want to consider a switch anyway
-2. If a hacker did obtain access during the period while the server was online and being configured - does that actually mean that cloned instances would also be hacked? i.e. they *could* be compromised but, being on different IP addresses  would they be - possibly if the domains were the same? 
-
-I would take the approach of 
+I have tested with the approach of 
 
 ### 1. scanning the ports of the new server to see what was open
-<TODO: do a full nmap -sT scan of all ports to see what - if any a "naked" install of a DO droplet has>  
+do a full nmap -sT scan of all ports to see what - if any a "naked" install of a DO droplet has open
 Done, result:
 ```
 $ sudo nmap -sS -p- <IP of brand new droplet>
