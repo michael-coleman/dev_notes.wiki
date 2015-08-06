@@ -20,8 +20,7 @@ i.e. make sure:
     * file is not a precompiled - and unused - js  file that the browser detected and is displaying in the "source" tabs
     * execution flow is actually going to run into the js you are looking at , especially if you are editing a block of code which will be called by some framework -where you dont understand how, when or even  *if* the code is called.
 2. **It seems you need the ability to save to disk.**  
-Not sure why this is, but it seems once you edit the source maybe chrome runs from your saved file.
-I was able to do this by right-clicking in the source tab, and clicking save, and then specifing a file name and path to save the file to.
+Not sure why this is, but it seems once you edit the source maybe chrome runs from your saved file. *more detail on this in the steps below*.
 3. Make sure you are not using chromes "pretty print" version of a file - I suspect this wont allow "on the fly" JS changes.
 4. You need to have set a break point - **before you do anything else**
 .  
