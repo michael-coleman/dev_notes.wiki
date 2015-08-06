@@ -44,6 +44,7 @@ e.g. if you get errors see "troubleshooting section below"
 $ ssh-keygen -t rsa
 ````
 ### Getting public key onto remote machine - for direct ssh (shell sessions)
+The following commands are run from your local machine
 
 if remote machine is linux use:
 ````
