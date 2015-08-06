@@ -31,7 +31,7 @@ Note: you have to make these changes in this order
 1. **save a local copy of the JS file**  
 right click on the white space somewhere in the JS file - that is opened in "sources" tab.  
 click `save as` and specify somewhere that chrome has write access to (I tested with /tmp/mikes).  
-(Technically this step is a bit redundant as the moment you reload the browser in  the following steps, any changes you made here are lost, but I found its better to perform this step first, because if there is a problem saving the file, its better to discover it now, as opposed to during debug mode)
+(Technically this step is a bit redundant as the moment you reload the browser in  the following steps, any changes you made here are lost, but I found its better to perform this step first, because if there is a problem saving the file, its better to discover the problem now, as opposed to during debug mode)
 2. set a breakpoint at a point in the script **before** your code edits.  
 3. **Reload** the page - so that debugger stops at your breakpoint.  
 4. go and **make your edits**
