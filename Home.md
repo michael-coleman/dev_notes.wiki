@@ -22,7 +22,6 @@
     * [sed](sed.md) 
     * **Pagers**
     * `less`, `zless` - including using `zless` to view mulitple log files in a single screen
-    * How to count number of lines of code in a directory - using `find`, `xargs` and `wc`  
 .
 * [Bash](bash-scripting.md) - items related to bash command language interpreter itself, e.g.
     * Bash scripting - resources, example code snippets etc
