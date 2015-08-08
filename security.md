@@ -83,7 +83,9 @@ Aide can also be installed on Ubuntu through apt-get
 
 ## SSH
 
-* [SSH-keys](ssh-keys.md) - How to setup SSH keys
+* [SSH](ssh-keys.md)
+    * How to setup SSH keys
+    * How to use the **local SSH client** to kill an unresponsive SSH session - `"enter", ~, .`  
 
 ****************
 
