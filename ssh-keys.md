@@ -1,10 +1,12 @@
 [Back to home](Home.md) | [Back to security](security.md)
 
-# How to setup ssh keys for remote login
+# SSH
 
-***************
+******
 
-## Basic Premise/Overview of SSH keys
+## How to setup ssh keys for remote login
+
+### Basic Premise/Overview of SSH keys
 
 You have a key-pair.  
 
@@ -99,3 +101,12 @@ If you are happy that this change in host key is legitimate then you can go ahea
 
 For more details see  this ** ssh guide** - <http://computing.help.inf.ed.ac.uk/using-ssh-linux>
 
+******
+
+## How to kill and unreponsive SSH session
+
+```
+ENTER, ~, .
+```
+
+* source - <http://blog.infertux.com/2012/12/20/properly-close-a-frozen-ssh-session/>
