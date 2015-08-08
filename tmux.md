@@ -34,6 +34,10 @@ This section is under WINDOWS AND PANES in man pages
 
 * Resize panes - `ctrl + b`, `ctrl + <arrow keys>` 
 
+* **kill (unresponsive) pane** - `C-b, x`  
+source - <http://blog.infertux.com/2012/12/20/properly-close-a-frozen-ssh-session/>  
+.  
+
 ******
 
 ## Example ~/.tmux.conf files
