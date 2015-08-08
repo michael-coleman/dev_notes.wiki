@@ -47,3 +47,10 @@ This is a very simple pattern (but works)
 find . [options, params etc] 2> /dev/null
 ```
 For more details see <http://stackoverflow.com/questions/762348/how-can-i-exclude-all-permission-denied-messages-from-find>
+
+### Exclude a directory
+for example to list out all files in a project - except the `.git` files
+```
+ find -type f -not -path "./.git/*"
+```
+* source - <http://stackoverflow.com/a/15736463/4668401>
