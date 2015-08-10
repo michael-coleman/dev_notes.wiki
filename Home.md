@@ -110,7 +110,10 @@
 **************
 ## Server
 
-* [Server Administration](server.md) - General administration and installation of the **core/base** server components. More specific components e.g. Apache/Nginx, PHP, MySQL, BASH scripting etc, even Ubuntu will likely still have their own sections/pages)
+* [Server Administration](server.md) - General administration and installation of the **core/base** server components. More specific components e.g. Apache/Nginx, PHP, MySQL, BASH scripting etc, even Ubuntu will likely still have their own sections/pages).  
+Includes (amongst other things)
+    * [Checklist for new server "base" builds](server-checklist.md) - Considerations and to do list of items when building a new server
+    * [LAMP install](lamp-install.md) - the apache, mysql php installs
 
 ************
 ## Text editors / IDE's
