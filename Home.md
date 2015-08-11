@@ -44,7 +44,10 @@
 
 ## CSS
 
+Note: there is also relevent info and resources in [web design overview page](design.md)
+
 * [CSS](css.md) - technical aspects of CSS & LESS
+
 
 ******
 
@@ -55,17 +58,24 @@
 
 ******
 
-## git
+## Git
 
 * [git](git.md)
 
 *********
+
 ## Grunt
 
 * [Grunt Task Runner](grunt.md)
 
+******
 
-***********
+## Javascript
+
+* [javascript](javascript.md)
+
+
+******
 ## Miscellaneous
 
 * [Backing up files/DB's on a remote server](server-backup.md)  -  i.e. scheduled script which backs up files and / or databases and then getting those backup files off server **Maybe this should be in server section?**
