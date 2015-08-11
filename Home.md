@@ -137,7 +137,6 @@ Includes (amongst other things)
 ## Web Design and CSS
 
 * [Web Design](design.md) - "Mikes web design section"
-* [CSS](css.md) - technical aspects of CSS & LESS
 
 ********
 
