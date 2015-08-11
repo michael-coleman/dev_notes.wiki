@@ -44,3 +44,17 @@ source - <http://blog.infertux.com/2012/12/20/properly-close-a-frozen-ssh-sessio
 
 * <https://bitbucket.org/jasonwryan/centurion/src/2c63835765d143fe36cfa0c077882dfecc3267d7/.tmux/conf?at=default>
 
+******
+
+## Tmux Remote Server Sessions
+
+All these Commands are run on the **remote** machine.  
+Create a new session
+```
+$ tmux new-session -s <session_name>
+```
+
+* Detach from a session - `C-b`, `d`
+
+
+
