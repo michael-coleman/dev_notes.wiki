@@ -62,7 +62,13 @@ Note: there is also relevent info and resources in [web design overview page](de
 
 * [git](git.md)
 
-*********
+******
+
+## GIMP
+
+* [GIMP](gimp.md)
+
+******
 
 ## Grunt
 
