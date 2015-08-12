@@ -32,5 +32,5 @@ Like many other tools the clone tool only seems to work **inside an actual selec
 until you do this you will get the little "blocked" (circle with an icon) symbol.
 I think you do this with `ctrl` key
 * then just paint as needed
-
+* "Photoadvanced" demonstration  - <https://www.youtube.com/watch?v=vgtjim83rgU>
  
