@@ -4,12 +4,33 @@
 
 ******
 
-## Using the brush
+## GIMP Troubleshooting guide
+
+* <http://gimpforums.com/thread-when-suddenly-nothing-seems-to-work-anymore>
+
+******
+
+## Using brushes
 
 When using the brush:
 
 * the brush only seems to work within a selected area - it also seems to work when "none" is selected as well
 
-## GIMP Troubleshooting guide
+******
 
-* <http://gimpforums.com/thread-when-suddenly-nothing-seems-to-work-anymore>
+## Clone tool
+
+### Setup: The following needs to be done prior to using this tool
+
+* **Make a selection which captures the area you want to edit**  
+Like many other tools the clone tool only seems to work **inside an actual selection**
+* make sure tool settings are correct e.g. image for the source (by default these seem to be fine)
+
+### Usage
+
+* You need to first capture the area you want to clone  
+until you do this you will get the little "blocked" (circle with an icon) symbol.
+I think you do this with `ctrl` key
+* then just paint as needed
+
+ 
