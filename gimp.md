@@ -9,6 +9,7 @@
 * <http://gimpforums.com/thread-when-suddenly-nothing-seems-to-work-anymore>
 * in addition to this, there is possibly a tool setting you have changed - and forgotten that you changed.
 In that case `click the "configure this tab" left facing icon`, on the top right of of the tools tab/panel, then `hover over tool reset` option  and `click reset tool options`  
+as per this photoadvanced screencast - <https://www.youtube.com/watch?v=18Kx9k66coY>
 
 ******
 
