@@ -21,6 +21,15 @@ When using the brush:
 
 ******
 
+## Basic copy and paste
+
+* see photoadvanced tut - <https://www.youtube.com/watch?v=18Kx9k66coY>
+
+Making sure that once you have pasted and have the floating layer, you **only move by either "pick active layer" or, if using "pick a layer or guide" you make sure your cursor is positioned directly on content/pixels** 
+
+
+******
+
 ## Clone tool
 
 ### Setup: The following needs to be done prior to using this tool
@@ -36,4 +45,6 @@ until you do this you will get the little "blocked" (circle with an icon) symbol
 I think you do this with `ctrl` key
 * then just paint as needed
 * "Photoadvanced" demonstration  - <https://www.youtube.com/watch?v=vgtjim83rgU>
+
+
  
