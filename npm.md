@@ -6,7 +6,7 @@
 
 #### Installing NPM itself
 
-I believe NPM itself is installed as part of the node package. also NPM seems to be a binary e.g.
+I believe NPM itself is installed as part of the nodejs package. also NPM seems to be a binary e.g.
 ```
 $ type -a npm
 npm is /usr/bin/npm
