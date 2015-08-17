@@ -4,6 +4,15 @@
 
 ******
 
+#### Installing NPM itself
+
+I believe NPM itself is installed as part of the node package. also NPM seems to be a binary e.g.
+```
+$ type -a npm
+npm is /usr/bin/npm
+```
+
+
 ## how to give NPM the ability to install its packages globally on Ubuntu - without elevating NPM to sudo
 
 e.g. `npm install -g bower`  without using sudo (because a global install of any program on linux tends to require sudo priviledges , e.g. the installer script would need to update $PATH - this would require sudo).  
