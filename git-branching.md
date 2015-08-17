@@ -52,10 +52,20 @@ From my experiments using a `--bare`  local repo, when you push a branch (to a `
 
 ## add tracking between the remote and local branches
 
+Note, there are two commands which you can use to achieve this git **PUSH** or git **BRANCH**.   
+
+******
+
 this seems to work after I initially pushed a branch using `git push remote new_branch` - which didnt track properly
 ```
 git push --set-upstream origin new_branch
 ```
+#### Explanation
+
+It seems this command sets the remote branch as "tracked" as a "side effect"/extra command during a push. per this SO answer - <http://stackoverflow.com/a/12694311/4668401>
+
+******
+
 The git-scm.com/book actually covers it pretty well - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches>
 
 from the git-scm.com/book
@@ -88,7 +98,6 @@ nothing to commit, working directory clean
 
 * The supposedly canonical SO post - <http://stackoverflow.com/questions/520650/make-an-existing-git-branch-track-a-remote-branch>
 * I also asked this question on SO - <http://stackoverflow.com/questions/31089059/how-do-i-get-a-new-git-branch-to-show-its-state-relative-to-its-remote/31089325#31089325>
-* it seems this command sets the remote branch as "tracked" as a "side effect"/extra command during a push. per this SO answer - <http://stackoverflow.com/a/12694311/4668401>
 
 ******
 
