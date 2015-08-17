@@ -53,7 +53,22 @@ From my experiments using a `--bare`  local repo, when you push a branch (to a `
 
 ******
 
-## add tracking between the remote and local branches
+## Show remote branch tracking status
+
+to report out what the state of tracking is between local and remote branches, try:
+```
+git remote show <remote_name>
+```
+or
+```
+git branch -vv
+```
+
+see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
+
+******
+
+## Add tracking between the remote and local branches
 
 Note, there are two commands which you can use to achieve this git **PUSH** or git **BRANCH**.   
 
@@ -102,17 +117,6 @@ nothing to commit, working directory clean
 * The supposedly canonical SO post - <http://stackoverflow.com/questions/520650/make-an-existing-git-branch-track-a-remote-branch>
 * I also asked this question on SO - <http://stackoverflow.com/questions/31089059/how-do-i-get-a-new-git-branch-to-show-its-state-relative-to-its-remote/31089325#31089325>
 
-******
-
-## Showing branch tracking status
-
-to report out what the state of tracking is between local and remote branches
-```
-git branch -vv
-```
-This command `git remote show <remote_name>` does give branch tracking info, but only for that specific remote
-
-see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
 
 ******
 
