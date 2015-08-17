@@ -3,3 +3,59 @@
 # NPM
 
 ******
+
+## how to give NPM the ability to install its packages globally on Ubuntu - without elevating NPM to sudo
+
+e.g. `npm install -g bower`  without using sudo (because a global install of any program on linux tends to require sudo priviledges , e.g. the installer script would need to update $PATH - this would require sudo).  
+
+you need to configure NPM to copy package files to, and execute from a location that doesnt require `sudo` permissions (I believe the only place in Ubuntu which allows this by default is `/home/user-name/`)  
+
+## How to run NPM packages from anwhere
+e.g. run `$ bower ` from anywhere.  
+Like any other script or program, need to update the `$PATH` variable that BASH looks to when determining what scripts/programs are available to run from a command prompt
+
+******
+
+### Configure NPM to install new packages into `/home/user` directory 
+First need to establish where node is currently configured to install global packages
+Based on  [NPM official config docs](https://docs.npmjs.com/cli/config) - as well as various other sources  
+run:
+
+    $ npm config get prefix
+
+or 
+
+    $ npm config list
+
+or (to show all config defaults)
+
+    $ npm config ls -l
+
+
+### NPM **prefix value** determines where node packages are installed.
+In other words, if the result of running  `npm config list` looks like this:
+
+    ; userconfig /home/michael/.npmrc
+    prefix = "/home/michael/npm"
+
+It means 
+
+* you have a user level config `/home/michael/.npmrc` that NPM will parse **with higher priority than the global/system config file**
+* that when you specify a global install `npm install -g protractor` protractor files will be installed into  `/home/michael/npm`
+
+#### Now make the changes!
+set the `prefix` directly by using :
+
+    npm config set prefix ~/npm
+
+
+## Getting the NPM package script files into BASH's path
+append (edit) the `.bashrc` file with:
+
+    export PATH="$PATH:$HOME/npm/bin"
+
+and run
+
+    $ source ~/.bashrc
+
+to re-parse the `.bashrc` script
