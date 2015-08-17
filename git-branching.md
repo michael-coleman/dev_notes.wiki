@@ -71,7 +71,7 @@ see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branc
 ## Add tracking between the remote and local branches
 
 there are two commands which you can use to achieve this git **PUSH** or git **BRANCH**.   
-Note: it seems when pushing up master to a remote `origin` that the upstream tracking is added automatically?
+Note: it seems when pushing up master to a remote `origin` that the upstream tracking is added automatically? (maybe because I configured git to push "simple"?)
 
 ******
 
