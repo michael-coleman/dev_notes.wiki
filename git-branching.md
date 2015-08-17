@@ -11,10 +11,10 @@ git checkout -b new_branch
 ```
 ******
 
-## push a local branch to a remote
+## push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
 
 * Create the branch and checkout to it  
-**Note:** this step is important/required as it seems the way the `git push` commands (for creating and pushing data to remote branchs) are setup to "get" the local branch from you - is by you being checked out on that branch - similar to you need to be checked out to target branch when merging.
+**Note:** being checked out to the branch you want to send /`push` is important/required as git seems to assume the branch based on what yo are checked out on, similar to how you need to be checked out to target branch when merging. 
 * Add any local commits
 * **Push the branch to the remote for the first time**  
 Note: when you do it the first time - the remote branch wont exist (not even master)  
