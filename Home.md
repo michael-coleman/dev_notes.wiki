@@ -91,6 +91,7 @@ Note: there is also relevent info and resources in [web design overview page](de
 ## Node JS +  NPM
 
 * [node](node.md)
+* [npm](npm.md)
 
 *******
 ## Networking
