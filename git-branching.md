@@ -4,6 +4,9 @@
 
 ******
 
+Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>` and `<branch>`, push uses a space.
+
+******
 ## Create a branch
 
 ```
