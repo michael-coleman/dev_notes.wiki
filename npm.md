@@ -21,7 +21,13 @@ where contents of `/usr/bin/npm` is
 
 ## how to give NPM the ability to install its packages globally on Ubuntu - without elevating NPM to sudo
 
-e.g. `npm install -g bower`  without using sudo (because a global install of any program on linux tends to require sudo priviledges , e.g. the installer script would need to update $PATH - this would require sudo).  
+
+because a global install of any program on linux tends to require sudo priviledges , e.g. the¬
+installer script would need to update $PATH - this would require sudo).¬
+However because NPM operates outside the ubuntu environment and its not certain what its installer¬
+script does, as well as the fact I know NPM works well without sudo e.g. for local installs¬
+I choose to configure NPM to install its packages without sudo.¬
+This would allow e.g. `npm install -g bower`  without using sudo
 
 you need to configure NPM to copy package files to, and execute from a location that doesnt require `sudo` permissions (I believe the only place in Ubuntu which allows this by default is `/home/user-name/`)  
 
