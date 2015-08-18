@@ -63,6 +63,15 @@ or
 ```
 git branch -vv
 ```
+#### **Important: read this**
+
+`git branch -vv` will **NOT** tell you or give any useful information when there are *no* remote branches being tracked! It only displays info **if a branch is being tracked**. So in other words if you get a meaningless commit message back from the command - this *is* how you tell that there are no remotes being tracked!  
+Also as of `git 1.8.3` you can get the tracked upstream branch highlighted in blue if you set the color.ui config value to always, i.e.
+```
+git config color.ui always
+```
+
+* Source - <http://stackoverflow.com/a/16162827/6309>
 
 see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
 
