@@ -9,13 +9,6 @@
 * [color](color.md) - choosing and applying color palettes  
 
 ***********
-
-# Overall structure CSS / LESS and HTML
-
-* [Reference - SMACSS system](reference-style-organisation.md) - SMACSS - Categories and naming conventions
-
-
-***********
 # Free photograph resources 
 **All free of cost, royalties and copyright restrictions, easy to use interface - no signups etc**
 
