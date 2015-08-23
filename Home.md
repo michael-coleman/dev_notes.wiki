@@ -47,7 +47,8 @@
 Note: there is also relevent info and resources in [web design overview page](design.md)
 
 * [CSS](css.md) - technical aspects of CSS & LESS
-
+   * References on structuring/organising CSS and HTML
+* [SASS/SCSS](sass.md) - getting setup with sass on nodejs.
 
 ******
 
@@ -156,8 +157,9 @@ Includes (amongst other things)
 
 Note: Design is closely related to content in [css](css.md)
 
-* [Web Design](design.md)
-
+* [Web Design](design.md)  
+    * Colour - choosing and applying color palettes
+    * Free images, background etc resources
 
 ********
 
