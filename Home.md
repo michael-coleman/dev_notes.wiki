@@ -1,11 +1,5 @@
 # Personal dev docs
 
-******
-
-## Applications (general)
-
-* [virtualbox](virtualbox.md)
-
 ********
 
 ## Bash utilities and scripting
