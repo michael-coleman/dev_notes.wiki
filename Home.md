@@ -149,11 +149,15 @@ Includes (amongst other things)
 
 * [Ubuntu](ubuntu.md)
 
+
 ********
 
 ## Web Design and CSS
 
-* [Web Design](design.md) - "Mikes web design section"
+Note: Design is closely related to content in [css](css.md)
+
+* [Web Design](design.md)
+
 
 ********
 
