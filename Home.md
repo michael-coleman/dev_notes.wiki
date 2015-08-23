@@ -44,11 +44,11 @@
 
 ## CSS
 
-Note: there is also relevent info and resources in [web design overview page](design.md)
-
 * [CSS](css.md) - technical aspects of CSS & LESS
    * References on structuring/organising CSS and HTML
 * [SASS/SCSS](sass.md) - getting setup with sass on nodejs.
+
+Note: there is also relevent info and resources in [web design overview page](design.md)
 
 ******
 
