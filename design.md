@@ -13,7 +13,6 @@
 
 # Overall structure CSS / LESS and HTML
 
-* [Mikes style guide](style-guide.md) - What I have basically settled on, as a working system, drawing and reconciling from other systems, notably the theoretical architecture of SMACSS compared with the REAL system of Bootstrap
 * [Reference - SMACSS system](reference-style-organisation.md) - SMACSS - Categories and naming conventions
 
 
