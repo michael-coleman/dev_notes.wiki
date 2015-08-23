@@ -15,7 +15,10 @@ according to this blog post - <https://medium.com/@preslavrachev/gulp-vs-grunt-w
 
 
 ********
-## Sample gruntfile
+## The gruntfile
+
+name: `Gruntfile.js`
+
 
 ```js
 /**
