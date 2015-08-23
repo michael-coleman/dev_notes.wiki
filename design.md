@@ -2,9 +2,8 @@
 
 # Design and styling
 
-* [design overview](design-overview.md) - Mikes thoughts etc on style  
-
 ********
+
 ## Colour
 
 * [color](color.md) - choosing and applying color palettes  
