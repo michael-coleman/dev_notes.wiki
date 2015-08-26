@@ -117,9 +117,16 @@ Good overall tut., covers things like
     * registers
 
 *********
-## Regex + Searching + Replace
 
-[vim-regex-search-replace](vim-regex-search-replace.md)
+## Searching and substitution
+
+* [vim-regex-search-replace](vim-regex-search-replace.md)
+
+### To capture the word under the cursor for use in search
+
+`/` (enter search mode), `ctrl + r`, `ctrl + w`  
+
+* source - <https://youtu.be/MP-FxMl0frk?t=18s>
 
 
 ***********
