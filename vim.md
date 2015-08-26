@@ -58,7 +58,11 @@ According to vim docs:
     * **Autocompletion**
     * **INSERT COMPLETION POPUP MENU** - popupmenu-completion
 
-
+#### Notes
+When you are in `INSERT` mode and you enter completion `^X` mode by pressing `ctrl + x` you will get a list of available completions, e.g.
+```
+-- ^X mode (^]^D^E^F^I^K^L^N^O^Ps^U^V^Y)
+```
 ******
 
 # Note: Items in this section are **NOT** organised in the same way as the vim docs
