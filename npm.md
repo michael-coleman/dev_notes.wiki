@@ -80,3 +80,14 @@ and run
     $ source ~/.bashrc
 
 to re-parse the `.bashrc` script
+
+******
+
+## NPM scripts
+
+NPM recognises some "keyword" type script commands/aliases, e.g. text, pre-install.  
+These inbuilt commands can be run with `npm <command>`, e.g. `npm test`, to run your own
+user scripts, you need to use: 
+```
+npm run <alias_name_defined_in_package.json>
+```
