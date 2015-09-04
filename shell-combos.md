@@ -22,6 +22,8 @@ find <dir-path> -type f | wc -l
 
 ## How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
 
+also good for giving a file by file break down of which files contain the most/least code
+
 ```
 find <directory/path> -name '*.php' | xargs wc --lines
 ```
