@@ -28,9 +28,17 @@ For example if you rsync'ed a project folder and some files were not copied due 
 .  
 .  
 
-### Progress - useful commands for showing progress
+### Progress - showing progress for large or web transfers
+
+**Important - in order to get this to work properly you need to have these 3 things sorted**  
+More info on these items below
+
 
 * `--info=progress2`
+* `--no-inc-recursive`
+* `-h` - also good to have
+
+### `--info=progress2`
 This option shows statistics based on the whole transfer, rather than individual files.  
 Note: If for any reason rsync prints output to screen it will break the fixed position output of `--info=progress2`.  
 e.g. avoid `-v` or try suppressing output with `--info=name0`  
