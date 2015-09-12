@@ -17,7 +17,7 @@
 ### Events
 
 * Introduction to event bubbling - <https://www.youtube.com/watch?v=lxlRQV04AMg>
-* `addEventListener` method signature (e.g. what does the third argument mean?)
+* `addEventListener` method signature (e.g. what does the third argument mean?) - <https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener>
 
 #### Introduction to `event.target` and `event.currentTarget`
 
