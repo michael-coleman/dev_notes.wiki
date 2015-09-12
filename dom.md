@@ -10,7 +10,8 @@
 
 In the javascript DOM environment, the browser is watching for certain pre-defined actions that are of interest to JS developers or the browser. (These are mostly related to user interactions, e.g. key presses, mouse moves, clicks , focus in/out etc.)
 When these special activities occur, the browser (basically) broadcasts the occurrence to **all DOM elements along the DOM tree path** of the element which experienced the action/activity, i.e. the event is not simply constrained to the elements which had the event listener attached.
-By default, i.e. (capture argument of `addEventListener` is set to `false`) the browser will begin the "broadcast" by,  starting at the element which experienced the action , and then checking to see if the element has an event listener attached, if so, it will call the event listener and pass it an event object. the event object will be specific to that element and of course to that event itself. 
+By default, i.e. (capture argument of `addEventListener` is set to `false`) the browser will begin the "broadcast" by,  starting at the element which experienced the action (which may be nested more deeply than the element which has the event listener attached), and then checking to see if the element has an event listener attached, if so, it will call the event listener and pass it an event object. the event object will be specific to that element and of course to that event itself. 
+The browser interpreter will do the same thing with this `Target`'s parent nodes, and therefore "bubbling" the event upwards toward the top of the DOM tree. 
 
 
 * Introduction to event bubbling - <https://www.youtube.com/watch?v=lxlRQV04AMg>
