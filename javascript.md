@@ -16,6 +16,12 @@
 
 ### Events
 
+#### Big Picture Concepts
+
+In the javascript DOM environment, the browser is watching for certain pre-defined actions that are of interest to JS developers or the browser. (These are mostly related to user interactions, e.g. key presses, mouse moves, clicks , focus in/out etc.)
+When these special activities occur, the browser broadcasts the occurrence to DOM elements along the DOM tree path to the element upon which the occurrence happened.
+
+
 * Introduction to event bubbling - <https://www.youtube.com/watch?v=lxlRQV04AMg>
 * `addEventListener` method signature (e.g. what does the third argument mean?) - <https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener>
 
@@ -24,4 +30,8 @@
 *  <https://www.youtube.com/watch?v=622BbW9AoBQ>  
     * the real crux isnt really until - <https://youtu.be/622BbW9AoBQ?t=12m7s>
 
-To understand Praveens video, you need to recognise, that when he clicks on third innermost div @12m34s in , the  
+To understand Praveens video, you need to recognise that:
+
+* he has registered **3** event handlers, so that when he 
+* clicks on third innermost div @12m34s into the video - he has now *fired the event*
+* which (I think) means, the first element in the bubble path - to 
