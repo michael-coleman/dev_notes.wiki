@@ -14,8 +14,13 @@
 
 ## DOM manipulation
 
-#### Events
+### Events
 
 * Introduction to event bubbling - <https://www.youtube.com/watch?v=lxlRQV04AMg>
-* Introduction to `event.target` and `event.currentTarget` - <https://www.youtube.com/watch?v=622BbW9AoBQ>  
-Note: the real crux isnt really until - <https://youtu.be/622BbW9AoBQ?t=12m7s>
+
+#### Introduction to `event.target` and `event.currentTarget`
+
+*  <https://www.youtube.com/watch?v=622BbW9AoBQ>  
+    * the real crux isnt really until - <https://youtu.be/622BbW9AoBQ?t=12m7s>
+
+To understand Praveens video, you need to recognise, that 
