@@ -9,7 +9,9 @@
 ### Big Picture Concepts
 
 In the javascript DOM environment, the browser is watching for certain pre-defined actions that are of interest to JS developers or the browser. (These are mostly related to user interactions, e.g. key presses, mouse moves, clicks , focus in/out etc.)
-When these special activities occur, the browser broadcasts the occurrence to DOM elements along the DOM tree path of the element which experienced the action/activity.
+When these special activities occur, the browser (basically) broadcasts the occurrence to **all DOM elements along the DOM tree path** of the element which experienced the action/activity, i.e. the event is not simply constrained to the elements which had the event listener attached.
+By default, i.e. (capture argument of `addEventListener` is set to `false`) the browser will begin the "broadcast" by checking to see if the element which experienced the 
+
 
 * Introduction to event bubbling - <https://www.youtube.com/watch?v=lxlRQV04AMg>
 * `addEventListener` method signature (e.g. what does the third argument mean?) - <https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener>
@@ -29,5 +31,6 @@ from this SO answer - <http://stackoverflow.com/a/10086501/4668401>
 To understand Praveens video, you need to recognise that:
 
 * he has registered **3** event handlers, so that when he 
-* clicks on third innermost div @12m34s into the video - he has now *fired the event*
+* clicks on third innermost div @12m34s into the video - * to fire the event*
 * which (I think) means, the first element in the bubble path - to 
+* each block of output in the console, is related to 3 independent and separately scoped functions (specifically event handler functions) - and *3 separate event object instances*, in other words each `event` argument object will be a unique instance containing properties specific to the element upon which the eventlistener was registered 
