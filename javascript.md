@@ -19,7 +19,7 @@
 #### Big Picture Concepts
 
 In the javascript DOM environment, the browser is watching for certain pre-defined actions that are of interest to JS developers or the browser. (These are mostly related to user interactions, e.g. key presses, mouse moves, clicks , focus in/out etc.)
-When these special activities occur, the browser broadcasts the occurrence to DOM elements along the DOM tree path to the element upon which the occurrence happened.
+When these special activities occur, the browser broadcasts the occurrence to DOM elements along the DOM tree path of the element which experienced the activity.
 
 
 * Introduction to event bubbling - <https://www.youtube.com/watch?v=lxlRQV04AMg>
