@@ -5,7 +5,7 @@
 *********
 ## Vim learning and reference materials
 
-#### Vim help files
+#### Core Vim help files
 
 * Basic navigating vim help - <http://unix.stackexchange.com/questions/197203/vim-what-is-the-correct-way-to-access-a-specific-help-file>
 * search in **all** help files `:helpgrep <pattern>`
@@ -13,6 +13,9 @@
     * to move to previous match `:cp`
 
 ******
+=================================
+#   Core Vim
+=================================
 
 # Items in this section are organised in the same way as the vim docs
 
@@ -93,31 +96,6 @@ e.g. to set as a `.conf`
 :setf conf
 ```
 
-*********
-
-## Plugins
-
-* [plugins](vim-plugins.md)
-
-## NERDTree
-
-* [NERDTree](vim-nerdtree.md)
-
-******
-## vim airline
-
-* How to use themes with vim airline - <http://choorucode.com/2015/03/18/how-to-use-themes-in-airline/>
-
-********
-## nginx config file highlighting plugin
-<http://zduck.com/2012/syntax-highlighting-for-nginx-in-vim/>
-Note: need to change the following from the tutorial (to allow the plugin to pickup on all files and subdirectories)
-File: `~/.vim/filetype.vim`
-```
-au BufRead,BufNewFile /etc/nginx/* set ft=nginx
-```
-
-
 
 
 *********
@@ -152,6 +130,33 @@ Good overall tut., covers things like
 `/` (enter search mode), `ctrl + r`, `ctrl + w`  
 
 * source - <https://youtu.be/MP-FxMl0frk?t=18s>
+
+
+*********
+
+===================================
+#     Plugins
+===================================
+
+* [plugins](vim-plugins.md)
+
+## NERDTree
+
+* [NERDTree](vim-nerdtree.md)
+
+******
+## vim airline
+
+* How to use themes with vim airline - <http://choorucode.com/2015/03/18/how-to-use-themes-in-airline/>
+
+********
+## nginx config file highlighting plugin
+<http://zduck.com/2012/syntax-highlighting-for-nginx-in-vim/>
+Note: need to change the following from the tutorial (to allow the plugin to pickup on all files and subdirectories)
+File: `~/.vim/filetype.vim`
+```
+au BufRead,BufNewFile /etc/nginx/* set ft=nginx
+```
 
 
 ***********
