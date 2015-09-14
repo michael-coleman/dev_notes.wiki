@@ -4,6 +4,9 @@
 
 ******
 
+Note: for surrounding patterns using core vim, see [useful core vim combo's](vim.md)
+
+******
 * Jeffrey Way video introduction - <https://www.youtube.com/watch?v=5HF4jSyPpvs>
 
 Jeffrey way video covers a few things, *except* basic usage is :
