@@ -18,7 +18,7 @@
 #   Core Vim
 =================================
 
-# Items in this section are organised in the same way as the vim docs
+Note: Items in this section are organised in the same way as the vim docs
 
 Note, vim seems to break its documentation up into 2 main sections  
 According to vim docs:
@@ -69,7 +69,7 @@ When you are in `INSERT` mode and you enter completion `^X` mode by pressing `ct
 ```
 ******
 
-# Note: Items in this section are **NOT** organised in the same way as the vim docs
+ Note: Items in this section are **NOT** organised in the same way as the vim docs
 
 
 *************
