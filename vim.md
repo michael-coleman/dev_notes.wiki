@@ -132,14 +132,14 @@ Good overall tut., covers things like
 
 * source - <https://youtu.be/MP-FxMl0frk?t=18s>
 
+# .
 
 *********
 
-===================================
+===============================================
 #     Plugins
-===================================
+===============================================
 
-* [plugins](vim-plugins.md)
 
 ## NERDTree
 
@@ -159,6 +159,7 @@ File: `~/.vim/filetype.vim`
 au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 ```
 
+# .
 
 ***********
 
