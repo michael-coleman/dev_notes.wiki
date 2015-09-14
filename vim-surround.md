@@ -34,7 +34,8 @@ as above, just put the cursor anywhere inside the surrounding characters
 
 ### .
 
-### change surrounding tag
+### surrounding tags
 
-* `cst`
+* `cst` - change surrounding tag
+* `dst` - delete surrounding tag
 
