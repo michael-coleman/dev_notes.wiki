@@ -7,6 +7,9 @@
 * Jeffrey Way video introduction - <https://www.youtube.com/watch?v=5HF4jSyPpvs>
 
 Jeffrey way video covers a few things, *except* basic usage is :
+need to use `S` (capital S) - where he uses `s`, as well as a few other issues - where in many cases `s` or
+ `S` is substitute (im assumuing the difference is because hes on a mac)
+
 
 ### add surrounding characters
  
