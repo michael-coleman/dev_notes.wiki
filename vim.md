@@ -134,7 +134,18 @@ Good overall tut., covers things like
 
 # .
 
-*********
+******
+
+=================================
+# useful core vim combo's
+=================================
+
+Quote a word, using single quotes
+
+   ciw '' Esc P
+
+
+******
 
 ===============================================
 #     Plugins
