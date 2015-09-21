@@ -39,6 +39,11 @@ as above, just put the cursor anywhere inside the surrounding characters
 
 ### surrounding tags
 
+note: to select a block and its surrounding tag prior to running `cst` or `dst`, you need to 
+
+* be in normal mode, and either
+    * position cursor on the same line as the tag you want to change, or 
+    * position cursor on the inner text content thats surrounded by the tag you want to edit.
 * `cst` - change surrounding tag
 * `dst` - delete surrounding tag
 
