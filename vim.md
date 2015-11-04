@@ -144,6 +144,10 @@ Quote a word, using single quotes
 
    ciw '' Esc P
 
+* `:'<,'>w! >>~/.tmux.conf` - append visual selection to a file
+* `:'<,'>w! ~/.tmux.conf`   - replace a file with the visual selection
+* `:'<,'>w !bash`           - run the selection as bash commands
+
 
 ******
 
