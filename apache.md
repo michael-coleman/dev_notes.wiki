@@ -53,6 +53,11 @@ You need to modify the line containing AllowOverride None to read AllowOverride 
 
 ## Debugging 
 
+When apache isn't doing what you expect - how do you check what is going on?  
+This page contains a collection of tools and techniques for debugging apache
+
+
+
 * [debugging apache](debugging-apache.md)  
 Includes
     * 
