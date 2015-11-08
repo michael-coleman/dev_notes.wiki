@@ -66,6 +66,28 @@ apachectl -L
 ```
 Source of these option (plus others) - <http://www.terminalinflection.com/debugging-apache-dump-list-configured-virtual-hosts/>
 
+### . 
+
+--------------
+
+## Debugging rewrite
+
+
+	# Enable rewrite logging to help understand apaches rewriting behaviours
+	# (this rewrite debugging info gets logged to /var/log/apache2/error.log)
+	# This can apprently be enabled on a per directory basis via .htaccess e.g.
+	# 
+	# <IfModule mod_rewrite.c>
+	# 	LogLevel mod_rewrite.c:trace8
+	# </IfModule>
+	#
+	LogLevel mod_rewrite.c:trace8	
+
+
+
+
+
+
 ************
 # Scenario specific how to's
 
