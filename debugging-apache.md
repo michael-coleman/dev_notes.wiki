@@ -4,15 +4,18 @@
 
 -------
 
-showing if a module is loaded (e.g. mod_rewrite)
+### showing if a module is loaded (e.g. mod_rewrite)
+
 ```
 $ sudo apache2ctl -M
 ```
-view what apache has parsed and configured as the default virtualhost
+
+### view what apache has parsed and configured as the default virtualhost
 ```
 sudo apache2ctl -D DUMP_VHOSTS
 ```
-list of directives that have been parsed, and brief explnation of where they are allowed
+### list of directives that have been parsed, and brief explnation of where they are allowed
+
 ```
 apachectl -L
 ```
