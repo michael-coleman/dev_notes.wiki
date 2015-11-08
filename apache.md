@@ -50,9 +50,14 @@ Its all a bit fuzzy about what variables are available and where you would find 
 You need to modify the line containing AllowOverride None to read AllowOverride All. This tells Apache that it's okay to allow .htaccess files to over-ride previous directives. You must reload Apache before this change will have an effect:
 
 *********
-## Debugging apache config's
 
-Show if a module is loaded (e.g. mod_rewrite)
+## Debugging 
+
+* [debugging apache](debugging-apache.md)  
+Includes
+    * 
+
+showing if a module is loaded (e.g. mod_rewrite)
 ```
 $ sudo apache2ctl -M
 ```
