@@ -64,7 +64,7 @@ Aide can also be installed on Ubuntu through apt-get
 * Rate limiting using iptables
     * [Rate limiting - debian article](http://www.debian-administration.org/article/187/Using_iptables_to_rate-limit_incoming_connections) - external Link to 10yr old  article - havent confirmed it works yet
     * <http://bodhizazen.net/Tutorials/iptables#Additional_Tips>
-    * [IPtables - more than ACCEPT & DROP presentation](https://youtu.be/D7LgjSOWCxg?t=22m43s) - jumps to section on limiting connections
+    * [IPtables - more than ACCEPT & DROP presentation](https://youtu.be/D7LgjSOWCxg?t=23m22s) - jumps to section on limiting connections
 
 #### My personal iptables config
 
