@@ -117,7 +117,7 @@ there are two commands which you can use to achieve this git **PUSH** or git **B
 
 this seems to work after I initially pushed a branch using `git push remote new_branch` - which didnt track properly
 ```
-git push --set-upstream origin new_branch
+git push --set-upstream origin <new_branch>
 ```
 #### Explanation
 
