@@ -15,6 +15,7 @@
 ## Branching
 
 * [git branching](git-branching.md)
+    * Show remote branch tracking status
     * pushing branches to remotes (+ adding tracking)
     * fixing commits to the wrong branch
 
