@@ -193,9 +193,11 @@ au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 
 # .
 
-### Dbext
+### Dbext and sql-completion
 
-#### How to connect to a DB
+* [dbext-sql-completion](dbext-sql-completion.md)
+
+## .
 
 ***********
 
