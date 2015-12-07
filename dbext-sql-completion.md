@@ -14,5 +14,5 @@ Follow Prompts, more info about this process here - <http://vim.1045645.n5.nabbl
 
 It seems its possible to register "profiles" by making an entry like this in `~/.vimrc`
 ```
-let g:dbext_default_profile_mysql_local = 'type=MYSQL:user=root:passwd=whatever:dbname=mysql:extra=-t' 
+let g:dbext_default_profile_<your profile name> = 'type=MYSQL:user=root:passwd=whatever:dbname=mysql:extra=-t' 
 ```
