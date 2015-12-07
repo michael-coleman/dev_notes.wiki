@@ -9,10 +9,8 @@
 Note: this only applies for the current buffer
 
 `<Leader>sbp or :DBPromptForBufferParameters` - hint: *specify buffer parameters*
-Prompts
 
-
-* 
+Follow Prompts, more info about this process here - <http://vim.1045645.n5.nabble.com/dbext-amp-mysql-td1163523.html>
 
 It seems its possible to register "profiles" by making an entry like this in `~/.vimrc`
 ```
