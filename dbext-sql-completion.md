@@ -8,4 +8,4 @@
 
 Note: this only applies for the current buffer
 
-`<Leader>sbp or :DBPromptForBufferParameters` - hint: specify buffer parameters
+`<Leader>sbp or :DBPromptForBufferParameters` - hint: *specify buffer parameters*
