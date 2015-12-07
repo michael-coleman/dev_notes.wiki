@@ -193,6 +193,10 @@ au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 
 # .
 
+### Dbext
+
+#### How to connect to a DB
+
 ***********
 
 ===========================
