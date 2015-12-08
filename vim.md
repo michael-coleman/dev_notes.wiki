@@ -149,6 +149,13 @@ Quote a word, using single quotes
 * `:'<,'>w! ~/.tmux.conf`   - replace a file with the visual selection
 * `:'<,'>w !bash`           - run the selection as bash commands
 
+### Argslist
+
+```
+:argdelete ## --> delete all files from the args list
+:buffdo argadd % --> add all buffers to arglist
+:args ## --> now we just make the arglist have the square bracket
+```
 
 ******
 
