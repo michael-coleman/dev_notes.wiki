@@ -14,6 +14,18 @@
 ```
 sudo iw dev wlan0 scan | grep SSID
 ```
+------
+## spoof mac
+
+sudo service network-manager stop
+
+sudo ifconfig wlan0 down
+
+sudo macchanger -m XX:XX:XX:XX:XX:XX wlan0
+
+sudo ifconfig wlan0 up
+
+sudo service network-manager start
 
 ******
 
