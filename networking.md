@@ -23,6 +23,9 @@ sudo iw dev wlan0 scan | grep SSID
     sudo ifconfig wlan0 up
     sudo service network-manager start
 
+MAC addresses
+
+    18:f4:6a:ba:b6:4d
 
 ******
 
