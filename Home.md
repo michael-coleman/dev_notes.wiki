@@ -94,6 +94,7 @@ Note: there is also relevent info and resources in [web design overview page](de
 * [General networking](networking.md) - all networking stuff, including
     * Routers
     * Wifi
+    * MAC spoofing
 
 *******
 ## Payment Processing (online)
