@@ -15,7 +15,7 @@
     * `awk`
     * [sed](sed.md) 
     * **Pagers**
-    * `less`, `zless` - including using `zless` to view mulitple log files in a single screen
+    * `less`, `zless` - including using `zless` to view mulitple log files in a single screen  
 .  
 
 * [Bash](bash-scripting.md) - items related to bash command language interpreter itself, e.g.
@@ -24,7 +24,7 @@
     * [Using Cron](cron.md) - this may be better somewhere else e.g. *server* - I just have it here because cron is usually used in conjunction with writing a script
     * command line shortcut keys  
 .  
-* Working with [time](shell-time.md), `stat`,`touch` and `date` 
+* Working with [time](shell-time.md), `stat`,`touch` and `date`  
 .    
 * [Shell combination commands](shell-combos.md) - common and useful commands which combine multiple shell programs  
 .
