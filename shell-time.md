@@ -45,5 +45,6 @@ These are the formats I have discovered that work
 ### using date to output (reformat) a time you tell it to
 
 passing epoch as argument
+
     $ date --date='@1147483647'
     Sat May 13 13:27:27 NZST 2006
