@@ -10,20 +10,34 @@
 
 ## Change the timestamps of a file
 
-Touch can set the access and modified times of a file directly. Altering the "change" (i.e. the attribute recording the last time meta data like permissions were changed) is alot more difficult.  
+Touch can set the access and modified times of a file directly. Altering the "change" (i.e. the attribute holding the last time meta data like permissions were changed) is more difficult.  
 
 * `-d` - takes a "human readable string"
 * `-t` - takes a "machine readable" value, e.g. 201512100101 - which is actually alot easier to read and use.  The reason you might need to use a human readable is when you don't know the existing value at the time of script creating, e.g. your script needs to read it (say from a log file) and then modify it e.g. "+5 minutes"
 
 
-
 ## Formatting
 
+### date
 To print a MySQL style string from a file (which you could use command substitution to pass into touch) you can use `date`
 
-* Note: date is GOOD for producing formated timestamps because it lists its formats in `man date`
+* Note: date is GOOD for timestamps in a specific format because it lists available formats in `man date`
 
 example
 
     $ date -r test_touch "+%g%m%d%H%M"
     1512151200
+
+
+## touch -d formats - human readable strings and adjusters
+
+These are the formats I have discovered that work
+
+    +/-X seconds
+    +/- days
+
+### Exmple use cases
+
+* `touch -d "$(date) - 2days" test_touch`
+* `touch -d "$(date) -1000seconds" test_touch`
+* `touch -d "$(date -r test_touch) -1000seconds" test_touch`
