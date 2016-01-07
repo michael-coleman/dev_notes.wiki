@@ -87,12 +87,6 @@ function gls() {
 * [rsync](rsync.md) 
 
 ---------
-
-## touch
-
-* Good resource - <http://www.linfo.org/touch.html>
-
----------
 ## wget
 
 wget how to direct output to `/dev/null` ? - in case I dont want to save downloaded files ?
