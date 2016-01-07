@@ -17,6 +17,7 @@
     * **Pagers**
     * `less`, `zless` - including using `zless` to view mulitple log files in a single screen
 .  
+
 * [Bash](bash-scripting.md) - items related to bash command language interpreter itself, e.g.
     * Bash scripting - resources, example code snippets etc
     * bash builtin's - e.g. `pushd`,`popd`, `dirs`, `type` etc 
