@@ -16,3 +16,8 @@
 
 * [DOM](dom.md)
 
+---------
+
+## How passing by reference works
+
+* Douglas Crockford "End of all things" - <https://youtu.be/47Ceot8yqeI?t=17m36s>
