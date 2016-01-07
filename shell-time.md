@@ -21,9 +21,16 @@ Touch can set the access and modified times of a file directly. Altering the "ch
 ### date
 To print a MySQL style string from a file (which you could use command substitution to pass into touch) you can use `date`
 
-* Note: date is GOOD for timestamps in a specific format because it lists available formats in `man date`
+* Note: date is GOOD for timestamps in a specific format because it lists available output formats in `man date`.  
 
-example
+### --date="STRING" option
+You can specify a date using this option
+Note it doesn't explicitly tell you the format it accepts for `--date=.......` option, but the format of the output from the normal `date` command works.  
+Formats like this also work
+
+    date --date="19-FEB-12" +%s
+
+example using the modified date of a file 
 
     $ date -r test_touch "+%g%m%d%H%M"
     1512151200
