@@ -41,3 +41,9 @@ These are the formats I have discovered that work
 * `touch -d "$(date) - 2days" test_touch`
 * `touch -d "$(date) -1000seconds" test_touch`
 * `touch -d "$(date -r test_touch) -1000seconds" test_touch`
+
+### using date to output (reformat) a time you tell it to
+
+passing epoch as argument
+    $ date --date='@1147483647'
+    Sat May 13 13:27:27 NZST 2006
