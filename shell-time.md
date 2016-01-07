@@ -65,6 +65,8 @@ or
 
 
 
-Outputting epoch time
+Getting / outputting epoch time
+Note: `date`'s  `--time`, `-t` argument accepts ISO time, e.g.
 
-    $ date "+%s"
+    $ date --date="2006-01-01T12:00" +%s
+    1136070000
