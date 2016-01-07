@@ -61,8 +61,7 @@ or
     $ orig=1147483647
     $ new=$(( $orig - 3600*24*2 ))
     $ date --date="@$new"
-
-> Thu May 11 13:27:27 NZST 2006
+    Thu May 11 13:27:27 NZST 2006
 
 
 
