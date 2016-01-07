@@ -56,6 +56,16 @@ passing epoch as argument
     $ date --date='@1147483647'
     Sat May 13 13:27:27 NZST 2006
 
+or 
+
+    $ orig=1147483647
+    $ new=$(( $orig - 3600*24*2 ))
+    $ date --date="@$new"
+
+> Thu May 11 13:27:27 NZST 2006
+
+
+
 Outputting epoch time
 
     $ date "+%s"
