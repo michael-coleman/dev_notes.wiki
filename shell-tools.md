@@ -6,7 +6,7 @@ Note: keep alphabetical order when adding new items
 
 ********
 
-# Alias 
+## Alias (think this is a bash builtin)
 
 alias -p will print all the assigned aliases - this will show the format, for if you want to create aliases 
 ```
@@ -14,32 +14,32 @@ alias -p
 ```
 
 **********
-# curl (command line curl)
+## curl (command line curl)
 
 * [command line curl](command-line-curl.md)
 
 ************
 
-# diff
+## diff
 
 * [diff](diff.md)
 
 ******
 
-# File manipulation - **rm**, **mv**, **cp**
+## File manipulation - **rm**, **mv**, **cp**
 
 * [shell-file-management](shell-file-management.md)
 
 
 **********
 
-# Find
+## Find
 
 * [find](find.md)
 
 *********
 
-# gzipped files
+## gzipped files
 
 unzip file "on the fly" so it can be passed into a program that cant deal with compression
 (command shows the 3 column of text from <file>)
@@ -71,7 +71,7 @@ function gls() {
 ```
 
 **********
-# netstat
+## netstat
 
 `netstat -plunt` - this captures a good collection of data and formats it in a good way
 
@@ -82,13 +82,18 @@ function gls() {
 * [nmap](nmap.md)
 
 ***************
-# rsync
+## rsync
 
 * [rsync](rsync.md) 
 
-***********
+---------
 
-# wget
+## touch
+
+* Good resource - <http://www.linfo.org/touch.html>
+
+---------
+## wget
 
 wget how to direct output to `/dev/null` ? - in case I dont want to save downloaded files ?
 
