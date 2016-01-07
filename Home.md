@@ -16,7 +16,7 @@
     * [sed](sed.md) 
     * **Pagers**
     * `less`, `zless` - including using `zless` to view mulitple log files in a single screen
-.
+.  
 * [Bash](bash-scripting.md) - items related to bash command language interpreter itself, e.g.
     * Bash scripting - resources, example code snippets etc
     * bash builtin's - e.g. `pushd`,`popd`, `dirs`, `type` etc 
@@ -24,7 +24,7 @@
     * command line shortcut keys  
 .  
 * Working with [time](shell-time.md), `stat`,`touch` and `date` 
-.  
+.    
 * [Shell combination commands](shell-combos.md) - common and useful commands which combine multiple shell programs  
 .
 * [tmux](tmux.md)
