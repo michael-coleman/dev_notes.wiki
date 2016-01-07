@@ -21,7 +21,8 @@
     * Bash scripting - resources, example code snippets etc
     * bash builtin's - e.g. `pushd`,`popd`, `dirs`, `type` etc 
     * [Using Cron](cron.md) - this may be better somewhere else e.g. *server* - I just have it here because cron is usually used in conjunction with writing a script
-    * command line shortcut keys  
+    * command line shortcut keys 
+    * Working with time, `stat`,`touch` and `date` 
 .  
 * [Shell combination commands](shell-combos.md) - common and useful commands which combine multiple shell programs  
 .
