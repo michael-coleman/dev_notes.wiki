@@ -21,3 +21,4 @@
 ## How passing by reference works
 
 * Douglas Crockford "End of all things" - <https://youtu.be/47Ceot8yqeI?t=17m36s>
+* Rick Hurst - <https://www.youtube.com/watch?v=1JvrpMc9GyY>
