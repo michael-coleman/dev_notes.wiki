@@ -147,6 +147,7 @@ Includes (amongst other things)
 ## Ubuntu (How to's etc)
 
 * [Ubuntu](ubuntu.md)
+    * Package management
 
 
 ********
