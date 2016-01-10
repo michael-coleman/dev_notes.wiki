@@ -63,4 +63,8 @@ The option policy can show the installed and the remote version (install candida
 
 * urban penguin - <https://youtu.be/f_nn70DWYRo?t=11m58s>
 
+show overall package details - which includes dependencies
+
+    apt-cache showpkg <package>
+
 
