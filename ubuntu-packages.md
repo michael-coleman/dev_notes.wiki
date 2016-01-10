@@ -32,8 +32,11 @@ or
 ##  how to tell what repository a package belongs to
 
      apt-cache show-pkg <package>
+.
 
+dpkg -s <package>
 
+* source - <http://askubuntu.com/a/8567/388102>
 --------
 
 ## ubuntu how to tell package install candidate 
