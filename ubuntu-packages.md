@@ -25,3 +25,19 @@ or
 ##  how to tell what repository a package belongs to
 
      apt-cache show-pkg <package>
+
+
+--------
+
+## ubuntu how to tell package install candidate 
+
+i.e.
+> Before I install a package I'd like to know what version i would get. How do I check the version before installing using apt-get or aptitude on debian or ubuntu?
+
+    apt-get -s install <package>
+
+The option policy can show the installed and the remote version (install candidate) of a package.
+
+    apt-cache policy <package>
+
+* source - <http://unix.stackexchange.com/a/6286/106525>
