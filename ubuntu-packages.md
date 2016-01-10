@@ -34,7 +34,7 @@ or
      apt-cache show-pkg <package>
 .
 
-dpkg -s <package>
+    dpkg -s <package>
 
 * source - <http://askubuntu.com/a/8567/388102>
 --------
