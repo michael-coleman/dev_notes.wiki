@@ -4,10 +4,10 @@
 
 --------
 
-## What is the real difference between “apt-get” and “aptitude”?
+## General resources
 
-* interesting post - <http://unix.stackexchange.com/questions/767/what-is-the-real-difference-between-apt-get-and-aptitude-how-about-wajig?rq=1>
-
+* What is the real difference between “apt-get” and “aptitude”? - <http://unix.stackexchange.com/questions/767/what-is-the-real-difference-between-apt-get-and-aptitude-how-about-wajig?rq=1>
+* gotbletu - aptitude - <https://www.youtube.com/watch?v=FymUjCTJpFU>
 
 ---------
 
@@ -56,3 +56,11 @@ The option policy can show the installed and the remote version (install candida
     nodejs:amd64/trusty 0.10.37-1chl1~trusty1 uptodate
 
 * source - <http://unix.stackexchange.com/a/6286/106525>
+
+----------
+
+## Showing a packages dependencies and reverse dependencies
+
+* urban penguin - <https://youtu.be/f_nn70DWYRo?t=11m58s>
+
+
