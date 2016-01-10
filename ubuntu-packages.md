@@ -37,6 +37,7 @@ or
     dpkg -s <package>
 
 * source - <http://askubuntu.com/a/8567/388102>
+
 --------
 
 ## ubuntu how to tell package install candidate 
