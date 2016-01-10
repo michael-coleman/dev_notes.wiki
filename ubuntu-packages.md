@@ -26,3 +26,9 @@ From man dpkg
               Get list of package selections, and write it to stdout. Without a pattern, non-installed packages (i.e. those which  have  been  previously
               purged) will not be shown.
 
+
+---------
+
+##  how to tell what repository a package belongs to
+
+     apt-cache show-pkg <package>
