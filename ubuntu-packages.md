@@ -39,7 +39,7 @@ i.e.
 The option policy can show the installed and the remote version (install candidate) of a package.
 
     apt-cache policy <package>
-
+.
     $ apt-show-versions nodejs
     nodejs:amd64/trusty 0.10.37-1chl1~trusty1 uptodate
 
