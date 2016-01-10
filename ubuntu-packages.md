@@ -2,7 +2,14 @@
 
 # Managing packages in Ubuntu
 
-*****************
+--------
+
+## What is the real difference between “apt-get” and “aptitude”?
+
+* interesting post - <http://unix.stackexchange.com/questions/767/what-is-the-real-difference-between-apt-get-and-aptitude-how-about-wajig?rq=1>
+
+
+---------
 
 ## How to see whether a package is currently installed.
 
