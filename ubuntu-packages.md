@@ -68,3 +68,8 @@ show overall package details - which includes dependencies
     apt-cache showpkg <package>
 
 
+------------
+
+## How does apt determine install candidate when multiple versions available?
+
+* <http://unix.stackexchange.com/questions/43165/how-does-apt-get-deal-with-multiple-sources>
