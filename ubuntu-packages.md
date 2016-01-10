@@ -6,26 +6,19 @@
 
 ## How to see whether a package is currently installed.
 
+To find the "status" of a specific package - i.e. when you know the actual packages name
+ 
+    dpkg -s <package>
 
-e.g. to see what `php` packages are installed
+To search against all packages that are both available and/or installed - *when you only know part of the packages name* - "node" or "php" a list of all packages 
 
-    aptitude search php
+    aptitude search <search term>
 
 or
 
 ```
-~$  dpkg -l | grep php
+~$  dpkg -l | grep 
 ```
-
-Or can use
-```
-~$ dpkg --get-selections | grep php
-```
-From man dpkg
---get-selections [package-name-pattern...]
-              Get list of package selections, and write it to stdout. Without a pattern, non-installed packages (i.e. those which  have  been  previously
-              purged) will not be shown.
-
 
 ---------
 
