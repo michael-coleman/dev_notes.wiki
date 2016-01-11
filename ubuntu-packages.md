@@ -7,11 +7,20 @@
 ## General resources
 
 * What is the real difference between “apt-get” and “aptitude”? - <http://unix.stackexchange.com/questions/767/what-is-the-real-difference-between-apt-get-and-aptitude-how-about-wajig?rq=1>
-* gotbletu - aptitude - <https://www.youtube.com/watch?v=FymUjCTJpFU>
 
 ---------
 
-## How to see whether a package is currently installed.
+## Listing packages
+
+### Show all packages
+
+`dpkg -l` gives a helpful output header to tell package status, e.g. 2nd column gives current status. NOTE: I suspect this is only the installed packages. e.g. `dpkg -l | wc -l` gives `~2300` lines. `apt-cache search . | wc -l` gives about 49,000 available packages.
+
+    dpkg -l
+
+
+
+### How to see whether a package is currently installed.
 
 To find the "status" of a specific package - i.e. when you know the actual packages name
  
