@@ -40,7 +40,7 @@ or
 
 --------
 
-## ubuntu how to tell package install candidate 
+## Package selection policy (for installation)
 
 i.e.
 > Before I install a package I'd like to know what version i would get. How do I check the version before installing using apt-get or aptitude on debian or ubuntu?
