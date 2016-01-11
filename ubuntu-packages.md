@@ -67,7 +67,13 @@ show overall package details - which includes dependencies
 
     apt-cache showpkg <package>
 
+----------
 
+## Unmet dependencies
+
+    apt-cache unmet <package>
+
+* source - <https://youtu.be/f_nn70DWYRo?t=11m19s>
 ------------
 
 ## How does apt determine install candidate when multiple versions available?
