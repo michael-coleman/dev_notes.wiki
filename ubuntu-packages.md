@@ -67,6 +67,15 @@ show overall package details - which includes dependencies
 
     apt-cache showpkg <package>
 
+show dependencies directly
+
+    apt-cache depends <package>
+
+show reverse dependencies directly
+
+    apt-cache rdepends <package>
+
+
 ----------
 
 ## Unmet dependencies
