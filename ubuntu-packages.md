@@ -89,3 +89,12 @@ show reverse dependencies directly
 ## How does apt determine install candidate when multiple versions available?
 
 * <http://unix.stackexchange.com/questions/43165/how-does-apt-get-deal-with-multiple-sources>
+
+--------
+
+## Related resources
+
+* How to make your own debian packages
+    * <https://www.youtube.com/watch?v=LVeHlhJXa7E>
+    * Ogden linux group - <https://www.youtube.com/watch?v=fQ6YD0yLYKs>
+    * 
