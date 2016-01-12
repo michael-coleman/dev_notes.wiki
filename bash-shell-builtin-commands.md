@@ -1,6 +1,6 @@
 [Back to home](Home.md) | [Back to bash](bash-scripting.md)
 
-## SHELL BUILTIN COMMANDS
+# SHELL BUILTIN COMMANDS
 
 ******
 
@@ -102,6 +102,14 @@ set -o hashall
 #### `shopt` 
  for options set by `shopt`
 
+------
+
+## printf
+
+
+* printf - <http://wiki.bash-hackers.org/commands/builtin/printf>
+
+------
 
 #### Resources
 
