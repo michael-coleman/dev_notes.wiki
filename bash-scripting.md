@@ -11,9 +11,7 @@
     * Beginners bash learning guide - <http://www.tldp.org/LDP/Bash-Beginners-Guide/html/> 
     * Advanced bash learning guide - <http://tldp.org/LDP/abs/html/index.html>  
 .
-* Recommended by hi-rep SO user - <http://mywiki.wooledge.org/BashGuide>  
-.
-* Jame Panalucci advanced bash scripting - youtube video
+* Recommended by hi-rep SO user - <http://mywiki.wooledge.org/
 
 **********
 ## reading in (sourcing?) the environment at shell launch
@@ -97,7 +95,7 @@ includes
 * `pushd`, `popd` and `dirs`
 * `set` - also managing shell options using `set`
 
-
+* printf - <http://wiki.bash-hackers.org/commands/builtin/printf>
 ********
 ## Testing / Debugging
 
