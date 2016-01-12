@@ -95,8 +95,8 @@ includes
 * `pushd`, `popd` and `dirs`
 * `set` - also managing shell options using `set`
 
-* printf - <http://wiki.bash-hackers.org/commands/builtin/printf>
-********
+------
+
 ## Testing / Debugging
 
 show more detail in bash errors
