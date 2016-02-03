@@ -27,6 +27,8 @@ Notably, it contains the linuxaria.com article covering:
 
 * Some techniques for trying to find how your attacker got in- <http://security.stackexchange.com/a/9259/73523>
 * Checklist to follow, if been hacked - <http://security.stackexchange.com/a/9710/73523>
+* examples of actual hacked systems and what happened as well as tips on how to deal with - <https://rimuhosting.com/knowledgebase/rimuhosting/argh-my-server-was-exploited>
+* Some good find commands for finding files touched by hackers - <http://www.webhostingtalk.com/showthread.php?t=874762>
 
 ******
 ## IDS's - Intrusion Detection Systems
