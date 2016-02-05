@@ -26,3 +26,25 @@ Includes
 *   understanding fast cgi proxying in nginx (not 100% sure if this is useful/relevant to topic of scaling - can be removed if not) - <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx>  
 .
 * List of DO tutorials tagged "scaling" - <https://www.digitalocean.com/community/tags/scaling?type=tutorials>
+
+------
+
+## Setting up swapfile
+
+First, we can create an empty 1GB file by typing:
+
+    sudo fallocate -l 1G /swapfile
+
+We can format it as swap space by typing:
+
+    sudo mkswap /swapfile
+
+Finally, we can enable this space so that the kernel begins to use it by typing:
+
+    sudo swapon /swapfile
+
+The system will only use this space until the next reboot
+
+* Source - <https://www.digitalocean.com/community/tutorials/how-to-install-laravel-with-an-nginx-web-server-on-ubuntu-14-04>
+
+
