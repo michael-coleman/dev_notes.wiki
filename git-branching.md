@@ -19,7 +19,7 @@ Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>`
 
 ------
 
-## **Showing local and remote branch status/overview's**
+## **Showing status/overview's for local and remote branches **
 
 
 ### Get remote status/overview
