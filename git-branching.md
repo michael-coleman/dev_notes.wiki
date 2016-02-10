@@ -53,16 +53,22 @@ Note: if `git fetch` is used without specifying remote *git assumes origin*
     git fetch <remote> <branch>
 
 ### Create a local version of remote tracking branch 
-(that you probably fetched using `git fetch <remote> <branch>`)
+(that you probably fetched using `git fetch <remote> <branch>`).  
+.  
+Create a local branch based on remote tracking branch
 
     git branch --track branch-name origin/branch-name
 
+From `man git branch`
+
+> git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]
+> The command’s second form creates a new branch head named <branchname> which points to the current HEAD, or <start-point> if given.
 or
 
 * `git checkout -b name origin/<remote` - Create branch and checkout at the same time
 * `git checkout <remote_tracking_branch_name>` - [explanation](http://stackoverflow.com/a/34036978/4668401)  
 
-I asked a question on stackoverflow which explains this alot - <http://stackoverflow.com/questions/34036421/how-can-i-checkout-to-a-remote-tracking-branch-in-git>
+I asked a question on stackoverflow which explains this alot - <http://stackoverflow.com/questions/34036421/how-can-i-checkout-to-a-remote-tracking-branch-in-git>  
 
 .  
 
