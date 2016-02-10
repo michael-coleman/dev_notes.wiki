@@ -52,7 +52,7 @@ Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>`
 ### push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
 
 * **Create the branch and checkout to it** - The branch you are checked out matters.  The branch you are currently on sets the context for commands, similar to `current working directory` for a shell and windows/panes in tmux.  
-*Note:* being checked out to the branch you want to send /`push` is important/required as `git push` seems to assume the branch you are currently checked out on, is the one you want to push. similar to how you need to be checked out to target branch when merging. 
+e.g. `git push` assumes the branch you are currently checked out on, is the one you want to push. similar to how you need to be checked out to target branch when merging. 
 * **Add any local commits**
 * **Push the branch to the remote for the first time**  
 Note: when you do it the first time - the remote branch wont exist (not even master)  
