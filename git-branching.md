@@ -53,12 +53,13 @@ Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>`
 ### Create a local version of remote tracking branch 
 (that you probably fetched using `git fetch <remote> <branch>`)
 
+Create branch and checkout at the same time
+
     git checkout -b name origin/<remote
 
 or
 
-    git checkout <remote_tracking_branch_name>
-
+* `git checkout <remote_tracking_branch_name>` - [explanation](http://stackoverflow.com/a/34036978/4668401)  
 * I asked a question on stackoverflow which explains this alot - <http://stackoverflow.com/questions/34036421/how-can-i-checkout-to-a-remote-tracking-branch-in-git>
 
 .  
