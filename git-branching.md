@@ -59,7 +59,8 @@ to report out what the state of tracking is between local and remote branches, t
 ```
 git remote show <remote_name>
 ```
-Note If you use `git remote show origin ` after first pushing a branch to a remote (without using any explicit `--set-upstream-to` option ) it seems that the upstream tracking is added automatically? however this **is not the case**. If you dont explicitly set the upstream - when you add commits locally, git wont tell you that you are ahead of the remote. e.g. here is output of new repo containing a couple of commits - when simply `git push origin master` was used.
+Note If you use `git remote show origin ` after first pushing a branch to a remote (without using any explicit `--set-upstream-to` option ) it seems that the upstream tracking is added automatically? however this **is not the case**. If you dont explicitly set the upstream - when you add commits locally, git wont tell you that you are ahead of the remote.  
+e.g. here is output of new repo containing a couple of commits - when simply `git push origin master` was used.
 ```
 $ git remote show origin 
 * remote origin
@@ -84,8 +85,10 @@ $ git remote show origin
   HEAD branch: master
   Remote branch:
     master tracked
+--------------------------------------------
   Local branch configured for 'git pull':
-    master merges with remote master
+    master merges with remote master            This bit isn't there without --set-upstream 
+--------------------------------------------------------------------------------------------
   Local ref configured for 'git push':
     master pushes to master (fast-forwardable)
 
