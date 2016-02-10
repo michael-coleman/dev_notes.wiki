@@ -59,6 +59,7 @@ Create a local branch based on remote tracking branch
 
     git branch --track branch-name origin/branch-name
 
+Note: --track option is enabled by default for remote branches and you can omit it.  
 From `man git branch`
 
 > git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]  
