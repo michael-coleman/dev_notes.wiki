@@ -53,17 +53,22 @@ From my experiments using a `--bare`  local repo, when you push a branch (to a `
 
 ------
 
-## Show remote status/overview
+## Showing local and remote branch status/overview's
 
-```
-git remote show <remote_name>
-```
 
-------
+### Get remote status/overview
 
-## Show branches on remotes (i.e. what branches could/would I get if I fetched)
+    git remote show <remote_name>
+
+### Show branches on remotes (i.e. what branches could/would I get if I fetched)
 
     git ls-remote --heads <remote-name>
+
+### List out the branches you have locally (including remote tracking branches you have fetched)
+
+    git branch -a
+
+* for more info try: `git branch -h`
 
 ------
 
@@ -76,12 +81,6 @@ git remote show <remote_name>
 ### Fetch specific branch from remote
 
     git fetch <remote> <branch>
-
-### List out the branches you have locally (including remote tracking branches you have fetched)
-
-    git branch -a
-
-* for more info try: `git branch -h`
 
 
 Note If you use `git remote show origin ` after first pushing a branch to a remote (without using any explicit `--set-upstream-to` option ) it seems that the upstream tracking is added automatically? however this **is not the case**. If you dont explicitly set the upstream - when you add commits locally, git wont tell you that you are ahead of the remote.  
