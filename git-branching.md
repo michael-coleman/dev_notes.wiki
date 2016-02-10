@@ -6,15 +6,50 @@
 
 Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>` and `<branch>`, push uses a space.
 
-******
-## Create a branch and checkout to it
+------
 
-```
-git checkout -b new_branch
-```
-******
+## Branching basics
 
-## push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
+
+### Create a branch and checkout to it
+
+
+    git checkout -b new_branch
+
+
+------
+
+## **Showing local and remote branch status/overview's**
+
+
+### Get remote status/overview
+
+    git remote show <remote_name>
+
+### Show branches on remotes (i.e. what branches could/would I get if I fetched)
+
+    git ls-remote --heads <remote-name>
+
+### List out the branches you have locally (including remote tracking branches you have fetched)
+
+    git branch -a
+
+* for more info try: `git branch -h`
+
+------
+
+## **Interacting with remote branches**
+
+### Fetch all remote branches
+
+    git fetch <remote>
+
+### Fetch specific branch from remote
+
+    git fetch <remote> <branch>
+
+
+### push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
 
 * **Create the branch and checkout to it**  
 *Note:* being checked out to the branch you want to send /`push` is important/required as `git push` seems to assume the branch you are currently checked out on, is the one you want to push. similar to how you need to be checked out to target branch when merging. 
@@ -50,37 +85,6 @@ To /home/ubuntu/milkshake/
 When you push the branch it doesnt seem to create working copies of the files on the remote - but IT DOES provide the git objects/blobs from which files can be created  (not sure about binaries though) 
 From my experiments using a `--bare`  local repo, when you push a branch (to a `--bare` repo) that repo will initially **not contain the working directory** - if you were to clone the `--bare` repo into a third repo - that third repo also  - would **not contain the working directory files** (because you cloned from a bare repo?), but if you then ran `git merge <repo_that_you_pushed_branch_to> master` within the third repo, then **you would get the files you were after**.  
 
-
-------
-
-## Showing local and remote branch status/overview's
-
-
-### Get remote status/overview
-
-    git remote show <remote_name>
-
-### Show branches on remotes (i.e. what branches could/would I get if I fetched)
-
-    git ls-remote --heads <remote-name>
-
-### List out the branches you have locally (including remote tracking branches you have fetched)
-
-    git branch -a
-
-* for more info try: `git branch -h`
-
-------
-
-## Interacting with remote branches
-
-### Fetch all remote branches
-
-    git fetch <remote>
-
-### Fetch specific branch from remote
-
-    git fetch <remote> <branch>
 
 
 Note If you use `git remote show origin ` after first pushing a branch to a remote (without using any explicit `--set-upstream-to` option ) it seems that the upstream tracking is added automatically? however this **is not the case**. If you dont explicitly set the upstream - when you add commits locally, git wont tell you that you are ahead of the remote.  
