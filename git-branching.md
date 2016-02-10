@@ -40,6 +40,8 @@ Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>`
 
 ## **Interacting with remote branches**
 
+## Fetching and Merging from remotes
+
 ### Fetch all remote branches
 
     git fetch <remote>
@@ -48,7 +50,17 @@ Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>`
 
     git fetch <remote> <branch>
 
+### Create a local version of remote tracking branch 
+(that you probably fetched using `git fetch <remote> <branch>`)
 
+    git checkout <remote_tracking_branch_name>
+
+* I asked a question on stackoverflow which explains this alot - <http://stackoverflow.com/questions/34036421/how-can-i-checkout-to-a-remote-tracking-branch-in-git>
+
+.  
+
+
+## Pushing to a remote
 ### push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
 
 * **Create the branch and checkout to it** - The branch you are checked out matters.  The branch you are currently on sets the context for commands, similar to `current working directory` for a shell and windows/panes in tmux.  
