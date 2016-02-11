@@ -48,3 +48,12 @@ The system will only use this space until the next reboot
 * Source - <https://www.digitalocean.com/community/tutorials/how-to-install-laravel-with-an-nginx-web-server-on-ubuntu-14-04>
 
 
+Server Status
+=============
+
+### Message of the day
+
+re-run message of the day
+
+    sudo run-parts /etc/update-motd.d/
+ 
