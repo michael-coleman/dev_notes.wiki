@@ -13,7 +13,7 @@ setup adb
 * Make sure developer options and USB debugging enabled on android
 * `adb forward tcp:9222 localabstract:chrome_devtools_remote`
 * go to `localhost:9222`
-
+* `chrome://inspect/#devices`
 
 
     
