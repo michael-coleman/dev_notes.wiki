@@ -9,6 +9,7 @@ setup adb
 
 * `sudo apt-get install android-tools-adb`
 * `sudo apt-get install android-tools-fastboot`
+* `sudo -E adb start-server`
 * Make sure developer options and USB debugging enabled on android
 * `adb forward tcp:9222 localabstract:chrome_devtools_remote`
 * go to `localhost:9222`
