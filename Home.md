@@ -2,6 +2,24 @@
 
 ********
 
+Android
+=======
+
+setup adb
+
+* `sudo apt-get install android-tools-adb`
+* `sudo apt-get install android-tools-fastboot`
+* Make sure developer options and USB debugging enabled on android
+* `adb forward tcp:9222 localabstract:chrome_devtools_remote`
+* go to `localhost:9222`
+
+
+
+    
+
+
+
+------
 ## Bash utilities and scripting
 
 * [Using Documentation](shell-docs.md) - using documentation for shell based programs, i.e. `man`, `less` and `info`  
