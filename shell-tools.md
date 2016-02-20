@@ -82,6 +82,16 @@ function gls() {
 * [nmap](nmap.md)
 
 ***************
+
+ps
+==
+
+show a terminal shell's process tree including children?
+
+    ps f -g<PID>
+
+* see my [unix.stackechange question](http://unix.stackexchange.com/questions/264522/how-can-i-show-a-terminal-shells-process-tree-including-children)
+-----------------
 ## rsync
 
 * [rsync](rsync.md) 
