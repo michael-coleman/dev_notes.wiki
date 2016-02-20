@@ -63,3 +63,14 @@ attach:
 ```
 $ tmux attach -t <session name>
 ```
+
+----------
+
+tmux dump contents from copy mode save-buffer to system clipboard
+
+    tmux save-buffer - | xclip -i -sel clipboard
+
+
+
+
+
