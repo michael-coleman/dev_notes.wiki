@@ -22,10 +22,17 @@ For services whose startup behavior is defined with **sys V init scripts** init/
 ----------
 
 Listing services configured to start
+-------------------------------------
+
 
     service --status-all
 
+The services that have a [+] - (service name) will start on boot.  The ones with [-] - (service name) will not start on boot.
+
 ------------
+
+disable a  service
+----------------------
 
 If you want to disable a  service with a sysV init config (e.g. Apache and poss. MySQL) you need to remove or neutralise the corresponding symlink in appropriate `/etc/rc*.d` directory
 e.g. for apache you would have a symlink pointing to apache init script
