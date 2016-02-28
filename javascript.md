@@ -10,7 +10,14 @@
 * Douglas Crockford the good parts - free PDF download - <https://www.google.com/search?q=douglas+crockford+javascript+the+good+parts+pdf+download>
 
 
-******
+--------
+
+Location - getting users location using location services
+
+* <https://developer.mozilla.org/en-US/docs/Web/API/Geolocation/Using_geolocation>
+
+
+--------
 
 ## DOM manipulation
 
