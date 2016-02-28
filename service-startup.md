@@ -46,3 +46,14 @@ e.g.
 
     sudo update-rc.d -f apache2 remove
 
+
+-------------
+
+Reset defaults
+--------------
+
+It seems this will reset defaults - but poss only for sysV init scripts
+
+    update-rc.d SERVICENAME defaults
+
+
