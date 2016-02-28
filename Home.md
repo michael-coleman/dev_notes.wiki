@@ -165,16 +165,11 @@ Text editors / IDE's
 * [Vim](vim.md)
 * [Phpstorm](phpstorm.md)
 
-*************
-## Ubuntu (How to's etc)
 
-* [Ubuntu](ubuntu.md)
-    * [Package management](ubuntu-packages.md)
+----------
 
-
-********
-
-## Web Design and CSS
+Web Design and CSS
+--------------------
 
 Note: Design is closely related to content in [css](css.md)
 
