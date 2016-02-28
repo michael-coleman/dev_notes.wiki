@@ -1,27 +1,14 @@
 [Back to home](Home.md) | [Back to security](security.md)
 
+
 SSH
 ======
 
-Transfer existing - encrypted SSH keys from one machine/install to another
---------------------------------------------------------------------------
-
-Simply copy both the public and private keys from the original machine
-
-e.g. copy these (and/or other identities) to the same location on new machine
-````
-$ ~/.ssh/id_rsa           
-$ ~/.ssh/id_rsa.pub  
-````
-
-Note: My testing shows you only need the private_key to SSH to remote machines (which basically makes sense) but you **obviously need a copy of the public key for uploading to new servers etc**.
-
------------
 
 Create key pair (type = rsa)  
 ---------------------------------
 
-i.e. If keys dont already exist
+i.e. If keys don't already exist
 
 
     $ ssh-keygen -t rsa
@@ -65,7 +52,36 @@ and `~/.ssh` directory cannot be less secure than `755` e.g.
     drwx------ 2 michael michael  4096 Jul 29 00:30 .ssh
 
 
-**************
+----------
+
+
+Transfer existing - encrypted SSH keys from one machine/install to another
+--------------------------------------------------------------------------
+
+### Cut or copy files over
+
+Simply copy both the public and private key pair (and/or other key pairs) from the original machine to the same location on new machine
+
+
+    $ ~/.ssh/id_rsa           
+    $ ~/.ssh/id_rsa.pub  
+
+
+Note: My testing shows you only need the private_key to SSH to remote machines (which basically makes sense) but you **obviously need a copy of the public key for uploading to new servers etc**.
+
+### Set permissions on files
+
+As per the section on creating keys from scratch, correct perms are something like:
+
+    -rw------- 1 michael michael  802 Nov 25 13:54 authorized_keys
+
+and `~/.ssh` directory cannot be less secure than `755` e.g.
+
+    drwx------ 2 michael michael  4096 Jul 29 00:30 .ssh
+
+
+-----------
+
 ## Known hosts
 
 I seems a remote computer identifies itself to `ssh-client` by  both its IP address and its RSA key (something like
