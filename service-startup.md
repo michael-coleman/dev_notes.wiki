@@ -31,21 +31,26 @@ The services that have a [+] - (service name) will start on boot.  The ones with
 
 ------------
 
-disable a  service
+Stop a service from starting on system boot
 ----------------------
 
-If you want to disable a  service with a sysV init config (e.g. Apache and poss. MySQL) you need to remove or neutralise the corresponding symlink in appropriate `/etc/rc*.d` directory
+If you want to disable a  service with a sysV init config (e.g. Apache and poss. MySQL) you need to remove or disable the corresponding symlink in appropriate `/etc/rc*.d` directory
 e.g. for apache you would have a symlink pointing to apache init script
 
 * `/etc/rc2.d/apache -> /etc/init.d/apache2`
 
-One command to accomplish this is
+#### Remove the symlink
 
     sudo update-rc.d -f <service> remove
 e.g.
 
     sudo update-rc.d -f apache2 remove
 
+#### To disable symlink
+
+This renames to symlink from something like: `/etc/rc2.d/s19mysql` to `K81mysql`
+
+    sudo update-rc.d <service> disable 2 
 
 -------------
 
