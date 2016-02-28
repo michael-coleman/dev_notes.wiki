@@ -156,16 +156,11 @@ Note: there is also relevent info and resources in [web design overview page](de
 
 * [selenium-webdriver](selenium-webdriver.md)
 
-**************
-## Server
+----------
 
-* [Server Administration](server.md) - General administration and installation of the **core/base** server components. More specific components e.g. Apache/Nginx, PHP, MySQL, BASH scripting etc, even Ubuntu will likely still have their own sections/pages).  
-Includes (amongst other things)
-    * [Checklist for new server "base" builds](server-checklist.md) - Considerations and to do list of items when building a new server
-    
+Text editors / IDE's
+-----------------------
 
-************
-## Text editors / IDE's
 
 * [Vim](vim.md)
 * [Phpstorm](phpstorm.md)
