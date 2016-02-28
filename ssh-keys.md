@@ -15,18 +15,6 @@ $ ~/.ssh/id_rsa.pub
 
 Note: My testing shows you only need the private_key to SSH to remote machines (which basically makes sense) but you **obviously need a copy of the public key for uploading to new servers etc**.
 
-------------
-
-### SSH Known hosts
-
-I believe this is the SSH equivalent to a certificate with HTTPS - its a way of proving the identity of the remote host  
-
-Contents of `~/.ssh/known_hosts` matters as well   
-
-**WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!** problems  
-e.g. if you get errors see "troubleshooting section below"
-
-
 -----------
 
 Create key pair (type = rsa)  
@@ -37,8 +25,11 @@ i.e. If keys dont already exist
 
     $ ssh-keygen -t rsa
 
+-------------
 
-### Getting public key onto remote machine - for direct ssh (shell sessions)
+Getting public key onto remote machine
+-------------------------------------------
+
 The following commands are run from your local machine
 
 if remote machine is linux use:
@@ -98,8 +89,5 @@ For more details see  this ** ssh guide** - <http://computing.help.inf.ed.ac.uk/
 
 ## How to kill and unreponsive SSH session
 
-```
-ENTER, ~, .
-```
-
+* `ENTER`, `~`, `.`
 * source - <http://blog.infertux.com/2012/12/20/properly-close-a-frozen-ssh-session/>
