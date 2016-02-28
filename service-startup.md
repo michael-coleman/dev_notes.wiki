@@ -2,9 +2,10 @@
 
 
 
-### Startup config files
+Managing startup of services on reboot
+=======================================
 
-#### Startup overview
+## Startup overview
 
 * kernel -> init 
 
