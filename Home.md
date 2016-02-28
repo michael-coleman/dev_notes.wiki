@@ -100,7 +100,7 @@ Note: there is also relevent info and resources in [web design overview page](de
 
 ---------
 
-## Linux system admin
+## Linux (general) system admin
 
 
 * [Package management](ubuntu-packages.md)
