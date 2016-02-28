@@ -2,10 +2,6 @@
 
 # Server Administration
 
-***********
-## Setting up a new server 
-
-* [LAMP install](lamp-install.md) - the apache, mysql php installs
 
 ***********
 ## Server programs / sub-systems / services
