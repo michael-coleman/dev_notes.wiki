@@ -38,7 +38,18 @@ I would describe the "online book" to be categorised into
 
 * [PECL](pecl.md) - PHP Extension Community Library
 
-************
+
+--------------
+
+Location - identify the location of visitors
+-----------------------------------------------
+
+You can use geoipl
+
+* Cat5 tv tutorial intro - <https://www.youtube.com/watch?v=Ez114E_5I-o>
+
+
+--------------
 
 ## Display PHP Errors
 (for use in development environment only)
