@@ -11,8 +11,8 @@ Linux - general - system admin
 
 -----------
 
-Managing startup of services on reboot
----------------------------------------
+* [Managing startup of services on reboot](service-startup.md)
+
 
 ### Startup config files
 
@@ -22,12 +22,20 @@ Managing startup of services on reboot
 
 init will run scripts defined specific to itself i.e. upstart or systemd, and also for traditional UNIX SysV init.  
 
-For services whose startup behavior is defined with **sys V init scripts** init/PID 1 will look for symlinks in directories
+For services whose startup behavior is defined with **sys V init scripts** init/PID 1 will look for symlinks in directories and then invoke the symlinks/scripts for the runlevel
 
 * `/etc/rc0.d/*`
 * `/etc/rc1.d/*`
 * `/etc/rc2.d/*` - think this is default
 * `/etc/rc3.d/*` etc...
+
+----------
+
+Listing services configured to start
+
+    service --status-all
+
+------------
 
 If you want to disable a  service with a sysV init config (e.g. Apache and poss. MySQL) you need to remove or neutralise the corresponding symlink in appropriate `/etc/rc*.d` directory
 e.g. for apache you would have a symlink pointing to apache init script
