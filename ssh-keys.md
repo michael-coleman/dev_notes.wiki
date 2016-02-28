@@ -80,6 +80,9 @@ and `~/.ssh` directory cannot be less secure than `755` e.g.
     drwx------ 2 michael michael  4096 Jul 29 00:30 .ssh
 
 
+* If the private key was encrypted on the original system (i.e. if it needs to be "unlocked" before the SSH client can use it) you can still just go ahead and connect to the remote, e.g. `ssh user@remote` - the client will simply ask you for the original password at the time of connection.
+
+ 
 -----------
 
 ## Known hosts
