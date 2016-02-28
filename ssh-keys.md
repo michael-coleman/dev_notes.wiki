@@ -51,14 +51,18 @@ it will also **rename** `id_rsa.pub` to `authorized_keys` so you end up with
 $ ~/.ssh/authorized_keys
 ````
 on remote machine.  
-It also sets the permissions which is **critical** i.e. `authorized_keys` file must be no less secure than
-````
--rw------- 1 michael michael  802 Nov 25 13:54 authorized_keys
-````
-and `.ssh` directory cannot be less secure than `755` e.g.
-````
-drwx------ 2 michael michael  4096 Jul 29 00:30 .ssh
-````
+It also sets the permissions so that  cannot see or change those private key files  
+**Important** - The files containing the private keys should not be able to be read or changed by other users and programs on your system (obviously).  
+Also, in order to further restrict information about the private key files other (potentially malicious) users/processes should not be able to even list out the contents of the `~/.ssh` directory.  
+In order to enforce this policy the SSH client won't allow you to use these keys until you apply permissions which are consistent with this 
+e.g. correct perms are:
+
+    -rw------- 1 michael michael  802 Nov 25 13:54 authorized_keys
+
+and `~/.ssh` directory cannot be less secure than `755` e.g.
+
+    drwx------ 2 michael michael  4096 Jul 29 00:30 .ssh
+
 
 **************
 ## Known hosts
