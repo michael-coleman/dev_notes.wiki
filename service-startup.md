@@ -16,7 +16,8 @@ For services whose startup behavior is defined with **sys V init scripts** init/
 * `/etc/rc0.d/*`
 * `/etc/rc1.d/*`
 * `/etc/rc2.d/*` - think this is default
-* `/etc/rc3.d/*` etc...
+* `/etc/rc3.d/*` 
+* etc...
 
 ----------
 
