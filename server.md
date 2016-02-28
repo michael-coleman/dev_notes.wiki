@@ -2,12 +2,6 @@
 
 # Server Administration
 
-
-***********
-## Server programs / sub-systems / services
-
-* [logrotate](logrotate.md) 
-
 **********
 ## Scaling
 
