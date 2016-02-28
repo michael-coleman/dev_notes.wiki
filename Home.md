@@ -102,8 +102,8 @@ Note: there is also relevent info and resources in [web design overview page](de
 
 ## Linux (general) system admin
 
-
-* [Package management](ubuntu-packages.md)
+* [Linux system admin](linux-system-admin.md)
+    * [Package management](ubuntu-packages.md)
 
 
 ******
