@@ -5,6 +5,9 @@ Linux - general - system admin
 ================================
 
 
+---------
+
+* [Package management](ubuntu-packages.md) - managing packages (including how to show if a package is installed)
 
 
 ----------
@@ -29,10 +32,8 @@ If the "threshold" parameter is provided and is 0, the "acceleration" parameter 
 
 
 ------------
-# Server Administration
 
-**********
-## Scaling
+## Scaling Server Architecture
 
 * Conceptual introduction into scaling concepts (in the context of nginx) - <https://www.digitalocean.com/community/tutorials/understanding-nginx-http-proxying-load-balancing-buffering-and-caching>  
 Includes
