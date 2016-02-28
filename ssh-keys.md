@@ -1,50 +1,43 @@
 [Back to home](Home.md) | [Back to security](security.md)
 
-# SSH
+SSH
+======
 
-******
+Transfer existing - encrypted SSH keys from one machine/install to another
 
-## How to setup ssh keys for remote login
+Simply copy both the public and private keys from the original machine
 
-### Basic Premise/Overview of SSH keys
-
-You have a key-pair.  
-
-* **public key** - is uploaded to server you want to communicate/authenticate against. (*public* means can be posted on twitter and shared with all the world (crooks included).  
-* **private key** - lives on your computer and must be carefully protected.
-* **You** and the `ssh-keygen` program on your machine is responsible for creating the key pair
-* I believe/suspect you can re-use the same key pair on multiple remote machines.  So if you already have an existing public/private key on your local machine - you can copy the public key to many remote  machines and connect using the corresponding private key.  
-Apparently you can even connect to those remote machines from other remote machines, e.g. you could connect to a server from your  home computer, your work computer and a friends computer.
-* What you often **can't** do though is connect to multiple accounts, e.g. github with the same key pair. 
-
-**************
-
-## Technical process
-
-## Create key pair
-
-Required end result: keys need to be located inside these path+files:
-
+e.g. copy these (and/or other identities) to the same location on new machine
 ````
-$ ~/.ssh/id_rsa            // private key (identity) 
-and also
-$ ~/.ssh/id_rsa.pub     //  (public key)
+$ ~/.ssh/id_rsa           
+$ ~/.ssh/id_rsa.pub  
 ````
-* I'm assuming the file pathname obviously matters - particularly for private key - as `openssh-client` must - by default - read keys in and out of here.  
-The public key's location , may or may not matter , not sure. 
+
+Note: My testing shows you only need the private_key to SSH to remote machines (which basically makes sense) but you **obviously need a copy of the public key for uploading to new servers etc**.
+
+------------
 
 ### SSH Known hosts
-I believe this file - as the name implies - tells `ssh-client` what remote hosts/machines, you know and trust.  
+
+I believe this is the SSH equivalent to a certificate with HTTPS - its a way of proving the identity of the remote host  
+
 Contents of `~/.ssh/known_hosts` matters as well   
 
 **WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!** problems  
 e.g. if you get errors see "troubleshooting section below"
 
-## If keys dont already exist  - Create key pair (type = rsa)
 
-```` bash
-$ ssh-keygen -t rsa
-````
+-----------
+
+Create key pair (type = rsa)  
+---------------------------------
+
+i.e. If keys dont already exist
+
+
+    $ ssh-keygen -t rsa
+
+
 ### Getting public key onto remote machine - for direct ssh (shell sessions)
 The following commands are run from your local machine
 
