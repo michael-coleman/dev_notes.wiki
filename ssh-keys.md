@@ -82,7 +82,19 @@ and `~/.ssh` directory cannot be less secure than `755` e.g.
 
 * If the private key was encrypted on the original system (i.e. if it needs to be "unlocked" before the SSH client can use it) you can still just go ahead and connect to the remote, e.g. `ssh user@remote` - the client will simply ask you for the original password at the time of connection.
 
- 
+
+-----------
+
+SSH agent
+-----------
+
+Its not obvious from `man ssh-agent` what or why SSH agent is necessary, i.e. why can SSH client just read the private keys from `~/.ssh/id_rsa` directly?  
+However, I have tested and can confirm, if a private key has been added to the ssh-agent, then you don't need to provide the password (to unlock the private key) when using the key/identity.  
+`ssh-add` is the program for managing the keys/identities that are listed with `ssh-agent`.  
+
+* `ssh-add -l` - list all identities loaded into `ssh-agent`
+
+
 -----------
 
 ## Known hosts
