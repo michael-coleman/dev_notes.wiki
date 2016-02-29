@@ -88,7 +88,7 @@ and `~/.ssh` directory cannot be less secure than `755` e.g.
 SSH agent
 -----------
 
-Its not obvious from `man ssh-agent` what or why SSH agent is necessary, i.e. why can SSH client just read the private keys from `~/.ssh/id_rsa` directly?  
+Its not obvious from `man ssh-agent` what or why SSH agent is necessary, i.e. why can't SSH client just read the private keys from `~/.ssh/id_rsa` directly?  
 However, I have tested and can confirm,
 
 * if a private key has been added to the ssh-agent, then you **don't need to provide the password** (to unlock the private key) when using the key/identity.
