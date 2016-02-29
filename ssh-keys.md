@@ -91,7 +91,7 @@ SSH agent
 Its not obvious from `man ssh-agent` what or why SSH agent is necessary, i.e. why can SSH client just read the private keys from `~/.ssh/id_rsa` directly?  
 However, I have tested and can confirm,
 
-* if a private key has been added to the ssh-agent, then you don't need to provide the password (to unlock the private key) when using the key/identity.
+* if a private key has been added to the ssh-agent, then you **don't need to provide the password** (to unlock the private key) when using the key/identity.
 * If you then removed the identity with, say `ssh-add -D` (this actually removes ALL identities) then you **will have to provide the password to unlock/use the key**
 `ssh-add` is the program for managing the keys/identities that are listed with `ssh-agent`.  
 
