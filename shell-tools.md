@@ -102,8 +102,31 @@ show a terminal shell's process tree including children?
 
 wget how to direct output to `/dev/null` ? - in case I dont want to save downloaded files ?
 
-******
+---------
 
+xdg-open
+---------
+
+change default application
+
+first detect mime-type
+    file --mime-type <file>
+
+then make an entry in gnome? gconf? database 
+open file
+
+    ~/.local/share/applications/mimeapps.list
+
+e.g to make vlc the default player for `video/mp4` mimetype
+
+
+    [Default Applications]
+    ...
+    video/mp4=vlc.desktop
+
+
+
+----------
 ## youtube-dl
 
 download audio (havent tested this)
