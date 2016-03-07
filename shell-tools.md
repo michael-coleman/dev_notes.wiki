@@ -97,6 +97,20 @@ show a terminal shell's process tree including children?
 
 * [rsync](rsync.md) 
 
+----------
+
+tr
+----
+
+use `tr` to filter or constrain output to specified character classes.  
+E.g. this tells `tr` only allow alphanumeric characters through
+
+* ` tr -dc '[:alnum:]' < <some_STDIN>`
+
+example to produce random password
+
+    < /dev/urandom tr -dc '[:alnum:]\n' | head -c 10; echo
+
 ---------
 ## wget
 
