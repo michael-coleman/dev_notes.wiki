@@ -13,8 +13,13 @@
 What does apt-get update do?
 ----------------------------
 
-When `sudo apt-get update` is run it fetches `packages.gz` (I believe) from the repo's specified in  `/etc/apt/sources.list` then updates the package info in  files.  
-Note: these `/var/lib/apt/list` files are
+I believe when `sudo apt-get update` is run first makes some determinations about what OS, what version/release, 32 or 64bit you are running etc, then looks at the repo's specified in  `/etc/apt/sources.list` and based on this info it makes requests to all the repo's for details about the software packages (and those packages metadata, version, architecture, dependencies etc) these repos hold which is appropriate to your system.  
+I believe the repos respond by providing this data bundled in `packages.gz` files. 
+apt then downloads and extracts the data contained inside and then insert into corresponding files in 
+
+* `/var/lib/apt/lists`
+
+These `/var/lib/apt/list` files are
 
 * grouped according to the repository they represent
 * **each lists file** represents a subsection of the repository specific to:
