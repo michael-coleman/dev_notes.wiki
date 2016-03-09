@@ -1,7 +1,6 @@
 
 # Personal dev docs
 
-------
 
 Android
 =======
