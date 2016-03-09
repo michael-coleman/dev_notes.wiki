@@ -79,8 +79,8 @@ or
 --------
 
 ## Package selection policy (for installation)
-
 i.e.
+
 > Before I install a package I'd like to know what version i would get. How do I check the version before installing using apt-get or aptitude on debian or ubuntu?
 
 ### To find out what versions are available and known to apt - in a verbose way
@@ -93,6 +93,26 @@ i.e. what **could** be installed and  additional information about what reposito
 The option policy can show the installed and the remote version (install candidate) of a package.
 
     apt-cache policy <package>
+
+eg
+
+
+```
+#!shell
+
+% apt-cache policy nodejs
+nodejs:
+  Installed: 4.2.4-1nodesource1~trusty1
+  Candidate: 4.3.2-1nodesource1~trusty1
+  Version table:
+     4.3.2-1nodesource1~trusty1 0
+        500 https://deb.nodesource.com/node_4.x/ trusty/main amd64 Packages
+ *** 4.2.4-1nodesource1~trusty1 0
+        100 /var/lib/dpkg/status
+     0.10.25~dfsg2-2ubuntu1 0
+        500 http://archive.ubuntu.com/ubuntu/ trusty/universe amd64 Packages
+```
+
 
 
 
