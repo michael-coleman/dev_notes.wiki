@@ -1,6 +1,11 @@
 [Back to home](Home)
 
-# CSS
+CSS
+====
+
+## CSS learning resources
+
+* Good Youtube channel - [CSS HTML training](https://www.youtube.com/channel/UC_QUgy0u6JaCXk46w-hVE8g)
 
 ------
 ## Organising CSS
