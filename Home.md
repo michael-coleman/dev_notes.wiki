@@ -16,8 +16,6 @@ setup adb
 * `chrome://inspect/#devices`
 
 
-    
-
 
 
 ------
