@@ -21,105 +21,105 @@ setup adb
 ------
 ## Bash utilities and scripting
 
-* [Using Documentation](shell-docs.md) - using documentation for shell based programs, i.e. `man`, `less` and `info`  
+* [Using Documentation](shell-docs) - using documentation for shell based programs, i.e. `man`, `less` and `info`  
 .  
-* [General Shell Tools / commands](shell-tools.md) - including
-    * [rsync](rsync.md) | `wget` | `cp`, `mv`, `rm` | `nmap` | `curl` (command line - see php for "curl for PHP") | `netstat` | `diff` | `find` | `alias` command  
+* [General Shell Tools / commands](shell-tools) - including
+    * [rsync](rsync) | `wget` | `cp`, `mv`, `rm` | `nmap` | `curl` (command line - see php for "curl for PHP") | `netstat` | `diff` | `find` | `alias` command  
 .  
 
-* [Shell text manipulators](shell-text.md) - including
+* [Shell text manipulators](shell-text) - including
     * `grep` , `egrep`
     * `awk`
-    * [sed](sed.md) 
+    * [sed](sed) 
     * **Pagers**
     * `less`, `zless` - including using `zless` to view mulitple log files in a single screen  
 .  
 
-* [Bash](bash-scripting.md) - items related to bash command language interpreter itself, e.g.
+* [Bash](bash-scripting) - items related to bash command language interpreter itself, e.g.
     * Bash scripting - resources, example code snippets etc
     * bash builtin's - e.g. `pushd`,`popd`, `dirs`, `type` etc 
-    * [Using Cron](cron.md) - this may be better somewhere else e.g. *server* - I just have it here because cron is usually used in conjunction with writing a script
+    * [Using Cron](cron) - this may be better somewhere else e.g. *server* - I just have it here because cron is usually used in conjunction with writing a script
     * command line shortcut keys  
 .  
-* Working with [time](shell-time.md), `stat`,`touch` and `date`  
+* Working with [time](shell-time), `stat`,`touch` and `date`  
 .    
-* [Shell combination commands](shell-combos.md) - common and useful commands which combine multiple shell programs  
+* [Shell combination commands](shell-combos) - common and useful commands which combine multiple shell programs  
 .
-* [tmux](tmux.md)
+* [tmux](tmux)
 
 
 ------
 
 ## Browser Dev Tools
 
-* [chrome dev tools](chrome.md)
+* [chrome dev tools](chrome)
 
 ------
 
 ## CSS & HTML
 
-* [CSS](css.md) - technical aspects of CSS & LESS
+* [CSS](css) - technical aspects of CSS & LESS
     * References on structuring/organising CSS and HTML
-    * [SASS/SCSS](sass.md) - getting setup with sass on nodejs.
+    * [SASS/SCSS](sass) - getting setup with sass on nodejs.
 
-Note: there is also relevent info and resources in [web design overview page](design.md)
+Note: there is also relevent info and resources in [web design overview page](design)
 
 ------
 
 ## Database
 
-* [MySQL](mysql.md)
-* [phpmyadmin](phpmyadmin.md)
+* [MySQL](mysql)
+* [phpmyadmin](phpmyadmin)
 
 ------
 
 ## Git
 
-* [git](git.md)
+* [git](git)
 
 ------
 
 ## GIMP
 
-* [GIMP](gimp.md)
+* [GIMP](gimp)
 
 ------
 
 ## Grunt
 
-* [Grunt Task Runner](grunt.md)
+* [Grunt Task Runner](grunt)
 
 ------
 
 ## Javascript
 
-* [javascript](javascript.md)
+* [javascript](javascript)
 
 
 ---------
 
 ## Linux (general) system admin
 
-* [Linux system admin](linux-system-admin.md)
-    * [Package management](ubuntu-packages.md)
+* [Linux system admin](linux-system-admin)
+    * [Package management](ubuntu-packages)
 
 
 ------
 ## Miscellaneous
 
-* [Backing up files/DB's on a remote server](server-backup.md)  -  i.e. scheduled script which backs up files and / or databases and then getting those backup files off server **Maybe this should be in server section?**
+* [Backing up files/DB's on a remote server](server-backup)  -  i.e. scheduled script which backs up files and / or databases and then getting those backup files off server **Maybe this should be in server section?**
 * Bitbucket - markdown guide **GOOD - ULTIMATE GUIDE** - <https://bitbucket.org/tutorials/markdowndemo>
 
 ------
 ## Node JS +  NPM
 
-* [node](node.md)
-* [npm](npm.md)
+* [node](node)
+* [npm](npm)
 
 ------
 ## Networking
 
-* [General networking](networking.md) - all networking stuff, including
+* [General networking](networking) - all networking stuff, including
     * Routers
     * Wifi
     * MAC spoofing
@@ -127,18 +127,18 @@ Note: there is also relevent info and resources in [web design overview page](de
 ------
 ## Payment Processing (online)
 
-* [Paypal](paypal.md)
+* [Paypal](paypal)
 
 
 ------
 ## PHP
 
-* [php](php.md) - Home - All PHP documentation
+* [php](php) - Home - All PHP documentation
 
 ------ 
 ## Security
 
-* [security](security.md)
+* [security](security)
     * Fail2ban
     * IDS's - Tripwire
     * Solutions to specific scenarios
@@ -152,7 +152,7 @@ Note: there is also relevent info and resources in [web design overview page](de
 
 ## Selenium / Webdriver
 
-* [selenium-webdriver](selenium-webdriver.md)
+* [selenium-webdriver](selenium-webdriver)
 
 ----------
 
@@ -160,8 +160,8 @@ Text editors / IDE's
 -----------------------
 
 
-* [Vim](vim.md)
-* [Phpstorm](phpstorm.md)
+* [Vim](vim)
+* [Phpstorm](phpstorm)
 
 
 ----------
@@ -169,9 +169,9 @@ Text editors / IDE's
 Web Design and CSS
 --------------------
 
-Note: Design is closely related to content in [css](css.md)
+Note: Design is closely related to content in [css](css)
 
-* [Web Design](design.md)  
+* [Web Design](design)  
     * Colour - choosing and applying color palettes
     * Free images, background etc resources
 
@@ -179,10 +179,10 @@ Note: Design is closely related to content in [css](css.md)
 
 ## Webservers - Apache and nginx
 
-* [Apache web server](apache.md) - **Everything** to do with apache is here (except install - which is available online usually)
-* [nginx](nginx.md) - all nginx setup and config etc
+* [Apache web server](apache) - **Everything** to do with apache is here (except install - which is available online usually)
+* [nginx](nginx) - all nginx setup and config etc
 * Generic webserver issues
-    * [/etc/hosts](etc-hosts.md) - Configuring `/etc/hosts`  with example
+    * [/etc/hosts](etc-hosts) - Configuring `/etc/hosts`  with example
     * Note: `namei -l <path>` is good for debugging 403 forbidden errors.
     * Managing user permissions
         * creating a user `deployer` and adding to a group `admin` - <https://youtu.be/TIaBrUo2944?t=2m27s>

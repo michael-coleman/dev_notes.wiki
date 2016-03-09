@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to php](php.md)
+[Back to home](Home) | [Back to php](php)
 
 # Curl 
 

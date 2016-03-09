@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to paypal](paypal.md)
+[Back to home](Home) | [Back to paypal](paypal)
 
 # paypal-subscriptions-overview
 

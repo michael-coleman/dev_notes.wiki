@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to javascript](javascript.md)
+[Back to home](Home) | [Back to javascript](javascript)
 
 # DOM
 

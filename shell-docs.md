@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # Using Docs for shell programs: man, less, info
 

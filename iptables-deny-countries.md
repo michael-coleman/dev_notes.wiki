@@ -1,11 +1,11 @@
-[Back to home](Home.md) | [Back to security](security.md)
+[Back to home](Home) | [Back to security](security)
 
 # Iptables - Mass blocking of entire countries
 
 ------
 
 ## Tutorials and resources
-Basic tutorials and resources are currently here - [blocking countries - apache and iptables](blocking-countries.md) - (as some of the info is relevant to apache too)
+Basic tutorials and resources are currently here - [blocking countries - apache and iptables](blocking-countries) - (as some of the info is relevant to apache too)
 
 ------
 

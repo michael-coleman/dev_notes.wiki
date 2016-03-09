@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [back to security](security.md)
+[Back to home](Home) | [back to security](security)
 
 # Using and configuring iptables rules
 

@@ -1,4 +1,4 @@
-[back to home](Home.md) | [Back to shell tools](shell-tools.md)
+[back to home](Home) | [Back to shell tools](shell-tools)
 
 # shell File manipulation
 

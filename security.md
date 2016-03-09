@@ -1,4 +1,4 @@
-[back to home](Home.md)
+[back to home](Home)
 
 # Security
 
@@ -13,9 +13,9 @@ Great good overview, including:
 ------
 ## Fail2ban
 
-* [Fail2ban](fail2ban.md) - primers, general notes and resources on fail2ban
-* [fail2ban testing and troubleshooting](fail2ban-testing.md)
-* [specific examples for using fail2ban](fail2ban-examples.md)  
+* [Fail2ban](fail2ban) - primers, general notes and resources on fail2ban
+* [fail2ban testing and troubleshooting](fail2ban-testing)
+* [specific examples for using fail2ban](fail2ban-examples)  
 Notably, it contains the linuxaria.com article covering:
     * enable standard apache jail `[apache]`
     * enable [apache-noscript]
@@ -39,7 +39,7 @@ Options below are recommended from [Digital Ocean Server Security Introduction](
 
 ## Tripwire
 
-* [tripwire](tripwire.md)
+* [tripwire](tripwire)
 
 ## Aide
 
@@ -51,17 +51,17 @@ Aide can also be installed on Ubuntu through apt-get
 ## Iptables (netfilter)
 
 #### General introduction and overview
-* [introduction ufw and iptables](iptables-ufw-overview.md) - general intro iptables AND ufw
-* [Introduction to iptables](iptables-introduction.md) - general introduction to iptables itself
+* [introduction ufw and iptables](iptables-ufw-overview) - general intro iptables AND ufw
+* [Introduction to iptables](iptables-introduction) - general introduction to iptables itself
 
 #### General usage
 
-* [modifying iptables rules](modifying-iptables.md) - General use of and configuring iptables
-* [Saving iptables rules](persisting-rules.md) - allowing iptables rules on reboot
+* [modifying iptables rules](modifying-iptables) - General use of and configuring iptables
+* [Saving iptables rules](persisting-rules) - allowing iptables rules on reboot
 
 #### Specific scenarios
 
-* [Port forwarding with iptables](iptables-portforwarding.md) - e.g. packet hits filewall at port 1000 and you want to direct it to an apache webserver listening on port 80 (behind the firewall)
+* [Port forwarding with iptables](iptables-portforwarding) - e.g. packet hits filewall at port 1000 and you want to direct it to an apache webserver listening on port 80 (behind the firewall)
 * [Iptables - blocking countries](iptables-deny-countries)
 * Rate limiting using iptables
     * [Rate limiting - debian article](http://www.debian-administration.org/article/187/Using_iptables_to_rate-limit_incoming_connections) - external Link to 10yr old  article - havent confirmed it works yet
@@ -70,15 +70,15 @@ Aide can also be installed on Ubuntu through apt-get
 
 #### My personal iptables config
 
-* [notes on my specific iptables configs](iptables-config-notes.md) - note on my specifc ip config for my server setup
-* [iptables rules template code](iptables-template.md) - example template code for iptables config
+* [notes on my specific iptables configs](iptables-config-notes) - note on my specifc ip config for my server setup
+* [iptables rules template code](iptables-template) - example template code for iptables config
 
 
 ------
 
 ## Mass blocking "bad" countries
 
-* [Blocking countries](blocking-countries.md) - Country level blocking "overview" type info that is applicable to fail2ban AND apache 
+* [Blocking countries](blocking-countries) - Country level blocking "overview" type info that is applicable to fail2ban AND apache 
 **Notably information about "IP address to geo location" services lives here** e.g.
     * maxmind
     * iplocation
@@ -88,7 +88,7 @@ Aide can also be installed on Ubuntu through apt-get
 
 ## SSH
 
-* [SSH](ssh-keys.md)
+* [SSH](ssh-keys)
     * How to setup SSH keys
     * How to use the **local SSH client** to kill an unresponsive SSH session - `"enter", ~, .`  
 

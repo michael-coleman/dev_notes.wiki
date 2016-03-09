@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to vim](vim.md)
+[Back to home](Home) | [Back to vim](vim)
 
 # |04.4|  Visual mode
 

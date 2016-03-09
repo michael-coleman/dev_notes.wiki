@@ -1,11 +1,11 @@
-[Back to home](Home.md) | [Back to shell text manipulators](shell-text.md)
+[Back to home](Home) | [Back to shell text manipulators](shell-text)
 
 # source-highlight
 
 ------
 
 this program is capable of reading a code/text file applying syntax highlighting to it.  
-It seems to have alot of options, e.g. it is used to give `less` syntax highlighting, see [personal less wiki page](less.md) for more info on this
+It seems to have alot of options, e.g. it is used to give `less` syntax highlighting, see [personal less wiki page](less) for more info on this
 
 ------
 

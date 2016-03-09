@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to tmux](tmux.md)
+[Back to home](Home) | [Back to tmux](tmux)
 
 ## Colour management
 

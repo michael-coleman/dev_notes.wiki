@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to CSS](css.md)
+[Back to home](Home) | [Back to CSS](css)
 
 # SASS / SCSS
 

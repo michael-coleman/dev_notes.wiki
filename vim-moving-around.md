@@ -1,4 +1,4 @@
-[Back to home](Home) | [Back to vim](vim.md)
+[Back to home](Home) | [Back to vim](vim)
 
 ## Moving around
 

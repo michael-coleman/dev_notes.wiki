@@ -1,4 +1,4 @@
-[back to home](Home.md) | [Back to text manipulators](shell-text.md)
+[back to home](Home) | [Back to text manipulators](shell-text)
 
 #  grep, egrep
 

@@ -1,4 +1,4 @@
-[back to home](Home.md) | [back to git](git.md)
+[back to home](Home) | [back to git](git)
 
 ------
 

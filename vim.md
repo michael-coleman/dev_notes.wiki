@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # Vim
 
@@ -35,7 +35,7 @@ According to vim docs:
 
 ### |usr_04.txt| Making small changes
 
-* [|04.4|  Visual mode](vim-visual-mode.md)
+* [|04.4|  Visual mode](vim-visual-mode)
     * Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
 
 
@@ -59,7 +59,7 @@ According to vim docs:
 ### |insert.txt|    Insert and Replace mode
 
 
-* 7 [Insert mode completion |ins-completion|](vim-autocompletion.md) - 
+* 7 [Insert mode completion |ins-completion|](vim-autocompletion) - 
     * **Autocompletion**
     * **INSERT COMPLETION POPUP MENU** - popupmenu-completion
 
@@ -77,13 +77,13 @@ When you are in `INSERT` mode and you enter completion `^X` mode by pressing `ct
 
 ## Using Tabs (screen tabs - not indentation)
 
-* [Using tabs](vim-managing-tabs.md)
+* [Using tabs](vim-managing-tabs)
 
 ------
 
 ## Spliting Windows (and resizing splits)
 
-* [spliting windows](vim-split-windows.md)
+* [spliting windows](vim-split-windows)
 
 ------
 ## File detection for syntax highlighting
@@ -113,19 +113,19 @@ Good overall tut., covers things like
 ------
 ## moving around
 
-* [Moving around](vim-moving-around.md)
+* [Moving around](vim-moving-around)
  
 ------
 ## Cuting, Copying and pasting
 
-* [cut-copy-paste](cut-copy-paste-vim.md)
+* [cut-copy-paste](cut-copy-paste-vim)
     * registers
 
 ------
 
 ## Searching and substitution
 
-* [vim-regex-search-replace](vim-regex-search-replace.md)
+* [vim-regex-search-replace](vim-regex-search-replace)
 
 ### To capture the word under the cursor for use in search
 
@@ -173,7 +173,7 @@ Note: `<leader>` is `\`
  
 ### NERDTree
 
-* [NERDTree](vim-nerdtree.md)
+* [NERDTree](vim-nerdtree)
 
 ### .
 
@@ -196,13 +196,13 @@ au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 
 ### vim-surround
 
-* [vim-surround](vim-surround.md)
+* [vim-surround](vim-surround)
 
 # .
 
 ### Dbext and sql-completion
 
-* [dbext-sql-completion](dbext-sql-completion.md)
+* [dbext-sql-completion](dbext-sql-completion)
 
 ## .
 

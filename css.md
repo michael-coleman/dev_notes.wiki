@@ -1,11 +1,11 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # CSS
 
 ------
 ## Organising CSS
 
-* [Reference - SMACSS system](reference-style-organisation.md) - SMACSS - Categories and naming conventions
+* [Reference - SMACSS system](reference-style-organisation) - SMACSS - Categories and naming conventions
 
 ------
 

@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # Working with time in the shell
 

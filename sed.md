@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to shell text manipulators](shell-text.md)
+[Back to home](Home) | [Back to shell text manipulators](shell-text)
 
 # Sed
 

@@ -1,4 +1,4 @@
-[back to home](Home.md)
+[back to home](Home)
 
 # Apache
 
@@ -8,17 +8,17 @@
 ------
 ## Mod rewrite
 
-* [modrewrite](apache-modrewrite.md)
+* [modrewrite](apache-modrewrite)
 
 ------
 ## Virtual hosts
 
-* [configuring virtual hosts](virtual-hosts.md) - Apache virtual hosts config
+* [configuring virtual hosts](virtual-hosts) - Apache virtual hosts config
 
 ------
 ## htaccess config
 
-* [basic htaccess config examples](htaccess.md) -
+* [basic htaccess config examples](htaccess) -
 
 ```
 # prevent directory listing
@@ -32,7 +32,7 @@ ErrorDocument 404 /mikesCustom404.html
 
 ## Managing traffic to apache
 
-* [apache traffic blacklists](apache-blacklists.md) - i.e. because the firewall allows ANY and ALL http traffic on port 80 - then Apache should be configured (usually via htaccess) to provide further checks against the traffic trying to access your web server
+* [apache traffic blacklists](apache-blacklists) - i.e. because the firewall allows ANY and ALL http traffic on port 80 - then Apache should be configured (usually via htaccess) to provide further checks against the traffic trying to access your web server
 
 ------
 ### Accessing Apache environment variables
@@ -58,7 +58,7 @@ This page contains a collection of tools and techniques for debugging apache
 
 
 
-* [debugging apache](debugging-apache.md)  
+* [debugging apache](debugging-apache)  
 Includes
     * showing loaded modules (e.g. mod_rewrite)
     * list out virtualhosts

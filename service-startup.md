@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to Linux sysadmin](linux-system-admin.md)
+[Back to home](Home) | [Back to Linux sysadmin](linux-system-admin)
 
 
 

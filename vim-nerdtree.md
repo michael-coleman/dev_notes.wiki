@@ -1,4 +1,4 @@
-[Back to Home](Home.md) | [Back to vim](vim.md)
+[Back to Home](Home) | [Back to vim](vim)
 
 ## NERDTree
 

@@ -1,8 +1,8 @@
-[Back to home](Home.md) | [Back to security](security.md)
+[Back to home](Home) | [Back to security](security)
 
 ## Notes specific to iptables config I run on webserver
 This page goes a bit more into the hows and whys of the config settings used/shown here:
-<https://bitbucket.org/MichaelColeman/personal-dev-documentation/wiki/iptables-template.md>
+<https://bitbucket.org/MichaelColeman/personal-dev-documentation/wiki/iptables-template>
 
 Just like the general iptables intro, this page draws alot from here:  
 [article on how to configure iptables](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04)

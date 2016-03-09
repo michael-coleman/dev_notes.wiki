@@ -1,10 +1,10 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # Mysql
 
-* [configuring mysql](configuring-mysql.md) - including custom mysql client configs
+* [configuring mysql](configuring-mysql) - including custom mysql client configs
 
-* [Allowing remote users to connect](mysql-admin.md) - Allowing remote users to connect
+* [Allowing remote users to connect](mysql-admin) - Allowing remote users to connect
 
 ------
 ## MySQL - command line tool
@@ -35,20 +35,20 @@ see this <http://stackoverflow.com/questions/8332338/autocompletion-in-the-mysql
 ------
 ## Logging
 
-* [logging](mysql-logging.md) - info on how to get mysql to start logging properly
+* [logging](mysql-logging) - info on how to get mysql to start logging properly
 
 ------
 ## How to create a trigger
 
-* [creating-triggers](creating-triggers.md)
+* [creating-triggers](creating-triggers)
 
 ------
 
 ## How to back up databases
 
-* [Backing up mysql databases](mysql-backingup.md)
+* [Backing up mysql databases](mysql-backingup)
 
 ------
 ## mysqldiff
 
-* [mysqldiff](mysqldiff.md)
+* [mysqldiff](mysqldiff)

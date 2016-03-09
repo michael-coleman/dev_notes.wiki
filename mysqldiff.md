@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to mysql](mysql.md)
+[Back to home](Home) | [Back to mysql](mysql)
 
 
 # mysqldiff

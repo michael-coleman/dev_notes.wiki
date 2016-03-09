@@ -1,9 +1,9 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # Networking
 
 
-* [Vodafone / Huawei hg659](vodafone-hg659.md) - router + vodafone details
+* [Vodafone / Huawei hg659](vodafone-hg659) - router + vodafone details
 * [Comparison - routers available in NZ](https://docs.google.com/spreadsheets/d/1G-GvFs_EQDjUhCJ9evMTYSauLLdHGuP_Tk08G3US5H4/edit#gid=0)
 
 ------

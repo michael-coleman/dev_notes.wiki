@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to nginx](nginx.md)
+[Back to home](Home) | [Back to nginx](nginx)
 
 
 # "Taking to PHP" - ( http_fastcgi_module, php5-fpm and the fastcgi protocol)

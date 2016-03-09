@@ -1,4 +1,4 @@
-[back to home](Home.md) | [back to apache](apache.md)
+[back to home](Home) | [back to apache](apache)
 
 # Debugging apache
 

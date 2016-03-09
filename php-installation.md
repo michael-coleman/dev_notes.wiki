@@ -1,4 +1,4 @@
-[Bsck to home](Home.md) | [php-home](php.md)
+[Bsck to home](Home) | [php-home](php)
 
 
 # Installing, configuring managing extensions , troubleshooting PHP installs
@@ -15,7 +15,7 @@ Installing PHP in a LAMP environment is well documented - DO give good tutorials
 e.g. I have found nothing beats a file with `phpinfo()` in it - but sometimes its a hassle and a bad idea to make an easily browsable file with sensitive info in it.  
 For how extension structured / configured see:
 
-* [PHP extensions](php-extensions.md)
+* [PHP extensions](php-extensions)
 
 
 ------

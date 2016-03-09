@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to security](security.md)
+[Back to home](Home) | [Back to security](security)
 
 
 #  port forwarding with iptables

@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # Paypal
 
@@ -8,11 +8,11 @@
 
 ## Defintions
 
-* [Defintions of paypal features](paypal-definitions.md)
+* [Defintions of paypal features](paypal-definitions)
 
 ## Subscriptions
 
-* [subscriptions overview](paypal-subscriptions-overview.md) - General info on subscriptions
+* [subscriptions overview](paypal-subscriptions-overview) - General info on subscriptions
 
 
 

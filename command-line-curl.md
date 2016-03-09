@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to shell-tools](shell-tools.md)
+[Back to home](Home) | [Back to shell-tools](shell-tools)
 
 # cURL (command line version)
 

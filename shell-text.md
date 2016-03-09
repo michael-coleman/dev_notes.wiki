@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # Shell text manipulation
 
@@ -23,23 +23,23 @@ sudo tail -f iptables.log | awk '/DROPPED/ {print $1,$2, $3, $7, $8, $11, $18, "
 
 #  grep, egrep
 
-* [grep, egrep](grep.md)
+* [grep, egrep](grep)
 
 ------
 
 # less, zless
 
-* [less, zless](less.md)
+* [less, zless](less)
 
 
 ------
 
 # sed
 
-* [sed](sed.md)
+* [sed](sed)
 
 ------
 
 # source-highlight
 
-* [source-highlight](source-highlight.md)
+* [source-highlight](source-highlight)

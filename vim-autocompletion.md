@@ -1,4 +1,4 @@
-[back to home](Home.md) | [Back to vim](vim.md)
+[back to home](Home) | [Back to vim](vim)
 
 # Insert mode completion (autocompletion)
 

@@ -1,4 +1,4 @@
-[back to home](Home.md)
+[back to home](Home)
 
 # Javascript
 
@@ -21,7 +21,7 @@ Location - getting users location using location services
 
 ## DOM manipulation
 
-* [DOM](dom.md)
+* [DOM](dom)
 
 ---------
 

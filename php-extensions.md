@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [php-home](php.md)
+[Back to home](Home) | [php-home](php)
 
 # PHP extensions in ubuntu
 

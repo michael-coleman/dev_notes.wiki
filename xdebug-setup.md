@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [php-home](php.md)
+[Back to home](Home) | [php-home](php)
 
 # Setting up xdebug on ubuntu
 
@@ -187,7 +187,7 @@ xdebug.idekey=PHPSTORM
 
 ## Phpstorm config
 
-see [using xdebug with phpstorm](phpstorm-debugging.md) page for this
+see [using xdebug with phpstorm](phpstorm-debugging) page for this
 
 ------
 ## Resources

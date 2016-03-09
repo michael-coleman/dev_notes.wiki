@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # Tmux
 
@@ -12,7 +12,7 @@
 
 ## Colour management
 
-* [colour management](tmux-colour-management.md)  
+* [colour management](tmux-colour-management)  
     * colour reference list
     * changing the color of tmux's statusbar
 

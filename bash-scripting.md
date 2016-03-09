@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Navigate direct to shell-tools](shell-tools.md)
+[Back to home](Home) | [Navigate direct to shell-tools](shell-tools)
 
 # Bash 
 
@@ -60,7 +60,7 @@ Note:
 
 ## COMPOUND COMMANDS 
 
-* [COMPOUND COMMANDS](bash-compound-commands.md)  
+* [COMPOUND COMMANDS](bash-compound-commands)  
 Includes
     * Looping constructs
         * `for`
@@ -78,7 +78,7 @@ Includes
 
 ## REDIRECTION
 
-* [bash-redirection](bash-redirection.md)  
+* [bash-redirection](bash-redirection)  
 Includes
     * Redirecting `STDOUT` and `STDERR`
     * Redirecting to `/dev/null`
@@ -88,7 +88,7 @@ Includes
 
 ## SHELL BUILTIN COMMANDS
 
-* [ bash-shell-builtin-commands]( bash-shell-builtin-commands.md)
+* [ bash-shell-builtin-commands]( bash-shell-builtin-commands)
 
 includes
 

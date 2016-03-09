@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to PHP](php.md)
+[Back to home](Home) | [Back to PHP](php)
 
 # Dealing with Dates and Time in PHP - including timezone and locale info
 

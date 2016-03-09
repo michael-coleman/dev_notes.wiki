@@ -1,4 +1,4 @@
-[back to home](Home.md) | [Back to text manipulators](shell-text.md)
+[back to home](Home) | [Back to text manipulators](shell-text)
 
 # less and zless
 
@@ -65,4 +65,4 @@ find personal-shell-scripts/ -type f | egrep -v '(.git|.idea)' | xargs less
 
 ### Show current position as a percentage 
 
-see [using docs for shell programs](shell-docs.md)
+see [using docs for shell programs](shell-docs)

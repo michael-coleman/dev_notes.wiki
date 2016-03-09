@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Navigate direct to bash-scripting](bash-scripting.md)
+[Back to home](Home) | [Navigate direct to bash-scripting](bash-scripting)
  
 # Shell tools
 
@@ -16,26 +16,26 @@ alias -p
 ------
 ## curl (command line curl)
 
-* [command line curl](command-line-curl.md)
+* [command line curl](command-line-curl)
 
 ------
 
 ## diff
 
-* [diff](diff.md)
+* [diff](diff)
 
 ------
 
 ## File manipulation - **rm**, **mv**, **cp**
 
-* [shell-file-management](shell-file-management.md)
+* [shell-file-management](shell-file-management)
 
 
 ------
 
 ## Find
 
-* [find](find.md)
+* [find](find)
 
 ------
 
@@ -79,7 +79,7 @@ function gls() {
 
 ## nmap
 
-* [nmap](nmap.md)
+* [nmap](nmap)
 
 ------
 
@@ -95,7 +95,7 @@ show a terminal shell's process tree including children?
 -----------------
 ## rsync
 
-* [rsync](rsync.md) 
+* [rsync](rsync) 
 
 ----------
 

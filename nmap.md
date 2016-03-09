@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [back to shell tools](shell-tools.md)
+[Back to home](Home) | [back to shell tools](shell-tools)
 
 # nmap
 

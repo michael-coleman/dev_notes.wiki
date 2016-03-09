@@ -1,4 +1,4 @@
-[back to home](Home.md) | [Back to security](security.md)
+[back to home](Home) | [Back to security](security)
 
 # **Fail2ban**
 

@@ -1,4 +1,4 @@
-[back to home](Home.md) | [back to security](security.md)
+[back to home](Home) | [back to security](security)
 
 # Apache traffic blacklists
 

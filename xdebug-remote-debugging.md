@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to PHP](php.md)
+[Back to home](Home) | [Back to PHP](php)
 
 # xdebug-remote-debugging (Of physically remote machines)
 

@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # nginx
 
@@ -136,7 +136,7 @@ Official  variables docs - <http://nginx.org/en/docs/varindex.html>
 ------
 ## Talking to PHP -  http_fastcgi_module, php5-fpm and fastcgi protocol
 
-* [php5-fpm and http_fastcgi_module](nginx-fastcgi-php.md)
+* [php5-fpm and http_fastcgi_module](nginx-fastcgi-php)
 
 
 ------
@@ -159,6 +159,6 @@ sudo nginx -t
 ------
 ## nginx template configs
 
-* [nginx templates](nginx-templates.md)
+* [nginx templates](nginx-templates)
 
 

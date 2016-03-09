@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to design](design.md)
+[Back to home](Home) | [Back to design](design)
 
 # Reference Style Rules organisation - SMACSS
 

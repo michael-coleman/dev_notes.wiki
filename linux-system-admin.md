@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 
 Linux - general - system admin
@@ -7,11 +7,11 @@ Linux - general - system admin
 
 ---------
 
-* [Package management](ubuntu-packages.md) - managing packages (including how to show if a package is installed)
+* [Package management](ubuntu-packages) - managing packages (including how to show if a package is installed)
 
 -----------
 
-* [Managing startup of services on reboot](service-startup.md)
+* [Managing startup of services on reboot](service-startup)
 
 
 ----------

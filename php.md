@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 #  Everything PHP
 
@@ -28,15 +28,15 @@ I would describe the "online book" to be categorised into
 
 # Installing,  configuring managing extensions , troubleshooting PHP installs
 
-* [PHP Installing,  configuring managing extensions , troubleshooting PHP installs](php-installation.md)
+* [PHP Installing,  configuring managing extensions , troubleshooting PHP installs](php-installation)
     * **GENERALLY USEFUL** commands to tell how php is configured e.g. `$ php --ini`  
 .  
-* [PHP extensions](php-extensions.md) - Covers issues like
+* [PHP extensions](php-extensions) - Covers issues like
     * how PHP extensions are configured in Ubuntu
 
 ## PECL
 
-* [PECL](pecl.md) - PHP Extension Community Library
+* [PECL](pecl) - PHP Extension Community Library
 
 
 --------------
@@ -64,16 +64,16 @@ Note: you could possibly also `shell_exec('geoiplookup 123.123.12.1')` for simpl
 ## Display PHP Errors
 (for use in development environment only)
 
-* [Display Errors in PHP to screen](php-errors.md) - Display PHP Errors to screen
+* [Display Errors in PHP to screen](php-errors) - Display PHP Errors to screen
 
 ------
 
 ## Debugging PHP scripts and applications - (Xdebug)
 
-* [xdebug introduction and installation](xdebug-setup.md) - install xdebug package on Ubuntu, load xdebug module into PHP with the correct configuration settings.
-* [Setting up Debugging with Phpstorm](phpstorm-debugging.md) - How to's, SETTING UP standard and remote Debugging with phpstorm
-* [Usage - launching xdebug with phpstorm](phpstorm-remote-debugging.md) - Includes **ZERO configuration debugging** 
-* [xdebug-remote-debugging - Of physically remote machines](xdebug-remote-debugging.md)
+* [xdebug introduction and installation](xdebug-setup) - install xdebug package on Ubuntu, load xdebug module into PHP with the correct configuration settings.
+* [Setting up Debugging with Phpstorm](phpstorm-debugging) - How to's, SETTING UP standard and remote Debugging with phpstorm
+* [Usage - launching xdebug with phpstorm](phpstorm-remote-debugging) - Includes **ZERO configuration debugging** 
+* [xdebug-remote-debugging - Of physically remote machines](xdebug-remote-debugging)
 
 ------
 ## PEAR
@@ -100,15 +100,15 @@ configuring `php5-fpm` to listen on `127.0.0.1` (by default ubuntu not setup for
 ------
 ## CURL
 
-* [curl](php-curl.md) 
+* [curl](php-curl) 
 
 ------
 ## Dealing with Dates and Time in PHP - including timezone and locale info
 
-* [php-dates-time](php-dates-time.md) - Currently also includes **locale** and **timezone** info
+* [php-dates-time](php-dates-time) - Currently also includes **locale** and **timezone** info
 
 ------
 ## Running PHP from the command line
 
-* [php from command line](php-cli.md)
+* [php from command line](php-cli)
 

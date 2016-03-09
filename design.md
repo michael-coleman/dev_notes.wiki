@@ -1,4 +1,4 @@
-[Back to home](Home.md)
+[Back to home](Home)
 
 # Design and styling
 
@@ -6,7 +6,7 @@
 
 ## Colour
 
-* [color](color.md) - choosing and applying color palettes  
+* [color](color) - choosing and applying color palettes  
 
 ------
 # Free photograph resources 
@@ -43,7 +43,7 @@
 
 ## Design Resources
 
-* [depth-of-applicability](depth-of-applicability.md) - managing CSS applicability  
+* [depth-of-applicability](depth-of-applicability) - managing CSS applicability  
 .  
 * [VIDEO Changing states with javascript](http://tv.adobe.com/watch/adc-presents-smacss/smacss-changing-state-with-javascript/)
 

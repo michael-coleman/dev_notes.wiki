@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to bash](bash-scripting.md)
+[Back to home](Home) | [Back to bash](bash-scripting)
 
 # REDIRECTION
 
