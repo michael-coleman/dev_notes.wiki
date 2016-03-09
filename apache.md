@@ -5,17 +5,17 @@
 * [Official Apache.org getting started reference](http://httpd.apache.org/docs/2.4/getting-started.html) - If you're completely new to the Apache HTTP Server, or even to running a website at all, you might not know where to start, or what questions to ask. This document walks you through the basics.
 * [Official Apache - directive quick reference](http://httpd.apache.org/docs/2.4/mod/quickreference.html)
 * [Good video tutorial series](https://www.youtube.com/watch?v=VZmartTvwxI&list=PLAfhZD5UnLHIzLL5_c9RBNSGyMCaqjxRG)
-***********
+------
 ## Mod rewrite
 
 * [modrewrite](apache-modrewrite.md)
 
-*********
+------
 ## Virtual hosts
 
 * [configuring virtual hosts](virtual-hosts.md) - Apache virtual hosts config
 
-*********
+------
 ## htaccess config
 
 * [basic htaccess config examples](htaccess.md) -
@@ -28,13 +28,13 @@ IndexIgnore *
 ErrorDocument 404 /mikesCustom404.html
 ```
 
-*********
+------
 
 ## Managing traffic to apache
 
 * [apache traffic blacklists](apache-blacklists.md) - i.e. because the firewall allows ANY and ALL http traffic on port 80 - then Apache should be configured (usually via htaccess) to provide further checks against the traffic trying to access your web server
 
-*******
+------
 ### Accessing Apache environment variables
 
 * official List of available apache variables and an explanation/list of "special" variables that are only available to the **rewrite_module** - <http://httpd.apache.org/docs/current/mod/mod_rewrite.html#rewritecond>
@@ -43,13 +43,13 @@ ErrorDocument 404 /mikesCustom404.html
 otherwise you can try obtain from a `phpinfo()` dump.  
 Its all a bit fuzzy about what variables are available and where you would find them?
 
-*********
+------
 ## Apache directives
 
 #### AllowOverride
 You need to modify the line containing AllowOverride None to read AllowOverride All. This tells Apache that it's okay to allow .htaccess files to over-ride previous directives. You must reload Apache before this change will have an effect:
 
-*********
+------
 
 ## Debugging 
 
@@ -67,7 +67,7 @@ Includes
 
 ### .
 
-************
+------
 # Scenario specific how to's
 
 ### Apache "catch all" virtual host config

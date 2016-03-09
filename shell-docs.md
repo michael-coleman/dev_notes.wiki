@@ -2,7 +2,7 @@
 
 # Using Docs for shell programs: man, less, info
 
-******
+------
 
 ## Use less instead of info pager for viewing info documentation
 
@@ -13,7 +13,7 @@ info sed | less
 
 * source - <http://unix.stackexchange.com/a/1362/106525>
 
-******
+------
 
 ## Get less/man pager to show line number/position as a percentage
 

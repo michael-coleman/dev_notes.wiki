@@ -2,7 +2,7 @@
 
 # PHP extensions in ubuntu
 
-**********
+------
 
 NOTE: these notes are pretty incomplete - work in progress
 
@@ -48,7 +48,7 @@ php5
     └── xsl.ini
 ```
 
-**************
+------
 
 ## PHP extension  - using xdebug as an example
 
@@ -62,7 +62,7 @@ zend_extension=xdebug.so
 ```
 
 
-*************
+------
 ##  install  xdebug
 
 First **check to see if xdebug is installed**
@@ -74,7 +74,7 @@ if not installed run:
 sudo apt-get install php5-xdebug
 ```
 
-************
+------
 ## Configuring xdebug
 
 ## Check `php-xdebug` module is being loaded 
@@ -106,7 +106,7 @@ and you should see:
 
 
 
-*******
+------
 
 ## try those config options above
 Some are likely to already be set - so can check with 

@@ -36,7 +36,7 @@ Notably it covers the following sections:
 **NOTE: if you read through and understand the aforementioned resources, you should have a pretty good grounding in fail2ban**
 
 
-***************
+------
 ## installation & config
 
 * Official fail2ban config intro - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage>
@@ -68,7 +68,7 @@ Notably it covers the following sections:
 |——— jail.local
 ```
 
-**************
+------
 ## Commands
 
 Official **Good** commands docs - <http://www.fail2ban.org/wiki/index.php/Commands>
@@ -98,7 +98,7 @@ $ fail2ban-client reload
 ```
 for more details see - <http://www.fail2ban.org/wiki/index.php/MANUAL_0_8#Usage>
 
-********************
+------
 
 ## Resources
 

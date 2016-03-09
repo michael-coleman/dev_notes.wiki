@@ -35,9 +35,9 @@ Our basic strategy will be to lock down everything that we do not have a good re
 It seems UWFs default behaviour is that doesnt start after a reboot.
 Which means - to be safe maybe run `ufw status verbose` check after reboots and updates 
 
-*******************************************
+------
 IMPORTANT -
-******************************************
+------
 My experience has been that iptables is **THE** actual firewall e.g. When `ufw status` returns "inactive"
  it is iptables rules e.g. `iptables -L or -S` that determine what services can get through or not.
 as verified by connecting with mysql monitor and running `nmap -A against server`
@@ -47,9 +47,9 @@ as verified by connecting with mysql monitor and running `nmap -A against server
 ### Ubuntu docs
 https://help.ubuntu.com/community/UFW
 
-**************************************************************************
+------
 #     USAGE
-**************************************************************************
+------
 
 
 ### Basic commands - generally all commands need to be run as sudo
@@ -77,9 +77,9 @@ sudo ufw app list
 
 
 
-********************************************
+------
  ## Relevant config files - UFW
-********************************************
+------
 * /etc/default/ufw: The main configuration for default policies, IPv6 support and kernel modules.
 * /etc/ufw/before[6].rules: rules in these files are calculate before any rules added via the ufw command.
 * /etc/ufw/after[6].rules: rules in these files are calculate after any rules added via the ufw command.

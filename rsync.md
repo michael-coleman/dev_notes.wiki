@@ -2,11 +2,11 @@
 
 # rsync
 
-*********
+------
 
 * rsync official website - <http://rsync.samba.org/>
 
-******
+------
 
 ## Usage
 
@@ -59,7 +59,7 @@ rsync -a --info=progress2 --no-inc-recursive QuoteNOW -e 'ssh -p <port#>' remote
 ONLY gives a % completion status on **individual** files  
 i.e. Without using any kind of  `--progress` option you will see a list of all the files as they are being transferred (if you use `-v` option) - but not a general overview progress % indicator 
 
-**********
+------
 ## Specific use case examples
 
 ### you have directory: `<project-original_name>` with subdirectories and you want to simply rename the parent level folder as you copy it.
@@ -146,7 +146,7 @@ Sources
 * <http://www.thegeekstuff.com/2011/01/rsync-exclude-files-and-folders/>
 
 
-*************
+------
 
 ## Resources
 

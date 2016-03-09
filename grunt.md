@@ -4,7 +4,7 @@
 
 As much as I would prefer to use the official documentation of Grunt and its plugins, and theoretically the Grunt official documentation should the the first port of call when using and configuring Grunt, but it sucks, so I have had to create my own here.
 
-******
+------
 
 ## Relationship between grunt tasks
 
@@ -14,7 +14,7 @@ according to this blog post - <https://medium.com/@preslavrachev/gulp-vs-grunt-w
 > after another, in a strictly independent, and sequential fashion:
 
 
-********
+------
 ## The gruntfile
 
 name: `Gruntfile.js`
@@ -147,7 +147,7 @@ module.exports = function(grunt) {
 ```
 
 
-***********
+------
 
 ## grunt-contrib-less
 

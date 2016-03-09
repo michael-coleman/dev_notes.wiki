@@ -2,7 +2,7 @@
 
 # Using and configuring iptables rules
 
-*****************
+------
 ## Obtaining help for a specific command
 showing example for --match iprange
 
@@ -10,16 +10,16 @@ showing example for --match iprange
 iptables --match iprange --help
 ```
 
-**************
+------
 ## Usage tutorials
 
 Here is a good [article on how to configure iptables](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04)
 
-****************
+------
 
 ~~Note: If you have changed iptables rules via the commands below and iptables doesn't update, then running the following may help: $ sudo service iptables restart~~ this may apply on other linux distros - but dont think so on ubuntu
 
-***************
+------
 ## Usage command examples
 
 
@@ -54,7 +54,7 @@ If you do have rules in place and wish to scrap them and start over, you can flu
 sudo iptables -F
 ~~~~
 
-******************************************************************
+------
 
 ## Adding / modifying rules - basic structure and syntax
 
@@ -103,7 +103,7 @@ sudo iptables -A INPUT -p tcp --dport 80 -j ACCEPT
  matches for TCP packets destined for port x.
 
 
-************
+------
 
 ### Specific use case - Allow all incoming connections
 Run the following. It'll **insert** the rule at the top of your iptables and will allow all traffic unless subsequently handled by another rule.
@@ -112,14 +112,14 @@ iptables -I INPUT -j ACCEPT
 ~~~~
 There is  **more allow all rules** at [this superuser.com post](http://superuser.com/questions/634469/need-iptables-rule-to-accept-all-incoming-traffic)
 
-**********
+------
 
 ##  Viewing the changes after we modified firewall rules:
 ~~~~
 sudo iptables -L
 ~~~~
 
-***********
+------
 ## changing the default policy for a CHAIN
 
 

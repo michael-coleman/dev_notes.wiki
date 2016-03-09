@@ -19,7 +19,7 @@ CREATE TRIGGER `jobs_created_at` BEFORE INSERT ON `jobs`
 DELIMITER ;
 ```
 
-********** 
+------ 
 
 ## Trigger discussions with Claudia
 

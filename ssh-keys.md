@@ -124,7 +124,7 @@ If you are happy that this change in host key is legitimate then you can go ahea
 
 For more details see  this ** ssh guide** - <http://computing.help.inf.ed.ac.uk/using-ssh-linux>
 
-******
+------
 
 ## How to kill and unreponsive SSH session
 

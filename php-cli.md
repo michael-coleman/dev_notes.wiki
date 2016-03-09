@@ -2,7 +2,7 @@
 
 # Using PHP from the command line
 
-***********
+------
 Note:
 specifying `php -f <filename>` from command line 
 

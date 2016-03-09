@@ -2,13 +2,13 @@
 
 # Tmux
 
-******
+------
 
 * Introduction - <https://www.youtube.com/watch?v=BHhA_ZKjyxo>
 * Introduction - <https://www.youtube.com/watch?v=ZNM1KfqpyGo>
 * Screen vs tmux - <https://www.youtube.com/watch?v=QxTse5Elq8s>
 
-******
+------
 
 ## Colour management
 
@@ -16,7 +16,7 @@
     * colour reference list
     * changing the color of tmux's statusbar
 
-******
+------
 ## How to read the tmux man keybindings
 
 e.g. this command:  
@@ -24,7 +24,7 @@ e.g. this command:
 prefix key (`ctrl + b`), `ctrl + o`
 
 
-******
+------
 ## Pane management
 
 This section is under WINDOWS AND PANES in man pages
@@ -38,13 +38,13 @@ This section is under WINDOWS AND PANES in man pages
 source - <http://blog.infertux.com/2012/12/20/properly-close-a-frozen-ssh-session/>  
 .  
 
-******
+------
 
 ## Example ~/.tmux.conf files
 
 * <https://bitbucket.org/jasonwryan/centurion/src/2c63835765d143fe36cfa0c077882dfecc3267d7/.tmux/conf?at=default>
 
-******
+------
 
 ## Tmux Remote Server Sessions
 

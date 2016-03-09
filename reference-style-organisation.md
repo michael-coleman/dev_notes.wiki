@@ -25,7 +25,7 @@ So for example , if you wanted to define a header, according the SMACSS system y
 ```
 But if bootstrap doesn't have a pre-existing semantic class or HTML5 name e.g. is there an element `<header>` tag for headers?? then you would need to use a generic bootstrap layout class like `.container-fluid`, not a big deal but something to watch out for
 
-********
+------
 
 ## Base styles
 per the SMACSS base style rules , They are almost exclusively single HTML element selectors, and as such (unless/until they get overridden of course)
@@ -36,7 +36,7 @@ Because even if those elements have their own rules because the rules of the `h3
 * Within Bootstrap this basically is the `normalise.less` file
 * (obviously) - no custom naming convention - names (HTML elements) already defined 
 
-*********
+------
 
 ## Layout
 
@@ -53,7 +53,7 @@ or
 .grid { ... }
 .grid-column { ... }
 ```
-***********
+------
 
 ## Modules 
 
@@ -79,7 +79,7 @@ Where format is **`.<module>-<submodule>`**
 
 ```
 
-********
+------
 
 ## States
 
@@ -95,7 +95,7 @@ Where format is **`.<module>-<submodule>`**
 ```
 NOTE: if state is applicable to module - then module gets included in class name e.g  **`.is-btn-active`**
 
-***********
+------
 
 ## Themes
 

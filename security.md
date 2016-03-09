@@ -2,7 +2,7 @@
 
 # Security
 
-******
+------
 ## Introduction 
 
 * Great security overview - <https://www.digitalocean.com/community/tutorials/an-introduction-to-securing-your-linux-vps>  
@@ -10,7 +10,7 @@ Great good overview, including:
     * IDS's (Intrusion detection systems)
     * Links out to more resources on each topic
 
-***************
+------
 ## Fail2ban
 
 * [Fail2ban](fail2ban.md) - primers, general notes and resources on fail2ban
@@ -21,7 +21,7 @@ Notably, it contains the linuxaria.com article covering:
     * enable [apache-noscript]
     * enable [phpmyadmin] 
 
-******
+------
 
 ## Hacked Server/website - how to deal
 
@@ -30,7 +30,7 @@ Notably, it contains the linuxaria.com article covering:
 * examples of actual hacked systems and what happened as well as tips on how to deal with - <https://rimuhosting.com/knowledgebase/rimuhosting/argh-my-server-was-exploited>
 * Some good find commands for finding files touched by hackers - <http://www.webhostingtalk.com/showthread.php?t=874762>
 
-******
+------
 ## IDS's - Intrusion Detection Systems
 
 Need to research and implement
@@ -46,7 +46,7 @@ Options below are recommended from [Digital Ocean Server Security Introduction](
 * <http://www.snekul.com/wordpress/blog/2012/09/27/using-aide-on-ubuntu-12-04-lts-precise-pangolin-and-debian-7-wheezy/>  
 Aide can also be installed on Ubuntu through apt-get
 
-********
+------
 
 ## Iptables (netfilter)
 
@@ -74,7 +74,7 @@ Aide can also be installed on Ubuntu through apt-get
 * [iptables rules template code](iptables-template.md) - example template code for iptables config
 
 
-*****************
+------
 
 ## Mass blocking "bad" countries
 
@@ -84,7 +84,7 @@ Aide can also be installed on Ubuntu through apt-get
     * iplocation
     * etc
 
-******
+------
 
 ## SSH
 
@@ -92,7 +92,7 @@ Aide can also be installed on Ubuntu through apt-get
     * How to setup SSH keys
     * How to use the **local SSH client** to kill an unresponsive SSH session - `"enter", ~, .`  
 
-****************
+------
 
 ## SSL (secure sockets layer) - enable HTTPS
 
@@ -103,7 +103,7 @@ Aide can also be installed on Ubuntu through apt-get
 
 * Apache needs ssl module i.e. run `a2enmod ssl` + **restart apache**
 
-******************
+------
 # Vulnerability Testing
 
 * Free online vulnerability scanner - <https://www.scanmyserver.com>

@@ -2,14 +2,14 @@
 
 # paypal-subscriptions-overview
 
-*************
+------
 
 ##  How to Check Your Active Paypal Subscriptions and Recurring Payments
 
 <https://www.youtube.com/watch?v=sTn5ssEAEgg>
 
 
-*****************
+------
 
 ##  Cancelling subscriptions
  the clients can cancel their subscription at any time.

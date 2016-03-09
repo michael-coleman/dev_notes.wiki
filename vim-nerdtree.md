@@ -2,7 +2,7 @@
 
 ## NERDTree
 
-******
+------
 
 #### Installing
 

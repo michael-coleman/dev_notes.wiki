@@ -3,7 +3,7 @@
 # Mass blocking of entire countries - generally overview 
 See Iptables or apache for country wide blocks specific to those services
 
-************
+------
 
 ## Online services that provide ip address lists for blocking
 
@@ -24,7 +24,7 @@ It seems to only provide the IP addresses themselves - rather than pre formatted
 * here is a tutorial on using a shell script which dynamically refreshes its ip address list using ipdeny as a source -  <http://www.cyberciti.biz/faq/block-entier-country-using-iptables/>
 
 
-************
+------
 
 ## Resources
 

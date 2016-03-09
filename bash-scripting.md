@@ -2,7 +2,7 @@
 
 # Bash 
 
-**********
+------
 ## Documentations / Learning resources
 
 * Bash man pages (official / Organised by chpater/category) - <http://www.gnu.org/software/bash/manual/>  
@@ -13,11 +13,11 @@
 .
 * Recommended by hi-rep SO user - <http://mywiki.wooledge.org/
 
-**********
+------
 ## reading in (sourcing?) the environment at shell launch
 
 * good diagram here - <https://shreevatsa.wordpress.com/2008/03/30/zshbash-startup-files-loading-order-bashrc-zshrc-etc/>
-***********
+------
 
 ## command line shortcut keys
 
@@ -56,7 +56,7 @@ Note:
     * Move forward a word is: `super + alt + f`
     * Move backwards a word is `alt + b`
 
-************
+------
 
 ## COMPOUND COMMANDS 
 
@@ -74,7 +74,7 @@ Includes
 .
     * Grouping Commands
 
-***********
+------
 
 ## REDIRECTION
 
@@ -84,7 +84,7 @@ Includes
     * Redirecting to `/dev/null`
     * `HERE documents`
 
-******
+------
 
 ## SHELL BUILTIN COMMANDS
 
@@ -104,7 +104,7 @@ show more detail in bash errors
 bash -xu ./<script-name>
 ```
 
-******
+------
 
 
 

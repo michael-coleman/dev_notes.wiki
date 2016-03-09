@@ -2,7 +2,7 @@
 
 # less and zless
 
-******
+------
 
 ### Enable syntax highlighting in less 
 <http://blog.tersmitten.nl/how-to-enable-syntax-highlighting-in-less.html>  

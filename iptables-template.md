@@ -33,7 +33,7 @@ Not sure how secure this is so security needs to be considered, i.e.
 (see saving iptables rules for reboot file)
 
 
-****
+------
 
 ##  BE SURE TO GET THE TEXT RIGHT - Iptables is pretty finicky
 e.g. make sure to include *filter at start and COMMIT at end

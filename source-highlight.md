@@ -2,18 +2,18 @@
 
 # source-highlight
 
-******
+------
 
 this program is capable of reading a code/text file applying syntax highlighting to it.  
 It seems to have alot of options, e.g. it is used to give `less` syntax highlighting, see [personal less wiki page](less.md) for more info on this
 
-******
+------
 
 ### Install instructions
 
 <http://blog.tersmitten.nl/how-to-enable-syntax-highlighting-in-less.html>
 
-******
+------
 
 ## Use `source-highlight` to printout syntax highlighted code to the terminal
 this is basically like `cat <file>` but syntax highlighted
@@ -28,7 +28,7 @@ where
 
 * Source - <http://unix.stackexchange.com/questions/122284/how-can-i-get-less-or-cat-to-use-color-in-the-output-from-cat-of-my-bashrc-si>
 
-******
+------
 
 ## Use source-highlight to produce syntax-highlighted HTML
 

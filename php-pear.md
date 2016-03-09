@@ -2,7 +2,7 @@
 
 # Pear - my notes
 
-*********
+------
 ## Installation
 
 ### Include path

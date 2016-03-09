@@ -10,7 +10,7 @@ Installing PHP in a LAMP environment is well documented - DO give good tutorials
 *  how installs apply to Ubuntuu and  gotchas - LIKE the 
     * PHPMYADMIN step - and how PHPMYADMIN adds a extra configuration in `/etc/apache/conf.d`  which contains an `Alias`  to `/usr/share/docs` directive 
 
-***********
+------
 ## Commands for checking how a PHP install is configured 
 e.g. I have found nothing beats a file with `phpinfo()` in it - but sometimes its a hassle and a bad idea to make an easily browsable file with sensitive info in it.  
 For how extension structured / configured see:
@@ -18,7 +18,7 @@ For how extension structured / configured see:
 * [PHP extensions](php-extensions.md)
 
 
-**************
+------
 
  ## check to see if php module is installed on operating system
 ```
@@ -29,7 +29,7 @@ if not installed run:
 sudo apt-get install php5-<module>
 ```
 
-************
+------
 
 ## Check module is being loaded into the phpwrapper - i.e.
 
@@ -53,7 +53,7 @@ execute a page with phpinfo();
 **Note:**  This appears to only show the configuration for the `php-cli` agent
 This output will only show the **symlinks** of the files that are being parsed.
 
-*******
+------
 
 ## phpinfo in terminal
 ```

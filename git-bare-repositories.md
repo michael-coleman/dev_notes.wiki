@@ -2,7 +2,7 @@
 
 # Bare repos
 
-******
+------
 
 in a bare repo there is no `.git` directory created. Instead, the files normally in the `.git` directory are placed in the top-level directory where the working directory would normally be.
 

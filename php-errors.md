@@ -9,7 +9,7 @@ The directives which control displaying errors in php, are in 3 locations:
 * In the script itself
 (Obviously the `php.ini` has priority)
 
-************
+------
 
 ## Quick overview
 To to display errors:
@@ -18,7 +18,7 @@ To to display errors:
 * If `php.ini` is modified - apache2 server must be restarted to re-parse config
 * PHP may allow error reporting to be overridden either in the actual php script itself or in a `.htaccess` config - but I suspect the ovverride needs to be parsed **before the error is thrown** - I havent had success with the script method
 
-***********
+------
 
 ## **php.ini** file location in Ubuntu:
 ~~~~
@@ -26,7 +26,7 @@ To to display errors:
 ~~~~
 If you open and read php.ini - its pretty well commented
 
-**********
+------
 
 ## Modifying **php.ini**
 
@@ -79,7 +79,7 @@ However, in **development**, it should be set to `On`, so that errors get displa
 
 `error_reporting` (as of PHP 5.3) is set by default to `E_ALL & ~E_NOTICE & ~E_STRICT & ~E_DEPRECATED` (meaning, everything is shown except for notices, strict standards and deprecation notices). When in doubt, set it to `E_ALL` to display **all** the errors. **Check**!
 
-*********
+------
 
 ## To display errors to screen (after php.ini or htaccess is configured to allow error reporting)
 
@@ -90,7 +90,7 @@ ini_set('display_startup_errors',1);
 ini_set('display_errors',1);
 error_reporting(-1);
 ```
-************
+------
 ## Displaying Errors - Option 2, Replace `php.ini-production` with `php.ini-development`
 For development environments its better to turn on error reporting permanantly - to show errors with meaningful messages.
 location of development version in ubuntu
@@ -100,7 +100,7 @@ location of development version in ubuntu
 **Make a backup copy of original `php.ini`**
 Replace original "production `php.ini` with development version
 
-*******
+------
 ## Resources
 
 * [good explanation Stackoverflow](http://stackoverflow.com/questions/845021/how-to-get-useful-error-messages-in-php)

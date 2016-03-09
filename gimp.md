@@ -2,7 +2,7 @@
 
 # GIMP
 
-******
+------
 
 ## GIMP Troubleshooting guide
 
@@ -11,7 +11,7 @@
 In that case `click the "configure this tab" left facing icon`, on the top right of of the tools tab/panel, then `hover over tool reset` option  and `click reset tool options`  
 as per this photoadvanced screencast - <https://www.youtube.com/watch?v=18Kx9k66coY>
 
-******
+------
 
 ## Using brushes
 
@@ -19,7 +19,7 @@ When using the brush:
 
 * the brush only seems to work within a selected area - it also seems to work when "none" is selected as well
 
-******
+------
 
 ## Basic copy and paste
 
@@ -28,7 +28,7 @@ When using the brush:
 Making sure that once you have pasted and have the floating layer, you **only move by either "pick active layer" or, if using "pick a layer or guide" you make sure your cursor is positioned directly on content/pixels** 
 
 
-******
+------
 
 ## Clone tool
 

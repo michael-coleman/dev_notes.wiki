@@ -2,7 +2,7 @@
 
 # Selenium / Webdriver
 
-******
+------
 
 ## Official docs
 
@@ -28,7 +28,7 @@ run `npm install selenium-webdriver`)
 * REALLY GOOD explanation/intro - **webdriverjs + node + jasmine-node** - <http://engineering.wingify.com/posts/e2e-testing-with-webdriverjs-jasmine/>
 
 
-******
+------
 
 ## Installation
 .  
@@ -83,7 +83,7 @@ First shows running webdriverjs without jasmine - then running a spec with jasmi
 
 
 
-******
+------
 
 ## Usage
 

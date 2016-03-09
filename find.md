@@ -2,14 +2,14 @@
 
 # find
 
-******
+------
 
 ## Docs
 
 * Gnu onlinedocs - <http://www.gnu.org/software/findutils/manual/html_mono/find.html>
 * Gnu onlinedocs - **regular expressions** section - <http://www.gnu.org/software/findutils/manual/html_mono/find.html#Regular-Expressions> 
 
-********
+------
   
 ## **Remember!** 
 

@@ -2,7 +2,7 @@
 
 # Vim
 
-*********
+------
 ## Vim learning and reference materials
 
 #### Core Vim help files
@@ -13,7 +13,7 @@ This generates a quicklist
     * to move to next match `:cn`
     * to move to previous match `:cp`
 
-******
+------
 
 =================================
 #   Core Vim
@@ -27,7 +27,7 @@ According to vim docs:
 * USER MANUAL: These files explain how to accomplish an editing task.
 * REFERENCE MANUAL: These files explain every detail of Vim.
 
-******
+------
 
 ## **USER MANUAL**
 
@@ -39,20 +39,20 @@ According to vim docs:
     * Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
 
 
-******
+------
 
 ## Editing effectively
 
-***********
+------
 
 ## **REFERENCE MANUAL**
 
-******
+------
 
 ## General subjects
 
 
-******
+------
 
 ## Basic editing
 
@@ -68,24 +68,24 @@ When you are in `INSERT` mode and you enter completion `^X` mode by pressing `ct
 ```
 -- ^X mode (^]^D^E^F^I^K^L^N^O^Ps^U^V^Y)
 ```
-******
+------
 
  Note: Items in this section are **NOT** organised in the same way as the vim docs
 
 
-*************
+------
 
 ## Using Tabs (screen tabs - not indentation)
 
 * [Using tabs](vim-managing-tabs.md)
 
-***********
+------
 
 ## Spliting Windows (and resizing splits)
 
 * [spliting windows](vim-split-windows.md)
 
-*********
+------
 ## File detection for syntax highlighting
 
 to check how vim is detecting the current filetype
@@ -100,7 +100,7 @@ e.g. to set as a `.conf`
 
 
 
-*********
+------
 ## Managing indentation
 
 * <http://vimcasts.org/episodes/indentation-commands/>  
@@ -110,18 +110,18 @@ Good overall tut., covers things like
 * `how to indent many lines`
 * etc
 
-*********
+------
 ## moving around
 
 * [Moving around](vim-moving-around.md)
  
-**********
+------
 ## Cuting, Copying and pasting
 
 * [cut-copy-paste](cut-copy-paste-vim.md)
     * registers
 
-*********
+------
 
 ## Searching and substitution
 
@@ -135,7 +135,7 @@ Good overall tut., covers things like
 
 # .
 
-******
+------
 
 =================================
 # useful core vim combo's
@@ -157,7 +157,7 @@ Quote a word, using single quotes
 :args ## --> now we just make the arglist have the square bracket
 ```
 
-******
+------
 
 ===============================================
 #     Plugins
@@ -206,7 +206,7 @@ au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 
 ## .
 
-***********
+------
 
 ===========================
 # Scripting
@@ -226,7 +226,7 @@ e.g.
 :set hidden?
 ``` 
 
-**********
+------
 ## Colorschemes
 
 * explanation / outline of vims colorscheme system - <http://andrewradev.com/2011/08/06/making-vim-pretty-with-custom-colors/>

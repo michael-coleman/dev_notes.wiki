@@ -4,7 +4,7 @@
 
 i.e. structures which can perform a command multiple times 
 
-******
+------
 
 ### Looping Constructs
 
@@ -15,7 +15,7 @@ i.e. structures which can perform a command multiple times
 .  
 .  
 
-******
+------
 
 ### Conditional Constructs
 

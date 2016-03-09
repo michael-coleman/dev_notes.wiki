@@ -2,7 +2,7 @@
 
 #  grep, egrep
 
-******
+------
 
 to grep into a directory recursively (and show the line numbers) :
 ~~~~

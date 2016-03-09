@@ -4,7 +4,7 @@
 
 Note: keep alphabetical order when adding new items
 
-********
+------
 
 ## Alias (think this is a bash builtin)
 
@@ -13,31 +13,31 @@ alias -p will print all the assigned aliases - this will show the format, for if
 alias -p
 ```
 
-**********
+------
 ## curl (command line curl)
 
 * [command line curl](command-line-curl.md)
 
-************
+------
 
 ## diff
 
 * [diff](diff.md)
 
-******
+------
 
 ## File manipulation - **rm**, **mv**, **cp**
 
 * [shell-file-management](shell-file-management.md)
 
 
-**********
+------
 
 ## Find
 
 * [find](find.md)
 
-*********
+------
 
 ## gzipped files
 
@@ -49,7 +49,7 @@ sudo gunzip -c access.log.14.gz | awk '{print $3}'
 
 ```
 
-******
+------
 
 ## ls
 
@@ -70,18 +70,18 @@ function gls() {
 }
 ```
 
-**********
+------
 ## netstat
 
 `netstat -plunt` - this captures a good collection of data and formats it in a good way
 
-***********
+------
 
 ## nmap
 
 * [nmap](nmap.md)
 
-***************
+------
 
 ps
 ==

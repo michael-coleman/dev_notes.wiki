@@ -2,7 +2,7 @@
 
 # remotes
 
-******
+------
 
 ## Listing remotes
 
@@ -15,7 +15,7 @@ details/more info on remote
 git remote show <remote_name>
 ```
 
-******
+------
 
 ## adding a remote
 
@@ -28,7 +28,7 @@ where path to remote could be:
 * a full path name for another repo on the same filesystem/OS
 * a URL to git repo - using SSH or HTTPS
 
-******
+------
 
 ## Setting up remote on local filesystem
 

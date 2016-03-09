@@ -2,7 +2,7 @@
 
 # shell File manipulation
 
-******
+------
 
 ## cp (or rsync)
 
@@ -19,7 +19,7 @@ $ echo $?
 0
 ```
 
-******
+------
 
 ## mv
 
@@ -37,7 +37,7 @@ find . -mindepth 1 -maxdepth 1 -exec mv -t.. -- {} +
 ```
 as per - <http://superuser.com/questions/62141/how-to-move-all-files-from-current-directory-to-upper-directory>
 
-******
+------
 ## rm - removing/deleting files and folders
 
 ### How to delete all files in a directory but leave the directory itself
@@ -95,7 +95,7 @@ yet another option again is
 rm -rf .* *
 ```
 
-******
+------
 
 ## Confirming new folders/files are same as previous
 
@@ -107,7 +107,7 @@ Can use
 See the sections on those commands for more details
 * also Phpstorm can do this with `compare  directories` - note: if it doesnt work try reloading, as I have had to do that in the past 
 
-******
+------
 
 ## Recovering deleted files
 

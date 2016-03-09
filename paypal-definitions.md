@@ -16,7 +16,7 @@ This allows you to transfer money to multiple accounts at once.
 * Adaptive Payments  
 Here is another API for sending funds to multiple recipients, with some differences from the Mass Payments API. (Did I mention that the PayPal API is confusing and a bit redundant?)
  
-*************
+------
 
 #### Paypal API
 an interface to push changes to paypal and retrieve information,  

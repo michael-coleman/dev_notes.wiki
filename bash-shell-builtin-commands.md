@@ -2,7 +2,7 @@
 
 # SHELL BUILTIN COMMANDS
 
-******
+------
 
 ## pushd, popd and dirs
 
@@ -39,7 +39,7 @@ WORKS even if the directory contains a tilde
 popd -n +<number>
 ```
 .  
-******
+------
 
 ## set - manipulating shell options
 

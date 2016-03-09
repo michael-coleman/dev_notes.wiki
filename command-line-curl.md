@@ -2,13 +2,13 @@
 
 # cURL (command line version)
 
-**********
+------
 
 #### Documentation
 
 * docs for command line curl - <http://curl.haxx.se/docs/>
 
-**********
+------
 
 #### General introduction
 
@@ -31,7 +31,7 @@ from <http://curl.haxx.se/docs/faq.html>
 > library), and may therefore not be valid for other curl-related projects. **(There is however a small section for the  
 > PHP/CURL** in this FAQ.)
 
-***********
+------
 
 #### Usage
 

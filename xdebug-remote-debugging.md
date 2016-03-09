@@ -2,7 +2,7 @@
 
 # xdebug-remote-debugging (Of physically remote machines)
 
-*************
+------
 ## Remote bugging with phpstorm
 Havent done this with "real" remotes yet, but here are some tips I came across
 

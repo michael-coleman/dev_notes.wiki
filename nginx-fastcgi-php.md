@@ -3,12 +3,12 @@
 
 # "Taking to PHP" - ( http_fastcgi_module, php5-fpm and the fastcgi protocol)
 
-**************
+------
 ## Introduction
 
 * <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx>
 
-********
+------
 ## Parameters Passed to a FastCGI Server
 
 Explanation from nginx docs - <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#variables>
@@ -30,7 +30,7 @@ from this [DO article undestanding fastcgi proxying](https://www.digitalocean.co
 > finds.  Nginx can set FastCGI parameters using the fastcgi_param directive.
 
 
-*********
+------
 
 ## Directive: `fastcgi_param` + **sendin POST requests to php5-fpm**
 
@@ -52,7 +52,7 @@ fastcgi_param CONTENT_LENGTH  $content_length;
 ```
 If a value is not provided in the local context, I think nginx look back up the parent contexts for the values.
 
-*********
+------
 ##  Directive: `fastcgi_index`
 <http://nginx.org/en/docs/http/ngx_http_fastcgi_module.html#fastcgi_index>  
 The actually give a good explanation of this: (from docs)

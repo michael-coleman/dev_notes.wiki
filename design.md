@@ -2,13 +2,13 @@
 
 # Design and styling
 
-********
+------
 
 ## Colour
 
 * [color](color.md) - choosing and applying color palettes  
 
-***********
+------
 # Free photograph resources 
 **All free of cost, royalties and copyright restrictions, easy to use interface - no signups etc**
 
@@ -22,24 +22,24 @@
 
 * <http://www.freeimages.com/>
 
-**********
+------
 
 # Free background patterns and background images
 
 * Background patterns - <http://subtlepatterns.com/>
 
-************
+------
 # General graphic images - suitable to begin a blog  post or accompany a slide presentation
 
 * ~~www.graphicstock.com~~ - requires credit card and free only for limited time
 * <http://www.freepik.com/> - nice , free (with author attribution) - has SVG, eps type graphics
 
-***********
+------
 # Clipart - basic pictures
 
 * <http://www.free-graphics.com>
 
-***********
+------
 
 ## Design Resources
 

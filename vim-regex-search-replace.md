@@ -2,7 +2,7 @@
 
 ## vim-regex-search-replace
 
-******
+------
 
 
 As per this tutorial - <https://youtu.be/FqphRxOPuF8?t=1m53s> (forwarded to relevant section)  

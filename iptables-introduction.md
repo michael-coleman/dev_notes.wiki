@@ -20,7 +20,7 @@ $ man iptables
 ```
 is a good resource to read
 
-************
+------
 ## Yet another iptables introduction / Overview  
 In a nutshell, an iptables firewall configuration consists of a set of built-in "chains" (grouped into four "tables") that each comprise a list of "rules". For every packet, and at each stage of processing, the kernel consults the appropriate chain to determine the fate of the packet.
 
@@ -40,7 +40,7 @@ Figure 2. Anatomy of an iptables Command
 To configure all these options and create a complete firewall configuration, you run a series of iptables commands in a specific order.  
 iptables is incredibly powerful and extensible. Besides its many built-in features, iptables also provides an API for custom "match extensions" (modules for classifying packets) and "target extensions" (modules for what actions to take when packets match).
 
-************
+------
 
 ## Definitions
 
@@ -92,7 +92,7 @@ a CHAIN policy is the action/target that is used  as the default policy of the c
 
 
 
-***************
+------
 
 ## How iptables works
 
@@ -141,7 +141,7 @@ Each chain can contain zero or more rules, and has a default policy. The policy 
 ## Traffic states
 Through a module that can be loaded via rules, iptables can also track connections. This means you can create rules that define what happens to a packet based on its relationship to previous packets. We call this capability "state tracking", "connection tracking", or configuring the "state machine".
 
-**********
+------
 ## Things to Keep in Mind
 the order of the rules in each chain matter. A packet must not come across a more general rule that it matches if it is meant to match a more specific rule.
 

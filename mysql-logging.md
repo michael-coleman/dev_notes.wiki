@@ -38,7 +38,7 @@ log_error=/var/log/mysql/mysql_error.log
 [mysqld]
 log_error=/var/log/mysql/mysql_error.log
 ```
-*****
+------
 ## Resources
 
 * Good basic introduction to the logging situation in debian / Ubuntu - <http://www.pontikis.net/blog/how-and-when-to-enable-mysql-logs> 

@@ -7,7 +7,7 @@ First make sure xdebug module is installed in PHP/apache  and  setup with Phpsto
 * Phpstorm is configured with a server
 * with a correct `<hostname> / <URL > ` so  phpstorm knows where to send the HTTP request to.  
 
-**********
+------
 
 ## Using Zero configuration debugging
 
@@ -26,7 +26,7 @@ You are now free to start playing around with the web app , and set breakpoints 
 * Toggle off the listener (telephone icon)
 
 
-*****************
+------
 
 #### Notes on using Phpstorm and xdebug
 debugging PHP is a complicated setup and these guides kind of have to be all read in conjunction with each other as they kind of all contain pieces to the puzzle!   

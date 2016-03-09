@@ -1,6 +1,6 @@
 [back to home](Home.md) | [back to git](git.md)
 
-******
+------
 
 ### git tree
 

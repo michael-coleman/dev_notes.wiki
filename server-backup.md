@@ -12,7 +12,7 @@ firstly, assuming of course MySQL database server is fully setup and database ta
 * Load script into cron scheduler
 * copy files from server to safe location
 
-****************
+------
 ## create a script which makes a backup file/s
 
 ### Create mysql dump
@@ -59,12 +59,12 @@ mysqldump --add-drop-table -u$DB_USER -p$DB_PASS $DB_NAME > $DB_FILE
 ```
 
 
-***************
+------
 ##  Load script into cron scheduler
 
 Because the `cron` part is pretty generic to cron , its detaild [on cron page](cron.md)
 
-*************
+------
 ## rsync - copy files from server to safe location
 
 The key point here is that the file copy process **SHOULD BE CALLED FROM THE DESTINATION COMPUTER - ** NOT sent from the server - as this requires that the server stores/has access to the destination computer/dropbox folder etc, which means if the box is compromised, a hacker would have the same level of access as the server.  
@@ -73,7 +73,7 @@ Like cron, rsync is a generic program - My [notes on using rsync are here](rsync
 Go to the heading - *Using rsync to synch files from a remote server*
 
 
-***************
+------
 ## Resources 
 
 * This script pretty much goes through the exact scenario - <http://theme.fm/2011/06/a-shell-script-for-a-complete-wordpress-backup-4/> 

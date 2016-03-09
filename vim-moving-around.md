@@ -2,7 +2,7 @@
 
 ## Moving around
 
-******
+------
 
 Move cursor to last line of file in vim  
 `<ESC>G` - which translates to `ESC` then `Shift+g` on  keyboard layout
@@ -20,7 +20,7 @@ Move cursor to last line of file in vim
 * `M`, middle of screen
 * `L`, bottom (i.e. low)
 
-******
+------
 
 #### Moving contents of page itself - **without moving cursor**
 

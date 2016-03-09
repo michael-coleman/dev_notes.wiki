@@ -2,7 +2,7 @@
 
 # Javascript
 
-******
+------
 
 ## Resources
 

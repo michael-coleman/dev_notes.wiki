@@ -2,7 +2,7 @@
 
 # PECL
 
-*************
+------
 
 ## **PECL - PHP Extension Community Library**
 

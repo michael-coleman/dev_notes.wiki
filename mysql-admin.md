@@ -2,7 +2,7 @@
 
 # mysql-admin
 
-*******
+------
 
 ## Allowing remote user access MySQL
 

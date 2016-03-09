@@ -2,7 +2,7 @@
 
 # Spliting Windows (and resizing splits)
 
-******
+------
 
 ## spliting window
 
@@ -12,7 +12,7 @@ s - split, or
 v - vertical
 ```
 
-******
+------
 
 ## move between windows
 
@@ -21,7 +21,7 @@ ctrl + w
 ```
  then simply use arrow keys
 
-******
+------
 
 ## Resizing windows
 

@@ -10,7 +10,7 @@
 
 ### Environment variables
 * Guide to apache "environment variables" - <http://www.zytrax.com/tech/web/env_var.htm>
-*********
+------
 
 ## RewriteCond
 
@@ -45,7 +45,7 @@ In this case the `%{REQUEST_URI}` would match the URL segment "/user" or "user/s
 * note if the `RewriteCond` wasn;t there - the `RewriteRule` **would have run**
 * If the `RewriteCond` didnt match - I believe the `RewriteRule` would **not have run** i.e. the *Condition* was not satisfied
 
-*****
+------
 ## REsource
 
 Tutorial <https://www.youtube.com/watch?v=MniFCgtnez0> - GOOD tutorial that explains this example in more detail

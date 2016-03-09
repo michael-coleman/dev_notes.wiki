@@ -1,7 +1,7 @@
 
 # Personal dev docs
 
-********
+------
 
 Android
 =======
@@ -51,13 +51,13 @@ setup adb
 * [tmux](tmux.md)
 
 
-**********
+------
 
 ## Browser Dev Tools
 
 * [chrome dev tools](chrome.md)
 
-******
+------
 
 ## CSS & HTML
 
@@ -67,32 +67,32 @@ setup adb
 
 Note: there is also relevent info and resources in [web design overview page](design.md)
 
-******
+------
 
 ## Database
 
 * [MySQL](mysql.md)
 * [phpmyadmin](phpmyadmin.md)
 
-******
+------
 
 ## Git
 
 * [git](git.md)
 
-******
+------
 
 ## GIMP
 
 * [GIMP](gimp.md)
 
-******
+------
 
 ## Grunt
 
 * [Grunt Task Runner](grunt.md)
 
-******
+------
 
 ## Javascript
 
@@ -107,19 +107,19 @@ Note: there is also relevent info and resources in [web design overview page](de
     * [Package management](ubuntu-packages.md)
 
 
-******
+------
 ## Miscellaneous
 
 * [Backing up files/DB's on a remote server](server-backup.md)  -  i.e. scheduled script which backs up files and / or databases and then getting those backup files off server **Maybe this should be in server section?**
 * Bitbucket - markdown guide **GOOD - ULTIMATE GUIDE** - <https://bitbucket.org/tutorials/markdowndemo>
 
-********
+------
 ## Node JS +  NPM
 
 * [node](node.md)
 * [npm](npm.md)
 
-*******
+------
 ## Networking
 
 * [General networking](networking.md) - all networking stuff, including
@@ -127,18 +127,18 @@ Note: there is also relevent info and resources in [web design overview page](de
     * Wifi
     * MAC spoofing
 
-*******
+------
 ## Payment Processing (online)
 
 * [Paypal](paypal.md)
 
 
-********
+------
 ## PHP
 
 * [php](php.md) - Home - All PHP documentation
 
-********** 
+------ 
 ## Security
 
 * [security](security.md)
@@ -151,7 +151,7 @@ Note: there is also relevent info and resources in [web design overview page](de
     * SSL (secure sockets layer) - enable HTTPS
     * Vulnerability Testing
 
-******
+------
 
 ## Selenium / Webdriver
 
@@ -178,7 +178,7 @@ Note: Design is closely related to content in [css](css.md)
     * Colour - choosing and applying color palettes
     * Free images, background etc resources
 
-********
+-----------
 
 ## Webservers - Apache and nginx
 
@@ -194,6 +194,3 @@ Note: Design is closely related to content in [css](css.md)
         * JREAM video tut - <https://www.youtube.com/watch?v=ltjpW_5NRxU>
 
 
-=======
-Welcome to the dev_notes wiki!
->>>>>>> 2b2365b6a8fadf049206398adbaa8e5d40228842

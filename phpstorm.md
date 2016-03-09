@@ -2,7 +2,7 @@
 
 # Phpstorm
 
-***********
+------
 ### Issue: getting phpstorm to recognise correct paths for "linked" HTML/CSS/JS files
 e.g. when the calling element `<link href="..">`etc is located in a php templating file or any location phpstorm is unable to detect because of "unnatural" situation - e.g. less compiler
 
@@ -15,7 +15,7 @@ possible solution (using phpstorm 8)
 
 Then try tagging a directory as a "resource root" - I havent done this so it may take some playing around.
 
-***********
+------
 ## Change the syntax highlight colouring for filetypes
 
 Go into settings 

@@ -2,7 +2,7 @@
 
 # diff and colordiff
 
-******
+------
 
 ## colordiff
 
@@ -15,7 +15,7 @@ sudo apt-get install colordiff
 (just replace diff command with `colordiff`)
 
 
-******
+------
 
 ## usage
 
@@ -35,7 +35,7 @@ diff -r /home/michael/www/02_experiments/02_PHP/native-php/PDO/pdo.php /home/mic
 > 
 ```
 
-******
+------
 
 ## **Interpreting the output of diff**
 
@@ -64,13 +64,13 @@ Only in composer: libs
 This output is very clear and verbose, when two text based files are `diff`'ed and each has different text, this will create alot of text where every single character difference is output to terminal.  
 .  
 
-******
+------
 
 ### Issues "diffing" directories containing git repos
 git and its `.git` directory seems to interfere with the `diff -r` output i.e. EXIT status is 2.
 .  
 
-******
+------
 
 #### diff resources 
 

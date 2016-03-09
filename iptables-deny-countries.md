@@ -2,12 +2,12 @@
 
 # Iptables - Mass blocking of entire countries
 
-*********
+------
 
 ## Tutorials and resources
 Basic tutorials and resources are currently here - [blocking countries - apache and iptables](blocking-countries.md) - (as some of the info is relevant to apache too)
 
-************
+------
 
 ## Ipsets - Solution that overcomes the performance issue with large IP ban lists
 

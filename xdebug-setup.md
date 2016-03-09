@@ -8,12 +8,12 @@
 * <http://xdebug.org/docs/>
 * <http://xdebug.org/docs/remote>
 
-**********
+------
 ## Diagram of Xdbug in action
 
 ![](http://xdebug.org/images/docs/dbgp-setup.gif)
 
-**************
+------
 Note: on "zend_extension" issue.  
 When you install xdebug from command line, you will likely get a message along the lines: 
 
@@ -41,7 +41,7 @@ as per the debian/ubuntu package config.
 
 From my experience (so far) this config does seem to work - and default config can basically be left alone 
 
-*************
+------
 ##  install  xdebug
 
 First **check to see if xdebug is installed**
@@ -53,7 +53,7 @@ if not installed run:
 sudo apt-get install php5-xdebug
 ```
 
-************
+------
 ## Configuring xdebug
 
 ## Check `php-xdebug` module is being loaded 
@@ -83,7 +83,7 @@ and you should see:
 ```
 **Note:** This output will only show the **symlinks** of the files that are being parsed.
 
-************
+------
 
 ## Provide `.ini` config details
 
@@ -91,7 +91,7 @@ and you should see:
 Also, if running a single script, the URL of the script to be debugged is passed into the php engine.  
  If "extra" config details are needed then the below config process may be needed.
 
-*******
+------
 ## Check Zend Debugger is not being loaded
 Others have complained , butI have generally not had any problems with this, if problems 
 there is info on this at <https://www.jetbrains.com/phpstorm/webhelp/configuring-xdebug.html>
@@ -148,7 +148,7 @@ xdebug.profiler_enable=1
 
 This is from <http://xdebug.org/docs/remote>  
 
-*********
+------
 ### Starting The Debugger
 
 In order to enable Xdebug's debugger you need to make some configuration settings in `php.ini`.  
@@ -158,7 +158,7 @@ Allowed values for this setting are "req" (the default) which makes the debugger
 After made all those settings Xdebug will still not start a debugging session automatically when a script is run. You need to activate Xdebug's debugger and you can do that in three ways:
 for more details see : <http://xdebug.org/docs/remote> 
 
-*******
+------
 
 ## try those config options above
 Some are likely to already be set - so can check with 
@@ -183,13 +183,13 @@ xdebug.idekey=PHPSTORM
 ~$ sudo service apache2 restart
 ```
 
-*************
+------
 
 ## Phpstorm config
 
 see [using xdebug with phpstorm](phpstorm-debugging.md) page for this
 
-********
+------
 ## Resources
 The following resources were helpful in writing this guide
 

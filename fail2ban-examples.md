@@ -2,7 +2,7 @@
 
 # Examples / Specific fail2ban how tos
 
-**************
+------
 
 # General Apache specific how to 
 

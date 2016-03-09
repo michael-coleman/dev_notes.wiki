@@ -2,7 +2,7 @@
 
 # NPM
 
-******
+------
 
 #### Installing NPM itself
 
@@ -35,7 +35,7 @@ you need to configure NPM to copy package files to, and execute from a location 
 e.g. run `$ bower ` from anywhere.  
 Like any other script or program, need to update the `$PATH` variable that BASH looks to when determining what scripts/programs are available to run from a command prompt
 
-******
+------
 
 ### Configure NPM to install new packages into `/home/user` directory 
 First need to establish where node is currently configured to install global packages
@@ -81,7 +81,7 @@ and run
 
 to re-parse the `.bashrc` script
 
-******
+------
 
 ## NPM scripts
 

@@ -2,13 +2,13 @@
 
 # Insert mode completion (autocompletion)
 
-******
+------
 
 ## Autocomplete
 
 e.g. `i_ctrl-x_ctrl_p`
 
-******
+------
 
 ## popupmenu and context aware autocomplete
 
@@ -22,7 +22,7 @@ NOTE: the fastest way to continue grabbing words using context aware autocomplet
 
 * source <http://unix.stackexchange.com/questions/162528/select-an-item-in-vim-autocomplete-list-without-inserting-line-break>
 
-******
+------
 
 ## File autocompletion
 

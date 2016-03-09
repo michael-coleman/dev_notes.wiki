@@ -2,7 +2,7 @@
 
 # Using Tabs (screen tabs - not indentation)
 
-******
+------
 
 ## Opening tabs 
 
@@ -25,7 +25,7 @@ launch vim (from a command prompt) **mulitple specified** files in a directory w
 $ vim -p <file1> <file2> <file3> <file4> ....
 ```
 
-******
+------
 
 ## Navigate between tabs:
 

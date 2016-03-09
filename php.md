@@ -2,7 +2,7 @@
 
 #  Everything PHP
 
-**********
+------
 ## PHP learning and reference resources
 
 * <http://php.net>
@@ -19,12 +19,12 @@ I would describe the "online book" to be categorised into
 .
 * Also see chrome bookmarks for PHP resources
 
-********
+------
 ## Extending PHP - concepts and overviews
 
 * there is a good explanation of the relationship between PEAR, PECL and "other" third party extension (I assume  ubuntu packages would fall into this category) - <http://www.tuxradar.com/practicalphp/2/3/0>
 
-*********
+------
 
 # Installing,  configuring managing extensions , troubleshooting PHP installs
 
@@ -66,7 +66,7 @@ Note: you could possibly also `shell_exec('geoiplookup 123.123.12.1')` for simpl
 
 * [Display Errors in PHP to screen](php-errors.md) - Display PHP Errors to screen
 
-************
+------
 
 ## Debugging PHP scripts and applications - (Xdebug)
 
@@ -75,7 +75,7 @@ Note: you could possibly also `shell_exec('geoiplookup 123.123.12.1')` for simpl
 * [Usage - launching xdebug with phpstorm](phpstorm-remote-debugging.md) - Includes **ZERO configuration debugging** 
 * [xdebug-remote-debugging - Of physically remote machines](xdebug-remote-debugging.md)
 
-*************
+------
 ## PEAR
 
 * basic concepts of PEAR - <https://www.youtube.com/watch?v=ywuR6k6s-18>
@@ -84,7 +84,7 @@ Note: you could possibly also `shell_exec('geoiplookup 123.123.12.1')` for simpl
 * Ubuntu PEAR docs (last updated 2008)- <https://help.ubuntu.com/community/PhpPear>
 
 
-*************
+------
 ## PHP Process managers
 
 #### php5-fpm
@@ -97,17 +97,17 @@ configuring `php5-fpm` to listen on `127.0.0.1` (by default ubuntu not setup for
 
 * <http://stackoverflow.com/questions/13777017/using-php5-fpm-and-nginx-in-a-debian-machine>
 
-****************
+------
 ## CURL
 
 * [curl](php-curl.md) 
 
-***********
+------
 ## Dealing with Dates and Time in PHP - including timezone and locale info
 
 * [php-dates-time](php-dates-time.md) - Currently also includes **locale** and **timezone** info
 
-***********
+------
 ## Running PHP from the command line
 
 * [php from command line](php-cli.md)

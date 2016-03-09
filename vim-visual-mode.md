@@ -2,7 +2,7 @@
 
 # |04.4|  Visual mode
 
-******
+------
 
 ## Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
  

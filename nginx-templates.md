@@ -2,7 +2,7 @@
 
 # nginx template configs
 
-************
+------
 ## nginx template config with notes
 
 ```

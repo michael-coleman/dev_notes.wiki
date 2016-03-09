@@ -2,7 +2,7 @@
 
 # Dealing with Dates and Time in PHP - including timezone and locale info
 
-**********
+------
 ## Dates and time
 
 * php.net API reference - datetime - <http://php.net/manual/en/book.datetime.php>  
@@ -35,7 +35,7 @@ Converting to a (Human readable string)
 string date ( string $format [, int $timestamp = time() ] )
 ```
 
-*************
+------
 
 ### Date time Concepts overview
 
@@ -48,7 +48,7 @@ From <http://php.net/manual/en/intro.datetime.php>
 > The date and time information is internally stored as a 64-bit number so all conceivably useful dates (including  
 > negative years) are supported. The range is from about 292 billion years in the past to the same in the future.
 
-***********
+------
 # Timezones  and locale
 
 ## Conceptual overview
@@ -58,7 +58,7 @@ e.g. I know from Simple Invoices that when I change the following settings in `/
 * `local.locale = en_GB` or `en_NZ` or whatever - this doesn't change anything when it comes to, smarty->now() function  anyway.  
 * `phpSettings.date.timezone = Europe/London` to `Pacific/Auckland` - YES definitely changes the smarty->now() function
 
-*******
+------
 ## Timezones - usage
 
 NOTE: If no timezone is specified in PHP, PHP will fall back to **the configuration of the server itself** (confirmed Ive tested this).  
@@ -68,12 +68,12 @@ Otherwise, I believe there are 2 ways you can set timezone in PHP
 2. `date_default_timezone_set()` function (tutorial below) - <http://php.net/manual/en/function.date-default-timezone-set.php>  
 Note: this accepts, as a parameter, any instance of the timezones specified in the list of PHP supported timezones below.
 
-*****
+------
 ## Timezone resources
 
 * List of timezones supported by PHP - <http://php.net/manual/en/timezones.php> 
 
-********
+------
 ## Timezone tutorials 
 
 #### How to tutorial - PHP Timezone Function - Display time of a different country 

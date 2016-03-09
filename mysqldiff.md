@@ -3,7 +3,7 @@
 
 # mysqldiff
 
-*************
+------
 
 #### Docs - command line utility version
 

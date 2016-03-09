@@ -7,7 +7,7 @@ this involves 2 basic steps
 * Selecting a color palette
 * Applying the selected color palette to marked up HTML pages
 
-********************
+------
 
 ## Selecting a color palette
 
@@ -21,7 +21,7 @@ See bookmarked resources for selecting color palettes
 
 * [using paletton for inforgraphic](https://www.youtube.com/watch?v=XFcqTmLhJFA) - **Takeaway point** - the colour wheel give colour combinations that MIGHT look good - but not guaranteed, i.e. its probably just a better starting point than you randomly choosing
 
-*************
+------
 
 ## Applying selected colors to design
 

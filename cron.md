@@ -3,14 +3,14 @@
 # Using Cron 
 
 
-************
+------
 
 ## Reference docs
 
 * ubuntu cron - how to - <https://help.ubuntu.com/community/CronHowto>
 * Cron wikipedia - <http://en.wikipedia.org/wiki/Cron>
 
-***********
+------
 
 ## Edit cron using  `daily`, `weekly`, `monthly`
 
@@ -31,7 +31,7 @@ more detail can be found by running
  sudo run-parts --test /etc/cron.daily
 ```
 
-********
+------
 
 ## edit using crontab
 
@@ -73,7 +73,7 @@ MAKING SURE TO POINT IT TO THE PROPER /home/"username"/bin folder script file
 ```
 (this will run a backup at 30mins past 12pm every day, every week , every month, forever)
 
-*********
+------
 
 # Testing
 

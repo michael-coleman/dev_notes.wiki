@@ -2,7 +2,7 @@
 
 # nginx
 
-*************
+------
 ## Official docs
 Note: Nginx official documentation seems to have 2 locations:
 
@@ -10,7 +10,7 @@ Note: Nginx official documentation seems to have 2 locations:
 * Nginx wiki - on subdomain of main site - <http://wiki.nginx.org/Main>  
 The wiki seems **old deprecated official docs** which will refer you to main site, but also seems to contain general more informal resources, links to blogs etc
 
-**********
+------
 ## recommended reading
 recommended reading from inside `/etc/nginx/sites-available/default` , these docs basically outline what the nginx team consider "minimum essential knowledge"
 
@@ -24,7 +24,7 @@ note most of the links here lead to the wiki docs which are obsoleted, and you t
 * the  "When Does Location Block Evaluation Jump to Other Locations?"  section of this article - <https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms>
 *  Good DO article understanding fast cgi proxying in nginx - <https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx> 
 
-*********
+------
 ## Nginx tutorials
 
 * how to install nginx ubuntu 14.04 - <https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts>
@@ -47,7 +47,7 @@ note most of the links here lead to the wiki docs which are obsoleted, and you t
     * How To Optimize Nginx Configuration
     * Understanding the Nginx Configuration File Structure and Configuration Contexts
 
-********
+------
 
 ## General overview explanations of how nginx evaluates requests
 
@@ -60,13 +60,13 @@ Note: this page breaks up into the following sections, but the article is really
 
 * Official nginx docs - how does nginx process a request? - <http://nginx.org/en/docs/http/request_processing.html>
 
-**********
+------
 ## Location directive
 `location` directive, or as nginx wiki puts it: *the most important aspect of nginx*
 
 Official docs on `location` - <http://nginx.org/en/docs/http/ngx_http_core_module.html#location> 
 
-***********
+------
 ## try_files directive
 Note: `try_files` directive is part of nginx `http_core_module`
 This statement explains `try_files` "philosophy" from nginx developers point of viiew: 
@@ -107,7 +107,7 @@ more on: how does `try_files` work?
 * official docs - <http://nginx.org/en/docs/http/ngx_http_core_module.html#try_files>
 
 
-************
+------
 ## URL Rewriting
 
 * **Official** docs rewrite **module** - <http://nginx.org/en/docs/http/ngx_http_rewrite_module.html>
@@ -125,7 +125,7 @@ error_log /path/to/log notice;
 ```
 per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
 
-*******
+------
 ## Server variables
 from nginx wiki:  
 The core module supports built-in variables, whose names correspond with the names of variables in Apache.
@@ -133,13 +133,13 @@ The core module supports built-in variables, whose names correspond with the nam
 First of all, there are variables which represent header lines in the client request, for example, $http_user_agent, $http_cookie, and so forth. Note that because these correspond to what the client actually sends, they are not guaranteed to exist and their meaning is defined elsewhere (e.g. in relevant standards).
 Official  variables docs - <http://nginx.org/en/docs/varindex.html> 
 
-********
+------
 ## Talking to PHP -  http_fastcgi_module, php5-fpm and fastcgi protocol
 
 * [php5-fpm and http_fastcgi_module](nginx-fastcgi-php.md)
 
 
-************
+------
 ## Nginx extras, gotchas
 
 * meaning of `server_name _;` - <http://blog.gahooa.com/2013/08/21/nginx-how-to-specify-a-default-server/>
@@ -148,7 +148,7 @@ Official  variables docs - <http://nginx.org/en/docs/varindex.html>
 * common nginx php error - connecting to unix socket after PHP update - <http://stackoverflow.com/questions/23443398/nginx-error-connect-to-php5-fpm-sock-failed-13-permission-denied>
 
 
-*********
+------
 ## Debugging configs
 
 test/report on nginx config
@@ -156,7 +156,7 @@ test/report on nginx config
 sudo nginx -t
 ```
 
-*************
+------
 ## nginx template configs
 
 * [nginx templates](nginx-templates.md)

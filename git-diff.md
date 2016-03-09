@@ -2,15 +2,15 @@
 
 # git diff
 
-******
+------
 
 ## Interpreting diff output
 
 * How to read a diff - general concepts - <http://www.git-tower.com/learn/git/ebook/command-line/advanced-topics/diffs>
 * Interpreting chunk headers (i.e. the `@@ -1,4 +1,5 @@` parts) -  
-**Note I suspect the reason the numbers dont always add up properly is because the changeset will have typically have caused the number of lines to have changed!!** - <http://stackoverflow.com/a/8558896>
+** Note I suspect the reason the numbers dont always add up properly is because the changeset will have typically have caused the number of lines to have changed!!** - <http://stackoverflow.com/a/8558896>
 
-******
+------
 
 ## Diffing between branches
 
@@ -31,7 +31,7 @@ is like asking:
 
 > hey git, what has to happen to **branch1** (on left) to make it look like the **branch2** on the **right**?
 
-******
+------
 
 ## Viewing diffs with vimdiff
 
@@ -69,7 +69,7 @@ Launch 'vimdiff' [Y/n]:
 2 files to edit
 ```
 
-******
+------
 
 ### Configure git to use `vimdiff` as the *default* format for diffing - **not recommended**
 this is only really here for reference purposes

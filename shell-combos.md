@@ -2,7 +2,7 @@
 
 # shell combination commands
 
-*******
+------
 
 ## Count number of files in a directory
 
@@ -18,7 +18,7 @@ find <dir-path> -type f | wc -l
 ```
 .  
 
-**********
+------
 
 ## How to count number of lines of code in a directory - using `find`, `xargs` and `wc`
 

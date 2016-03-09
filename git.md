@@ -2,7 +2,7 @@
 
 # git
 
-******
+------
 
 ## Git concepts and definitions
 
@@ -10,7 +10,7 @@
     * git tree
     * Working Tree
   
-******
+------
 
 ## Branching
 
@@ -19,14 +19,14 @@
     * pushing branches to remotes (+ adding tracking)
     * fixing commits to the wrong branch
 
-******
+------
 
 ## git diff 
 
 * [diff](git-diff.md) 
     * using `vimdiff` for diffing
 
-******
+------
 
 ## Merging
 
@@ -34,14 +34,14 @@
     * using `vimdiff` as git mergetool
     * resolving merge conflicts
 
-******
+------
 
 ## remotes
 
 * [git-remotes](git-remotes.md)
     * setting up remote on local filesystem
 
-******
+------
 
 ## Bare repositories
 
