@@ -83,11 +83,22 @@ or
 i.e.
 > Before I install a package I'd like to know what version i would get. How do I check the version before installing using apt-get or aptitude on debian or ubuntu?
 
-    apt-get -s install <package>
+### To find out what versions are available and known to apt - in a verbose way
+i.e. what **could** be installed and  additional information about what repository the package belongs to depend, rdepends etc.  
+
+    apt-cache showpkg <package>
+
+
 
 The option policy can show the installed and the remote version (install candidate) of a package.
 
     apt-cache policy <package>
+
+
+
+    apt-get -s install <package>
+
+
 .
 
 * reference - <http://unix.stackexchange.com/a/6286/106525>
