@@ -93,7 +93,12 @@ The option policy can show the installed and the remote version (install candida
 * reference - <http://unix.stackexchange.com/a/6286/106525>
 
 
-  
+### How does apt determine install candidate when multiple versions available?
+
+As per Gilles answer here: <http://unix.stackexchange.com/questions/43165/how-does-apt-get-deal-with-multiple-sources>
+
+> APT will always install the latest version that isn't excluded by [preferences]  
+> (http://wiki.debian.org/AptPreferences). Preferences are indicated in the file `/etc/apt/preferences` (and in files under `/etc/apt/preferences.d`).
 
 ----------
 
@@ -121,12 +126,6 @@ show reverse dependencies directly
     apt-cache unmet <package>
 
 * source - <https://youtu.be/f_nn70DWYRo?t=11m19s>
-
-------------
-
-## How does apt determine install candidate when multiple versions available?
-
-* <http://unix.stackexchange.com/questions/43165/how-does-apt-get-deal-with-multiple-sources>
 
 --------
 
