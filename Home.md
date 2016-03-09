@@ -1,3 +1,4 @@
+
 # Personal dev docs
 
 ********
@@ -193,3 +194,6 @@ Note: Design is closely related to content in [css](css.md)
         * JREAM video tut - <https://www.youtube.com/watch?v=ltjpW_5NRxU>
 
 
+=======
+Welcome to the dev_notes wiki!
+>>>>>>> 2b2365b6a8fadf049206398adbaa8e5d40228842
