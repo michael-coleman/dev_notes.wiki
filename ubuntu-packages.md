@@ -30,7 +30,7 @@ The list files themselves contain:
 * dependencies that package has
 
 
-When the package version contained in the corresponding `/var/lib/apt/list` file shows a version newer than what you currently have - `apt` will generally upgrade the package to that version the next time you run `apt-get upgrade package`.
+When the package version contained in the corresponding `/var/lib/apt/list` file shows a version newer than what you currently have - `apt` will generally upgrade the package to that version the next time you run `apt-get upgrade package`.  
 Note: from my investigations, it seems the `/var/lib/apt/list` index/info files don't seem to contain info about older packages - the new package info seem to overwrite the existing - not append to, so then how would apt downgrade? maybe each repo maintainer decides what to insert into the list files?
 
 --------
