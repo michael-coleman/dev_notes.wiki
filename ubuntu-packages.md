@@ -25,7 +25,9 @@ Note: these `/var/lib/apt/list` files are
 The list files themselves contain:
 
 * what software packages are contained in that particular subgroup of the respository
-* that packages version 
+* those packages' versions
+* info on how to locate the actual `.deb` installer for the package
+* dependencies that package has
 
 
 When the package version contained in the corresponding `/var/lib/apt/list` file shows a version newer than what you currently have - `apt` will generally upgrade the package to that version the next time you run `apt-get upgrade package`.
