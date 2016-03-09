@@ -88,14 +88,18 @@ i.e. what **could** be installed and  additional information about what reposito
 
     apt-cache showpkg <package>
 
+### To find out what versions are available and known to apt
+less verbose output and shows:
 
-
-The option policy can show the installed and the remote version (install candidate) of a package.
+* installed with version 
+* install candidate + version
+* available versions
+* respositories those versions belong to
+**probably a better command**
 
     apt-cache policy <package>
 
-eg
-
+e.g.
 
 ```
 #!shell
