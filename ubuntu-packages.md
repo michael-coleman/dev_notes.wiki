@@ -94,7 +94,8 @@ less verbose output and shows:
 * installed with version 
 * install candidate + version
 * available versions
-* respositories those versions belong to
+* respositories those versions belong to  
+
 **probably a better command**
 
     apt-cache policy <package>
