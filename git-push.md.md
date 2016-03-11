@@ -11,12 +11,12 @@ This is even the case for the `master` branch ,e.g. if you ran `git branch` (to 
 the branches) inside an initialised `--bare` repo you will get nothing.  
 Therefore when pushing these new branches the following needs to be done 
 
-* assign a name to the new remote branch
+* Create the new remote branch and assign a name to it
 * push the commits of the local branch to this new remote branch
 * set any tracking options on it
 
 
-### assign a name to the new remote branch and send commits
+### Create and name the new remote branch and send commits
 note: there is no *"create a branch on the remote"* command when pushing a branch to a remote for the first time, you use the same command as you could use for an already established remote branch,
 
     git push REMOTE BRANCH
@@ -37,6 +37,8 @@ from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (
 
 > “Take my serverfix local branch (that I am currently checked out on) and push it to update the remote’s serverfix branch.”
 
+
+### Set tracking options
 
 
 
