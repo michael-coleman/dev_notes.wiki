@@ -13,7 +13,7 @@ e.g. `git push` assumes the branch you are currently checked out on, is the one 
 * **Add any local commits**
 * **Push the branch to the remote for the first time**  
 
-    git push <remote_name> <branch_name>
+    git push remote_name branch_name
 
 
 ### `push`'ing to a remote for the first time
