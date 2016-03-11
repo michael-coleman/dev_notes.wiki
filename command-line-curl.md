@@ -2,7 +2,6 @@
 
 # cURL (command line version)
 
-------
 
 #### Documentation
 
