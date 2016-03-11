@@ -34,7 +34,14 @@
     * using `vimdiff` as git mergetool
     * resolving merge conflicts
 
-------
+----------------------------
+
+git push
+--------
+
+* [git push](git-push.md)
+
+-----------------------------------
 
 ## remotes
 
