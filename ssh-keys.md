@@ -93,9 +93,12 @@ However, I have tested and can confirm,
 
 * if a private key has been added to the ssh-agent, then you **don't need to provide the password** (to unlock the private key) when using the key/identity.
 * If you then removed the identity with, say `ssh-add -D` (this actually removes ALL identities) then you **will have to provide the password to unlock/use the key**
-`ssh-add` is the program for managing the keys/identities that are listed with `ssh-agent`.  
 
-* `ssh-add -l` - list all identities loaded into `ssh-agent`
+### list all identities loaded into `ssh-agent`
+
+If you want to list the keys/identities managed by `ssh-agent`.  
+
+    ssh-add -l
 
 
 -----------
