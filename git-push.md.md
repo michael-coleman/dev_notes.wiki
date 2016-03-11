@@ -3,22 +3,35 @@
 git push
 =========
 
+`git push` basic usage
+--------------------
 
-## Pushing to a remote
-### push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
+push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
 
 * **Create the branch and checkout to it** - The branch you are checked out matters.  The branch you are currently on sets the context for commands, similar to `current working directory` for a shell and windows/panes in tmux.  
 e.g. `git push` assumes the branch you are currently checked out on, is the one you want to push. similar to how you need to be checked out to target branch when merging. 
 * **Add any local commits**
 * **Push the branch to the remote for the first time**  
-Note: when you do it the first time - the remote branch wont exist (not even master)  
-e.g. if you ran `git branch`- inside an initialised `--bare` repo you will get nothing  
-so you will have to specify the complete name for the `remote + branch` - which I believe will create the local branch on the remote.  
+
+    git push <remote_name> <branch_name>
+
+
+### `push`'ing to a remote for the first time
+When you push a newly created local branch the remote branch wont exist.  
+This is even the case for the `master` branch ,e.g. if you ran `git branch` (to list out 
+the branches) inside an initialised `--bare` repo you will get nothing.  
+Therefore when pushing these new branches you have 
+
+* assign a name to the new remote branch
+* push the commits of the local branch to this new remote branch
+* set any tracking options on it
+
+ `git push <remote> <branch>` note:  this will create the local branch on the remote, if it didn't already exist.  
 as opposed to the normal `git push` you normally do when pushing a tracked branch
 
-```
-git push <remote_name> <branch_name>
-```
+
+
+
 * **git-scm.com/book/** has pretty good explanation - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Pushing>
 
 from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (basically) says, 
