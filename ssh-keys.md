@@ -55,8 +55,8 @@ and `~/.ssh` directory cannot be less secure than `755` e.g.
 ----------
 
 
-Transfer existing - encrypted SSH keys from one machine/install to another
---------------------------------------------------------------------------
+Transfer encrypted SSH keys to a new machine
+--------------------------------------------
 
 ### Cut or copy files over
 
