@@ -6,27 +6,17 @@ git push
 `git push` basic usage
 --------------------
 
-push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
-
-* **Create the branch and checkout to it** - The branch you are checked out matters.  The branch you are currently on sets the context for commands, similar to `current working directory` for a shell and windows/panes in tmux.  
-e.g. `git push` assumes the branch you are currently checked out on, is the one you want to push. similar to how you need to be checked out to target branch when merging. 
-* **Add any local commits**
-* **Push the branch to the remote for the first time**  
-
-    git push remote_name branch_name
-
-
 ### `push`'ing to a remote for the first time
 When you push a newly created local branch the remote branch wont exist.  
 This is even the case for the `master` branch ,e.g. if you ran `git branch` (to list out 
 the branches) inside an initialised `--bare` repo you will get nothing.  
-Therefore when pushing these new branches you have 
+Therefore when pushing these new branches the following needs to be done 
 
 * assign a name to the new remote branch
 * push the commits of the local branch to this new remote branch
 * set any tracking options on it
 
-note: when pushing a branch to a remote for the first time, you use the same command as you would use for an already established remote branch, i.e. `git push <remote> <branch>` `git` is smart enough to create the branch on the remote, if it didn't already exist.  
+note: when pushing a branch to a remote for the first time, you use the same command as you would use for an already established remote branch, i.e. `git push <remote> <branch>` `git` is smart enough to create and name the branch on the remote, .  
 i.e. you dont have to explicitly run a *"create a branch on the remote"* command  
 e.g. 
 ```
@@ -43,6 +33,21 @@ To /home/ubuntu/milkshake/
 from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (basically) says, 
 
 > “Take my serverfix local branch (that I am currently checked out on) and push it to update the remote’s serverfix branch.”
+
+
+
+
+
+push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
+
+* **Create the branch and checkout to it** - The branch you are checked out matters.    
+e.g. `git push` pushes the branch you are currently checked out on. 
+* **Add any local commits**
+* **Push the branch to the remote for the first time**  
+
+    git push remote_name branch_name
+
+
 
 
 --------------------------------
