@@ -68,7 +68,7 @@ how to's for tasks where it is not obvious which command you should even be usin
 
 ### Add tracking between the remote and local branches
 
-there are two commands which you can use to achieve this git **PUSH** or git **BRANCH**.   
+there are two commands which you can use to achieve this `git push` or `git branch`.   
 
 ------
 
