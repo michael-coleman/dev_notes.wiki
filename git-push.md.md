@@ -19,7 +19,7 @@ Therefore when pushing these new branches the following needs to be done
 ### Create and name the new remote branch and send commits
 note: there is no *"create a branch on the remote"* command when pushing a branch to a remote for the first time, you use the same command as you could use for an already established remote branch,
 
-    git push REMOTE BRANCH
+    git push [--set-upstream] REMOTE BRANCH
 
 git will automatically detect if the branch on the remote doesn't exist and it will create and name the branch.  e.g. 
 
@@ -39,8 +39,9 @@ from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (
 
 
 ### Set tracking options
+The 
 
-
+    git push --set-upstream origin <new_branch>
 
 
 push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
