@@ -25,12 +25,9 @@
 * mergetool docs - <http://git-scm.com/docs/git-mergetool>
 
 **Note** when you are in a merge conflict `git difftool` does nothing - if you
-want a graphical aid to represent the conflict you need to use `git mergetool`.  
-Note, by default git is already configured to use `vimdiff` as a 4 way diff -
-you dont have to configure anything!  
+want a graphical aid to represent the conflict you need to use `git mergetool`.   
 Similar to the [git difftool situation](git-diff) You may want to explicitly
-configure a tool to get rid of the prompt and the "mergetool is not configured
-message" - but otherwise it works nicely by default!
+configure a tool to get rid of the prompt.
  
  
 * good beginner intro into using vimdiff to resolve merge conflict - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>  
