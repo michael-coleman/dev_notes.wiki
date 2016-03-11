@@ -2,8 +2,21 @@
 
 # merging
 
-------
+Configuring merge
+--------------------
 
+    git config merge.tool vimdiff
+    git config merge.conflictstyle diff3
+    git config mergetool.prompt false
+
+This will set 
+
+* `vimdiff` as the default merge tool
+* display a common ancestor while merging
+* and will disable the prompt to open the vimdiff.
+
+
+---------------------------------
 ## Basic merging
 
 * git-scm.com / book - <https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging>
@@ -25,12 +38,9 @@
 * mergetool docs - <http://git-scm.com/docs/git-mergetool>
 
 **Note** when you are in a merge conflict `git difftool` does nothing - if you
-want a graphical aid to represent the conflict you need to use `git mergetool`.  
-Note, by default git is already configured to use `vimdiff` as a 4 way diff -
-you dont have to configure anything!  
+want a graphical aid to represent the conflict you need to use `git mergetool`.   
 Similar to the [git difftool situation](git-diff) You may want to explicitly
-configure a tool to get rid of the prompt and the "mergetool is not configured
-message" - but otherwise it works nicely by default!
+configure a tool to get rid of the prompt.
  
  
 * good beginner intro into using vimdiff to resolve merge conflict - <http://www.rosipov.com/blog/use-vimdiff-as-git-mergetool/>  
