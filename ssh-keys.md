@@ -102,6 +102,10 @@ Once a private key has been **added to the ssh-agent**, then
 
 * you **don't need to provide the password** to use the key/identity (to SSH somewhere).
 
+So then HOW would you add a key to `ssh-agent` so you don't need to use a password when SSH'ing? 
+I believe all you need to do is simply try and SSH somewhere - most of the time SSH will find an 
+private key and prompt for you for your password, this will be remembered by `ssh-agent`
+
 ### `ssh-agent` also seems to make the unlocked private key/s available to other applications on the system
 not confirmed or tested, this is just what the man pages say
 
