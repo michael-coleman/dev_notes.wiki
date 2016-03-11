@@ -2,8 +2,21 @@
 
 # merging
 
-------
+Configuring merge
+--------------------
 
+    git config merge.tool vimdiff
+    git config merge.conflictstyle diff3
+    git config mergetool.prompt false
+
+This will set 
+
+* `vimdiff` as the default merge tool
+* display a common ancestor while merging
+* and will disable the prompt to open the vimdiff.
+
+
+---------------------------------
 ## Basic merging
 
 * git-scm.com / book - <https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging>
