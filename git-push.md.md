@@ -3,10 +3,9 @@
 git push
 =========
 
-`git push` basic usage
---------------------
+pushing to a remote for the first time
+--------------------------------------
 
-### `push`'ing to a remote for the first time
 When you push a newly created local branch the remote branch wont exist.  
 This is even the case for the `master` branch ,e.g. if you ran `git branch` (to list out 
 the branches) inside an initialised `--bare` repo you will get nothing.  
@@ -16,14 +15,19 @@ Therefore when pushing these new branches the following needs to be done
 * push the commits of the local branch to this new remote branch
 * set any tracking options on it
 
-note: when pushing a branch to a remote for the first time, you use the same command as you would use for an already established remote branch, i.e. `git push <remote> <branch>` `git` is smart enough to create and name the branch on the remote, .  
-i.e. you dont have to explicitly run a *"create a branch on the remote"* command  
-e.g. 
+
+### assign a name to the new remote branch and send commits
+note: there is no *"create a branch on the remote"* command when pushing a branch to a remote for the first time, you use the same command as you could use for an already established remote branch,
+
+    git push REMOTE BRANCH
+
+git will automatically detect if the branch on the remote doesn't exist and it will create and name the branch.  e.g. 
+
 ```
-ubuntu@ubuntu:/tmp/mikes/test_branches$ git push milkshake test_remote_branch_tracking 
-...
-To /home/ubuntu/milkshake/
- * [new branch]      test_remote_branch_tracking -> test_remote_branch_tracking
+    ubuntu@ubuntu:/tmp/mikes/test_branches$ git push milkshake test_remote_branch_tracking 
+    ...
+    To /home/ubuntu/milkshake/
+    * [new branch]      test_remote_branch_tracking -> test_remote_branch_tracking
 
 ```
 
