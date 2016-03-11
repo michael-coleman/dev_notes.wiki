@@ -23,13 +23,12 @@ note: there is no *"create a branch on the remote"* command when pushing a branc
 
 git will automatically detect if the branch on the remote doesn't exist and it will create and name the branch.  e.g. 
 
-```
+
     ubuntu@ubuntu:/tmp/mikes/test_branches$ git push milkshake test_remote_branch_tracking 
     ...
     To /home/ubuntu/milkshake/
     * [new branch]      test_remote_branch_tracking -> test_remote_branch_tracking
 
-```
 
 
 * **git-scm.com/book/** has pretty good explanation - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Pushing>
