@@ -26,21 +26,9 @@ Therefore when pushing these new branches you have
 * push the commits of the local branch to this new remote branch
 * set any tracking options on it
 
- `git push <remote> <branch>` note:  this will create the local branch on the remote, if it didn't already exist.  
-as opposed to the normal `git push` you normally do when pushing a tracked branch
-
-
-
-
-* **git-scm.com/book/** has pretty good explanation - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Pushing>
-
-from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (basically) says, 
-
-> “Take my serverfix local branch (that I am currently checked out on) and push it to update the remote’s serverfix branch.”
-
-Even though I tend to associate the command `git push` with pushing changes to an existing remote branch - it seems when you run it initially - it will create it on the remote, if it doesnt already exist.  
+note: when pushing a branch to a remote for the first time, you use the same command as you would use for an already established remote branch, i.e. `git push <remote> <branch>` `git` is smart enough to create the branch on the remote, if it didn't already exist.  
 i.e. you dont have to explicitly run a *"create a branch on the remote"* command  
-e.g. git gives this output:
+e.g. 
 ```
 ubuntu@ubuntu:/tmp/mikes/test_branches$ git push milkshake test_remote_branch_tracking 
 ...
@@ -48,6 +36,13 @@ To /home/ubuntu/milkshake/
  * [new branch]      test_remote_branch_tracking -> test_remote_branch_tracking
 
 ```
+
+
+* **git-scm.com/book/** has pretty good explanation - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Pushing>
+
+from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (basically) says, 
+
+> “Take my serverfix local branch (that I am currently checked out on) and push it to update the remote’s serverfix branch.”
 
 
 #### Physical files + object data (from which physical files can be created)
