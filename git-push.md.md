@@ -30,15 +30,9 @@ git will automatically detect if the branch on the remote doesn't exist and it w
     To /home/ubuntu/milkshake/
     * [new branch]      test_remote_branch_tracking -> test_remote_branch_tracking
 
+### How can I reason about this `git push REMOTE BRANCH` command?
 
-
-* **git-scm.com/book/** has pretty good explanation - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Pushing>
-
-from the git-scm.com/book , the command 
-
-    git push REMOTE BRANCH_NAME_AS_IT_EXISTS_ON_REMOTE
-
- (basically) says, 
+git-scm.com/book has pretty good explanation - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Pushing>, i.e. `git push REMOTE BRANCH_NAME_AS_IT_EXISTS_ON_REMOTE` (basically) says,
 
 > “Take my local branch (that I am currently checked out on) and push it to update the remote’s **BRANCH_NAME_AS_IT_EXISTS_ON_REMOTE** branch.”
 
