@@ -1,15 +1,14 @@
 [Back to home](Home) | [Back to git](git)
 
-# Git branching
-
-------
+`git branch`
+============
 
 Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>` and `<branch>`, push uses a space.
 
-------
+-----------------------------------------------------------------------------
 
-## Branching basics
-
+`git branch`
+------------
 
 ### Create a branch and checkout to it
 
