@@ -25,26 +25,12 @@ Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>`
 
 * for more info try: `git branch -h`
 
-------
+-----------------------------------------------------------------------------
 
-## **Interacting with remote branches**
+Create a local version of remote tracking branch
+------------------------------------------------
 
-## Fetching and Merging from remotes
-
-### Fetch all remote branches
-
-Note: if `git fetch` is used without specifying remote *git assumes origin*
-
-    git fetch <remote>
-
-### Fetch specific branch from remote
-
-    git fetch <remote> <branch>
-
-### Create a local version of remote tracking branch 
-(that you probably fetched using `git fetch <remote> <branch>`).  
-.  
-Create a local branch based on remote tracking branch
+Create a local branch based on remote tracking branch (that you probably fetched using `git fetch <remote> <branch>`).  
 
     git branch --track branch-name origin/branch-name
 
@@ -58,13 +44,10 @@ From `man git branch`
 
 Alternative commands
 
-* `git checkout -b name origin/<remote` - Create branch and checkout at the same time
-* `git checkout <remote_tracking_branch_name>` - [explanation](http://stackoverflow.com/a/34036978/4668401)  
+* `git checkout -b name REMOTE/REMOTE_TRACKING_BRANCHNAME` - Create branch and checkout at the same time
+* `git checkout REMOTE_TRACKING_BRANCHNAME` - [explanation](http://stackoverflow.com/a/34036978/4668401)  
 
 I asked a question on stackoverflow which explains this alot - <http://stackoverflow.com/questions/34036421/how-can-i-checkout-to-a-remote-tracking-branch-in-git>  
-
-.  
-
 
 
 #### **Important: read this**
@@ -112,5 +95,4 @@ tested and it works! e.g.
 
 * The supposedly canonical SO post - <http://stackoverflow.com/questions/520650/make-an-existing-git-branch-track-a-remote-branch>
 * I also asked this question on SO - <http://stackoverflow.com/questions/31089059/how-do-i-get-a-new-git-branch-to-show-its-state-relative-to-its-remote/31089325#31089325>
-
 
