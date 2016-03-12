@@ -43,19 +43,8 @@ from the git-scm.com/book , the command
 
 
 ### Set tracking options
-The 
 
     git push --set-upstream origin <new_branch>
-
-
-push a local branch to a remote (i.e. push the physical data "snapshot" objects to remote)
-
-* **Create the branch and checkout to it** - The branch you are checked out matters.    
-e.g. `git push` pushes the branch you are currently checked out on. 
-* **Add any local commits**
-* **Push the branch to the remote for the first time**  
-
-    git push remote_name branch_name
 
 
 --------------------------------------------------------------------------------
