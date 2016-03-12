@@ -56,7 +56,7 @@ It seems the reflog controls what branches are pull (and pushed?) to when
     * [create a local branch based on a remote tracking branch](https://github.com/michael-coleman/dev_notes/wiki/git-branching#create-a-local-version-of-remote-tracking-branch)
     * [List out your branches - LOCAL and REMOTE](https://github.com/michael-coleman/dev_notes/wiki/git-branching#list-out-all-branches-the-repo-has---local-and-remote-etc)
 
-### Add tracking between a local and remote branch - using `git branch`
+#### Add tracking between a local and remote branch - using `git branch`
 
 * [Add tracking between a local and remote branch](https://github.com/michael-coleman/dev_notes/wiki/git-branching#adding-tracking-between-a-local-and-remote-branch)
 
@@ -115,7 +115,7 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 
 * [git push](git-push.md)
 
-### How to add tracking between a local and a remote branch
+#### How to add tracking between a local and a remote branch - using `git push`
 
 * [How to add tracking between a local and a remote branch](https://github.com/michael-coleman/dev_notes/wiki/git-push.md#set-tracking-options)
 
