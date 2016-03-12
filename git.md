@@ -45,7 +45,7 @@ Git concepts and definitions
 
 #### Also includes - **non-obvious items**
 
-* [how-to-preview-the-changes-a-merge-would-make-using-difftool](https://github.com/michael-coleman/dev_notes/wiki/git-difftool.md#how-to-preview-the-changes-a-merge-would-make-using-difftool)
+* [how-to-preview-the-changes-a-merge-would-make](https://github.com/michael-coleman/dev_notes/wiki/git-difftool.md#how-to-preview-the-changes-a-merge-would-make-using-difftool)
 
 -----------------------------------------------------------------
 
