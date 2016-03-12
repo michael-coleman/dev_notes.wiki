@@ -3,7 +3,7 @@
 `git branch`
 ============
 
-Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>` and `<branch>`, `git push` uses a space.
+Note: it seems `git branch` command uses a "/" between `<remote>` and `<branch>`, `git push` uses a space.
 
 -----------------------------------------------------------------------------
 
