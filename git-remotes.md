@@ -18,12 +18,6 @@ Showing status/overview's for local and remote branches
 
     git remote show <remote_name>
 
-### Show branches on remotes (i.e. what branches could/would I get if I fetched)
-
-    git ls-remote --heads <remote-name>
-
-
-
 
 ------
 
