@@ -1,14 +1,15 @@
 [Back to home](Home) | [Back to git](git)
 
-# remotes
+`git remote`
+========
 
-------
 
-## Listing remotes
+Listing remotes
+---------------
 
-```
-git remote [-vv]
-```
+
+    git remote [-vv]
+
 
 details/more info on remote
 ```
