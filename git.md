@@ -101,6 +101,11 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 * [git-remotes](git-remotes)
     * setting up remote on local filesystem
 
+#### Includes - non obvious items
+
+* Showing status/overview's for local and remote branches
+
+
 -----------------------------------------------------------------------------------------
 
 how to's for tasks where it is not obvious which command you should even be using!
