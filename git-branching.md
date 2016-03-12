@@ -58,7 +58,7 @@ note: this is pretty messed up, but its the best answer I know of
     git branch -vv
 
 #### Result if no branches being tracked
-if you get a meaningless commit message back from the command - this *is* how you tell that there are no remotes branches being tracked!
+if you get a totally meaningless commit message back from the command - this *is* how you tell that there are no remotes branches being tracked!
 
     % git branch -vv
     * master 4fecb1c Merge remote-tracking branch 'gh_dev_notes/master'
