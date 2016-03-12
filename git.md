@@ -1,6 +1,7 @@
 [Back to home](Home)
 
-# git - overview 
+git - overview
+================
 
 this page serves two purposes
 
@@ -8,24 +9,26 @@ this page serves two purposes
 2. provides links/pointers to how to's for tasks where it is not obvious which command you should even
 be using!
 
-------
+---------------------------------------------------------------
 
-## Git concepts and definitions
+Git concepts and definitions
+-------------------------------
 
 * [Git concepts and definitions](git-concepts-definitions)
     * git tree
     * Working Tree
   
-------
+---------------------------------------------------------------
 
-## `git branch`
+`git branch`
+------------
 
 * [git branching](git-branching)
     * Show remote branch tracking status
     * pushing branches to remotes (+ adding tracking)
     * fixing commits to the wrong branch
 
------------------------------------
+---------------------------------------------------------------
 
 ## `git diff` 
 
@@ -45,9 +48,10 @@ be using!
 
 * [how-to-preview-the-changes-a-merge-would-make-using-difftool](https://github.com/michael-coleman/dev_notes/wiki/git-difftool.md#how-to-preview-the-changes-a-merge-would-make-using-difftool) 
 
------------------------------------
+-----------------------------------------------------------------
 
-## Merging
+`git merge`
+-----------
 
 * [merging](git-merging)
     * using `vimdiff` as git mergetool
@@ -59,6 +63,10 @@ git push
 --------
 
 * [git push](git-push.md)
+
+### Includes
+
+* **How to set tracking options on a branch** - <https://github.com/michael-coleman/dev_notes/wiki/git-push.md#set-tracking-options>
 
 -----------------------------------
 
