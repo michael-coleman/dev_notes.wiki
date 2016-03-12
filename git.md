@@ -43,10 +43,9 @@ Git concepts and definitions
 
 * [git difftool](git-difftool.md)
 
-### This page includes guides for
+#### This page includes:
 
-
-* [how-to-preview-the-changes-a-merge-would-make-using-difftool](https://github.com/michael-coleman/dev_notes/wiki/git-difftool.md#how-to-preview-the-changes-a-merge-would-make-using-difftool) 
+* **[how-to-preview-the-changes-a-merge-would-make-using-difftool]**(https://github.com/michael-coleman/dev_notes/wiki/git-difftool.md#how-to-preview-the-changes-a-merge-would-make-using-difftool) 
 
 -----------------------------------------------------------------
 
@@ -64,7 +63,7 @@ git push
 
 * [git push](git-push.md)
 
-### Includes
+#### Includes
 
 * **How to set tracking options on a branch** - <https://github.com/michael-coleman/dev_notes/wiki/git-push.md#set-tracking-options>
 
