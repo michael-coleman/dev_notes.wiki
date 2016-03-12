@@ -90,7 +90,14 @@ Git concepts and definitions
     * using `vimdiff` as git mergetool
     * resolving merge conflicts
 
-----------------------------
+-------------------------------------------------------------------------------
+
+git miscellaneous
+-----------------
+
+* [Git commit to wrong branch fix](https://gist.github.com/adomasbc/95b3d049dd9884cc1b8b)
+
+--------------------------------------------------------------------------------
 
 `git push`
 ----------
@@ -112,13 +119,3 @@ Git concepts and definitions
 
 * [Showing status/overview's for local and remote branches](https://github.com/michael-coleman/dev_notes/wiki/git-remotes#showing-statusoverviews-for-local-and-remote-branches)
 
-
--------------------------------------------------------------------------------
-
-git miscellaneous
------------------
-
-Git commit to wrong branch fix
-------------------------------
-
-* <https://gist.github.com/adomasbc/95b3d049dd9884cc1b8b> 
