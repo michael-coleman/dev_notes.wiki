@@ -40,6 +40,10 @@ be using!
 
 * [git difftool](git-difftool.md)
 
+### This page includes guides for
+
+
+* [how-to-preview-the-changes-a-merge-would-make-using-difftool](https://github.com/michael-coleman/dev_notes/wiki/git-difftool.md#how-to-preview-the-changes-a-merge-would-make-using-difftool) 
 
 -----------------------------------
 
@@ -122,4 +126,3 @@ nothing to commit, working directory clean
 
 * The supposedly canonical SO post - <http://stackoverflow.com/questions/520650/make-an-existing-git-branch-track-a-remote-branch>
 * I also asked this question on SO - <http://stackoverflow.com/questions/31089059/how-do-i-get-a-new-git-branch-to-show-its-state-relative-to-its-remote/31089325#31089325>
-
