@@ -5,7 +5,7 @@ git - overview
 
 this page serves two purposes
 
-1. Provides an index for specific commands
+1. Provides an index for specific commands / info
 2. provides links/pointers to how to's for tasks where it is not obvious which command you should even
 be using!
 
@@ -17,7 +17,34 @@ Git concepts and definitions
 * [Git concepts and definitions](git-concepts-definitions)
     * git tree
     * Working Tree
-  
+
+-------------------------------------------------------------------------------
+
+Bare repositories
+-----------------
+
+* [bare repos](git-bare-repositories)
+
+
+-------------------------------------------------------------------------------
+
+reflog
+------
+
+It seems the reflog controls what branches are pull (and pushed?) to when  
+`git push REMOTE BRANCH` is run, according to git book
+
+
+> If you want Git instead to pull down only the master branch each time, and not every other branch on the remote server, you can change the fetch line from something like
+
+    fetch = +refs/heads/*:refs/remotes/origin/*
+
+ to
+
+    fetch = +refs/heads/master:refs/remotes/origin/master 
+
+* <https://git-scm.com/book/en/v2/Git-Internals-The-Refspec>
+
 ---------------------------------------------------------------
 
 `git branch`
@@ -58,7 +85,7 @@ Git concepts and definitions
 
 ----------------------------
 
-git push
+`git push`
 --------
 
 * [git push](git-push.md)
@@ -67,20 +94,14 @@ git push
 
 * **How to set tracking options on a branch** - <https://github.com/michael-coleman/dev_notes/wiki/git-push.md#set-tracking-options>
 
------------------------------------
+-------------------------------------------------------------------------------
 
-## remotes
-
+`git remote`
+-------------
 * [git-remotes](git-remotes)
     * setting up remote on local filesystem
 
-------
-
-## Bare repositories
-
-* [bare repos](git-bare-repositories)
-
-----------------
+-----------------------------------------------------------------------------------------
 
 how to's for tasks where it is not obvious which command you should even be using!
 -----------------------------------------------------------------------------------
