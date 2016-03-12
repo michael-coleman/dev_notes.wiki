@@ -22,6 +22,7 @@ COMMIT, which has the same effect as using HEAD instead.
 
 Reference - <http://stackoverflow.com/a/4944548/4668401>
 
+
 --------------------------------------------------------------------------------
 
 Viewing diffs with vimdiff
