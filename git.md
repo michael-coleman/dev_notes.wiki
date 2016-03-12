@@ -117,3 +117,11 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 #### Showing status/overview's for local and remote branches
 
 * [Showing status/overview's for local and remote branches](https://github.com/michael-coleman/dev_notes/wiki/git-remotes#showing-statusoverviews-for-local-and-remote-branches)
+
+
+-------------------------------------------------------------------------------
+
+git miscellaneous
+-----------------
+
+commit to wrong branch fix
