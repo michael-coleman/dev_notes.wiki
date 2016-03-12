@@ -39,7 +39,7 @@ Git concepts and definitions
 * [Git concepts and definitions](git-concepts-definitions)
     * git tree
     * Working Tree
-    * reflog / refspec
+    * [reflog / refspec](https://github.com/michael-coleman/dev_notes/wiki/git-concepts-definitions#reflog--refspec)
 
 
 ---------------------------------------------------------------
