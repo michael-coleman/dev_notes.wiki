@@ -103,9 +103,9 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 
 * [git push](git-push.md)
 
-### How to set tracking options on a branch
+### How to add tracking between a local and a remote branch
 
-* [How to set tracking options on a branch](https://github.com/michael-coleman/dev_notes/wiki/git-push.md#set-tracking-options)
+* [How to add tracking between a local and a remote branch](https://github.com/michael-coleman/dev_notes/wiki/git-push.md#set-tracking-options)
 
 -------------------------------------------------------------------------------
 
@@ -114,7 +114,6 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 * [git-remotes](git-remotes)
     * setting up remote on local filesystem
 
-#### Includes - non obvious items
+#### Showing status/overview's for local and remote branches
 
 * [Showing status/overview's for local and remote branches](https://github.com/michael-coleman/dev_notes/wiki/git-remotes#showing-statusoverviews-for-local-and-remote-branches)
-
