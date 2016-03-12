@@ -9,15 +9,6 @@ this page serves two purposes
 2. provides links/pointers to how to's for tasks where it is not obvious which command you should even
 be using!
 
----------------------------------------------------------------
-
-Git concepts and definitions
------------------------------
-
-* [Git concepts and definitions](git-concepts-definitions)
-    * git tree
-    * Working Tree
-
 -------------------------------------------------------------------------------
 
 Bare repositories
@@ -25,6 +16,14 @@ Bare repositories
 
 * [bare repos](git-bare-repositories)
 
+------------------------------------------------------------------------------
+
+Git concepts and definitions
+-----------------------------
+
+* [Git concepts and definitions](git-concepts-definitions)
+    * git tree
+    * Working Tree
 
 -------------------------------------------------------------------------------
 
