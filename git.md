@@ -124,4 +124,7 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 git miscellaneous
 -----------------
 
-commit to wrong branch fix
+Git commit to wrong branch fix
+------------------------------
+
+* <https://gist.github.com/adomasbc/95b3d049dd9884cc1b8b> 
