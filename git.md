@@ -81,6 +81,13 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 
 -------------------------------------------------------------------------
 
+`git fetch`
+-----------
+
+* [git fetch](git-fetch)
+
+-------------------------------------------------------------------------
+
 `git ls-remote`
 ---------------
 
