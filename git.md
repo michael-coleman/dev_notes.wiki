@@ -116,6 +116,7 @@ you know to watch out for its use in the wild or other people suggesting it.
 #### git-behaviour-regarding-physical-files-vs-datadiff-objects
 
 * [git-behaviour-regarding-physical-files-vs-datadiff-objects](https://github.com/michael-coleman/dev_notes/wiki/git-push.md#git-behaviour-regarding-physical-files-vs-datadiff-objects)
+
 -------------------------------------------------------------------------------
 
 `git remote`
