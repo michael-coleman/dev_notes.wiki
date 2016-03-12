@@ -99,13 +99,13 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 ----------------------------
 
 `git push`
---------
+----------
 
 * [git push](git-push.md)
 
-#### Includes
+### How to set tracking options on a branch
 
-* **How to set tracking options on a branch** - <https://github.com/michael-coleman/dev_notes/wiki/git-push.md#set-tracking-options>
+* [How to set tracking options on a branch](https://github.com/michael-coleman/dev_notes/wiki/git-push.md#set-tracking-options)
 
 -------------------------------------------------------------------------------
 
