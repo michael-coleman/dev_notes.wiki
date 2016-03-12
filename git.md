@@ -28,11 +28,11 @@ Bare repositories
 
 -------------------------------------------------------------------------------
 
-reflog
-------
+reflog / refspec
+----------------
 
 It seems the reflog controls what branches are pull (and pushed?) to when  
-`git push REMOTE BRANCH` is run, according to git book
+`git push REMOTE BRANCH` is run, according to [git book](https://git-scm.com/book/en/v2/Git-Internals-The-Refspec)
 
 
 > If you want Git instead to pull down only the master branch each time, and not every other branch on the remote server, you can change the fetch line from something like
