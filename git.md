@@ -18,17 +18,6 @@ Bare repositories
 
 ------------------------------------------------------------------------------
 
-Git concepts and definitions
------------------------------
-
-* [Git concepts and definitions](git-concepts-definitions)
-    * git tree
-    * Working Tree
-    * reflog / refspec
-
-
----------------------------------------------------------------
-
 `git branch`
 ------------
 
@@ -41,6 +30,17 @@ Git concepts and definitions
 #### Add tracking between a local and remote branch - using `git branch`
 
 * [Add tracking between a local and remote branch](https://github.com/michael-coleman/dev_notes/wiki/git-branching#adding-tracking-between-a-local-and-remote-branch)
+
+---------------------------------------------------------------
+
+Git concepts and definitions
+-----------------------------
+
+* [Git concepts and definitions](git-concepts-definitions)
+    * git tree
+    * Working Tree
+    * reflog / refspec
+
 
 ---------------------------------------------------------------
 
