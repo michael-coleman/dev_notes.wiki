@@ -12,7 +12,7 @@ be using!
 ---------------------------------------------------------------
 
 Git concepts and definitions
--------------------------------
+-----------------------------
 
 * [Git concepts and definitions](git-concepts-definitions)
     * git tree
@@ -57,7 +57,8 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 
 ---------------------------------------------------------------
 
-## `git diff` 
+`git diff` 
+----------
 
 * [diff](git-diff) 
     * using `vimdiff` for diffing
@@ -79,7 +80,8 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 `git ls-remote`
 ---------------
 
-### Show branches on remotes (i.e. what branches could/would I get if I fetched)
+#### Show branches on remotes 
+(i.e. what branches could/would I get if I fetched)
 
     git ls-remote --heads <remote-name>
 
