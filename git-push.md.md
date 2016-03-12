@@ -11,9 +11,9 @@ This is even the case for the `master` branch ,e.g. if you ran `git branch` (to 
 the branches) inside an initialised `--bare` repo you will get nothing.  
 Therefore when pushing these new branches the following needs to be done 
 
-* Create the new remote branch and assign a name to it
-* push the commits of the local branch to this new remote branch
-* set any tracking options on it
+* **Create** the new remote branch and **assign a name** to it
+* **push the commits** of the local branch to this new remote branch
+* set any **tracking options** on it
 
 
 ### Create and name the new remote branch and send commits
