@@ -117,8 +117,3 @@ nothing to commit, working directory clean
 * I also asked this question on SO - <http://stackoverflow.com/questions/31089059/how-do-i-get-a-new-git-branch-to-show-its-state-relative-to-its-remote/31089325#31089325>
 
 
----------------------------------------------------------------------------
-
-## Git commit to wrong branch fix
-
-* <https://gist.github.com/adomasbc/95b3d049dd9884cc1b8b> 
