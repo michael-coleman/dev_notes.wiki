@@ -19,7 +19,7 @@ Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>`
 ------
 
 
-### List out the branches you have locally (including remote tracking branches you have fetched)
+### List out all branches you have - local and remote etc
 
     git branch -a
 
