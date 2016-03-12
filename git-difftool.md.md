@@ -13,5 +13,6 @@ If conflicts occur, then git refuses to merge and then prepares a modified versi
 So in essence what I want to be able to do is systematically walk over each commit and read what changes it will cause, line by line, similar to if I opened a text editor and wrote the code myself.  
 
     git difftool [--options] <commit>...<commit> [--] [<path>…]
+                                     ^^^ note the 3 dots
 
 > This form is to view the changes on the branch containing and up to the second <commit>, starting at a common ancestor of both <commit>. "git diff A...B" is equivalent to "git diff $(git-merge-base A B) B". You can omit any one of <commit>, which has the same effect as using HEAD instead.
