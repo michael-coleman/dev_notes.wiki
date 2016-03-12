@@ -74,10 +74,13 @@ $ git remote show origin
   Local ref configured for 'git push':
     master pushes to master (fast-forwardable)
 ```
-And git would not give notifications when your local commits would get ahead of remote, after running git 
-```
-branch --set-upstream-to origin/master 
-```
+And git would not give notifications when your local commits would get ahead of remote, after running 
+
+    git branch --set-upstream-to origin/master  
+    
+note `git branch --set-upstream-to UPSTREAM_BRANCH` is the same as `git branch -u UPSTREAM_BRANCH`.  
+see `man git branch` for more info
+
 you get 
 ```
 $ git remote show origin
