@@ -18,7 +18,7 @@ CSS
 z index
 --------
 
-By default **positioned** elements are stacked on top of each other depending on the order in which they appear in the code, with the last elements on the top.
+By default **positioned** (i.e. absolute or fixed - I guess relative too?) elements are stacked on top of each other depending on the order in which they appear in the code, with the last elements on the top.
 
 
 
