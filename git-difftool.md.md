@@ -1,4 +1,4 @@
-[Back to home](Home.md) | [Back to git](git.md)
+[Back to home](Home) | [Back to git](git)
 
 `git difftool`
 ================
