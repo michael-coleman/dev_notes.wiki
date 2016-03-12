@@ -74,6 +74,17 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 
 * [how-to-preview-the-changes-a-merge-would-make](https://github.com/michael-coleman/dev_notes/wiki/git-difftool.md#how-to-preview-the-changes-a-merge-would-make-using-difftool)
 
+-------------------------------------------------------------------------
+
+`git ls-remote`
+---------------
+
+### Show branches on remotes (i.e. what branches could/would I get if I fetched)
+
+    git ls-remote --heads <remote-name>
+
+
+
 -----------------------------------------------------------------
 
 `git merge`
@@ -103,7 +114,8 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 
 #### Includes - non obvious items
 
-* Showing status/overview's for local and remote branches
+* [Showing status/overview's for local and remote branches](https://github.com/michael-coleman/dev_notes/wiki/git-remotes#showing-statusoverviews-for-local-and-remote-branches)
+
 
 
 -----------------------------------------------------------------------------------------
