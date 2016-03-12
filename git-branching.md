@@ -90,26 +90,22 @@ from the git-scm.com/book
 > If you already have a local branch and want to set it to a remote branch you just pulled down, or want to change the upstream branch you’re tracking, you can use the 
 > `-u` or `--set-upstream-to`  option to `git branch` to explicitly set it at any time.
 
-```
-$ git branch -u origin/serverfix
-Branch serverfix set up to track remote branch serverfix from origin.
-```
+
+    $ git branch -u origin/serverfix
+    Branch serverfix set up to track remote branch serverfix from origin.
+
 tested and it works! e.g.
-```
-ubuntu@ubuntu:/tmp/mikes/test_branches$ git branch --set-upstream-to milkshake/test_remote_branch_tracking 
-Branch test_remote_branch_tracking set up to track remote branch test_remote_branch_tracking from milkshake.
-ubuntu@ubuntu:/tmp/mikes/test_branches$ git branch -vv
-  another                     4bdd5f1 added --conflictiung-- text on line 1
-  master                      4bdd5f1 added --conflictiung-- text on line 1
-* test_remote_branch_tracking 9638b94 [milkshake/test_remote_branch_tracking: ahead 1] will this cause git to report ahead/behind details
-ubuntu@ubuntu:/tmp/mikes/test_branches$ gits
-On branch test_remote_branch_tracking
-Your branch is ahead of 'milkshake/test_remote_branch_tracking' by 1 commit.
-  (use "git push" to publish your local commits)
 
-nothing to commit, working directory clean
-
-```
+    ubuntu@ubuntu:/tmp/mikes/test_branches$ git branch --set-upstream-to milkshake/test_remote_branch_tracking 
+    Branch test_remote_branch_tracking set up to track remote branch test_remote_branch_tracking from milkshake.
+    ubuntu@ubuntu:/tmp/mikes/test_branches$ git branch -vv
+     another                     4bdd5f1 added --conflictiung-- text on line 1
+     master                      4bdd5f1 added --conflictiung-- text on line 1
+    * test_remote_branch_tracking 9638b94 [milkshake/test_remote_branch_tracking: ahead 1] will this cause git      to report ahead/behind details
+    ubuntu@ubuntu:/tmp/mikes/test_branches$ gits
+    On branch test_remote_branch_tracking
+    Your branch is ahead of 'milkshake/test_remote_branch_tracking' by 1 commit.
+    ...
 
 ### "other" answers / resources
 
