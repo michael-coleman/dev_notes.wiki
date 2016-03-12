@@ -5,9 +5,8 @@
 this page serves two purposes
 
 1. Provides an index for specific commands
-2. Provides how to's for tasks where it is not obvious which command you should even
+2. provides links/pointers to how to's for tasks where it is not obvious which command you should even
 be using!
-
 
 ------
 
