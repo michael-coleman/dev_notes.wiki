@@ -87,7 +87,7 @@ The git-scm.com/book actually covers it pretty well - <http://git-scm.com/book/e
 
 from the git-scm.com/book
 
-> [if you] want to change the upstream branch you’re tracking, you can use the 
+> If you already have a local branch and want to set it to a remote branch you just pulled down, or want to change the upstream branch you’re tracking,  want to change the upstream branch you’re tracking, you can use the 
 > `-u` or `--set-upstream-to`  option to `git branch` to explicitly set it at any time.
 
 ```
