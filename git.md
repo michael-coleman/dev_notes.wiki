@@ -19,21 +19,30 @@ be using!
   
 ------
 
-## Branching
+## `git branch`
 
 * [git branching](git-branching)
     * Show remote branch tracking status
     * pushing branches to remotes (+ adding tracking)
     * fixing commits to the wrong branch
 
-------
+-----------------------------------
 
-## git diff 
+## `git diff` 
 
 * [diff](git-diff) 
     * using `vimdiff` for diffing
 
-------
+
+-----------------------------------
+
+`git difftool`
+----------------
+
+* [git difftool](git-difftool.md)
+
+
+-----------------------------------
 
 ## Merging
 
