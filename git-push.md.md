@@ -17,11 +17,7 @@ Therefore when pushing these new branches the following needs to be done
 * set any **tracking options** on it
 
 
-### Create and name the new remote branch and send commits
-
-and also 
-
-### push an existing branch - the same command is used for both situations!
+#### Command to create and name the new remote branch is the exact same command to push data to an existing branch!
 
 i.e. there is no *"create a branch on the remote"* command when pushing a branch to a remote for the first time, you use the same command as you could use for an already established remote branch,
 
