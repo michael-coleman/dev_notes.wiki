@@ -12,7 +12,17 @@ CSS
 
 * [Reference - SMACSS system](reference-style-organisation) - SMACSS - Categories and naming conventions
 
-------
+
+----------------------------------------------------------------
+
+z index
+--------
+
+By default **positioned** elements are positioned on top of each other depending on the order in which they appear in the code, with the last elements on the top.
+
+
+
+----------------------------------------------------------------
 
 Relationship between HTML and viewport - <http://www.quirksmode.org/mobile/viewports.html>
 
