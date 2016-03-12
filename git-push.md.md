@@ -33,9 +33,13 @@ git will automatically detect if the branch on the remote doesn't exist and it w
 
 * **git-scm.com/book/** has pretty good explanation - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Pushing>
 
-from the git-scm.com/book , the command `git push <remote_name> <branch_name>` (basically) says, 
+from the git-scm.com/book , the command 
 
-> “Take my serverfix local branch (that I am currently checked out on) and push it to update the remote’s serverfix branch.”
+    git push REMOTE BRANCH_NAME_AS_IT_EXISTS_ON_REMOTE
+
+ (basically) says, 
+
+> “Take my local branch (that I am currently checked out on) and push it to update the remote’s **BRANCH_NAME_AS_IT_EXISTS_ON_REMOTE** branch.”
 
 
 ### Set tracking options
