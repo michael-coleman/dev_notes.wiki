@@ -7,19 +7,8 @@ Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>`
 
 -----------------------------------------------------------------------------
 
-`git branch`
-------------
-
-### Create a branch and checkout to it
-
-
-    git checkout -b new_branch
-
-
-------
-
-
-### List out all branches you have - local and remote etc
+List out all branches the repo has - local and remote etc
+-----------------------------------------------------
 
     git branch -a
 
