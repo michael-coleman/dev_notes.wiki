@@ -49,14 +49,31 @@ Alternative commands
 
 I asked a question on stackoverflow which explains this alot - <http://stackoverflow.com/questions/34036421/how-can-i-checkout-to-a-remote-tracking-branch-in-git>  
 
+-----------------------------------------------------------------------------------
 
-#### **Important: read this**
+How can I tell which branches are tracking and which are not?
+------------------------------------------------------------
+note: this is pretty messed up, but its the best answer I know of 
 
-`git branch -vv` will **NOT** tell you or give any useful information when there are *no* remote branches being tracked! It only displays info **if a branch is being tracked**. So in other words if you get a meaningless commit message back from the command - this *is* how you tell that there are no remotes being tracked!  
+    git branch -vv
+
+#### Result if no branches being tracked
+if you get a meaningless commit message back from the command - this *is* how you tell that there are no remotes branches being tracked!
+
+    % git branch -vv
+    * master 4fecb1c Merge remote-tracking branch 'gh_dev_notes/master'
+
+#### Result if a branch is being tracked
+
+    % git branch -vv
+    * master 3965c10 [origin/master] started a script 'cheat'
+                      ^^^^^^^^^^^^^ these brackets and [origin/master] in blue means its "tracking"
+                                    BUT colors may need to be setup - see notes on config below
+
+If the branch is ahead/behind the remote then - I believe - you will actually get a more meaningful indicator that its tracked.  
 Also as of `git 1.8.3` you can get the tracked upstream branch highlighted in blue if you set the color.ui config value to always, i.e.
-```
-git config color.ui always
-```
+
+    git config color.ui always
 
 * Source - <http://stackoverflow.com/a/16162827/6309>
 
@@ -95,4 +112,3 @@ tested and it works! e.g.
 
 * The supposedly canonical SO post - <http://stackoverflow.com/questions/520650/make-an-existing-git-branch-track-a-remote-branch>
 * I also asked this question on SO - <http://stackoverflow.com/questions/31089059/how-do-i-get-a-new-git-branch-to-show-its-state-relative-to-its-remote/31089325#31089325>
-
