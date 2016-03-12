@@ -20,8 +20,8 @@ So in essence what I want to be able to do is systematically walk over each comm
 is equivalent to "git diff $(git-merge-base A B) B". You can omit any one of 
 COMMIT, which has the same effect as using HEAD instead.
 
-Reference - <http://stackoverflow.com/a/4944548/4668401>
-
+* Reference - <http://stackoverflow.com/a/4944548/4668401>
+* Deep stuff - from the same question as above - <http://stackoverflow.com/a/6884809/4668401>
 
 --------------------------------------------------------------------------------
 
