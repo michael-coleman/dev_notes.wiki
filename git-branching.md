@@ -19,16 +19,6 @@ Note: Interestingly, it seems `git branch` command uses a "/" between `<remote>`
 
 ------
 
-## **Showing status/overview's for local and remote branches **
-
-
-### Get remote status/overview
-
-    git remote show <remote_name>
-
-### Show branches on remotes (i.e. what branches could/would I get if I fetched)
-
-    git ls-remote --heads <remote-name>
 
 ### List out the branches you have locally (including remote tracking branches you have fetched)
 
