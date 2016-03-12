@@ -71,7 +71,7 @@ It seems the reflog controls what branches are pull (and pushed?) to when
 
 * [git difftool](git-difftool.md)
 
-#### Also includes - **non-obvious items**
+### how-to-preview-the-changes-a-merge-would-make
 
 * [how-to-preview-the-changes-a-merge-would-make](https://github.com/michael-coleman/dev_notes/wiki/git-difftool.md#how-to-preview-the-changes-a-merge-would-make-using-difftool)
 
