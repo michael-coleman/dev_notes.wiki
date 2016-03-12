@@ -24,25 +24,8 @@ Git concepts and definitions
 * [Git concepts and definitions](git-concepts-definitions)
     * git tree
     * Working Tree
+    * reflog / refspec
 
--------------------------------------------------------------------------------
-
-reflog / refspec
-----------------
-
-It seems the reflog controls what branches are pull (and pushed?) to when  
-`git push REMOTE BRANCH` is run, according to [git book](https://git-scm.com/book/en/v2/Git-Internals-The-Refspec)
-
-
-> If you want Git instead to pull down only the master branch each time, and not every other branch on the remote server, you can change the fetch line from something like
-
-    fetch = +refs/heads/*:refs/remotes/origin/*
-
- to
-
-    fetch = +refs/heads/master:refs/remotes/origin/master 
-
-* <https://git-scm.com/book/en/v2/Git-Internals-The-Refspec>
 
 ---------------------------------------------------------------
 
