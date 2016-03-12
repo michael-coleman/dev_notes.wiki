@@ -101,7 +101,8 @@ tested and it works! e.g.
     ubuntu@ubuntu:/tmp/mikes/test_branches$ git branch -vv
      another                     4bdd5f1 added --conflictiung-- text on line 1
      master                      4bdd5f1 added --conflictiung-- text on line 1
-    * test_remote_branch_tracking 9638b94 [milkshake/test_remote_branch_tracking: ahead 1] will this cause git      to report ahead/behind details
+    * test_remote_branch_tracking 9638b94 [milkshake/test_remote_branch_tracking: ahead 1] will this cause git
+      to report ahead/behind details
     ubuntu@ubuntu:/tmp/mikes/test_branches$ gits
     On branch test_remote_branch_tracking
     Your branch is ahead of 'milkshake/test_remote_branch_tracking' by 1 commit.
