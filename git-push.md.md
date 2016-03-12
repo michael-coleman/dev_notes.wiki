@@ -29,6 +29,7 @@ i.e. there is no *"create a branch on the remote"* command when pushing a branch
 
 git will automatically detect if the branch on the remote doesn't exist and it will create and name the branch.  e.g. 
 
+**Note:** it seems `git branch` command uses a "/" between `<remote>` and `<branch>`, `git push` uses a space.
 
     ubuntu@ubuntu:/tmp/mikes/test_branches$ git push milkshake test_remote_branch_tracking 
     ...
