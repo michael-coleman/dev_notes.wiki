@@ -72,6 +72,14 @@ see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branc
 
 Adding tracking between a local and remote branch
 -------------------------------------------------
+basic synopsis - note there is some subtle difference between `[--set-upstream | --track | --no-track]`
+ and `(--set-upstream-to=<upstream> | -u <upstream>)`.  
+
+    git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]
+or
+    git branch (--set-upstream-to=<upstream> | -u <upstream>) [<branchname>]
+
+
 The git-scm.com/book actually covers it pretty well - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches>
 
 from the git-scm.com/book
@@ -96,6 +104,18 @@ tested and it works! e.g.
     On branch test_remote_branch_tracking
     Your branch is ahead of 'milkshake/test_remote_branch_tracking' by 1 commit.
     ...
+
+from `man git branch`  
+
+> If no <branchname> is specified, then it defaults to the current branch.
+
+### Unset upstream 
+
+    --unset-upstream
+
+Remove the upstream information for `<branchname>`. If no branch is specified it defaults to the current branch.
+
+
 
 ### "other" answers / resources
 
