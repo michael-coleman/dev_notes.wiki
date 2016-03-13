@@ -55,7 +55,7 @@ Note: apparently you can also use [git branch](git-branching) to set tracking op
 When you push the branch it doesnt seem to create working copies of the files on the remote - but IT DOES provide the git objects/blobs from which files can be created  (not sure about binaries though).  
 From my experiments using a `--bare`  local repo, when you push a branch (to a `--bare` repo) that repo will initially **not contain the working directory** - no surprises there - thats the point of a bare repo, keep no working directory running, so that you don't have the issue of 
 
-* having the repo's working drirectory in a "dirty" state, and then when you 
+* having the repo's working drirectory in a "dirty" state, and then when you
 * push/check in commits to that repo and git subsequently tries to
     * update the HEAD to the tip of these new commits
     * checkout the working directory to the new HEAD
