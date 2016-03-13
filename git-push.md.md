@@ -40,13 +40,12 @@ git-scm.com/book has pretty good explanation - <http://git-scm.com/book/en/v2/Gi
 
 
 ### Add tracking between the remote and local branches
+Just in the same way the same command `git push` is used, both to make a new remote branch and to push new data to an existing one, its also the same command modify the tracking status, i.e.
 
+    git push [-u | --track | --set-upstream] origin <new_branch>
+
+It seems this command sets the remote branch as "tracked" as a "side effect"/extra command during a push. per this SO answer - <http://stackoverflow.com/a/12694311/4668401>   
 Note: apparently you can also use [git branch](git-branching) to set tracking options - presumably without the push i.e. `git branch -u origin/serverfix`
-
-It seems this command sets the remote branch as "tracked" as a "side effect"/extra command during a push. per this SO answer - <http://stackoverflow.com/a/12694311/4668401>
-
-    git push [-u | --set-upstream] origin <new_branch>
-   
 
 --------------------------------------------------------------------------------
 
