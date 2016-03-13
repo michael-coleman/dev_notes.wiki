@@ -40,7 +40,8 @@ git-scm.com/book has pretty good explanation - <http://git-scm.com/book/en/v2/Gi
 
 ### Does pushing a branch for the first time automatically add tracking?
 
-No, i.e. if you use `git remote show origin ` after first pushing a branch to a remote (without using any explicit `--set-upstream-to` option ) it seems that the upstream tracking is added automatically? however this **is not the case**. If you dont explicitly set the upstream - when you add commits locally, git wont tell you that you are ahead of the remote.  
+No.  
+If you use `git remote show origin ` after first pushing a branch to a remote (without using any explicit `--set-upstream-to` option ) it seems that the upstream tracking is added automatically? however this **is not the case**. If you dont explicitly set the upstream - when you add commits locally, git wont tell you that you are ahead of the remote.  
 e.g. here is output of new repo containing a couple of commits - when simply `git push origin master` was used.
 
     $ git remote show origin 
