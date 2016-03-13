@@ -38,7 +38,18 @@ Alternative commands
 
 I asked a question on stackoverflow which explains this alot - <http://stackoverflow.com/questions/34036421/how-can-i-checkout-to-a-remote-tracking-branch-in-git>  
 
------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------
+What is tracking?
+-----------------
+
+When a local branch tracks a remote branch, it means
+
+* any commits which are contained on one, but not the other is automatically reported by git in various commands, status messages etc.  
+* Does it also mean that when a branch is tracked, when you are checked out on the local tracked branch and run `git push` with no `<remote> <remote_branch> specified it gets automatically assumed you mean git should push to the tracked branch - and if not tracked git demands you tell it what the destination branch is?
+
+see [git branch](git-branching) for info on what tracking is
+
+--------------------------------------------------------------------------------------------
 
 How can I tell which branches are tracking and which are not?
 ------------------------------------------------------------
