@@ -72,17 +72,19 @@ see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branc
 
 Adding tracking between a local and remote branch
 -------------------------------------------------
-basic synopsis  
+basic synopsis - I assume this is operating on the assumption you need to be checked out on the local branch and you pass the remote branch as an argument to `git branch` 
 
-* `git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]` or
-* `git branch (--set-upstream-to=<upstream> | -u <upstream>) [<branchname>]`
+    git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]
+    or
+    git branch (--set-upstream-to=<upstream> | -u <upstream>) [<branchname>]
 
-`man git branch` explains the difference between `[--set-upstream | --track | --no-track]`
- and `(--set-upstream-to=<upstream> | -u <upstream>)`.  
+`man git branch` explains the difference between 
 
-The git-scm.com/book actually covers it pretty well - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches>
+* `[--set-upstream | --track | --no-track]`
+* and 
+* `(--set-upstream-to=<upstream> | -u <upstream>)`.  
 
-from the git-scm.com/book
+from the [git-scm.com/book](http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches)
 
 > If you already have a local branch and want to set it to a remote branch you just pulled down, or want to change the upstream branch you’re tracking, you can use the 
 > `-u` or `--set-upstream-to`  option to `git branch` to explicitly set it at any time.
