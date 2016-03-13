@@ -46,7 +46,11 @@ When a local branch tracks a remote branch, it means
 
 * any commits which are contained on one, but not the other is automatically reported by git in various commands, status messages etc.  
 
-Does it also mean that if you are checked out on the local tracked branch and run `git push` with no `<remote> <remote_branch>` specified, git automatically assumes you meant to push to the tracked remote branch - and if not tracked git demands you tell it what the destination branch is?
+Does it also mean?
+
+* if you are checked out on the local tracked branch and run `git push` with no `<remote> <remote_branch>` specified, git automatically assumes you meant to push to the tracked remote branch - and if not tracked git demands you tell it what the destination branch is?
+* also
+* When branches are tracking deleting the local one and pushing the deletion to remote will delete the remote branch as well?
 
 --------------------------------------------------------------------------------------------
 
