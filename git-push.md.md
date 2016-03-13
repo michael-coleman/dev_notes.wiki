@@ -38,6 +38,55 @@ git-scm.com/book has pretty good explanation - <http://git-scm.com/book/en/v2/Gi
 
 > “Take my local branch (that I am currently checked out on) and push it to update the remote’s **BRANCH_NAME_AS_IT_EXISTS_ON_REMOTE** branch.”
 
+### Does pushing a branch for the first time automatically add tracking?
+
+Note If you use `git remote show origin ` after first pushing a branch to a remote (without using any explicit `--set-upstream-to` option ) it seems that the upstream tracking is added automatically? however this **is not the case**. If you dont explicitly set the upstream - when you add commits locally, git wont tell you that you are ahead of the remote.  
+e.g. here is output of new repo containing a couple of commits - when simply `git push origin master` was used.
+
+    $ git remote show origin 
+    * remote origin
+      Fetch URL: git@bitbucket.org:MichaelColeman/quote-now-v4.git
+      Push  URL: git@bitbucket.org:MichaelColeman/quote-now-v4.git
+      HEAD branch: master
+      Remote branch:
+        master tracked
+      Local ref configured for 'git push':
+        master pushes to master (fast-forwardable)
+
+And git would not give notifications when commits on your local branch was ahead/behind its remote, after running 
+
+    git branch --set-upstream-to origin/master  
+    
+note `git branch --set-upstream-to UPSTREAM_BRANCH` is the same as `git branch -u UPSTREAM_BRANCH`.  
+see `man git branch` for more info
+
+you get 
+
+    $ git remote show origin
+    * remote origin
+      Fetch URL: git@bitbucket.org:MichaelColeman/quote-now-v4.git
+      Push  URL: git@bitbucket.org:MichaelColeman/quote-now-v4.git
+      HEAD branch: master
+      Remote branch:
+        master tracked
+    --------------------------------------------
+      Local branch configured for 'git pull':
+        master merges with remote master            This bit isn't there without --set-upstream 
+    --------------------------------------------------------------------------------------------
+      Local ref configured for 'git push':
+        master pushes to master (fast-forwardable)
+
+
+and now git reports the commits on your local branch relative to its remote tracking branch
+
+-------------------------------------------------------------------------------------------
+What is tracking?
+-----------------
+
+see [git branch](git-branching) for info on what tracking is
+
+
+-------------------------------------------------------------------------------------------
 
 ### Add tracking between the remote and local branches
 Just in the same way the same command `git push` is used, both to make a new remote branch and to push new data to an existing one, its also the same command modify the tracking status, i.e.
@@ -56,47 +105,3 @@ When you push the branch it doesn't seem to create working copies of the files o
 From my experiments using a `--bare`  local repo, when you push a branch (to a `--bare` repo) that repo will initially **not contain the working directory** - no surprises there [that-is-the-point-of-bare-repos](https://github.com/michael-coleman/dev_notes/wiki/git-bare-repositories#what-is-the-point-of-bare-repos)  
 If you were to clone the `--bare` repo into a third repo - that third repo also  - would **not contain the working directory files** (because you cloned from a bare repo?), but if you then ran `git merge <repo_that_you_pushed_branch_to> master` within the third repo, then **you would get the files you were after** (because `git merge` involves checking in commits to branch, updating HEAD, then checking out those commits to working directory?).  
 
-----------------------------------------------------------------------------------------
-
-Note If you use `git remote show origin ` after first pushing a branch to a remote (without using any explicit `--set-upstream-to` option ) it seems that the upstream tracking is added automatically? however this **is not the case**. If you dont explicitly set the upstream - when you add commits locally, git wont tell you that you are ahead of the remote.  
-e.g. here is output of new repo containing a couple of commits - when simply `git push origin master` was used.
-```
-$ git remote show origin 
-* remote origin
-  Fetch URL: git@bitbucket.org:MichaelColeman/quote-now-v4.git
-  Push  URL: git@bitbucket.org:MichaelColeman/quote-now-v4.git
-  HEAD branch: master
-  Remote branch:
-    master tracked
-  Local ref configured for 'git push':
-    master pushes to master (fast-forwardable)
-```
-And git would not give notifications when your local commits would get ahead of remote, after running 
-
-    git branch --set-upstream-to origin/master  
-    
-note `git branch --set-upstream-to UPSTREAM_BRANCH` is the same as `git branch -u UPSTREAM_BRANCH`.  
-see `man git branch` for more info
-
-you get 
-```
-$ git remote show origin
-* remote origin
-  Fetch URL: git@bitbucket.org:MichaelColeman/quote-now-v4.git
-  Push  URL: git@bitbucket.org:MichaelColeman/quote-now-v4.git
-  HEAD branch: master
-  Remote branch:
-    master tracked
---------------------------------------------
-  Local branch configured for 'git pull':
-    master merges with remote master            This bit isn't there without --set-upstream 
---------------------------------------------------------------------------------------------
-  Local ref configured for 'git push':
-    master pushes to master (fast-forwardable)
-
-```
-and now git reports when your local commits get ahead of remote
-
-```
-git branch -vv
-```
