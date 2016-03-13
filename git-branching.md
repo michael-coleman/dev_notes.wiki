@@ -74,10 +74,7 @@ Adding tracking between a local and remote branch
 -------------------------------------------------
 basic synopsis  
 
-* `git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]`
-
-or
-
+* `git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]` or
 * `git branch (--set-upstream-to=<upstream> | -u <upstream>) [<branchname>]`
 
 `man git branch` explains the difference between `[--set-upstream | --track | --no-track]`
