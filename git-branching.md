@@ -80,9 +80,9 @@ e.g. after I run
 
 **Git maps `git push` to the remote**
    
-   % git push
-   Username for 'https://github.com'
-   ...
+    % git push
+    Username for 'https://github.com'
+    ...
 
 ### does tracking also mean?
 
