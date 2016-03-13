@@ -2,17 +2,24 @@
 
 # Bare repos
 
-------
 
-in a bare repo there is no `.git` directory created. Instead, the files normally in the `.git` directory are placed in the top-level directory where the working directory would normally be.
+What is the point of bare repos?
+--------------------------------
 
-## What is the point of bare repos?
+the point of a bare repo, is to keep no working directory running, so that you don't have the issue of 
+
+* having the repo's working directory in a "dirty" state, which if you then try to
+* push/check in commits to that repo and git subsequently tries to
+    * update the HEAD to the tip of these new commits
+    * checkout the working directory to the new HEAD
+
+you get conflicts between "checking out" of the new commits and existing "dirty" modifications.
 
 Basically if you are sharing a repository with others, if it is not a `--bare` repo, the repo gets affected by pushes to it
 
 * explanation - <http://www.gitguys.com/topics/shared-repositories-should-be-bare-repositories/> 
 
-Another explnation from - <https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-init>
+Another explanation from - <https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-init>
 
 >The --bare flag creates a repository that doesn’t have a working directory, making it impossible  
 > to edit files and commit changes in that repository. Central repositories should always be  
