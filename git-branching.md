@@ -48,7 +48,8 @@ What has worked with testing is that tracking means
 1. ahead/behind information is reported by commands like 
     * `git status` or
     * `git branch -vv`
-2. if you are checked out on the local tracked branch and run `git push` with no `<remote> <remote_branch>` specified, git automatically assumes you meant to push to the tracked remote branch and fulfils the push, otherwise it errors with `fatal: No configured push destination.`
+2. the simple `git push` command works,  
+i.e. if you are checked out on the local tracked branch and run `git push` with no `<remote> <remote_branch>` specified, git automatically assumes you meant to push to the tracked remote branch and fulfils the push, otherwise it errors with `fatal: No configured push destination.`
 
 ### Proof/testing
 
