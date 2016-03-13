@@ -88,7 +88,7 @@ see [what is branch "tracking"](https://github.com/michael-coleman/dev_notes/wik
 
 -------------------------------------------------------------------------------------------
 
-### Add tracking between the remote and local branches
+#### Add tracking between the remote and local branches using `git push`
 Just in the same way the same command `git push` is used, both to make a new remote branch and to push new data to an existing one, its also the same command modify the tracking status, i.e.
 
     git push [-u | --track | --set-upstream] origin <new_branch>
