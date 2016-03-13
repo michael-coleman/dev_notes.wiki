@@ -59,9 +59,9 @@ From my experiments using a `--bare`  local repo, when you push a branch (to a `
 * push/check in commits to that repo and git subsequently tries to
     * update the HEAD to the tip of these new commits
     * checkout the working directory to the new HEAD
-you get conflicts between the "dirtying" existing changes and the new work
- 
-- if you were to clone the `--bare` repo into a third repo - that third repo also  - would **not contain the working directory files** (because you cloned from a bare repo?), but if you then ran `git merge <repo_that_you_pushed_branch_to> master` within the third repo, then **you would get the files you were after**.  
+
+you get conflicts between the "dirtying" existing changes and the new work.  
+if you were to clone the `--bare` repo into a third repo - that third repo also  - would **not contain the working directory files** (because you cloned from a bare repo?), but if you then ran `git merge <repo_that_you_pushed_branch_to> master` within the third repo, then **you would get the files you were after**.  
 
 
 
