@@ -108,7 +108,7 @@ git miscellaneous
 
 * [How to add tracking between a local and a remote branch](https://github.com/michael-coleman/dev_notes/wiki/git-push.md#add-tracking-between-the-remote-and-local-branches)
 
-#### How to tell if a branch is tracking a remote - `using `git remote show origin`
+#### How to tell if a branch is tracking a remote - using `git remote show origin`
 **note: this method sucks - its unbelievably confusing!** - its only documented here so 
 you know to watch out for its use in the wild or other people suggesting it.
 * How to tell if a branch is tracking is explained as part of [git-behaviour-regarding-physical-files-vs-datadiff-objects](https://github.com/michael-coleman/dev_notes/wiki/git-push.md#git-behaviour-regarding-physical-files-vs-datadiff-objects)
