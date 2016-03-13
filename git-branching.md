@@ -41,6 +41,7 @@ I asked a question on stackoverflow which explains this alot - <http://stackover
 -------------------------------------------------------------------------------------------
 What is tracking?
 -----------------
+tracking may or may not be the same thing as "upstream information"
 
 When a local branch tracks a remote branch, it means
 
@@ -125,15 +126,15 @@ from `man git branch`
 
 > If no BRANCH_NAME is specified, then it defaults to the current branch.
 
-### Unset upstream 
-
-    git branch --unset-upstream [<branchname>]
-
-Remove the upstream information for `<branchname>`. If no branch is specified it defaults to the current branch.
-
-
 
 ### "other" answers / resources
 
 * The supposedly canonical SO post - <http://stackoverflow.com/questions/520650/make-an-existing-git-branch-track-a-remote-branch>
 * I also asked this question on SO - <http://stackoverflow.com/questions/31089059/how-do-i-get-a-new-git-branch-to-show-its-state-relative-to-its-remote/31089325#31089325>
+
+---------------------------------------------------------------------------------------
+
+### Unset upstream 
+
+1. checkout to the branch you want to unset (remove tracking info for)
+2. run command: `git branch --unset-upstream`
