@@ -60,9 +60,9 @@ i.e. if you are checked out on the local tracked branch and run `git push` with 
     % git branch -vv
     * master 4fecb1c Merge remote-tracking branch 'gh_dev_notes/master'
 
-also when you run `git push` git doesnt know which branch you want it to send the commits to
+also when you run `git push|pull` git doesnt know which branch you want it to send the commits to
 
-    % git push
+    % git push|pull
     fatal: No configured push destination.
     Either specify the URL from the command-line or configure a remote repository using
     ...
@@ -78,9 +78,9 @@ e.g. after I run
     % git branch -vv
     * master 4fecb1c [gh_dev_notes/master: ahead 2] Merge remote-tracking branch 'gh_dev_notes/master'
 
-**Git maps `git push` to the remote**
+**Git maps `git push|pull` to the remote**
    
-    % git push
+    % git push|pull
     Username for 'https://github.com'
     ...
 
