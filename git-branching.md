@@ -43,14 +43,46 @@ What is tracking?
 -----------------
 tracking may or may not be the same thing as "upstream information"
 
-When a local branch tracks a remote branch, it means
+What has worked with testing is that tracking means
 
-* any commits which are contained on one, but not the other is automatically reported by git in various commands, status messages etc.  
+1. ahead/behind information is reported by commands like 
+    * `git status` or
+    * `git branch -vv`
+2. if you are checked out on the local tracked branch and run `git push` with no `<remote> <remote_branch>` specified, git automatically assumes you meant to push to the tracked remote branch and fulfils the push, otherwise it errors with `fatal: No configured push destination.`
 
-Does it also mean?
+### Proof/testing
 
-* if you are checked out on the local tracked branch and run `git push` with no `<remote> <remote_branch>` specified, git automatically assumes you meant to push to the tracked remote branch - and if not tracked git demands you tell it what the destination branch is?
-* also
+#### prior to setting tracking
+
+**no ahead behind info** 
+    % git branch -vv
+    * master 4fecb1c Merge remote-tracking branch 'gh_dev_notes/master'
+
+also when you run `git push` git doesnt know which branch you want it to send the commits to
+
+    % git push
+    fatal: No configured push destination.
+    Either specify the URL from the command-line or configure a remote repository using
+    ...
+
+### Once a local branch tracks a remote branch 
+e.g. after I run
+
+    % git branch -u gh_dev_notes/master
+    Branch master set up to track remote branch master from gh_dev_notes.
+
+**now git reports ahead behind info**
+    % git branch -vv
+    * master 4fecb1c [gh_dev_notes/master: ahead 2] Merge remote-tracking branch 'gh_dev_notes/master'
+
+**Git maps `git push` to the remote**
+   
+   % git push
+   Username for 'https://github.com'
+   ...
+
+### does tracking also mean?
+
 * When branches are tracking deleting the local one and pushing the deletion to remote will delete the remote branch as well?
 
 --------------------------------------------------------------------------------------------
