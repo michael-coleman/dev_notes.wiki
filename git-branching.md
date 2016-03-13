@@ -55,7 +55,8 @@ i.e. if you are checked out on the local tracked branch and run `git push` with 
 
 #### prior to setting tracking
 
-**no ahead behind info** 
+**no ahead behind info**  
+
     % git branch -vv
     * master 4fecb1c Merge remote-tracking branch 'gh_dev_notes/master'
 
