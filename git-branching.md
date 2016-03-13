@@ -123,7 +123,7 @@ from `man git branch`
 
 ### Unset upstream 
 
-    --unset-upstream
+    git branch --unset-upstream [<branchname>]
 
 Remove the upstream information for `<branchname>`. If no branch is specified it defaults to the current branch.
 
