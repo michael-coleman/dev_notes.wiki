@@ -72,13 +72,16 @@ see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branc
 
 Adding tracking between a local and remote branch
 -------------------------------------------------
-basic synopsis - note there is some subtle difference between `[--set-upstream | --track | --no-track]`
- and `(--set-upstream-to=<upstream> | -u <upstream>)`.  
+basic synopsis  
 
-    git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]
+* `git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]`
+
 or
-    git branch (--set-upstream-to=<upstream> | -u <upstream>) [<branchname>]
 
+* `git branch (--set-upstream-to=<upstream> | -u <upstream>) [<branchname>]`
+
+`man git branch` explains the difference between `[--set-upstream | --track | --no-track]`
+ and `(--set-upstream-to=<upstream> | -u <upstream>)`.  
 
 The git-scm.com/book actually covers it pretty well - <http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#Tracking-Branches>
 
