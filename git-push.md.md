@@ -49,7 +49,7 @@ Note: apparently you can also use [git branch](git-branching) to set tracking op
 
 --------------------------------------------------------------------------------
 
-git behaviour regarding physical files vs. data/diff objects
+`git push` behaviour regarding physical files vs. data/diff objects
 ------------------------------------------------------------
 
 When you push the branch it doesnt seem to create working copies of the files on the remote - but IT DOES provide the git objects/blobs from which files can be created  (not sure about binaries though) 
