@@ -73,7 +73,8 @@ e.g. after I run
     % git branch -u gh_dev_notes/master
     Branch master set up to track remote branch master from gh_dev_notes.
 
-**now git reports ahead behind info**
+**now git reports ahead behind info**  
+
     % git branch -vv
     * master 4fecb1c [gh_dev_notes/master: ahead 2] Merge remote-tracking branch 'gh_dev_notes/master'
 
