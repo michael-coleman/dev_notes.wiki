@@ -53,7 +53,15 @@ Note: apparently you can also use [git branch](git-branching) to set tracking op
 -------------------------------------------------------------------
 
 When you push the branch it doesnt seem to create working copies of the files on the remote - but IT DOES provide the git objects/blobs from which files can be created  (not sure about binaries though).  
-From my experiments using a `--bare`  local repo, when you push a branch (to a `--bare` repo) that repo will initially **not contain the working directory** - if you were to clone the `--bare` repo into a third repo - that third repo also  - would **not contain the working directory files** (because you cloned from a bare repo?), but if you then ran `git merge <repo_that_you_pushed_branch_to> master` within the third repo, then **you would get the files you were after**.  
+From my experiments using a `--bare`  local repo, when you push a branch (to a `--bare` repo) that repo will initially **not contain the working directory** - no surprises there - thats the point of a bare repo, keep no working directory running, so that you don't have the issue of 
+
+* having the repo's working drirectory in a "dirty" state, and then when you 
+* push/check in commits to that repo and git subsequently tries to
+    * update the HEAD to the tip of these new commits
+    * checkout the working directory to the new HEAD
+you get conflicts between the "dirtying" existing changes and the new work
+ 
+- if you were to clone the `--bare` repo into a third repo - that third repo also  - would **not contain the working directory files** (because you cloned from a bare repo?), but if you then ran `git merge <repo_that_you_pushed_branch_to> master` within the third repo, then **you would get the files you were after**.  
 
 
 
