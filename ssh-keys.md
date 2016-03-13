@@ -55,8 +55,8 @@ and `~/.ssh` directory cannot be less secure than `755` e.g.
 ----------
 
 
-Transfer existing - encrypted SSH keys from one machine/install to another
---------------------------------------------------------------------------
+Transfer encrypted SSH keys to a new machine
+--------------------------------------------
 
 ### Cut or copy files over
 
@@ -89,13 +89,31 @@ SSH agent
 -----------
 
 Its not obvious from `man ssh-agent` what or why SSH agent is necessary, i.e. why can't SSH client just read the private keys from `~/.ssh/id_rsa` directly?  
-However, I have tested and can confirm,
+So then the question is, what does `ssh-agent` do?, 
 
-* if a private key has been added to the ssh-agent, then you **don't need to provide the password** (to unlock the private key) when using the key/identity.
-* If you then removed the identity with, say `ssh-add -D` (this actually removes ALL identities) then you **will have to provide the password to unlock/use the key**
-`ssh-add` is the program for managing the keys/identities that are listed with `ssh-agent`.  
+### `ssh-agent` holds the decrypted versions of private keys
+confirmed by testing
 
-* `ssh-add -l` - list all identities loaded into `ssh-agent`
+If a private key had not been loaded into `ssh-agent` or you removed the identity with `ssh-add -D` (this actually removes ALL identities) then you 
+
+* **will have to provide the password to unlock/use the key**
+
+Once a private key has been **added to the ssh-agent**, then 
+
+* you **don't need to provide the password** to use the key/identity (to SSH somewhere).
+
+So then HOW would you add a key to `ssh-agent` so you don't need to use a password when SSH'ing? 
+I believe all you need to do is simply try and SSH somewhere - most of the time SSH will find an 
+private key and prompt for you for your password, this will be remembered by `ssh-agent`
+
+### `ssh-agent` also seems to make the unlocked private key/s available to other applications on the system
+not confirmed or tested, this is just what the man pages say
+
+### list all identities loaded into `ssh-agent`
+
+If you want to list the keys/identities managed by `ssh-agent`.  
+
+    ssh-add -l
 
 
 -----------
