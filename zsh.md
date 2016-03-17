@@ -38,10 +38,10 @@ Structure of a context string
 * `tag` - They serve as a classification system for the matches - I think these may simply be the headings that zsh gives when offering completions, e.g. `Completing files` or `Completing hosts` etc
 as per this command in `~/.zshrc`.
 
-
-
+```
     # report what kind of completion zsh doing
     zstyle ':completion:*' format 'Completing %d'
+```
 
 ----------------------------------------------------------------------------------------
 
