@@ -40,4 +40,12 @@ Structure of a context string
 Writing zsh completion functions
 --------------------------------
 
+### basics
+
+* you need to update zsh's `$fpath` array so it will pull in your script.  
+* naming convention for script is `_completionscript`
+* I think the top line `# compdef cheat`  is what causes the script to load when using the command
+
+
+
 * good guide - <https://github.com/vapniks/zsh-completions/blob/master/zsh-completions-howto.org>
