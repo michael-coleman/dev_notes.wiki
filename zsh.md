@@ -6,7 +6,9 @@ zsh
 Completion
 ----------
 
-### introduction: how does completion and completion configuration work?
+### 10,000 ft overview of zsh completion
+
+Configuration of zsh completion as achieved through the `zstyle` directive - this is part of the `zutil` module and therefore [zstyle is documented there](http://zsh.sourceforge.net/Doc/Release/Zsh-Modules.html#The-zsh_002fzutil-Module)
 
 
 
