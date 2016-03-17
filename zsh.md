@@ -18,4 +18,5 @@ The structure of the `zstyle` builtin is:
                     context (see: man zshcompsys)  
 
 
-When at a command prompt and 
+`zstyle` are essential key value pairs `style` `strings` - the "context pattern" simply determines WHEN the corresponding key value pairs are applicable.  
+I.e. context is what command you call e.g. `grep`, `curl` and how far through the command and cursor position etc. 
