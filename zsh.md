@@ -33,7 +33,7 @@ Structure of a context string
 * `function` - typically this is blank
 * `completer` - The  completer  currently  active,  the  name  of the function, e.g. zsh inbuilt function `complete` without the leading underscore and with other underscores converted to
               hyphens`
-
+* `command` - Im pretty sure this is the command itself, e.g. `grep`, `curl` - The command or a special -context-, just at it appears following the #compdef tag or the compdef function.
 
 ----------------------------------------------------------------------------------------
 
