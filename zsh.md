@@ -35,7 +35,7 @@ Structure of a context string
               hyphens`
 * `command` - Im pretty sure this is the command itself, e.g. `grep`, `curl` - The command or a special -context-, just at it appears following the #compdef tag or the compdef function.
 * `argument` - simply the argument to the command, e.g. `sed [option] {script as a string arg}`
-* `tag`
+* `tag` - They serve as a classification system for the matches - I think these may simply be the headings that zsh gives when offering completions, e.g. `Completing files` or `Completing hosts` etc
 
 ----------------------------------------------------------------------------------------
 
