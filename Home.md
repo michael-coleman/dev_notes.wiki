@@ -164,7 +164,7 @@ Text editors / IDE's
 * [Phpstorm](phpstorm)
 
 
-----------
+------------------------------------------------------------------------------
 
 Web Design and CSS
 --------------------
@@ -175,7 +175,7 @@ Note: Design is closely related to content in [css](css)
     * Colour - choosing and applying color palettes
     * Free images, background etc resources
 
------------
+--------------------------------------------------------------------------------
 
 ## Webservers - Apache and nginx
 
@@ -190,4 +190,9 @@ Note: Design is closely related to content in [css](css)
         * **(Fancy way to do it)** - <http://serverfault.com/questions/6895/whats-the-best-way-of-handling-permissions-for-apache2s-user-www-data-in-var>
         * JREAM video tut - <https://www.youtube.com/watch?v=ltjpW_5NRxU>
 
+-------------------------------------------------------------------------------------
 
+zsh
+---
+
+* [zsh](zsh)
