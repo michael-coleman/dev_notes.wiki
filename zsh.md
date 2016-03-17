@@ -30,7 +30,9 @@ Structure of a context string
 
     :completion:function:completer:command:argument:tag
 
-
+* `function` - typically this is blank
+* `completer` - The  completer  currently  active,  the  name  of the function (like my function `_cheat`) without the leading underscore and with other underscores converted to
+              hyphens`
 
 
 ----------------------------------------------------------------------------------------
