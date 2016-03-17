@@ -31,7 +31,7 @@ Structure of a context string
     :completion:function:completer:command:argument:tag
 
 * `function` - typically this is blank
-* `completer` - The  completer  currently  active,  the  name  of the function (would this correspond to my completion script `_cheat`?) without the leading underscore and with other underscores converted to
+* `completer` - The  completer  currently  active,  the  name  of the function, e.g. zsh inbuilt function `complete` without the leading underscore and with other underscores converted to
               hyphens`
 
 
