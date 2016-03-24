@@ -5,6 +5,7 @@
 Android
 =======
 
+* [android](android)
 setup adb
 
 * `sudo apt-get install android-tools-adb`
