@@ -20,9 +20,13 @@ setup adb
 Good apps
 ---------
 
-### Stay alive
+### Prevent screen timeout
+
+#### Stay alive
 
 * stay alive play store - <https://play.google.com/store/apps/details?id=com.synetics.stay.alive>
 * tutorial - <http://gs3.wonderhowto.com/how-to/keep-your-samsung-galaxy-s3s-screen-awake-whenever-you-want-or-just-for-certain-apps-0149063/>
 
+#### No screen off
 
+* <https://play.google.com/store/apps/details?id=com.k2.no.screen.off>
