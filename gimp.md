@@ -47,4 +47,21 @@ I think you do this with `ctrl` key
 * "Photoadvanced" demonstration  - <https://www.youtube.com/watch?v=vgtjim83rgU>
 
 
- 
+--------------------------------------------------------------------------------
+view
+----
+
+### How to hide the sidebars (preview image without tools etc)
+
+the shortcut key for this is `TAB`, BUT it only works if the "canvas"/image has focus,
+ if any other part if GIMP's UI has focus, e.g. tools, `TAB` will only cause the 
+selection cursor to move from one control to the next.
+
+* Good dicussion on this - <https://www.reddit.com/r/GIMP/comments/3wpkt9/keyboard_focus/>
+
+-------------------------------------------------------------------------------
+Managing Focus 
+--------------
+i.e. context or what GIMP context/component will apply subsequent commands to
+
+* Good dicussion on this - <https://www.reddit.com/r/GIMP/comments/3wpkt9/keyboard_focus/>
