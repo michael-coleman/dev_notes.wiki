@@ -69,7 +69,7 @@ or
 
 ##  how to tell what repository a package belongs to
 
-     apt-cache show-pkg <package>
+     apt-cache showpkg <package>
 .
 
     dpkg -s <package>
