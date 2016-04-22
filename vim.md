@@ -234,6 +234,8 @@ Executing Shell commands in vim
 The documentation for this is in:
 
 > user_21.txt | go away and come back
+> Section:
+> 21.2    Executing shell commands
 
 Note: you can't open this directly, you need to open help then navigate to it
 
