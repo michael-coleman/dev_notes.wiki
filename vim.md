@@ -27,11 +27,9 @@ According to vim docs:
 * USER MANUAL: These files explain how to accomplish an editing task.
 * REFERENCE MANUAL: These files explain every detail of Vim.
 
-------
-
-## **USER MANUAL**
-
-## Getting Started
+---------------------------------------------------------------------------------
+Getting Started
+---------------
 
 ### |usr_04.txt| Making small changes
 
@@ -39,22 +37,10 @@ According to vim docs:
     * Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
 
 
-------
+---------------------------------------------------------------------------------
+Basic editing
+---------------
 
-## Editing effectively
-
-------
-
-## **REFERENCE MANUAL**
-
-------
-
-## General subjects
-
-
-------
-
-## Basic editing
 
 ### |insert.txt|    Insert and Replace mode
 
