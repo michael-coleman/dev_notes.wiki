@@ -3,7 +3,8 @@
 Vim
 ===
 
-### Core Vim help files
+Vim help
+--------
 
 Note, vim seems to break its documentation up into 2 main sections  
 According to vim docs:
@@ -23,34 +24,18 @@ This generates a quicklist
 
 
 -------------------------------------------------------------------------------------------
+Managing tabs and windows
 
-## Using Tabs (screen tabs - not indentation)
 
 * [Using tabs](vim-managing-tabs)
-
-------
-
-## Spliting Windows (and resizing splits)
-
-* [spliting windows](vim-split-windows)
-
-------
-## File detection for syntax highlighting
-
-to check how vim is detecting the current filetype
-```
-:set ft?
-```
-to manually set a filetype (and therefore enable syntax highlighting for it)
-e.g. to set as a `.conf`
-```
-:setf conf
-```
+* [windows/splits - creating and resizing](vim-split-windows)
 
 
+------------------------------------------------------------------------------
+Code style / formatting
+-------------------------
 
-------
-## Managing indentation
+### Managing indentation
 
 * <http://vimcasts.org/episodes/indentation-commands/>  
 Good overall tut., covers things like
@@ -59,20 +44,22 @@ Good overall tut., covers things like
 * `how to indent many lines`
 * etc
 
-------
-## moving around
+--------------------------------------------------------------------------
+moving around
+-------------
 
 * [Moving around](vim-moving-around)
  
-------
-## Cuting, Copying and pasting
+--------------------------------------------------------------------------
+Cutting, Copying and pasting
+-----------------------------
 
 * [cut-copy-paste](cut-copy-paste-vim)
     * registers
 
-------
-
-## Searching and substitution
+--------------------------------------------------------------------------
+Searching and substitution
+--------------------------
 
 * [vim-regex-search-replace](vim-regex-search-replace)
 
@@ -82,13 +69,10 @@ Good overall tut., covers things like
 
 * source - <https://youtu.be/MP-FxMl0frk?t=18s>
 
-# .
 
-------
-
-=================================
-# useful core vim combo's
-=================================
+---------------------------------------------------------------------------
+useful core vim combo's
+------------------------
 
 Quote a word, using single quotes
 
@@ -98,7 +82,9 @@ Quote a word, using single quotes
 * `:'<,'>w! ~/.tmux.conf`   - replace a file with the visual selection
 * `:'<,'>w !bash`           - run the selection as bash commands
 
-### Argslist
+------------------------------------------------------------------------------
+Argslist
+--------
 
 ```
 :argdelete ## --> delete all files from the args list
@@ -106,11 +92,9 @@ Quote a word, using single quotes
 :args ## --> now we just make the arglist have the square bracket
 ```
 
-------
-
-===============================================
-#     Plugins
-===============================================
+------------------------------------------------------------------------------
+Plugins
+-------
 
 ### nerdcommenter
 
@@ -155,28 +139,8 @@ au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 
 ## .
 
-------
 
-===========================
-# Scripting
-===========================
-
-
-
-## managing variables
-
-show the value of a variable  as per - <http://stackoverflow.com/questions/2078271/get-current-value-of-a-setting-in-vim>  
-just add a `?` - this will get the current value - and not change it
-```
-:set <variable>?
-```
-e.g. 
-```
-:set hidden?
-``` 
-
--------------
-
+------------------------------------------------------------------------------
 Executing Shell commands in vim
 --------------------------------
 
@@ -189,7 +153,8 @@ The documentation for this is in:
 Note: you can't open this directly, you need to open help then navigate to it
 
 
-------
-## Colorschemes
+-----------------------------------------------------------------------------
+Colorschemes
+-------------
 
 * explanation / outline of vims colorscheme system - <http://andrewradev.com/2011/08/06/making-vim-pretty-with-custom-colors/>
