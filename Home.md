@@ -90,7 +90,7 @@ Note: there is also relevent info and resources in [web design overview page](de
 
 ---------
 
-## Linux (general) system admin
+## Linux/Unix system admin
 
 * [Linux system admin](linux-system-admin)
     * [Package management](ubuntu-packages)
