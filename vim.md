@@ -1,31 +1,36 @@
 [Back to home](Home)
 
-# Vim
+Vim
+===
 
-------
-## Vim learning and reference materials
+Vim learning and reference materials
+-------------------------------------
 
-#### Core Vim help files
-
-* Basic navigating vim help - <http://unix.stackexchange.com/questions/197203/vim-what-is-the-correct-way-to-access-a-specific-help-file>
-* search in **all** help files `:helpgrep <pattern>`
-This generates a quicklist
-    * to move to next match `:cn`
-    * to move to previous match `:cp`
-
-------
-
-=================================
-#   Core Vim
-=================================
-
-Note: Items in this section are organised in the same way as the vim docs
+### Core Vim help files
 
 Note, vim seems to break its documentation up into 2 main sections  
 According to vim docs:
 
 * USER MANUAL: These files explain how to accomplish an editing task.
 * REFERENCE MANUAL: These files explain every detail of Vim.
+
+### `helpgrep`
+search in all help files `:helpgrep <pattern>`, note it seems you don't need quotes  
+around the pattern. e.g. this works for a search on "w >>"
+
+    :helpgrep w >>
+
+This generates a quicklist
+    * to move to next match `:cn`
+    * to move to previous match `:cp`
+
+-----------------------------------------------------------------------------------------
+Vim Basics
+----------
+
+Note: Items in this section are organised in the same way as the vim docs
+
+
 
 ---------------------------------------------------------------------------------
 Getting Started
