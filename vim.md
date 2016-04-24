@@ -3,9 +3,6 @@
 Vim
 ===
 
-Vim learning and reference materials
--------------------------------------
-
 ### Core Vim help files
 
 Note, vim seems to break its documentation up into 2 main sections  
@@ -24,47 +21,8 @@ This generates a quicklist
     * to move to next match `:cn`
     * to move to previous match `:cp`
 
------------------------------------------------------------------------------------------
-Vim Basics
-----------
 
-Note: Items in this section are organised in the same way as the vim docs
-
-
-
----------------------------------------------------------------------------------
-Getting Started
----------------
-
-### |usr_04.txt| Making small changes
-
-* [|04.4|  Visual mode](vim-visual-mode)
-    * Multiline editing - `-- VISUAL BLOCK --` mode (SELECTING BLOCKS in docs)
-
-
----------------------------------------------------------------------------------
-Basic editing
----------------
-
-
-### |insert.txt|    Insert and Replace mode
-
-
-* 7 [Insert mode completion |ins-completion|](vim-autocompletion) - 
-    * **Autocompletion**
-    * **INSERT COMPLETION POPUP MENU** - popupmenu-completion
-
-#### Notes
-When you are in `INSERT` mode and you enter completion `^X` mode by pressing `ctrl + x` you will get a list of available completions, e.g.
-```
--- ^X mode (^]^D^E^F^I^K^L^N^O^Ps^U^V^Y)
-```
-------
-
- Note: Items in this section are **NOT** organised in the same way as the vim docs
-
-
-------
+-------------------------------------------------------------------------------------------
 
 ## Using Tabs (screen tabs - not indentation)
 
