@@ -1,4 +1,4 @@
-[back to home](Home) | [back to linux](linux)
+[back to home](Home) | [back to linux-system-admin](linux-system-admin)
 
 Disk / block device management
 ==============================
