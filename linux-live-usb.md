@@ -36,3 +36,4 @@ and partition is bootable
 ### Resource
 
 * This guy puts a partition on the USB before running `dd` - I suspect it possibly allows use of the rest of the USB? <https://youtu.be/oPpWvLa4LqU>
+* This person has broken the process down quite a bit - <http://superuser.com/questions/591234/how-to-create-a-bootable-usb-from-a-bootable-iso-with-the-command-line-on-linux>
