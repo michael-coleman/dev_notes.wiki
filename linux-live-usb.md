@@ -35,4 +35,4 @@ and partition is bootable
 
 ### Resource
 
-* <https://youtu.be/oPpWvLa4LqU>
+* This guy puts a partition on the USB before running `dd` - I suspect it possibly allows use of the rest of the USB? <https://youtu.be/oPpWvLa4LqU>
