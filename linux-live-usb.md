@@ -7,7 +7,7 @@ Live USB's
 it also seems you need the blockdevice (usb stick) to have partition and a filesytem setup before you can burn/write the iso to it.  
 This command
 
-    sudo dd bs=4M if=/media/temp-user/3ae9487f-1652-400e-8136-fe63519941ed/14.04_OS_data_recovery/ubuntu-16.04-desktop-amd64.iso of=/dev/sdb  && sync
+    sudo dd bs=4M if=/media/temp-user/ubuntu-16.04-desktop-amd64.iso of=/dev/sdb  && sync
 
 seems to produce each partition defined in the iso and a label for each partition
 
@@ -16,6 +16,21 @@ seems to produce each partition defined in the iso and a label for each partitio
     sdb                   Ubuntu 16.04 LTS amd64   7.5G 2016-04-20-22-29-52-00
     ├─sdb1                Ubuntu 16.04 LTS amd64   1.4G 2016-04-20-22-29-52-00
     └─sdb2                Ubuntu 16.04 LTS amd64   2.3M B1F5-0A13
+
+and partition is bootable
+
+    $ sudo fdisk -l /dev/sdb
+    Disk /dev/sdb: 7.5 GiB, 8011120640 bytes, 15646720 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: dos
+    Disk identifier: 0x0e0e8e70
+
+    Device     Boot   Start     End Sectors  Size Id Type
+    /dev/sdb1  *          0 2902111 2902112  1.4G  0 Empty
+    /dev/sdb2       2888004 2892739    4736  2.3M ef EFI (FAT-12/16/32)
+
 
 
 ### Resource
