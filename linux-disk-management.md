@@ -29,3 +29,9 @@ Disk labels
 
     sudo lsblk -o name,mountpoint,label,size,uuid
 
+
+------------------------------------------------------------------------------------
+Resources
+---------
+
+* Linux filesystem encryption tutorial - <https://www.youtube.com/watch?v=823k8Qk47T0>
