@@ -12,8 +12,8 @@ Linux - general - system admin
 -----------
 
 * [Managing startup of services on reboot](service-startup)
-
 * [disk/block device management](linux-disk-management)
+
 ----------
 
 ## Using xset
