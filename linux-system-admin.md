@@ -86,9 +86,13 @@ creating live USB's
 
 ### It seems directly burning an iso seems most reliable - rather than using an (ubuntu) start up disk creator.
 it also seems you need the blockdevice (usb stick) to have partition and a filesytem setup before you can burn/write the iso to it.  
-This command seems to do something
+This command
 
     sudo dd bs=4M if=/media/temp-user/3ae9487f-1652-400e-8136-fe63519941ed/14.04_OS_data_recovery/ubuntu-16.04-desktop-amd64.iso of=/dev/sdb  && sync
 
+seems to produce each partition defined in the iso and a label for each partition
+
+
+### Resource
 
 * <https://youtu.be/oPpWvLa4LqU>
