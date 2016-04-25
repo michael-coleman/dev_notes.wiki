@@ -20,3 +20,12 @@ From `fdisk`'s command prompt
 * `d` - delete
 * select partition/s
 * `w` - write changes
+
+------------------------------------------------------------------------------------
+Disk labels
+-----------
+
+### list label
+
+    sudo lsblk
+
