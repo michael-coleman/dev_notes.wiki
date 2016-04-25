@@ -4,8 +4,8 @@ Live USB's
 ==========
 
 ### It seems directly burning an iso seems most reliable - rather than using an (ubuntu) start up disk creator.
-it also seems you need the blockdevice (usb stick) to have partition and a filesytem setup before you can burn/write the iso to it.  
-This command
+it also seems you need the blockdevice (usb stick) to have partition and a filesystem setup before you can burn/write the iso to it.  
+This command (note: newer versions of `dd` have the option `status=progress` - reports transfer progress every so often)
 
     sudo dd bs=4M if=/media/temp-user/ubuntu-16.04-desktop-amd64.iso of=/dev/sdb  && sync
 
