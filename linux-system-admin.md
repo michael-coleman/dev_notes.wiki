@@ -92,6 +92,12 @@ This command
 
 seems to produce each partition defined in the iso and a label for each partition
 
+    $ sudo lsblk -o name,mountpoint,label,size,uuid
+    NAME     MOUNTPOINT   LABEL                    SIZE UUID
+    sdb                   Ubuntu 16.04 LTS amd64   7.5G 2016-04-20-22-29-52-00
+    ├─sdb1                Ubuntu 16.04 LTS amd64   1.4G 2016-04-20-22-29-52-00
+    └─sdb2                Ubuntu 16.04 LTS amd64   2.3M B1F5-0A13
+
 
 ### Resource
 
