@@ -87,3 +87,5 @@ creating live USB's
 
 ### It seems directly burning an iso seems most reliable - rather than using an (ubuntu) start up disk creator.
 it also seems you need the blockdevice (usb stick) to have partition and a filesytem setup before you can burn/write the iso to it.
+
+* <https://youtu.be/oPpWvLa4LqU>
