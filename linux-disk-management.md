@@ -27,5 +27,5 @@ Disk labels
 
 ### list label
 
-    sudo lsblk
+    sudo lsblk -o name,mountpoint,label,size,uuid
 
