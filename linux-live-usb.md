@@ -12,7 +12,9 @@ Live USB's
 ### Format partition with a filesystem
 It seems this method may not require deleting partitions prior, as I suspect it simply creates a new
 **single** partition the size of the whole disk with a fat32 filesystem - which simply replaces old  
-partition.
+partition.  
+This is clearly a functioning filesystem as I have mounted and copied a file to the USB/filesystem  
+after running this command
 
     sudo mkfs.vfat -n 'live_USB' -I /dev/<device>
 
