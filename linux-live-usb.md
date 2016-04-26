@@ -9,10 +9,15 @@ Live USB's
 
 * See - [linux disk management](linux-disk-management)
 
+### Format partition with a filesystem
+
+    sudo mkfs.vfat -n 'live_USB' -I /dev/<device>
+
 
 This command (note: newer versions of `dd` have the option `status=progress` - reports transfer progress every so often - but to transfer 1.4G only took couple mins anyway)
 
     sudo dd bs=4M if=/media/temp-user/ubuntu-16.04-desktop-amd64.iso of=/dev/sdb  && sync
+
 
 seems to produce each partition defined in the iso and a label for each partition
 
