@@ -5,7 +5,7 @@ Live USB's
 
 ### It seems directly burning an iso seems most reliable - rather than using an (ubuntu) start up disk creator.
 
-### Delete existing partitions on USB (if they exist)
+#### Delete existing partitions on USB (if they exist)
 
 * See - [linux disk management](linux-disk-management)
 
