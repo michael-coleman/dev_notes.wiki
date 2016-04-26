@@ -7,13 +7,7 @@ Live USB's
 
 ### Delete existing partitions on USB (if they exist)
 
-* Identify correct partition 
-    * `sudo lsblk` or
-    * `sudo fdisk -l`
-* Delete existing partitions
-    * `sudo fdisk /dev/<device>
-
-Follow
+* See - [linux disk management](linux-disk-management)
 
 
 This command (note: newer versions of `dd` have the option `status=progress` - reports transfer progress every so often - but to transfer 1.4G only took couple mins anyway)
