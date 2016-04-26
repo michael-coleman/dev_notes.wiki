@@ -22,13 +22,11 @@ From `fdisk`'s command prompt
 * `w` - write changes
 
 ------------------------------------------------------------------------------------
-Disk labels
------------
+info about a disk / block device
+--------------------------------
 
-### list label
-
-    sudo lsblk -o name,mountpoint,label,size,uuid
-
+* list label - `sudo lsblk -o name,mountpoint,label,size,uuid`
+* show info about filesystem (crypto, ext_X, vfat etc) - `sudo lsblk -f`
 
 ------------------------------------------------------------------------------------
 Resources
