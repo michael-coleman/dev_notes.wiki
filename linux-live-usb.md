@@ -10,6 +10,9 @@ Live USB's
 * See - [linux disk management](linux-disk-management)
 
 ### Format partition with a filesystem
+It seems this method may not require deleting partitions prior, as I suspect it simply creates a new
+**single** partition the size of the whole disk with a fat32 filesystem - which simply replaces old  
+partition.
 
     sudo mkfs.vfat -n 'live_USB' -I /dev/<device>
 
