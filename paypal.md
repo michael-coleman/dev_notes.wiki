@@ -1,41 +1,19 @@
 [Back to home](Home)
 
-# Paypal
+Paypal
+======
 
-------
 
-## Overview
+Changing password
+-----------------
 
-## Defintions
-
-* [Defintions of paypal features](paypal-definitions)
-
-## Subscriptions
-
-* [subscriptions overview](paypal-subscriptions-overview) - General info on subscriptions
+* Bank account issue - <http://goodwebsites.nz/change-your-paypal-password-using-a-new-zealand-bank-account-number-good-tips-no-4>
 
 
 
-------
-
-## Contact 
-
-#### Contact - call centre
-
-### Phone number to use in phone system 
-
-When prompted for your phone number enter ? nothing seems to work here
-
-tried
-
-* 6421872338
-* 021872338
-* 64021872338
-
-Do I enter `#` after  number or `+` before country code ?
-
-
-## Contact - Technical support
+-----------------------------------------------------------------------------------------
+Contact - Technical support
+---------------------------
 
 visit 
 * <https://ppmts.custhelp.com/>   
