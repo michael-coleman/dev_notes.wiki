@@ -38,6 +38,18 @@ defaults are
 
      auto repeat delay:  500    repeat rate:  33
 
+if the above doesn't work another answer here - <http://askubuntu.com/a/198488/388102>  
+From the answer:
+
+The value limit is hardcoded in the system settings application (gnome-control-center in file `./panels/keyboard/gnome-keyboard-panel.ui:877`).
+
+You can easily override it:
+
+    gsettings set org.gnome.settings-daemon.peripherals.keyboard repeat-interval 15
+    gsettings set org.gnome.settings-daemon.peripherals.keyboard delay 150
+
+*As long as you don't change your settings from the gui, this setting should be persistent.*
+
 
 ### To set mouse acceleration and threshold:
 ```
