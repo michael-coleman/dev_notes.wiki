@@ -14,15 +14,22 @@ Linux - general - system admin
 * [Managing startup of services on reboot](service-startup)
 * [disk/block device management](linux-disk-management)
 
+-------------------------------------------------------------------------
+Using xset
 ----------
 
-## Using xset
+### info on settings
 
-info on settings
 ```
 ~$ xset q
 ```
-To set mouse acceleration and threshold:
+
+### Set keyboard cursor speed!
+
+    xset r rate 350 65
+
+
+### To set mouse acceleration and threshold:
 ```
 $ xset m <acc_mult/acc_div>  <threshhold> 
 ```
@@ -35,7 +42,7 @@ By default the pointer (the on-screen representation of the pointing device) wil
 If the "threshold" parameter is provided and is 0, the "acceleration" parameter will be used in the exponent of a more natural and continuous formula, giving precise control for slow motion but big reach for fast motion, and a progressive transition for motions in between. Recommended "acceleration" value in this case is 3/2 to 3, but not limited to that range.
 
 
-------------
+--------------------------------------------------------------------
 
 ## Scaling Server Architecture
 
@@ -83,5 +90,4 @@ re-run message of the day
 -----------------------------------------------------------------------------------
 
 * [creating live USB's](linux-live-usb)
-
 
