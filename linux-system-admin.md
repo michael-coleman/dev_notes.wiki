@@ -26,13 +26,18 @@ Using xset
 
 ### Set keyboard cursor speed!
 
-    xset r rate 350 65
+    xset r rate <delay> <speed> 
+
+where The delay is the amount of time that a key must be depressed before it  
+will start to repeat and speed is a "bigger is faster" number.  example  
+thats a significant, but not too radical increase in speed.
+
+xset r rate 350 65
 
 defaults are
 
      auto repeat delay:  500    repeat rate:  33
 
-so its a significant, but not radical increase in speed.
 
 ### To set mouse acceleration and threshold:
 ```
