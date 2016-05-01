@@ -28,6 +28,11 @@ Using xset
 
     xset r rate 350 65
 
+defaults are
+
+     auto repeat delay:  500    repeat rate:  33
+
+so its a significant, but not radical increase in speed.
 
 ### To set mouse acceleration and threshold:
 ```
@@ -90,4 +95,3 @@ re-run message of the day
 -----------------------------------------------------------------------------------
 
 * [creating live USB's](linux-live-usb)
-
