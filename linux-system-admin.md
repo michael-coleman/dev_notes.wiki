@@ -32,7 +32,7 @@ where The delay is the amount of time that a key must be depressed before it
 will start to repeat and speed is a "bigger is faster" number.  example  
 thats a significant, but not too radical increase in speed.
 
-    xset r rate 240 55
+    xset r rate 265 55
 
 defaults are
 
