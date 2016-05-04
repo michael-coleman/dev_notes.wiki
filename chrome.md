@@ -50,6 +50,8 @@ Basically goto
 
 * `Settings`
 * Click `Show advanced settings…` link.  
-The Settings will expand to display the Privacy section.
+The Settings will expand to display the **Privacy** section.
 * Click the `Content settings...`
 * locate the Cookies section. Click the `All cookies and site data…`
+* A **Content settings** modal will launch
+* click into `all cookies and site data`
