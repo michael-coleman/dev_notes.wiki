@@ -46,4 +46,10 @@ Delete cookies for a particular website
 
 * <https://techhelpkb.com/delete-cookies-in-chrome/>
 
-Basically
+Basically goto
+
+* `Settings`
+* Click `Show advanced settings…` link.  
+The Settings will expand to display the Privacy section.
+* Click the `Content settings...`
+* locate the Cookies section. Click the `All cookies and site data…`
