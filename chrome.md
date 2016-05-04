@@ -39,3 +39,11 @@ click `save as` and specify somewhere that chrome has write access to (I tested 
 
 Your code should now be run on the page.  
 Note: In the past I have had a message "update and recompilation succeeded" - this method does not cause that message to be displayed, but it gets the job done - i.e. it runs your edited JS!  
+
+---------------------------------------------------------------------------------
+Delete cookies for a particular website
+---------------------------------------
+
+* <https://techhelpkb.com/delete-cookies-in-chrome/>
+
+Basically
