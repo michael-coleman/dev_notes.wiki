@@ -57,3 +57,11 @@ Writing zsh completion functions
 
 
 * good guide - <https://github.com/vapniks/zsh-completions/blob/master/zsh-completions-howto.org>
+
+
+----------------------------------------------------------------------------------------
+miscellaneous commands
+----------------------
+
+* list expansions - `<C-x>, g`
+    * source - <http://zsh.sourceforge.net/FAQ/zshfaq04.html>
