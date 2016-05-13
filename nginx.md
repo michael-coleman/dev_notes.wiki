@@ -155,7 +155,10 @@ test/report on nginx config
 ```
 sudo nginx -t
 ```
+or (on ubuntu)
 
+    sudo service nginx configtest
+ 
 ------
 ## nginx template configs
 
