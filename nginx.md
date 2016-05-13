@@ -120,10 +120,10 @@ more on: how does `try_files` work?
 apparently nginx will report on rewrite errors
 need:
 ```
-rewrite on;
+rewrite_log on;
 error_log /path/to/log notice;
 ```
-per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
+from this source - which seems to be wrong i.e. `rewrite on` throws an error. per: <https://youtu.be/zrPzkyyDgrk?t=7m20s>
 
 ------
 ## Server variables
