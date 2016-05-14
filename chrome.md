@@ -55,3 +55,11 @@ The Settings will expand to display the **Privacy** section.
 * locate the Cookies section. Click the `All cookies and site data…`
 * A **Content settings** modal will launch
 * click into `all cookies and site data`
+
+--------------------------------------------------------------------------------
+Disable cache (while dev tools is open)
+---------------------------------------
+
+Option is located in the settings for dev tools itself.
+
+* <http://www.technipages.com/google-chrome-how-to-completely-disable-cache>
