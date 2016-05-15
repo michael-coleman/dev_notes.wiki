@@ -4,3 +4,9 @@ Job control
 ===========
 
 * good overview - <http://unix.stackexchange.com/a/148698/106525>
+
+---------------------------------------------------------------------------
+
+When you start an interactive shell, it gets its file descriptors connected
+to a terminal.  
+When it spawns a child the child gets connected to the same terminal.  
