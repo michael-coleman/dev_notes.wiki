@@ -4,12 +4,17 @@
 Linux - general - system admin
 ================================
 
+-------------------------------------------------------------------------
+Job control
+-----------
 
----------
+* [linux job control](linux-job-control)
+
+-------------------------------------------------------------------------
 
 * [Package management](ubuntu-packages) - managing packages (including how to show if a package is installed)
 
------------
+-------------------------------------------------------------------------
 
 * [Managing startup of services on reboot](service-startup)
 * [disk/block device management](linux-disk-management)
