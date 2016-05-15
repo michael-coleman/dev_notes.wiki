@@ -3,7 +3,7 @@
 Job control
 ===========
 
-* good overview - <http://unix.stackexchange.com/a/148698/106525>
+* **excellent excellent overview of disown, bg, nohup etc - <http://unix.stackexchange.com/a/148698/106525>
 * also run: `man bash | less '+/^\w*JOB CONTROL'`
 
 ---------------------------------------------------------------------------
