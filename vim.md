@@ -158,3 +158,13 @@ Colorschemes
 -------------
 
 * explanation / outline of vims colorscheme system - <http://andrewradev.com/2011/08/06/making-vim-pretty-with-custom-colors/>
+
+--------------------------------------------------------------------------
+
+scripting
+-----------
+
+### understanding the difference between the modes
+
+* <http://stackoverflow.com/questions/9724123/vim-functions-when-to-use-normal-when-to-use-exec-and-when-to-use-nothing>
+    * answer <http://stackoverflow.com/a/9724784/4668401>
