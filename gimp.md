@@ -64,7 +64,7 @@ Managing Focus
 --------------
 i.e. context or what GIMP context/component will apply subsequent commands to
 
-### How do I switch focus to the canvas, without having to perform an action?
+#### How do I switch focus to the canvas, without having to perform an action?
 e.g. without selecting, zooming etc  
 From - <https://www.reddit.com/r/GIMP/comments/3wpkt9/keyboard_focus/>  
 
