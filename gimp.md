@@ -68,4 +68,4 @@ i.e. context or what GIMP context/component will apply subsequent commands to
 e.g. without selecting, zooming etc  
 From - <https://www.reddit.com/r/GIMP/comments/3wpkt9/keyboard_focus/>  
 
-> `Esc` will give focus back to the canvas
+> **Esc** will give focus back to the canvas
