@@ -76,3 +76,7 @@ Using Guides
 
 To be able to work with guides, you need to have the `move` tool selected
 first.
+
+![](http://www.gimpchat.com/files/53_move-guidelines.png)
+
+* reference - <http://gimpchat.com/viewtopic.php?f=8&t=6912>
