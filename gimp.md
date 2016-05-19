@@ -69,3 +69,10 @@ e.g. without selecting, zooming etc
 From - <https://www.reddit.com/r/GIMP/comments/3wpkt9/keyboard_focus/>  
 
 > **Esc** will give focus back to the canvas
+
+-------------------------------------------------------------------------------
+Using Guides
+-------------
+
+To be able to work with guides, you need to have the `move` tool selected
+first.
