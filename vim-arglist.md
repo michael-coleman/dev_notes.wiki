@@ -3,6 +3,26 @@
 Working with the argslist
 =========================
 
+Notes:  
+By default the arglist is generated when vim is started by passing files as arguments  
+to vim. To use the arglist this way means closing and restarting vim - and is not  
+very practical.  
+
+### working with the arglist at runtime
+
+The arglist is a bit hard to work with once you have one established, therefore if  
+you ran a command and it didn't set up the arglist the way you wanted, its usually
+easiest to just re-establish the argslist from scratch with a new command.  
+
+> The commands the argslist takes are basically the same as shell commands, e.g.  
+globs, backticks etc.
+
+#### fill argslist with all files from project
+this is actually not bad as it seems to ignore hidden files (`.git`) by default  
+and seems an ok way to include all files from a project.  
+
+    :args **/*
+
 ```
 :argdelete ## --> delete all files from the args list
 :buffdo argadd % --> add all buffers to arglist
