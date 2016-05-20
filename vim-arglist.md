@@ -14,12 +14,16 @@ The arglist is a bit hard to work with once you have one established, therefore 
 you ran a command and it didn't set up the arglist the way you wanted, its usually
 easiest to just re-establish the argslist from scratch with a new command.  
 
-> The commands the argslist takes are basically the same as shell commands, e.g.  
-globs, backticks etc.
+> The commands the argslist takes are similar but not the same as shell commands, e.g. 
 
-e.g.
+This will not work
 
-    % vim $(cat somefile_containing_filenames)
+    :args $(cat somefile_containing_filenames)
+
+this will
+
+    :args `find . -maxdepth 1 -type f`
+
 
 #### fill argslist with all files from project
 this is actually not bad as it seems to ignore hidden files (`.git`) by default  
