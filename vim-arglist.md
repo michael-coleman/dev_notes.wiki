@@ -20,10 +20,12 @@ This will not work
 
     :args $(cat somefile_containing_filenames)
 
-this will
+this will work
 
     :args `find . -maxdepth 1 -type f`
 
+Note: need to be careful about expansion of tokens passed to the subshell, e.g. 
+if you wanted to pass `*` you would likely need to use something like `\\*`
 
 #### fill argslist with all files from project
 this is actually not bad as it seems to ignore hidden files (`.git`) by default  
