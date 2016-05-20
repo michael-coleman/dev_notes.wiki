@@ -17,6 +17,10 @@ easiest to just re-establish the argslist from scratch with a new command.
 > The commands the argslist takes are basically the same as shell commands, e.g.  
 globs, backticks etc.
 
+e.g.
+
+    % vim $(cat somefile_containing_filenames)
+
 #### fill argslist with all files from project
 this is actually not bad as it seems to ignore hidden files (`.git`) by default  
 and seems an ok way to include all files from a project.  
