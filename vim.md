@@ -92,6 +92,8 @@ Argslist
 :args ## --> now we just make the arglist have the square bracket
 ```
 
+* resource - <http://vimcasts.org/episodes/meet-the-arglist/>
+
 ------------------------------------------------------------------------------
 Plugins
 -------
