@@ -23,7 +23,10 @@ and seems an ok way to include all files from a project.
 
     :args **/*
 
+other commands
+
 ```
+:args **/*.sh
 :argdelete ## --> delete all files from the args list
 :buffdo argadd % --> add all buffers to arglist
 :args ## --> now we just make the arglist have the square bracket
