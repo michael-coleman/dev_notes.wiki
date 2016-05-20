@@ -74,8 +74,8 @@ From - <https://www.reddit.com/r/GIMP/comments/3wpkt9/keyboard_focus/>
 Using Guides
 -------------
 
-To be able to work with guides, you need to have the `move` tool selected
-first.
+You can create guides at any but **BUT** to move a guide or remove a guide by  
+dragging off side of window, you need to have the `move` tool selected first.
 
 ![](http://www.gimpchat.com/files/53_move-guidelines.png)
 
