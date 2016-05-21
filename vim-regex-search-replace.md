@@ -12,10 +12,14 @@ note: vim search and replace uses **regular expressions**
 * `%` means "applies to the whole file" (I think)
 * `g` global - check all instances - as per normal regular expression
 * `c` check/confirm that you do want to perform replace
+
 ```
 :%s/<string-to-find>/<string-to-replace-with>/gc
 ```
 
+`e`	 No error if the pattern is not found.
+`|`	 Separator between commands.
+`update` Save (write file only if changes were made).
 ---------------------------------------------------------------------------
 Project wide/multi-file find and replace
 ----------------------------------------
