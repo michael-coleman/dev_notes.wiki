@@ -12,7 +12,7 @@ In that case `click the "configure this tab" left facing icon`, on the top right
 of of the tools tab/panel, then `hover over tool reset` option  and `click reset  
 tool options`  
 as per this photoadvanced screencast - <https://www.youtube.com/watch?v=18Kx9k66coY>
-* **changed the layouts of the docks and dockable dialogues**  
+* **Reset the layouts of the docks and dockable dialogues**  
     * goto `edit` > `preferences` > `window management` then 
         * **click** `Reset Saved Window Positions to Default Values`
 
