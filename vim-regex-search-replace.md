@@ -30,9 +30,11 @@ because I have `set nocase` or `set ignorecase` or whatever set in `~/.vimrc`
 
     :argdo %s/..../..../gc | update
 
-* `e`	 No error if the pattern is not found.  
-* `|`	 Separator between commands.  
-* `update` Save (write file only if changes were made). 
+* `e`	 No error if the pattern is not found.
+* `|`	 Separator between commands.
+* `update` Save (write file only if changes were made).
+
+.
 
 * resource - <http://vim.wikia.com/wiki/Search_and_replace_in_multiple_buffers>
 
