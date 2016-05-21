@@ -28,7 +28,7 @@ Project wide/multi-file find and replace
 Note. for me the search expression seems to be case-insensitive, most likely
 because I have `set nocase` or `set ignorecase` or whatever set in `~/.vimrc`
 
-    :argdo %s/..../..../gc | update
+    :argdo %s/..../..../gce | update
 
 * `e`	 No error if the pattern is not found.
 * `|`	 Separator between commands.
