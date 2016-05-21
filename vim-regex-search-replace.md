@@ -28,3 +28,6 @@ Note. for me the search expression seems to be case-insensitive, most likely
 because I have `set nocase` or `set ignorecase` or whatever set in `~/.vimrc`
 
     :argdo %s/..../..../gc | update
+
+* resource - <http://vim.wikia.com/wiki/Search_and_replace_in_multiple_buffers>
+
