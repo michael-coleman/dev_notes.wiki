@@ -15,3 +15,16 @@ note: vim search and replace uses **regular expressions**
 ```
 :%s/<string-to-find>/<string-to-replace-with>/gc
 ```
+
+---------------------------------------------------------------------------
+Project wide/multi-file find and replace
+----------------------------------------
+
+#### Using argslist
+
+* To establish argslist, see [vim arglist](vim-arglist)
+
+Note. for me the search expression seems to be case-insensitive, most likely
+because I have `set nocase` or `set ignorecase` or whatever set in `~/.vimrc`
+
+    :argdo %s/..../..../gc | update
