@@ -13,6 +13,11 @@ very practical.
 The arglist is a bit hard to work with once you have one established, therefore if  
 you ran a command and it didn't set up the arglist the way you wanted, its usually
 easiest to just re-establish the argslist from scratch with a new command.  
+Although this might work (I haven't tested)
+
+    :arg **/*.cpp	All *.cpp files in and below current directory.
+    :argadd **/*.h	And all *.h files.
+
 
 > The commands the argslist takes are similar but not the same as shell commands, e.g. 
 
