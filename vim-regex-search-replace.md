@@ -23,6 +23,7 @@ Project wide/multi-file find and replace
 ----------------------------------------
 
 * good explanation - <http://media.vimcasts.org/videos/45/project_substitute.ogv>
+    * there is also a copy of this on my local videos
 
 #### Using argslist
 
