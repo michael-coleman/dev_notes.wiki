@@ -1,19 +1,25 @@
 [Back to home](Home)
 
-# GIMP
+GIMP
+====
 
-------
-
-## GIMP Troubleshooting guide
+GIMP Troubleshooting guide
+---------------------------
 
 * <http://gimpforums.com/thread-when-suddenly-nothing-seems-to-work-anymore>
-* in addition to this, there is possibly a tool setting you have changed - and forgotten that you changed.
-In that case `click the "configure this tab" left facing icon`, on the top right of of the tools tab/panel, then `hover over tool reset` option  and `click reset tool options`  
+* **reset tool setting you have changed**  
+In that case `click the "configure this tab" left facing icon`, on the top right  
+of of the tools tab/panel, then `hover over tool reset` option  and `click reset  
+tool options`  
 as per this photoadvanced screencast - <https://www.youtube.com/watch?v=18Kx9k66coY>
+* **changed the layouts of the docks and dockable dialogues**  
+    * goto `edit` > `preferences` > `window management` then 
+        * **click** `Reset Saved Window Positions to Default Values`
 
-------
+-----------------------------------------------------------------------------------
 
-## Using brushes
+Using brushes
+--------------
 
 When using the brush:
 
