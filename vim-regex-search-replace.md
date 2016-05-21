@@ -17,9 +17,10 @@ note: vim search and replace uses **regular expressions**
 :%s/<string-to-find>/<string-to-replace-with>/gc
 ```
 
-`e`	 No error if the pattern is not found.
-`|`	 Separator between commands.
-`update` Save (write file only if changes were made).
+`e`	 No error if the pattern is not found.  
+`|`	 Separator between commands.  
+`update` Save (write file only if changes were made).  
+
 ---------------------------------------------------------------------------
 Project wide/multi-file find and replace
 ----------------------------------------
