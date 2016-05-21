@@ -38,7 +38,9 @@ because I have `set nocase` or `set ignorecase` or whatever set in `~/.vimrc`
 * `|`	 Separator between commands.
 * `update` Save (write file only if changes were made).
 
-.
+Alternatively could run update separately
+
+    :argdo update
 
 * resource - <http://vim.wikia.com/wiki/Search_and_replace_in_multiple_buffers>
 
