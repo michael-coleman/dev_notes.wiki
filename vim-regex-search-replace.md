@@ -1,9 +1,10 @@
 [Back to home](Home) | [Back to vim](vim)
 
-## vim-regex-search-replace
+search-replace
+==============
 
-------
-
+Buffer wide find and replace (substitute)
+-----------------------------------------
 
 As per this tutorial - <https://youtu.be/FqphRxOPuF8?t=1m53s> (forwarded to relevant section)  
 note: vim search and replace uses **regular expressions**
@@ -21,6 +22,7 @@ note: vim search and replace uses **regular expressions**
 Project wide/multi-file find and replace
 ----------------------------------------
 
+* good explanation - <http://media.vimcasts.org/videos/45/project_substitute.ogv>
 #### Using argslist
 
 * To establish argslist, see [vim arglist](vim-arglist)
