@@ -6,7 +6,8 @@ Mysql
 MySQL learning resources
 --------------------------
 
-* <https://www.youtube.com/playlist?list=PLaP4v5No8MY4HNLYB8YHnUKGk5qyIz-2_>
+* Lynda.com SQL concepts - <https://www.youtube.com/playlist?list=PLaP4v5No8MY4HNLYB8YHnUKGk5qyIz-2_>
+* Linux sysadmin stuff - <https://www.youtube.com/playlist?list=PLMDfT0LnMFdMzRjAMgSQ1d5AKvr5d4zDf>
 
 -----------------------------------------------------------------------------------
 Configuration
