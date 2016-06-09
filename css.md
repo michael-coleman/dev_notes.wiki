@@ -25,3 +25,9 @@ z index
 
 Relationship between HTML and viewport - <http://www.quirksmode.org/mobile/viewports.html>
 
+----------------------------------------------------------------
+viewport meta tag
+-----------------
+
+* <https://developers.google.com/speed/docs/insights/ConfigureViewport#overview>
+* Lon Hosford explanation - <https://www.youtube.com/watch?v=5xFRFBW-jwQ>
