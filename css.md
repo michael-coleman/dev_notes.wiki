@@ -3,12 +3,21 @@
 CSS
 ====
 
-## CSS learning resources
+CSS learning resources
+-----------------------
 
 * Good Youtube channel - [CSS HTML training](https://www.youtube.com/channel/UC_QUgy0u6JaCXk46w-hVE8g)
 
-------
-## Organising CSS
+---------------------------------------------------------------------------------------
+Layout and Box model
+---------------------
+
+* introduction to the box model and overflow etc - <https://developer.mozilla.org/en-US/Learn/CSS/Introduction_to_CSS/Box_model>
+
+
+-------------------------------------------------------------------------------------
+Organising CSS
+---------------
 
 * [Reference - SMACSS system](reference-style-organisation) - SMACSS - Categories and naming conventions
 * [depth-of-applicability](depth-of-applicability) - managing CSS applicability    
