@@ -68,8 +68,13 @@ Note: there is also relevent info and resources in [web design overview page](de
 ## Git
 
 * [git](git)
+-----------------------------------------------------------------------------
+Google
+--------
 
-------
+* [google](google)
+
+------------------------------------------------------------------------------
 
 ## GIMP
 
