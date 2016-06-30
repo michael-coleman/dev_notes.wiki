@@ -8,7 +8,7 @@ Search operators
 -------------------
 
 * <https://support.google.com/websearch/answer/2466433?hl=en>
-
+* <http://www.googleguide.com/advanced_operators_reference.html>
 
 Also
 
