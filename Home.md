@@ -151,6 +151,11 @@ Google
 
 * [selenium-webdriver](selenium-webdriver)
 
+-------------------------------------------------------------------------
+SQL - general
+---------------
+
+* SQL concepts (programming training) - <https://www.youtube.com/playlist?list=PLaP4v5No8MY4HNLYB8YHnUKGk5qyIz-2_> 
 ----------
 
 Text editors / IDE's
