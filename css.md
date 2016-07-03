@@ -9,6 +9,12 @@ CSS learning resources
 * Good Youtube channel - [CSS HTML training](https://www.youtube.com/channel/UC_QUgy0u6JaCXk46w-hVE8g)
 
 ---------------------------------------------------------------------------------------
+CSS resets and normalize
+------------------------
+
+* good explanation of what a reset is why to use them - <https://www.youtube.com/watch?v=LGKQ97ZmlqU>
+
+---------------------------------------------------------------------------------------
 Layout and Box model
 ---------------------
 
@@ -24,19 +30,18 @@ Organising CSS
 * [VIDEO Changing states with javascript](http://tv.adobe.com/watch/adc-presents-smacss/smacss-changing-state-with-javascript/)
 
 ----------------------------------------------------------------
-
 z index
 --------
 
 * [z index](css-zindex)
 
 ----------------------------------------------------------------
+Browser (desktop and mobile) Viewport
+--------------------------------------
 
-Relationship between HTML and viewport - <http://www.quirksmode.org/mobile/viewports.html>
+* Relationship between HTML and viewport - <http://www.quirksmode.org/mobile/viewports.html>
 
-----------------------------------------------------------------
-viewport meta tag
------------------
+### viewport meta tag
 
 * <https://developers.google.com/speed/docs/insights/ConfigureViewport#overview>
 * Lon Hosford explanation - <https://www.youtube.com/watch?v=5xFRFBW-jwQ>
