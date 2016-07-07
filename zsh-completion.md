@@ -3,6 +3,12 @@
 zsh completion system
 =====================
 
+zsh completion learning resources / tutorials
+----------------------------------------------
+
+* <http://www.linux-mag.com/id/1106/>
+
+
 10,000 ft overview of zsh completion
 ------------------------------------
 
