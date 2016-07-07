@@ -13,6 +13,11 @@ zsh learning resources
 * <http://www.bash2zsh.com/>
 * <http://zshwiki.org/home/>
 
+------------------------------------------------------------------------------------
+zsh completion system
+------------------------
+
+* [zsh completion](zsh-completion)
 
 ----------------------------------------------------------------------------------------
 miscellaneous commands
