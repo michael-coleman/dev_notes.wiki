@@ -3,11 +3,16 @@
 zsh
 ===
 
-learning resources
--------------------
+From what I can tell the zsh main website is here: 
+
+* <http://zsh.sourceforge.net/>
+
+zsh learning resources
+-----------------------
 
 * <http://www.bash2zsh.com/>
 * <http://zshwiki.org/home/>
+
 
 -----------------------------------------------------------------------------------
 
