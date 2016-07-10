@@ -1,13 +1,13 @@
 [back to home](Home) | [Back to zsh](zsh)
 
-zsh completion system
-=====================
+zsh completion system (compsys)
+===============================
 
-zsh completion learning resources / tutorials
-----------------------------------------------
+compsys learning resources / tutorials
+---------------------------------------
 
 * <http://www.linux-mag.com/id/1106/>
-
+* <http://bewatermyfriend.org/p/2012/003/>
 
 10,000 ft overview of zsh completion
 ------------------------------------
