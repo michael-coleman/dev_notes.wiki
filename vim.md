@@ -6,12 +6,6 @@ Vim
 Vim help
 --------
 
-Note, vim seems to break its documentation up into 2 main sections  
-According to vim docs:
-
-* USER MANUAL: These files explain how to accomplish an editing task.
-* REFERENCE MANUAL: These files explain every detail of Vim.
-
 ### `helpgrep`
 search in all help files `:helpgrep <pattern>`, note it seems you don't need quotes  
 around the pattern. e.g. this works for a search on "w >>"
@@ -19,13 +13,10 @@ around the pattern. e.g. this works for a search on "w >>"
     :helpgrep w >>
 
 This generates a quicklist
-    * to move to next match `:cn`
-    * to move to previous match `:cp`
-
 
 -------------------------------------------------------------------------------------------
 Managing tabs and windows
-
+-------------------------
 
 * [Using tabs](vim-managing-tabs)
 * [windows/splits - creating and resizing](vim-split-windows)
@@ -77,6 +68,15 @@ useful core vim combo's
 Quote a word, using single quotes
 
    ciw '' Esc P
+
+or with surround.vim (put cursor on word or WORD you want to surround
+    ysiW( 
+
+will give ( word )
+
+    ysiW) 
+
+will give (word)
 
 * `:'<,'>w! >>~/.tmux.conf` - append visual selection to a file
 * `:'<,'>w! ~/.tmux.conf`   - replace a file with the visual selection
