@@ -69,7 +69,8 @@ Quote a word, using single quotes
 
    ciw '' Esc P
 
-or with surround.vim (put cursor on word or WORD you want to surround
+or with surround.vim (put cursor on word or WORD you want to surround)
+
     ysiW( 
 
 will give ( word )
@@ -135,20 +136,6 @@ au BufRead,BufNewFile /etc/nginx/* set ft=nginx
 
 ## .
 
-
-------------------------------------------------------------------------------
-Executing Shell commands in vim
---------------------------------
-
-The documentation for this is in:
-
-> user_21.txt | go away and come back  
-> **Section:**  
-> 21.2    Executing shell commands
-
-Note: you can't open this directly, you need to open help then navigate to it
-
-
 -----------------------------------------------------------------------------
 Colorschemes
 -------------
@@ -164,3 +151,14 @@ scripting
 
 * <http://stackoverflow.com/questions/9724123/vim-functions-when-to-use-normal-when-to-use-exec-and-when-to-use-nothing>
     * answer <http://stackoverflow.com/a/9724784/4668401>
+
+
+------------------------------------------------------------------------------
+miscellaneous
+-------------
+
+### opening the command-window when editing large filenames
+This isn't really anything special, its really just the command window, scoped
+to only complete files
+
+* example demo - <https://vimeo.com/99241303>
