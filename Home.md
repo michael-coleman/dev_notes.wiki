@@ -56,16 +56,20 @@ Bash utilities and scripting
 
 Note: there is also relevent info and resources in [web design overview page](design)
 
-------
-
-## Database
+--------------------------------------------------------------------------------------
+Databases
+---------
 
 * [MySQL](mysql)
 * [phpmyadmin](phpmyadmin)
 
-------
+### Generic SQL concepts
 
-## Git
+* SQL concepts (programming training) - <https://www.youtube.com/playlist?list=PLaP4v5No8MY4HNLYB8YHnUKGk5qyIz-2_> 
+
+----------------------------------------------------------------------------
+Git
+---
 
 * [git](git)
 -----------------------------------------------------------------------------
@@ -113,16 +117,18 @@ Google
 * [node](node)
 * [npm](npm)
 
-------
-## Networking
+--------------------------------------------------------------------------
+Networking
+----------
 
 * [General networking](networking) - all networking stuff, including
     * Routers
     * Wifi
     * MAC spoofing
 
-------
-## Payment Processing (online)
+-------------------------------------------------------------------------
+Payment Processing (online)
+----------------------------
 
 * [Paypal](paypal)
 
@@ -150,12 +156,6 @@ Google
 ## Selenium / Webdriver
 
 * [selenium-webdriver](selenium-webdriver)
-
--------------------------------------------------------------------------
-SQL - general
----------------
-
-* SQL concepts (programming training) - <https://www.youtube.com/playlist?list=PLaP4v5No8MY4HNLYB8YHnUKGk5qyIz-2_> 
 
 -------------------------------------------------------------------------
 
