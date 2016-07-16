@@ -18,7 +18,12 @@ Using GTK3
 How do I tell what theme I am using?
 
 
+-----------------------------------------------------------------------------------
+Setting up GTK inspector
+------------------------
+ - although doesn't seem to work for gnome-terminal
 
+* <http://askubuntu.com/a/748152/388102>
 
 ---------------------------------------------------------------------------------------
 ### Resources to be sorted
