@@ -15,14 +15,14 @@ Note: this overview seems only to be available for the *stable* version of GTK3 
 Using GTK3
 -----------
 
-How do I tell what theme I am using?
+### How do I tell what theme I am using?
 
 
------------------------------------------------------------------------------------
-Setting up GTK inspector
-------------------------
- - although doesn't seem to work for gnome-terminal
 
+### Setting up GTK inspector
+although doesn't seem to work for gnome-terminal
+
+* <https://wiki.gnome.org/Projects/GTK%2B/Inspector>
 * <http://askubuntu.com/a/748152/388102>
 
 ---------------------------------------------------------------------------------------
