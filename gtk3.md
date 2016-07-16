@@ -3,9 +3,24 @@
 GTK3
 ====
 
-Learning resources
-------------------
+Learning resources / Documentation
+-----------------------------------
 
+### Gnome dev resources
+
+* General CSS overview - <https://developer.gnome.org/gtk3/stable/chap-css-overview.html>  
+Note: this overview seems only to be available for the *stable* version of GTK3 docs.
+
+--------------------------------------------------------------------------------------
+Using GTK3
+-----------
+
+How do I tell what theme I am using?
+
+
+
+
+---------------------------------------------------------------------------------------
 ### Resources to be sorted
 I haven't read these properly there may be some worthwhile info here
 
