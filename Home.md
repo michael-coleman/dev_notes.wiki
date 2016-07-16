@@ -72,6 +72,7 @@ Git
 ---
 
 * [git](git)
+
 -----------------------------------------------------------------------------
 Google
 --------
@@ -79,40 +80,42 @@ Google
 * [google](google)
 
 ------------------------------------------------------------------------------
-
-## GIMP
+GIMP
+----
 
 * [GIMP](gimp)
 
-------
-
-## Grunt
+----------------------------------------------------------------------------
+Grunt
+-----
 
 * [Grunt Task Runner](grunt)
 
-------
-
-## Javascript
+------------------------------------------------------------------------------
+Javascript
+----------
 
 * [javascript](javascript)
 
 
----------
-
-## Linux/Unix system admin
+----------------------------------------------------------------------------------
+Linux/Unix system admin - non graphical
+---------------------------------------
 
 * [Linux system admin](linux-system-admin)
     * [Package management](ubuntu-packages)
-
-
-------
-## Miscellaneous
-
 * [Backing up files/DB's on a remote server](server-backup)  -  i.e. scheduled script which backs up files and / or databases and then getting those backup files off server **Maybe this should be in server section?**
 * Bitbucket - markdown guide **GOOD - ULTIMATE GUIDE** - <https://bitbucket.org/tutorials/markdowndemo>
 
-------
-## Node JS +  NPM
+--------------------------------------------------------------------------------
+Linux/Unix system admin - graphical
+-----------------------------------
+
+* [Gnome - GTK3](gtk3)
+
+----------------------------------------------------------------------------------
+Node JS +  NPM
+--------------
 
 * [node](node)
 * [npm](npm)
