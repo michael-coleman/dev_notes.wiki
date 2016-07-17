@@ -9,6 +9,7 @@ NOTE: these notes are pretty incomplete - work in progress
 The way PHP seems to load extension - seems to be as a cascading series of lower config file includes - similar to the apache config
 
 * [Managing PHP 5.4 Extensions on Ubuntu](http://www.lornajane.net/posts/2012/managing-php-5-4-extensions-on-ubuntu) - **GOOD** Explanation how PHP extensions/modules are managed in PHP 5.4 on Ubuntu
+* Useful unix.SE answer on php / PDO / sqlite3 on ubuntu /apt -  <http://unix.stackexchange.com/a/294411/106525>
 
 NOTE: I think when you install a module in PHP - its config may be loaded automatically and then the equivalent of
 ```
