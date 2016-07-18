@@ -23,7 +23,7 @@ electronic block device.  i.e.
     │   └── d3b340c2
     └── ubuntu
 
-
+With dm-crypt managed LUKS volume
 
     /media                                        +------------------------+
     ├── cdrom -> /cdrom                           | USB stick or block     |
