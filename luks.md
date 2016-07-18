@@ -35,16 +35,17 @@ electronic block device.  i.e.
                                                              ^         |
                          +------------------------------+    |         |
                          |                              |    |         |
-                         | dm-crypt managed "mapping"   | Encrypted    |
-                         | --------------------------   |    |         |
+                         | /dev/mapper/<mapping_name>   | Encrypted    |
                          |                              |    |         |
-                         | e.g.                         |    |         |
-                         | /dev/mapper/<mapping_name>   |    |   Decrypted
-                         |                              |    |         |
+                         | this is a dm-crypt managed   |    |         |
+                         | mapping, put in place by     |    |         |
+                         |                              |    |   Decrypted
+                         | cryptsetup open device ...   |    |         |
                          |                              +----+         |
                          |                              |              |
                          |                              | <------------+
                          +------------------------------+
+
 
 
 --------------------------------------------------------------------------------
