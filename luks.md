@@ -3,6 +3,51 @@
 Luks / cryptsetup
 =================
 
+How does cryptsetup work?
+-------------------------
+
+Note: this is my intuitive reckoning, and not based on anything I have read.  
+.  
+Firstly, consider how a filesystem is normally "mounted" in UNIX. When you run
+the `mount` command, you are basically saying, point this directory - which
+exists in the logical computing environment - to the filesystem in the real
+electronic block device.  i.e.
+
+
+                                                    +------------------+
+    /media                                          | USB Stick        |
+    ├── cdrom -> /cdrom                             | or some other    |
+    ├── michael                                     | block device     |
+    │   ├── 32G_micro +---------------------------> |                  |
+    │   │                                           +------------------+
+    │   └── d3b340c2
+    └── ubuntu
+
+
+
+    /media                                        +------------------------+
+    ├── cdrom -> /cdrom                           | USB stick or block     |
+    ├── michael                                   | device                 |
+    │   ├── 32G_micro+--------+                   |                        |
+    │   │                     |                   |                        |
+    │   └── d3b340c2          |                   |                        |
+    └── ubuntu                v                   +----------+---------+---+
+                                                             ^         |
+                         +------------------------------+    |         |
+                         |                              |    |         |
+                         | dm-crypt managed "mapping"   | Encrypted    |
+                         | --------------------------   |    |         |
+                         |                              |    |         |
+                         | e.g.                         |    |         |
+                         | /dev/mapper/<mapping_name>   |    |   Decrypted
+                         |                              |    |         |
+                         |                              +----+         |
+                         |                              |              |
+                         |                              | <------------+
+                         +------------------------------+
+
+
+--------------------------------------------------------------------------------
 Trouble shooting
 ----------------
 
