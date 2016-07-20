@@ -20,7 +20,7 @@ I would describe the "online book" to be categorised into
     * **navigations links** `<< previous chapter` and `next chapter >>` are a little like php.net's navigation in that repeatedly clicking the navigation links will recursively cycle down and iterate through the sections, chapter groups then chapters (single pages), such that every web page will be visited  
 .
 * Also see chrome bookmarks for PHP resources
-
+* <https://wiki.debian.org/PHP/>
 -------------------------------------------------------------------------------
 Extending PHP - concepts and overviews
 --------------------------------------
