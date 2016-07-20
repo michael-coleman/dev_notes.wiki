@@ -1,7 +1,7 @@
 [Back to home](Home)
 
-Everything PHP
-==============
+PHP
+===
 
 
 PHP learning and reference resources
