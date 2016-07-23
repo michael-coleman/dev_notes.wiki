@@ -13,8 +13,8 @@ Documenation / Resources
 Installing php7.0-fpm on Ubuntu 16.04
 --------------------------------------
 
-It seems the package `php7.0` installs a ton of stuff, php for apache etc, 
-it seems simply running 
+It seems the package `php7.0` installs a ton of redundant stuff that results in a 
+messy bloated config, php for apache etc... it seems simply running 
 
     sudo apt-get install php7.0-fpm
 
