@@ -1,8 +1,16 @@
 [Back to home](Home) | [Back to shell tools](shell-tools)
 
-# rsync
+rsync
+=====
 
-------
+Table of contents (this is a long page)
+---------------------------------------
+
+* <resources>
+
+----------------------------------------------------------------------------------------
+Resources / documentation
+--------------------------
 
 * rsync official website - <http://rsync.samba.org/>
 
