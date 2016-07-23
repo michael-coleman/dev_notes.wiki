@@ -7,7 +7,7 @@ Table of contents (this is a long page)
 ---------------------------------------
 
 * [https://github.com/michael-coleman/dev_notes/wiki/rsync#resources--documentation](resources / documentation)
-* [determining if a file/s should be syncronised/copied]()
+* [File selection - determining if a file/s should be syncronised/copied]()
 
 ----------------------------------------------------------------------------------------
 Resources / documentation
