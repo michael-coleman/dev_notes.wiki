@@ -3,6 +3,13 @@
 Installing PHP and PHP extensions with apt
 ==========================================
 
+Documenation / Resources
+------------------------
+
+* Debian apt info - <https://wiki.debian.org/PHP/>
+
+
+--------------------------------------------------------------------------------------
 Installing php7.0-fpm on Ubuntu 16.04
 --------------------------------------
 
