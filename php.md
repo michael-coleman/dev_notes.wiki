@@ -16,7 +16,9 @@ Installation and configuration
 * [Installing via apt](php-install-with-apt) 
 * [Compiling PHP from source](php-install-from-source)
 
-### [how-to-know-which-php-extensions-are-installed](http://unix.stackexchange.com/questions/167975/how-to-know-which-php-extensions-are-installed)
+### how-to-know-which-php-extensions-are-installed
+
+* [how-to-know-which-php-extensions-are-installed](http://unix.stackexchange.com/questions/167975/how-to-know-which-php-extensions-are-installed)
 
 -------------------------------------------------------------------------------
 Extending PHP - concepts and overviews
