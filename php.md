@@ -21,6 +21,7 @@ I would describe the "online book" to be categorised into
 .
 * Also see chrome bookmarks for PHP resources
 * <https://wiki.debian.org/PHP/>
+
 -------------------------------------------------------------------------------
 Extending PHP - concepts and overviews
 --------------------------------------
