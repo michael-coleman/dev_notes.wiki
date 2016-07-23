@@ -20,12 +20,6 @@ Installation and configuration
 
 * [how-to-know-which-php-extensions-are-installed](http://unix.stackexchange.com/questions/167975/how-to-know-which-php-extensions-are-installed)
 
--------------------------------------------------------------------------------
-Extending PHP - concepts and overviews
---------------------------------------
-
-* there is a good explanation of the relationship between PEAR, PECL and "other" third party extension (I assume  ubuntu packages would fall into this category) - <http://www.tuxradar.com/practicalphp/2/3/0>
-
 ------------------------------------------------------------------------------
 V1 - Installing,  configuring managing extensions , troubleshooting PHP installs
 ---------------------------------------------------------------------------
