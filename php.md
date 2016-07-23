@@ -15,7 +15,7 @@ Installation and configuration
 ------------------------------
 
 * [Installing via apt](php-install-with-apt) 
-
+* [Compiling PHP from source](php-install-from-source)
 -------------------------------------------------------------------------------
 Extending PHP - concepts and overviews
 --------------------------------------
