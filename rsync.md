@@ -19,6 +19,7 @@ Resources / documentation
 File selection
 --------------
 
+determining if a file/s should be syncronised/copied.  
 consider a simple rsync command like:
 
     rsync -av --progress source/ /tmp/mikes/rsync_transfers
