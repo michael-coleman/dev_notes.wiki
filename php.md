@@ -8,7 +8,7 @@ PHP learning and reference resources
 -------------------------------------
 
 * <http://php.net>
-* **Excellent** Online Book  "practical PHP" - <http://www.tuxradar.com/practicalphp>  
+* **Excellent** Online Book  "practical PHP" - <http://www.hackingwithphp.com/>  
 Note on "practical PHP's" - not so obvious and badly labelled - navigation
 I would describe the "online book" to be categorised into
 
