@@ -8,24 +8,6 @@ PHP learning and reference resources
 -------------------------------------
 
 * <http://php.net>
-* **Excellent** Online Book  "practical PHP" - <http://www.hackingwithphp.com/>  
-Note on "practical PHP's" - not so obvious and badly labelled - navigation
-I would describe the "online book" to be categorised into
-
-    * **Sections** - viewable from the top level table of contents,  
-      e.g. *9. Databases*
-        * **chapter groups**  - e.g. *9. Databases -> 1. Introduction*
-            * **Chapters** - **WHICH ARE BASICALLY A SINGLE WEBPAGE**   
-              e.g.  *9. Databases -> 1. Introduction -> 9. Referential integrity*  
-
-### URL structure
-basically reflects this categorisation e.g.
-
-*9. Databases -> 1. Introduction -> 9. Referential integrity* would be shown at the URL <http://tuxradar.com/practicalphp/9/1/9>  
-.
-    * **navigations links** `<< previous chapter` and `next chapter >>` are a little like php.net's navigation in that repeatedly clicking the navigation links will recursively cycle down and iterate through the sections, chapter groups then chapters (single pages), such that every web page will be visited  
-.
-* Also see chrome bookmarks for PHP resources
 * <https://wiki.debian.org/PHP/>
 
 -------------------------------------------------------------------------------
