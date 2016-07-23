@@ -1,7 +1,7 @@
 [Back to home](Home) | [Back to PHP](php)
 
-Installing PHP with apt
-========================
+Installing PHP and PHP extensions with apt
+==========================================
 
 Installing php7.0-fpm on Ubuntu 16.04
 --------------------------------------
