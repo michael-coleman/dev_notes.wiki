@@ -6,15 +6,17 @@ rsync
 Table of contents (this is a long page)
 ---------------------------------------
 
-* <https://github.com/michael-coleman/dev_notes/wiki/rsync#resources--documentation>
-
+* [https://github.com/michael-coleman/dev_notes/wiki/rsync#resources--documentation](resources / documentation)
+* [prinmer - conceptual overview]()
 ----------------------------------------------------------------------------------------
 Resources / documentation
 --------------------------
 
 * rsync official website - <http://rsync.samba.org/>
 
-------
+----------------------------------------------------------------------------------------
+Primer / conceptual overview
+----------------------------
 
 ## Usage
 
