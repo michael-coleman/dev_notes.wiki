@@ -8,7 +8,6 @@ PHP learning and reference resources
 -------------------------------------
 
 * <http://php.net>
-* <https://wiki.debian.org/PHP/>
 
 -------------------------------------------------------------------------------
 Installation and configuration
