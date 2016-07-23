@@ -11,13 +11,19 @@ PHP learning and reference resources
 * <https://wiki.debian.org/PHP/>
 
 -------------------------------------------------------------------------------
+Installation and configuration
+------------------------------
+
+* [Installing via apt](php-install-with-apt) 
+
+-------------------------------------------------------------------------------
 Extending PHP - concepts and overviews
 --------------------------------------
 
 * there is a good explanation of the relationship between PEAR, PECL and "other" third party extension (I assume  ubuntu packages would fall into this category) - <http://www.tuxradar.com/practicalphp/2/3/0>
 
 ------------------------------------------------------------------------------
-Installing,  configuring managing extensions , troubleshooting PHP installs
+V1 - Installing,  configuring managing extensions , troubleshooting PHP installs
 ---------------------------------------------------------------------------
 
 * [PHP Installing,  configuring managing extensions , troubleshooting PHP installs](php-installation)
