@@ -6,7 +6,7 @@ rsync
 Table of contents (this is a long page)
 ---------------------------------------
 
-* <resources>
+* <https://github.com/michael-coleman/dev_notes/wiki/rsync#resources--documentation>
 
 ----------------------------------------------------------------------------------------
 Resources / documentation
