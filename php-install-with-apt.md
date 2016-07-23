@@ -3,7 +3,7 @@
 Installing PHP and PHP extensions with apt
 ==========================================
 
-Documenation / Resources
+Documentation / Resources
 ------------------------
 
 * Debian apt info - <https://wiki.debian.org/PHP/>
@@ -18,9 +18,8 @@ messy bloated config, php for apache etc... it seems simply running
 
     sudo apt-get install php7.0-fpm
 
-will specify PHP core (apt possibly packages this as `php-common`?)  so  
-you *only* get PHP core and fpm SAPI and not all the rest of the junk  
-you get with `php7.0`.  
+will specify PHP core (apt possibly packages this as `php-common`?)  so you *only*  
+get PHP core and fpm SAPI and not all the rest of the junk you get with `php7.0`.   
 It might be necessary to also install 
 
     sudo apt-get install php-cli
@@ -28,15 +27,11 @@ It might be necessary to also install
 Managing extensions/modules when PHP installed through apt
 ----------------------------------------------------------
 
-* <http://unix.stackexchange.com/a/294411/106525>
+* Quick explanation - <http://unix.stackexchange.com/a/294411/106525>
 
-# PHP extensions in ubuntu
-
-------
-
-NOTE: these notes are pretty incomplete - work in progress
-
-The way PHP seems to load extension - seems to be as a cascading series of lower config file includes - similar to the apache config
+-------------------------------------------------------------------------------
+The way PHP seems to load extension - seems to be as a cascading series of  
+lower config file includes - similar to the apache config
 
 * [Managing PHP 5.4 Extensions on Ubuntu](http://www.lornajane.net/posts/2012/managing-php-5-4-extensions-on-ubuntu) - **GOOD** Explanation how PHP extensions/modules are managed in PHP 5.4 on Ubuntu
 * Useful unix.SE answer on php / PDO / sqlite3 on ubuntu /apt -  <http://unix.stackexchange.com/a/294411/106525>
