@@ -32,4 +32,5 @@ info about a disk / block device
 Resources
 ---------
 
-* Linux filesystem encryption tutorial - <https://www.youtube.com/watch?v=823k8Qk47T0>
+* Linux filesystem encryption tutorial - <https://www.youtube.com/watch?v=823k8Qk47T0>  
+(or see local downloaded copy)
