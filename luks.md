@@ -3,6 +3,8 @@
 Luks / cryptsetup
 =================
 
+
+---------------------------------------------------------------------------------
 How does cryptsetup work?
 -------------------------
 
@@ -60,3 +62,11 @@ Not sure if this works, I don't understand enough about cryptsetup/luks to force
 
 * **Solution!** - <http://askubuntu.com/a/682007/388102>
 * This may give some extra background - <http://www.saout.de/pipermail/dm-crypt/2013-February/003181.html>
+
+--------------------------------------------------------------------------------
+Create a LUKS partition
+------------------------
+
+See: Linux filesystem encryption tutorial - <https://www.youtube.com/watch?v=823k8Qk47T0>  
+or local downloaded copy
+
