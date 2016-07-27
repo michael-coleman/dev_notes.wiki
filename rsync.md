@@ -57,7 +57,8 @@ Resuming broken transfers
 NOTE: rsync DOES NOT RESUME by default.  
 I believe if you want rsync to be able to resume a partially completed transfer  
 you need to do some setup / option before you run rsync.  
-I suspect normally its just easier to start the process again from scratch
+<br><br>
+I suspect normally its just easier to start the process again from scratch.<br><br>
   it will transfer the entire file/s 
 from "source_dir" - even if a partially completed transfer exists in 
 the target.
