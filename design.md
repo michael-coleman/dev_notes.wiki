@@ -10,16 +10,16 @@ Colour
 * [color](color) - choosing and applying color palettes  
 
 ----------------------------------------------------------------------------
-Free photograph resources
--------------------------
+Free photography resources
+--------------------------
 
 **All free of cost, royalties and copyright restrictions, easy to use interface - no signups etc**
 
-* <https://www.flickr.com/creativecommons/by-2.0/tags/> - flickr , some photo licenses are royalty free
-* <http://www.gratisography.com/>
 * <https://unsplash.com/>
 * <http://www.pexels.com/>
 * <http://thestocks.im/> - **Good** - website which has indexed sites with free images! 
+* <https://www.flickr.com/creativecommons/by-2.0/tags/> - flickr , some photo licenses are royalty free
+* <http://www.gratisography.com/>
 
 ### Free image sites - that require signups
 
