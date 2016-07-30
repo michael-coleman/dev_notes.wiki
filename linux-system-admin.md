@@ -23,6 +23,8 @@ Job control
 Using xset
 ----------
 
+* using xset - [xset](xset)
+
 ### info on settings
 
 ```
