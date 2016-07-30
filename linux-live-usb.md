@@ -1,28 +1,17 @@
 [back to home](Home) | [back to linux-system-admin](linux-system-admin)
 
-Live USB's
-==========
+Creating Live USB's
+====================
 
-### It seems directly burning an iso seems most reliable - rather than using an (ubuntu) start up disk creator.
-
-#### Delete existing partitions on USB (if they exist)
-
-* See - [linux disk management](linux-disk-management)
-
-### Format partition with a filesystem
-It seems this method may not require deleting partitions prior, as I suspect it simply creates a new
-**single** partition the size of the whole disk with a fat32 filesystem - which simply replaces old  
-partition.  
-This is clearly a functioning filesystem as I have mounted and copied a file to the USB/filesystem  
-after running this command
-
-    sudo mkfs.vfat -n 'live_USB' -I /dev/<device>
-
+### It seems directly burning an iso using `dd` seems most reliable - rather than using an (ubuntu) start up disk creator.
 
 This command (note: newer versions of `dd` have the option `status=progress` - reports transfer progress every so often - but to transfer 1.4G only took couple mins anyway)
 
     sudo dd bs=4M if=/media/temp-user/ubuntu-16.04-desktop-amd64.iso of=/dev/sdb  && sync
 
+or with nice `status=progress` updates.
+
+    sudo dd bs=4M if=/media/michael/ubuntu-16.04.1-desktop-amd64.iso of=/dev/sdc status=progress && sync
 
 seems to produce each partition defined in the iso and a label for each partition
 
