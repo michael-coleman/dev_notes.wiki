@@ -73,8 +73,11 @@ re-run message of the day
     sudo run-parts /etc/update-motd.d/
 
 -----------------------------------------------------------------------------------
+Installing Ubuntu desktop
+----------------------------
 
 * [creating live USB's](linux-live-usb)
+* [installing Ubuntu](installing-ubuntu)
 
 -----------------------------------------------------------------------------------
 Mail agent
