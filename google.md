@@ -16,3 +16,6 @@ filetype:<type> e.g.
 
     filetype:txt worpress config file
 
+### Show directory listings
+
+       intitle:index.of
