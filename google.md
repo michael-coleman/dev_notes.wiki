@@ -19,3 +19,12 @@ filetype:<type> e.g.
 ### Show directory listings
 
        intitle:index.of
+
+### NOT site
+
+    -site:stackoverflow.com javascript how to innerhtml 
+
+### Not <keywords>
+
+    jaguar speed -car -automobile -vehicle 
+
