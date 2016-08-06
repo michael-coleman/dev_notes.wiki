@@ -112,7 +112,7 @@ Linux/Unix system admin - graphical
 -----------------------------------
 
 * [Linux graphical system](linux-graphical-system)
-* [Gnome - GTK3](gtk3)
+
 
 ----------------------------------------------------------------------------------
 Node JS +  NPM
