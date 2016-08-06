@@ -111,6 +111,7 @@ Linux/Unix system admin - non graphical
 Linux/Unix system admin - graphical
 -----------------------------------
 
+* [Linux graphical system](linux-graphical-system)
 * [Gnome - GTK3](gtk3)
 
 ----------------------------------------------------------------------------------
@@ -136,13 +137,15 @@ Payment Processing (online)
 * [Paypal](paypal)
 
 
-------
-## PHP
+----------------------------------------------------------------------
+PHP
+---
 
 * [php](php) - Home - All PHP documentation
 
------- 
-## Security
+------------------------------------------------------------------------- 
+Security
+--------
 
 * [security](security)
     * Fail2ban
@@ -154,9 +157,9 @@ Payment Processing (online)
     * SSL (secure sockets layer) - enable HTTPS
     * Vulnerability Testing
 
-------
-
-## Selenium / Webdriver
+--------------------------------------------------------------------------
+Selenium / Webdriver
+---------------------
 
 * [selenium-webdriver](selenium-webdriver)
 
@@ -171,7 +174,6 @@ Text editors / IDE's
 
 
 ------------------------------------------------------------------------------
-
 Web Design and CSS
 --------------------
 
@@ -182,8 +184,8 @@ Note: Design is closely related to content in [css](css)
     * Free images, background etc resources
 
 --------------------------------------------------------------------------------
-
-## Webservers - Apache and nginx
+Webservers - Apache and nginx
+-----------------------------
 
 * [Apache web server](apache) - **Everything** to do with apache is here (except install - which is available online usually)
 * [nginx](nginx) - all nginx setup and config etc
