@@ -1,4 +1,4 @@
-[Back to home](Home)
+[Back to home](Home) | [Back to linux graphical system](linux-graphical-system)
 
 GTK3
 ====
