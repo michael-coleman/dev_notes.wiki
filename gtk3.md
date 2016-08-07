@@ -3,10 +3,10 @@
 Gnome and GTK3
 ==============
 
-Learning resources / Documentation
------------------------------------
 
-### Gnome dev resources
+--------------------------------------------------------------------------------------
+Styling gnome/gtk apps - overview / introduction
+------------------------------------------------
 
 * General CSS overview - <https://developer.gnome.org/gtk3/stable/chap-css-overview.html>  
 Note: this overview seems only to be available for the *stable* version of GTK3 docs.
@@ -15,15 +15,21 @@ Note: this overview seems only to be available for the *stable* version of GTK3 
 Styling gnome/gtk apps - How do I tell what theme I am using?
 --------------------------------------------------------------
 
+.
 
-### Setting up GTK inspector
+-----------------------------------------------------------------------------------------
+Styling / Theming GTK apps - Setting up GTK inspector
+-----------------------------------------------------
+
 although doesn't seem to work for gnome-terminal
 
 * <https://wiki.gnome.org/Projects/GTK%2B/Inspector>
 * <http://askubuntu.com/a/748152/388102>
 
 ---------------------------------------------------------------------------------------
-### Resources to be sorted
+Styling / Theming GTK apps - Resources to be sorted
+----------------------------------------------------
+
 I haven't read these properly there may be some worthwhile info here
 
 * <http://wibblystuff.blogspot.co.nz/2012/06/building-binary-for-gtk3-theme.html>
