@@ -1,7 +1,7 @@
 [Back to home](Home) | [Back to linux graphical system](linux-graphical-system)
 
-GTK3
-====
+Gnome and GTK3
+==============
 
 Learning resources / Documentation
 -----------------------------------
@@ -12,11 +12,8 @@ Learning resources / Documentation
 Note: this overview seems only to be available for the *stable* version of GTK3 docs.
 
 --------------------------------------------------------------------------------------
-Using GTK3
------------
-
-### How do I tell what theme I am using?
-
+Styling gnome/gtk apps - How do I tell what theme I am using?
+--------------------------------------------------------------
 
 
 ### Setting up GTK inspector
