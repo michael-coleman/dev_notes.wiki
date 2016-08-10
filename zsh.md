@@ -22,9 +22,3 @@ zsh completion system
 
 * [zsh completion](zsh-completion)
 
-----------------------------------------------------------------------------------------
-miscellaneous commands
-----------------------
-
-* list expansions - `<C-x>, g`
-    * source - <http://zsh.sourceforge.net/FAQ/zshfaq04.html>
