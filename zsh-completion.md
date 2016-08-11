@@ -67,5 +67,5 @@ Writing zsh completion functions
 miscellaneous commands
 ----------------------
 
-* `_complete_help` - `<C-x>, g`
+* `_complete_help` - `<C-x>h`
     * source - <http://zsh.sourceforge.net/FAQ/zshfaq04.html>
