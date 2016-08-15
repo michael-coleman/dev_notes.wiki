@@ -54,7 +54,7 @@ Bash utilities and scripting
     * References on structuring/organising CSS and HTML
     * [SASS/SCSS](sass) - getting setup with sass on nodejs.
 
-Note: there is also relevent info and resources in [web design overview page](design)
+Note: there is also relevant info and resources in [web design overview page](design)
 
 --------------------------------------------------------------------------------------
 Databases
