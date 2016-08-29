@@ -7,9 +7,19 @@ Configuring gnome applications using gsettings / dconf
 api - <https://developer.gnome.org/GSettings/>
 
 
+-----------------------------------------------------------------------------
+Usage
+------
+
+Reminder for basic usage try:
+
+    gsettings --help
+
+
 ------------------------------------------------------------------------------
 gsettings / dconf - definitions
 --------------------------------
 
-* [relocatable schema](https://developer.gnome.org/gio/stable/GSettings.html#gsettings-relocatable)  
+* [relocatable schema]
+(https://developer.gnome.org/gio/stable/GSettings.html#gsettings-relocatable)  
 (from the point of view of the C api)
