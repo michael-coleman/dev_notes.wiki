@@ -3,6 +3,6 @@
 Linux Graphical System
 ======================
 
-* [Styling and theming GTK3 applications](gtk3)
-* [Configuring gnome applications using gsettings](gnome-configuring)
+* [GTK - Styling and theming GTK+ 3.0 applications](gtk3)
+* [GIO - Configuring gnome applications using gsettings](gnome-configuring)
 
