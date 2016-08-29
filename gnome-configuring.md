@@ -16,6 +16,16 @@ Reminder for basic usage try:
     gsettings --help
 
 
+e.g.
+
+```
+% gsettings list-recursively org.gnome.Terminal.Legacy.Settings
+org.gnome.Terminal.Legacy.Settings new-terminal-mode 'window'
+org.gnome.Terminal.Legacy.Settings menu-accelerator-enabled true
+org.gnome.Terminal.Legacy.Settings tab-position 'top'
+org.gnome.Terminal.Legacy.Settings confirm-close true
+```
+
 ------------------------------------------------------------------------------
 gsettings / dconf - definitions
 --------------------------------
