@@ -1,11 +1,14 @@
 [Back to home](Home) | [Back to linux graphical system](linux-graphical-system)
 
-Configuring gnome applications using gsettings / dconf 
-------------------------------------------------------
+Configuring gnome applications using GIO / gsettings / dconf 
+=============================================================
+
+Documentation
+--------------
 
 * introduction / overview to gsettings - from the perspective of gnome/gtk's C  
 api - <https://developer.gnome.org/GSettings/>
-
+* <https://developer.gnome.org/gio/unstable/GSettings.html#GSettings.description>
 
 -----------------------------------------------------------------------------
 Usage
