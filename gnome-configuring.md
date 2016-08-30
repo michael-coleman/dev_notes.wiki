@@ -36,7 +36,7 @@ michael@X54C:~/www/experiments% gsettings list-schemas | grep -i terminal
 org.gnome.Terminal.ProfilesList
 org.gnome.Terminal.Legacy.Settings
 org.gnome.desktop.default-applications.terminal
-
+```
 
 ### get keys for a non-relocatable schema
 
