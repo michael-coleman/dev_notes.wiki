@@ -10,6 +10,14 @@ Documentation
 api - <https://developer.gnome.org/GSettings/>
 * <https://developer.gnome.org/gio/unstable/GSettings.html#GSettings.description>
 
+------------------------------------------------------------------------------
+gsettings / dconf - definitions
+--------------------------------
+
+* [relocatable schema]
+(https://developer.gnome.org/gio/stable/GSettings.html#gsettings-relocatable)  
+(from the point of view of the C api)
+
 -----------------------------------------------------------------------------
 Usage 
 ------
@@ -48,10 +56,3 @@ org.gnome.Terminal.Legacy.Settings tab-position 'top'
 org.gnome.Terminal.Legacy.Settings confirm-close true
 ```
 
-------------------------------------------------------------------------------
-gsettings / dconf - definitions
---------------------------------
-
-* [relocatable schema]
-(https://developer.gnome.org/gio/stable/GSettings.html#gsettings-relocatable)  
-(from the point of view of the C api)
