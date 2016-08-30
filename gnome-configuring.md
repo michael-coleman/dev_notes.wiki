@@ -11,15 +11,34 @@ api - <https://developer.gnome.org/GSettings/>
 * <https://developer.gnome.org/gio/unstable/GSettings.html#GSettings.description>
 
 -----------------------------------------------------------------------------
-Usage
+Usage 
 ------
 
 Reminder for basic usage try:
 
     gsettings --help
 
+### How to get all schemas related to an application and then list keys
 
-e.g.
+### list-relocatable-schemas
+
+```
+% gsettings list-relocatable-schemas | grep -i terminal
+org.gnome.Terminal.SettingsList
+org.gnome.Terminal.Legacy.Profile
+org.gnome.Terminal.Legacy.Keybindings
+```
+
+### then, non-relocatable schemas
+
+```
+michael@X54C:~/www/experiments% gsettings list-schemas | grep -i terminal                        
+org.gnome.Terminal.ProfilesList
+org.gnome.Terminal.Legacy.Settings
+org.gnome.desktop.default-applications.terminal
+
+
+### get keys for a non-relocatable schema
 
 ```
 % gsettings list-recursively org.gnome.Terminal.Legacy.Settings
