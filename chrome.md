@@ -64,3 +64,33 @@ Option is located in the settings for dev tools itself.
 
 * <http://www.technipages.com/google-chrome-how-to-completely-disable-cache>
 * general dev discussion on disabling chrome cache - <http://stackoverflow.com/questions/5690269/disabling-chrome-cache-for-website-development> 
+
+--------------------------------------------------------------------------------
+how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools
+--------------------------------------------------------------------------------
+
+There seems to be 2 basic mechanisms to find the javascript which runs when 
+an event listener is attached to a DOM element.  
+
+1. using the `Event listener` tab in the secondary panel, within the `Elements`
+top level tab. i.e.
+
+    | Styles | Event Listeners | DOM Breakpoints | Properties |
+               ^^^^^^^^^^^^^^^
+
+2. Using the debugger from within the `Sources` top level tab.
+
+* <http://stackoverflow.com/questions/23472334/how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools>
+
+
+--------------------------------------------------------------------------------
+Searching
+---------
+
+Search everything:
+Shortcut key
+
+    Ctrl + Shift + f 
+
+or click `Esc` to open the "drawer" and then select the `search` tab, you may need
+to open the `...` in the top left corner to get to the `search` tab.
