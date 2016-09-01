@@ -78,7 +78,12 @@ top level tab. i.e.
     | Styles | Event Listeners | DOM Breakpoints | Properties |
                ^^^^^^^^^^^^^^^
 
-2. Using the debugger from within the `Sources` top level tab.
+2. Using the debugger from within the `Sources` top level tab.  
+Essentially this involves 
+
+* Select `Sources` top level tab
+* Bring the the debugger panel  
+(Sometimes this needs to be revealed by clicking the 
 
 * <http://stackoverflow.com/questions/23472334/how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools>
 
