@@ -75,8 +75,10 @@ an event listener is attached to a DOM element.
 1. using the `Event listener` tab in the secondary panel, within the `Elements`
 top level tab. i.e.
 
+```
     | Styles | Event Listeners | DOM Breakpoints | Properties |
                ^^^^^^^^^^^^^^^
+```
 
 2. Using the debugger from within the `Sources` top level tab.  
 Essentially this involves 
