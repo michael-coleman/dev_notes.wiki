@@ -20,6 +20,8 @@ How to edit javascript in the same way you could edit HTML and CSS in dev tools
 Delete cookies for a particular website
 ---------------------------------------
 
+* [Delete cookies for a particular website](chrome-delete-site-cookies)
+
 * <https://techhelpkb.com/delete-cookies-in-chrome/>
 
 Basically goto
