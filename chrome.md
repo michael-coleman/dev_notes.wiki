@@ -29,8 +29,7 @@ Official Documentation
 (chrome-find-event-handler)
 
 -----------------------------------------------------------------------------------
-Miscellaneous
--------------
+### Miscellaneous
 
 * [chrome dev tools miscellaneous](chrome-dev-misc)  
 includes
