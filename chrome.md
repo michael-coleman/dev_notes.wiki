@@ -38,39 +38,6 @@ Option is located in the settings for dev tools itself.
 * [how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools]
 (chrome-find-event-handler)
 
-
-There seems to be 2 or 3 basic mechanisms to find the javascript which runs when 
-an event listener is attached to a DOM element.  
-
-### 1. using the `Event listener` tab in the secondary panel, within the `Elements`
-top level tab. i.e.
-
-```
-    +--------+-----------------+-----------------+------------+
-    | Styles | Event Listeners | DOM Breakpoints | Properties |
-    +--------+-----------------+-----------------+------------+------------
-               ^^^^^^^^^^^^^^^
-```
-
-* <http://stackoverflow.com/a/7338319/4668401>
-* <http://stackoverflow.com/a/10262969/4668401>
-
-### 2. Setting an "Event Listener Breakpoints" in the debugger from within the `Sources` top level tab.  
-Essentially this involves 
-
-* Select `Sources` top level tab
-* Reveal the the debugger panel  
-(Sometimes this needs to be revealed by clicking this: ![](http://i.imgur.com/53u06In.png)
-* Open `Event Listener Breakpoints` 
-    * Select `mouse` or whatever group
-        * Select `onclick` or `mouseover` whatever event type
-
-* <http://stackoverflow.com/questions/23472334/how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools>
-
-### 3. Browse to the element in the `Elements` panel, then access using `Event Listener`
-
-* <http://stackoverflow.com/a/25236337/4668401>
-
 --------------------------------------------------------------------------------
 Searching
 ---------
@@ -82,3 +49,14 @@ Shortcut key
 
 or click `Esc` to open the "drawer" and then select the `search` tab, you may need
 to open the `...` in the top left corner to get to the `search` tab.
+
+-----------------------------------------------------------------------------------
+Miscellaneous
+-------------
+
+* [chrome dev tools miscellaneous](chrome-dev-misc)  
+includes
+    * Searching
+    * Disable cache
+
+
