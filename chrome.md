@@ -94,6 +94,9 @@ Essentially this involves
 
 * <http://stackoverflow.com/questions/23472334/how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools>
 
+### 3. Browse to the element in the `Elements` panel, then access using `Event Listener`
+
+* <http://stackoverflow.com/a/25236337/4668401>
 
 --------------------------------------------------------------------------------
 Searching
