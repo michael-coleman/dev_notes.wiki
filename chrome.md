@@ -76,6 +76,7 @@ an event listener is attached to a DOM element.
 top level tab. i.e.
 
 ```
+    +--------+-----------------+-----------------+------------+
     | Styles | Event Listeners | DOM Breakpoints | Properties |
                ^^^^^^^^^^^^^^^
 ```
