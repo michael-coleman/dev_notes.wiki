@@ -1,6 +1,7 @@
 [Back to home](Home) | [Back to Chrome dev tools](chrome)
 
-
+How to edit javascript in the same way you could edit HTML and CSS in dev tools
+--------------------------------------------------------------------------------
 
 * MY SO question - <http://stackoverflow.com/questions/30744802/how-can-i-recompile-and-update-javascript-in-chrome-dev-tools> 
 * Another potential answer - <https://community.sugarcrm.com/sugarcrm/topics/testing_changes_in_js_is_excruciatingly_slow_is_there_a_workaround_to_repair_rebuild>
