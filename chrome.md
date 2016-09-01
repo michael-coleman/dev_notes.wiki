@@ -72,7 +72,7 @@ how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools
 There seems to be 2 basic mechanisms to find the javascript which runs when 
 an event listener is attached to a DOM element.  
 
-1. using the `Event listener` tab in the secondary panel, within the `Elements`
+### 1. using the `Event listener` tab in the secondary panel, within the `Elements`
 top level tab. i.e.
 
 ```
@@ -82,12 +82,15 @@ top level tab. i.e.
                ^^^^^^^^^^^^^^^
 ```
 
-2. Using the debugger from within the `Sources` top level tab.  
+### 2. Setting an "Event Listener Breakpoints" in the debugger from within the `Sources` top level tab.  
 Essentially this involves 
 
 * Select `Sources` top level tab
 * Reveal the the debugger panel  
 (Sometimes this needs to be revealed by clicking this: ![](http://i.imgur.com/53u06In.png)
+* Open `Event Listener Breakpoints` 
+    * Select `mouse` or whatever group
+        * Select `onclick` or `mouseover` whatever event type
 
 * <http://stackoverflow.com/questions/23472334/how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools>
 
