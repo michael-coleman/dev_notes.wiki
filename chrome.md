@@ -2,43 +2,19 @@
 
 # Chrome - dev tools
 
-------
+------------------------------------------------------------------------------------
+Official Documentation
+----------------------
 
 * Chrome Dev Tools docs - <https://developer.chrome.com/devtools>
 
-------
+------------------------------------------------------------------------------------
+How to edit javascript in the same way you could edit HTML and CSS in dev tools
+-------------------------------------------------------------------------------
 
-## How to edit javascript in the same way you could edit HTML and CSS in dev tools
+* [How to edit javascript in the same way you could edit HTML and CSS in dev tools](chrome-dev-edit-js)
 
-* MY SO question - <http://stackoverflow.com/questions/30744802/how-can-i-recompile-and-update-javascript-in-chrome-dev-tools> 
-* Another potential answer - <https://community.sugarcrm.com/sugarcrm/topics/testing_changes_in_js_is_excruciatingly_slow_is_there_a_workaround_to_repair_rebuild>
 
-I seem to have found a way to get this to work, first need to check the following items:
-
-1. **Make sure the block of js you are trying to edit actually would be interpreted by the browser**  
-i.e. make sure:  
-    * file is not a precompiled - and unused - js  file that the browser detected and is displaying in the "source" tabs
-    * execution flow is actually going to run into the js you are looking at , especially if you are editing a block of code which will be called by some framework -where you dont understand how, when or even  *if* the code is called.
-2. **It seems you need the ability to save to disk.**  
-Not sure why this is, but it seems once you edit the source maybe chrome runs from your saved file. *more detail on this in the steps below*.
-3. Make sure you are not using chromes "pretty print" version of a file - I suspect this wont allow "on the fly" JS changes.
-4. You need to have set a break point - **before you do anything else**
-.  
-#### So once you are good with the above, heres what worked for me
-Note: you have to make these changes in this order
-
-1. **save a local copy of the JS file**  
-right click on the white space somewhere in the JS file - that is opened in "sources" tab.  
-click `save as` and specify somewhere that chrome has write access to (I tested with /tmp/mikes).  
-(Technically this step is a bit redundant as the moment you reload the browser in  the following steps, any changes you made here are lost, but I found its better to perform this step first, because if there is a problem saving the file, its better to discover the problem now, as opposed to during debug mode)
-2. set a breakpoint at a point in the script **before** your code edits.  
-3. **Reload** the page - so that debugger stops at your breakpoint.  
-4. go and **make your edits**
-5. **save the file locally** `ctrl + s`
-6. **click resume** to release the debugger
-
-Your code should now be run on the page.  
-Note: In the past I have had a message "update and recompilation succeeded" - this method does not cause that message to be displayed, but it gets the job done - i.e. it runs your edited JS!  
 
 ---------------------------------------------------------------------------------
 Delete cookies for a particular website
