@@ -82,6 +82,9 @@ top level tab. i.e.
                ^^^^^^^^^^^^^^^
 ```
 
+* <http://stackoverflow.com/a/7338319/4668401>
+* <http://stackoverflow.com/a/10262969/4668401>
+
 ### 2. Setting an "Event Listener Breakpoints" in the debugger from within the `Sources` top level tab.  
 Essentially this involves 
 
