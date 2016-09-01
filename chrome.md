@@ -9,30 +9,18 @@ Official Documentation
 * Chrome Dev Tools docs - <https://developer.chrome.com/devtools>
 
 ------------------------------------------------------------------------------------
-How to edit javascript in the same way you could edit HTML and CSS in dev tools
--------------------------------------------------------------------------------
+### How to edit javascript in the same way you could edit HTML and CSS in dev tools
+
 
 * [How to edit javascript in the same way you could edit HTML and CSS in dev tools](chrome-dev-edit-js)
 
 
 
 ---------------------------------------------------------------------------------
-Delete cookies for a particular website
----------------------------------------
+### Delete cookies for a particular website
 
 * [Delete cookies for a particular website](chrome-delete-site-cookies)
 
-* <https://techhelpkb.com/delete-cookies-in-chrome/>
-
-Basically goto
-
-* `Settings`
-* Click `Show advanced settings…` link.  
-The Settings will expand to display the **Privacy** section.
-* Click the `Content settings...`
-* locate the Cookies section. Click the `All cookies and site data…`
-* A **Content settings** modal will launch
-* click into `all cookies and site data`
 
 --------------------------------------------------------------------------------
 Disable cache (while dev tools is open)
@@ -44,10 +32,14 @@ Option is located in the settings for dev tools itself.
 * general dev discussion on disabling chrome cache - <http://stackoverflow.com/questions/5690269/disabling-chrome-cache-for-website-development> 
 
 --------------------------------------------------------------------------------
-how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools
---------------------------------------------------------------------------------
+### how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools
 
-There seems to be 2 basic mechanisms to find the javascript which runs when 
+
+* [how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools]
+(chrome-find-event-handler)
+
+
+There seems to be 2 or 3 basic mechanisms to find the javascript which runs when 
 an event listener is attached to a DOM element.  
 
 ### 1. using the `Event listener` tab in the secondary panel, within the `Elements`
