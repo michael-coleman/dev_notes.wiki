@@ -82,8 +82,8 @@ top level tab. i.e.
 Essentially this involves 
 
 * Select `Sources` top level tab
-* Bring the the debugger panel  
-(Sometimes this needs to be revealed by clicking the [!button](http://i.imgur.com/53u06In.png)
+* Reveal the the debugger panel  
+(Sometimes this needs to be revealed by clicking this: ![](http://i.imgur.com/53u06In.png)
 
 * <http://stackoverflow.com/questions/23472334/how-to-find-what-code-is-run-by-a-button-element-in-chrome-using-developer-tools>
 
