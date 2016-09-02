@@ -17,6 +17,9 @@ top level tab. i.e.
 ```
 
 * Answer based on using the `Event Listener` tab - <http://stackoverflow.com/a/10262969/4668401>
+
+> You can have a look at the "Event Listeners" panel in Chrome, it has detailed information about each listener attached to an element.
+
 * Answer based on both the `Event Listener` tab and also by setting a breakpoint, as described
 below - <http://stackoverflow.com/a/7338319/4668401>
 
