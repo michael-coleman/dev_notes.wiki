@@ -38,3 +38,14 @@ Essentially this involves
 ### 3. Browse to the element in the `Elements` panel, then access using `Event Listener`
 
 * <http://stackoverflow.com/a/25236337/4668401>
+
+From the above SO link:
+
+> You can also use Chrome's inspector to find attached events another way, as follows: 
+
+ 1. Right click on the element to inspect, or find it in the 'Elements' pane.
+ 2. Then in the 'Event Listeners' tab/pane, expand the event (eg 'click')
+ 3. Expand the various sub-nodes to find the one you want, and then look for where the 'handler' sub-node is.
+ 4. Right click the word 'function', and then click 'Show function definition'
+
+This will take you to where the handler was defined
