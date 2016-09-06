@@ -141,7 +141,9 @@ Payment Processing (online)
 PHP
 ---
 
-* [php](php) - Home - All PHP documentation
+* [php](php) - installation and configuration (core and 3rd party stuff  
+debuggers etc
+* [php language](php-language) - Language Reference
 
 ------------------------------------------------------------------------- 
 Security
