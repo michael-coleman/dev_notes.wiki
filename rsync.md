@@ -3,13 +3,6 @@
 rsync
 =====
 
-Table of contents (this is a long page)
----------------------------------------
-
-* [https://github.com/michael-coleman/dev_notes/wiki/rsync#resources--documentation](resources / documentation)
-* [File selection - determining if a file/s should be syncronised/copied]()
-
-----------------------------------------------------------------------------------------
 Resources / documentation
 --------------------------
 
@@ -18,6 +11,8 @@ Resources / documentation
 ----------------------------------------------------------------------------------------
 File selection
 --------------
+
+* [File selection](rsync-file-selection)
 
 determining if a file/s should be syncronised/copied.  
 consider a simple rsync command like:
@@ -55,23 +50,6 @@ Resuming partially completed transfers
 --------------------------------------
 
 * [resuming partially completed transfers](rsync-resuming)
-
-NOTE: rsync DOES NOT RESUME by default.  
-I believe if you want rsync to be able to resume a partially completed transfer  
-you need to do some setup / option before you run rsync.  
-<br><br>
-I suspect normally its just easier to start the process again from scratch.<br><br>
-  it will transfer the entire file/s 
-from "source_dir" - even if a partially completed transfer exists in 
-the target.
-* If a file with the same name exists in the target - it will be  
-overwritten
-IT DOES NOT SYNC BY DEFAULT 
-   
-Generally if there are partially completed files or other extraneous 
-files in target, they will remain and rsync will just keep ADD'ing files.
-
-
 
 -----------------------------------------------------------------------------------------
 
