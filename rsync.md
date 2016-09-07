@@ -39,11 +39,14 @@ e.g. `-h` would convert `154,244 bytes` to:`154.24K bytes`
 Note: the command `-vvv` supposedly give very verbose output.  
 For example if you rsync'ed a project folder and some files were not copied due to permissions reasons, rsync would return a `exit 23` code (partial transfer due to error), the `-vvv` option apparently would give an explanation of the code and save having to look up the "EXIT CODES" section in `man rsync`. However, I have found this command causes rsync to freeze/hang during the copy operation.  
 
-.  
-.  
-.  
+---------------------------------------------------------------------------
+Progress - showing progress for large or web transfers
+------------------------------------------------------
 
-### Progress - showing progress for large or web transfers
+* [showing progress for large or web transfers](rsync-show-progress)
+
+Note: this is a way to report the overall progress for the entire operation, not on an
+ individual file by file basis.  
 
 **Important - in order to get this to work properly you need to have these 3 things sorted**  
 More info on these items below
@@ -74,8 +77,10 @@ rsync -a --info=progress2 --no-inc-recursive QuoteNOW -e 'ssh -p <port#>' remote
 ONLY gives a % completion status on **individual** files  
 i.e. Without using any kind of  `--progress` option you will see a list of all the files as they are being transferred (if you use `-v` option) - but not a general overview progress % indicator 
 
-------
-## Specific use case examples
+----------------------------------------------------------------------------
+Specific use case examples
+-------------------------------
+
 
 ### you have directory: `<project-original_name>` with subdirectories and you want to simply rename the parent level folder as you copy it.
 
