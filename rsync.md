@@ -32,16 +32,18 @@ Progress - showing progress for large or web transfers
 
 * [showing progress for large or web transfers](rsync-show-progress)
 
+--------------------------------------------------------------------------------------
+Transferring files to/from remotes
+----------------------------------
+
+* [transferring files to/from remotes](rsync-remote-transferring)
+
 ----------------------------------------------------------------------------
 Specific use case examples
 -------------------------------
 
 * [renaming parent directory as you copy it](rsync-on-fly-renaming)
 * [how to exclude directories](rsync-exclude-files)
-
---------------------------------------------------------------------------------------
-
-* [transferring files to/from remotes](rsync-remote-transferring)
 
 -------------------------------------------------------------------------------
 
