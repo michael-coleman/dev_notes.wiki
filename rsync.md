@@ -51,8 +51,10 @@ For this reason, you need to make sure ONLY to make updates to the
 source!
 
 --------------------------------------------------------------------------------
-Resuming broken transfers
--------------------------
+Resuming partially completed transfers
+--------------------------------------
+
+* [resuming partially completed transfers](rsync-resuming)
 
 NOTE: rsync DOES NOT RESUME by default.  
 I believe if you want rsync to be able to resume a partially completed transfer  
