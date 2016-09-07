@@ -36,6 +36,9 @@ Progress - showing progress for large or web transfers
 Specific use case examples
 -------------------------------
 
+* [renaming parent directory as you copy it](rsync-on-fly-renaming)
+
+
 
 ### you have directory: `<project-original_name>` with subdirectories and you want to simply rename the parent level folder as you copy it.
 
@@ -61,6 +64,8 @@ Which is saying: *make a new unix file object `<project-new_name>` and put the *
 .  
 .  
 .  
+--------------------------------------------------------------------------------------
+
 
 ### Copy/synch files from a **remote** server directory to a local directory
 
