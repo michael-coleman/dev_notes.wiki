@@ -80,7 +80,9 @@ It seems if you already have a private SSH key setup on your server, rsync will 
 * Also here is digital ocean **how-to-copy-files-with-rsync-over-ssh tutorial**- <https://www.digitalocean.com/community/tutorials/how-to-copy-files-with-rsync-over-ssh>  
 .  
 .  
-.  
+
+* [how to exclude directories](rsync-exclude-files)
+
 ### How to exclude directories
 
 If you had web project and you didnt want to include the `tmp` folders, e.g. with simple invoices, this command nicely leaves all the file and folders underneath the `/tmp` folder, but leaves the `tmp` folder itself.
