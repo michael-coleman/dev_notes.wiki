@@ -44,9 +44,12 @@ https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#dont-type-your-pass
 
 > It’s important to note that when you do a fetch that brings down new remote-tracking branches, you don’t automatically have local, editable copies of them. In other words, in this case, you don’t have a new serverfix branch – you only have an origin/serverfix pointer that you can’t modify.
 
-NOTE: that Scott Chacon seems to call the local read only reference branches, 
+NOTE: that Scott Chacon seems to call the local read only reference branches:  
+*remote-tracking branches*  
 
-> remote-tracking branches
+#### also see video on this
+
+Git\ Tutorial\ -\ Remotes-Tracking\ remote\ branches-I1U6ZWjAuyo.mp4
 
 
 -------------------------------------------------------------------------------------------
@@ -89,7 +92,12 @@ e.g. after I run
     % git branch -vv
     * master 4fecb1c [gh_dev_notes/master: ahead 2] Merge remote-tracking branch 'gh_dev_notes/master'
 
-**Git maps `git push|pull` to the remote?? does it - it seems like more of a default "remote" thing than a default branch**
+#### Git maps `git push|pull` to the remote?? 
+does it - it seems like more of a default "remote" thing than a default branch**  
+I think whether or not the plain `git pull | push` commands will automatically 
+a specific remote will probably be a combination **what branch branch you are checked  
+out to, and what remote that belongs to, as well as whether it has a remote tracking  
+branch**.  
    
     % git push|pull
     Username for 'https://github.com'
@@ -127,10 +135,10 @@ Also as of `git 1.8.3` you can get the tracked upstream branch highlighted in bl
 
 * Source - <http://stackoverflow.com/a/16162827/6309>
 
-see [git-scm book docs for more details](http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
+see [git-scm book docs for more details]
+(http://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)
 
 ---------------------------------------------------------------------------
-
 Adding tracking between a local and remote branch
 -------------------------------------------------
 basic synopsis - I assume this is operating on the assumption you need to be checked out on the local branch and you pass the remote branch as an argument to `git branch` 
