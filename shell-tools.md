@@ -81,10 +81,9 @@ function gls() {
 
 * [nmap](nmap)
 
-------
-
+--------------------------------------------------------------------------------
 ps
-==
+--
 
 show a terminal shell's process tree including children?
 
@@ -92,13 +91,19 @@ show a terminal shell's process tree including children?
 
 * see my [unix.stackechange question](http://unix.stackexchange.com/questions/264522/how-can-i-show-a-terminal-shells-process-tree-including-children)
 
------------------
-## rsync
+------------------------------------------------------------------------------
+rsync
+------
 
 * [rsync](rsync) 
 
-----------
+------------------------------------------------------------------------------
+tar
+---
 
+* [tar usage](tar)
+
+------------------------------------------------------------------------------
 tr
 ----
 
@@ -111,13 +116,13 @@ example to produce random password
 
     < /dev/urandom tr -dc '[:alnum:]\n' | head -c 10; echo
 
----------
-## wget
+-----------------------------------------------------------------------------
+wget
+----
 
 wget how to direct output to `/dev/null` ? - in case I dont want to save downloaded files ?
 
----------
-
+-------------------------------------------------------------------------------
 xdg-open
 ---------
 
