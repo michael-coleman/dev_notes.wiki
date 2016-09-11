@@ -10,7 +10,7 @@ Note: it seems `git branch` command uses a "/" between `<remote>` and `<branch>`
 List out all branches the repo has - local and remote etc
 -----------------------------------------------------
 
-    git branch -a
+    git branch -avv
 
 * for more info try: `git branch -h`
 
