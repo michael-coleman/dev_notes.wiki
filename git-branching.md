@@ -15,7 +15,6 @@ List out all branches the repo has - local and remote etc
 * for more info try: `git branch -h`
 
 -----------------------------------------------------------------------------
-
 Create a local version of remote tracking branch
 ------------------------------------------------
 
@@ -37,6 +36,18 @@ Alternative commands
 * `git checkout REMOTE_TRACKING_BRANCHNAME` - [explanation](http://stackoverflow.com/a/34036978/4668401)  
 
 I asked a question on stackoverflow which explains this alot - <http://stackoverflow.com/questions/34036421/how-can-i-checkout-to-a-remote-tracking-branch-in-git>  
+
+### git book info on fetching remote branches then creating local copies
+
+from:  
+https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches#dont-type-your-password-every-time-MYUQhpSOIx
+
+> It’s important to note that when you do a fetch that brings down new remote-tracking branches, you don’t automatically have local, editable copies of them. In other words, in this case, you don’t have a new serverfix branch – you only have an origin/serverfix pointer that you can’t modify.
+
+NOTE: that Scott Chacon seems to call the local read only reference branches, 
+
+> remote-tracking branches
+
 
 -------------------------------------------------------------------------------------------
 What is tracking?
