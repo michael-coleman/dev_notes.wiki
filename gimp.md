@@ -86,3 +86,16 @@ dragging off side of window) you need to have the `move` tool selected first.
 ![](http://www.gimpchat.com/files/53_move-guidelines.png)
 
 * reference - <http://gimpchat.com/viewtopic.php?f=8&t=6912>
+
+--------------------------------------------------------------------------------
+Layer Masks
+------------
+
+From beginning GIMP by Akanna Peck
+
+> To the right of the layer preview is the Layer mask preview (if there is a layer
+mask).  
+A mask controls which part of the layer is visible. Most layers don't have masks,  
+but when a mask does exist, wherever it is white, the layer is visible. Where the  
+mask is black, the layer will be invisible (transparent) even if that part of the
+layer has something in it.
