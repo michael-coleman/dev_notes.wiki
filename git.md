@@ -31,6 +31,12 @@ Bare repositories
 
 * [Add tracking between a local and remote branch](https://github.com/michael-coleman/dev_notes/wiki/git-branching#adding-tracking-between-a-local-and-remote-branch)
 
+also in this page:
+
+* fetch remote branch and tags (refs) to create local read-only references
+to remote branches
+* create local editable copies of those remote reference branches
+
 ---------------------------------------------------------------
 
 Git concepts and definitions
