@@ -78,7 +78,7 @@ e.g. after I run
     % git branch -vv
     * master 4fecb1c [gh_dev_notes/master: ahead 2] Merge remote-tracking branch 'gh_dev_notes/master'
 
-**Git maps `git push|pull` to the remote**
+**Git maps `git push|pull` to the remote?? does it - it seems like more of a default "remote" thing than a default branch**
    
     % git push|pull
     Username for 'https://github.com'
