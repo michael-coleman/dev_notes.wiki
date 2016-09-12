@@ -36,3 +36,9 @@ drwxrwxrwt 19 root    root     12K Sep 12 10:56 ..
 -rw-r--r--  1 michael michael  75K Aug  5 08:39 htop_2.0.1-1ubuntu1_amd64.deb
 -rw-r--r--  1 michael michael  498 Aug  5 08:06 md5sums
 ```
+
+in this instance it seems extracting `<archive.tar.gz>`  is similar to "ar" tar  
+dumps output and you have to handle output youself
+		
+		    mkdir -v <archive_dir>
+		    tar xvf <archive.tar.gz> -C <archive_dir>
