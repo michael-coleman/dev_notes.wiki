@@ -41,8 +41,8 @@ In this instance it seems extracting `<archive.tar.gz>`  is similar to "ar" tar
 dumps output and you have to handle output yourself (is this just a `.deb` package  
 thing)
 		
-		    mkdir -v <archive_dir>
-		    tar xvf <archive.tar.gz> -C <archive_dir>
+		    mkdir -v <output_dir>
+		    tar xvf <archive.tar.gz> -C <output_dir>
 
 example
 
