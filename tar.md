@@ -37,8 +37,9 @@ drwxrwxrwt 19 root    root     12K Sep 12 10:56 ..
 -rw-r--r--  1 michael michael  498 Aug  5 08:06 md5sums
 ```
 
-in this instance it seems extracting `<archive.tar.gz>`  is similar to "ar" tar  
-dumps output and you have to handle output youself
+In this instance it seems extracting `<archive.tar.gz>`  is similar to "ar" tar  
+dumps output and you have to handle output yourself (is this just a `.deb` package  
+thing)
 		
 		    mkdir -v <archive_dir>
 		    tar xvf <archive.tar.gz> -C <archive_dir>
