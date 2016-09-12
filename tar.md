@@ -4,7 +4,7 @@
 tar
 ===
 
-Note: it seems in this circumstance (only with `.deb` packages), the command `tar -xvf <archive>` will dump
+Note: it seems in this circumstance (only with `.deb` packages?), the command `tar -xvf <archive>` will dump
 the files into the current directory
 
 ```
