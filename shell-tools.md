@@ -13,8 +13,15 @@ alias -p will print all the assigned aliases - this will show the format, for if
 alias -p
 ```
 
-------
-## curl (command line curl)
+-----------------------------------------------------------------------------------
+awk
+----
+
+* [awk](awk) - my notes on using awk
+
+------------------------------------------------------------------------------------
+curl (command line curl)
+-------------------------
 
 * [command line curl](command-line-curl)
 
