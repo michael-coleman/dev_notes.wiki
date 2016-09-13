@@ -3,7 +3,35 @@
 Awk
 ===
 
+This example comes from this SO post where my answer was deleted
+http://stackoverflow.com/questions/39202326/sum-numbers-in-lines-grouped-in-blocks-with-headers-with-bash-and-awk
 
+### How can I get the sum of the numbers for each host 
+(without using temporary files)
+
+```
+Assuming I have the following example output:
+
+    Node hostabc foofoofoo
+            1 foo
+            1 ...
+            1 ...
+            1 ...
+            1 ...
+            5 ...
+    Node hostcde ...
+            1 ...
+            10 ...
+
+How can I get the sum of the numbers for each host (without using temporary files, and using Bash and AWK only)?
+
+For example:
+
+    hostabc		10
+    hostcde		11
+```
+
+Answer:
 
 ```
 #!/bin/bash
