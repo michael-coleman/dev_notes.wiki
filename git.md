@@ -96,12 +96,6 @@ Git concepts and definitions
     * using `vimdiff` as git mergetool
     * resolving merge conflicts
 
--------------------------------------------------------------------------------
-
-git - miscellaneous
------------------
-
-* [Git commit to wrong branch fix](https://gist.github.com/adomasbc/95b3d049dd9884cc1b8b)
 
 --------------------------------------------------------------------------------
 
@@ -150,3 +144,14 @@ or there is an actual command dedicated to this:
 #### Showing status/overview's for local and remote branches
 
 * [Showing status/overview's for local and remote branches](https://github.com/michael-coleman/dev_notes/wiki/git-remotes#showing-statusoverviews-for-local-and-remote-branches)
+
+
+-------------------------------------------------------------------------------
+miscellaneous
+-----------------
+
+* [Git commit to wrong branch fix](https://gist.github.com/adomasbc/95b3d049dd9884cc1b8b)
+
+### Pull new updates from original GitHub repository into forked GitHub repository
+
+* http://stackoverflow.com/questions/3903817/pull-new-updates-from-original-github-repository-into-forked-github-repository/3903835#3903835
