@@ -156,4 +156,5 @@ miscellaneous
 
 * http://stackoverflow.com/questions/3903817/pull-new-updates-from-original-github-repository-into-forked-github-repository/3903835#3903835
 * http://stackoverflow.com/questions/39483034/maintaining-a-branch-that-syncing-with-upstream#39483565
-* https://git-scm.com/book/en/v2/Git-Branching-Rebasing
+* This re-covers the basics of the `git rebase` operation itself  
+https://git-scm.com/book/en/v2/Git-Branching-Rebasing
