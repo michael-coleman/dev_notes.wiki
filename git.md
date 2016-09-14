@@ -155,3 +155,4 @@ miscellaneous
 ### Pull new updates from original GitHub repository into forked GitHub repository
 
 * http://stackoverflow.com/questions/3903817/pull-new-updates-from-original-github-repository-into-forked-github-repository/3903835#3903835
+* http://stackoverflow.com/questions/39483034/maintaining-a-branch-that-syncing-with-upstream#39483565
