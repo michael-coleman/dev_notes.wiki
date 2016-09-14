@@ -98,7 +98,7 @@ Git concepts and definitions
 
 -------------------------------------------------------------------------------
 
-git miscellaneous
+git - miscellaneous
 -----------------
 
 * [Git commit to wrong branch fix](https://gist.github.com/adomasbc/95b3d049dd9884cc1b8b)
@@ -122,6 +122,18 @@ you know to watch out for its use in the wild or other people suggesting it.
 #### git-behaviour-regarding-physical-files-vs-datadiff-objects
 
 * [git-behaviour-regarding-physical-files-vs-datadiff-objects](https://github.com/michael-coleman/dev_notes/wiki/git-push.md#git-behaviour-regarding-physical-files-vs-datadiff-objects)
+
+----------------------------------------------------------------------------------
+`git pull`
+-----------
+
+### `git pull --rebase`
+
+
+* [simple example of git rebase]
+(https://www.derekgourlay.com/blog/git-when-to-merge-vs-when-to-rebase/) 
+* [git book - rebase]
+(https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 
 -------------------------------------------------------------------------------
 
