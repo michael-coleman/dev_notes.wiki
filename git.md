@@ -124,16 +124,21 @@ you know to watch out for its use in the wild or other people suggesting it.
 * [git-behaviour-regarding-physical-files-vs-datadiff-objects](https://github.com/michael-coleman/dev_notes/wiki/git-push.md#git-behaviour-regarding-physical-files-vs-datadiff-objects)
 
 ----------------------------------------------------------------------------------
-`git pull`
+Rebasing
 -----------
-
-### `git pull --rebase`
-
 
 * [simple example of git rebase]
 (https://www.derekgourlay.com/blog/git-when-to-merge-vs-when-to-rebase/) 
 * [git book - rebase]
 (https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
+
+Note: it seems rebasing can be achieved, by 
+
+    git pull --rebase
+
+or there is an actual command dedicated to this:
+
+    git rebase
 
 -------------------------------------------------------------------------------
 
