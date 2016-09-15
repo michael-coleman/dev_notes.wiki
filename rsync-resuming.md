@@ -14,7 +14,7 @@ see my comment
 (but I verified this by testing anyway)
 
 
-> It seems newer versions of rsync: *version 3.1.1  protocol version 31*  default to  deleting the temporary (e.g. `.TheFileYouAreSending.lRWzDC`) partially transferred files. IIRC the older versions behaved as per this answer, by default a failed transfer leaves a `.TheFileYouAreSending.lRWzDC` type file. Nowadays it seems rsync cleans up after itself. Which makes sense, if those temporary files can't be used for a resume operation, then they are just clutter really. See `man rsync | less '+/By default, rsync will delete'`  
+> It seems newer versions of rsync: *version 3.1.1  protocol version 31*  default to  deleting the temporary (e.g. `.TheFileYouAreSending.lRWzDC`) partially transferred files. IIRC the older versions behaved as per this answer, by default a failed transfer used to leave a `.TheFileYouAreSending.lRWzDC` type file. Nowadays it seems rsync cleans up after itself. Which makes sense, if those temporary files can't be used for a resume operation, then they are just clutter really. See `man rsync | less '+/By default, rsync will delete'`  
 
 -------------------------------------------------------------------------------
 partial and target file naming - concepts
