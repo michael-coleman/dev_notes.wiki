@@ -6,6 +6,12 @@ Resuming partially completed transfers
 * The GO TO answer on this subject  
 http://unix.stackexchange.com/questions/48298/can-rsync-resume-after-being-interrupted
 
+**Takeaway** - `--append-verify` should probably be used if you want to resume
+a transfer.  
+But as per the answer, `--append | --append-verify` only works if `--partial`
+was used to prevent the creation of the `.TheFileYouAreSending.lRWzDC` type
+files.  
+
 -------------------------------------------------------------------------------
 partial and target file naming - concepts
 ---------------------------------------------------
