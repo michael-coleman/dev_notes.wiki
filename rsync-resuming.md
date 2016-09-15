@@ -3,6 +3,20 @@
 Resuming partially completed transfers
 =========================================
 
+-------------------------------------------------------------------------------
+partial and target file naming - concepts
+---------------------------------------------------
+
+Default behaviour is that partially copied files are saved in their
+target folders with names like:
+`.TheFileYouAreSending.lRWzDC`.  
+When a transfer fails and `--partial` is not set, this hidden file will
+remain in the target folder under this cryptic name.  
+This is probably what you want as it is immediately obvious it represents
+a "broken" file.
+
+--------------------------------------------------------------------------------------
+
 NOTE: rsync DOES NOT RESUME by default.  
 I believe if you want rsync to be able to resume a partially completed transfer  
 you need to do some setup / option before you run rsync.  
