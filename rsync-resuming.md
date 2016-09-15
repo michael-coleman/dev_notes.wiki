@@ -3,6 +3,9 @@
 Resuming partially completed transfers
 =========================================
 
+* The GO TO answer on this subject  
+http://unix.stackexchange.com/questions/48298/can-rsync-resume-after-being-interrupted
+
 -------------------------------------------------------------------------------
 partial and target file naming - concepts
 ---------------------------------------------------
