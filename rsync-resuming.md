@@ -32,3 +32,38 @@ IT DOES NOT SYNC BY DEFAULT
 Generally if there are partially completed files or other extraneous 
 files in target, they will remain and rsync will just keep ADD'ing files.
 
+-----------------------------------------------------------------------
+Resuming partially completed transfers
+--------------------------------------
+To enable rsync to resume a transfer you MUST SET THIS UP BEFORE THE
+FAILURE, i.e. you
+
+* MUST enable an option to use the "normal" filename on the destination
+  this is because if you run rsync in its "resume" mode with --append 
+  or --append-verify, it will ignore any files with the
+  "partially completed" format, i.e. `.i_didnt_complete.lRWzDC`
+
+so RIGHT AT THE OUTSET you need anticipate and setup resume with
+
+* --partial
+* --append
+* --append-verify
+  
+then to resume a failed transfer, simply add 
+
+* --append 
+* --append-verify 
+
+### how does --append-verify work
+From `man rsync` 
+--append presumes that the data that already exists on the receiving 
+side is identical with the start of the file on the sending side.
+therefore you run the risk that the source file has changed.
+
+--append-verify supposedly performs a checksum hash on each block of each 
+file and if they differ it will send the missing blocks, so like 
+--append it only send the differing pieces but because also verifies
+the two files are identical.  
+Obviously there is extra computational and network data exchange as 
+each block needs to be hashed and the results sent back to the source.
+From testing its seems to work ok. 
