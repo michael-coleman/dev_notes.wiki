@@ -146,6 +146,9 @@ debuggers etc
 * [php language](php-language) - Language Reference
 * [php how to guides](php-how-to) - Tasks that can't be placed in a single
 category because they involve multiple aspects of PHP
+* [php miscellaneous](php-misc)  
+Includes:
+    * online PHP fiddles 
 
 ------------------------------------------------------------------------- 
 Security
