@@ -45,3 +45,10 @@ Browser (desktop and mobile) Viewport
 
 * <https://developers.google.com/speed/docs/insights/ConfigureViewport#overview>
 * Lon Hosford explanation - <https://www.youtube.com/watch?v=5xFRFBW-jwQ>
+
+-------------------------------------------------------------------------
+Preprocessors - LESS and SASS
+-----------------------------
+
+* Handy tool for naming variables  
+http://chir.ag/projects/name-that-color/#
