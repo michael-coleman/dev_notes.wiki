@@ -108,7 +108,6 @@ branch**.
 * When branches are tracking deleting the local one and pushing the deletion to remote will delete the remote branch as well?
 
 --------------------------------------------------------------------------------------------
-
 How can I tell which branches are tracking and which are not?
 ------------------------------------------------------------
 note: this is pretty messed up, but its the best answer I know of 
@@ -141,7 +140,18 @@ see [git-scm book docs for more details]
 ---------------------------------------------------------------------------
 Adding tracking between a local and remote branch
 -------------------------------------------------
-basic synopsis - I assume this is operating on the assumption you need to be checked out on the local branch and you pass the remote branch as an argument to `git branch` 
+
+Quick answer, **checkout to the local branch you want to set tracking to**, then use:
+
+    git branch --set
+                    ^ you can use <Tab> here 
+
+using zsh completion in this way, zsh  will complete the option AND the option  
+argument to:
+
+    git branch --set-upstream-to=origin/master
+
+Note: As per usual git considers the branch you are checked out on to be the local branch "implied argument" and you pass the remote branch as an argument to `git branch` 
 
     git branch [--set-upstream | --track | --no-track] [-l] [-f] <branchname> [<start-point>]
     or
