@@ -42,8 +42,7 @@ already, i.e.
 and also
 
 ```
-% tree .git/refs                                                            test_master:test_git_fetch_workflow/.
-.git/refs
+% tree .git/refs
 ├── heads
 │   └── test_master
 ├── remotes
