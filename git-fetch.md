@@ -27,4 +27,16 @@ If I run this command
                                     |      tracking branch, based on this remote
                                     `---- branch
 
-i.e.
+i.e. a new branch will be created, if there wasn't a `.....::refs/remotes/upstream/woozle_wozzle`
+already, i.e.
+
+    % git fetch upstream +refs/heads/master:refs/remotes/upstream/woozle_wozzle
+    From https://github.com/tmux-plugins/tmux-continuum
+     * [new branch]      master     -> upstream/woozle_wozzle
+    %
+    % git branch -avv
+    * test_master                    499b6a7 [upstream/master] Merge pull re.....
+     remotes/upstream/master        499b6a7 Merge pull re....
+     remotes/upstream/woozle_wozzle 499b6a7 Merge pull re.......
+
+
