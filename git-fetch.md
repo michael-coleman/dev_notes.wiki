@@ -27,7 +27,7 @@ If I run this command
                                     |      tracking branch, based on this remote
                                     `---- branch
 
-i.e. a new branch will be created, if there wasn't a `.....::refs/remotes/upstream/woozle_wozzle`
+i.e. a new **remote tracking** branch will be created, if there wasn't a `.....::refs/remotes/upstream/woozle_wozzle`
 already, i.e.
 
     % git fetch upstream +refs/heads/master:refs/remotes/upstream/woozle_wozzle
@@ -39,4 +39,18 @@ already, i.e.
      remotes/upstream/master        499b6a7 Merge pull re....
      remotes/upstream/woozle_wozzle 499b6a7 Merge pull re.......
 
+and also
 
+```
+% tree .git/refs                                                            test_master:test_git_fetch_workflow/.
+.git/refs
+├── heads
+│   └── test_master
+├── remotes
+│   └── upstream
+│       ├── master
+│       └── woozle_wozzle
+└── tags
+    ├── v1.0.0
+    ├── v2.0.0
+```
