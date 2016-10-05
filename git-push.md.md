@@ -9,6 +9,7 @@ pushing to a remote for the first time
 When you push a newly created local branch the remote branch wont exist.  
 This is even the case for the `master` branch ,e.g. if you ran `git branch` (to list out 
 the branches) inside an initialised `--bare` repo you will get nothing.  
+(and github and bitbucket repo's are `--bare` style).
 Therefore when pushing these new branches the following needs to be done 
 
 * **checkout** to the branch you want `push`'ed to remote
