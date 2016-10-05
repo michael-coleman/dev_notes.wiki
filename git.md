@@ -158,3 +158,7 @@ miscellaneous
 * http://stackoverflow.com/questions/39483034/maintaining-a-branch-that-syncing-with-upstream#39483565
 * This re-covers the basics of the `git rebase` operation itself  
 https://git-scm.com/book/en/v2/Git-Branching-Rebasing
+
+### Writing good commit messages
+
+* http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
