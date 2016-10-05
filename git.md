@@ -162,3 +162,4 @@ https://git-scm.com/book/en/v2/Git-Branching-Rebasing
 ### Writing good commit messages
 
 * http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+* http://chris.beams.io/posts/git-commit/
