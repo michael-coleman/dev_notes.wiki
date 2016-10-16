@@ -20,6 +20,8 @@ Free photography resources
 * <http://www.pexels.com/>
 * <http://thestocks.im/> - **Good** - website which has indexed sites with free images! 
 * <https://www.flickr.com/creativecommons/by-2.0/tags/> - flickr , some photo licenses are royalty free
+    * [creative commons attribution examples for non-standard uses]
+         (http://creativecommons.org.au/content/attributingccmaterials.pdf)
 * <http://www.gratisography.com/>
 
 ### Free image sites - that require signups
