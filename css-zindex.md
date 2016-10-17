@@ -9,7 +9,11 @@ An element even if it has a z index of -1,000,000 will never go further behind i
 
 ### When are new "initial stacking contexts" created?
 
+see:  
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Positioning/Understanding_z_index/The_stacking_context
+
 A stacking context is formed, anywhere in the document, by any element which is either
+
 
 * the root element (HTML),
 * positioned (absolutely or relatively) with a z-index value other than "auto",
