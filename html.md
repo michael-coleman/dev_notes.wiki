@@ -10,7 +10,8 @@ This page gives an explanation of the format used, i.e.
 
 * *numeric character reference* and  
 * *character entity reference* and 
-* a reference list
+* a reference list  
+https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references#Character_entity_references_in_HTML
  
 https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references  
 e.g.
