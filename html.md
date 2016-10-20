@@ -6,8 +6,12 @@ HTML
 Using HTML entities and unicode characters
 -----------------------------------------------
 
-This page give and explanation of the format used, i.e. *numeric character reference* and  
-*character entity reference*:  
+This page gives an explanation of the format used, i.e. 
+
+* *numeric character reference* and  
+* *character entity reference* and 
+* a reference list
+ 
 https://en.wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references  
 e.g.
 
