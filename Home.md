@@ -92,6 +92,14 @@ Grunt
 * [Grunt Task Runner](grunt)
 
 ------------------------------------------------------------------------------
+HTML
+----
+
+* [HTML](html)  
+contains
+    * resources for using HTML entities and unicode characters
+
+------------------------------------------------------------------------------
 Javascript
 ----------
 
