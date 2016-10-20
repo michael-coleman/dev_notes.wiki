@@ -31,3 +31,11 @@ In contrast, a **character entity reference** refers to a character by the **nam
 
 e.g. `&raquo;` or `&nbsp;`  
 where name is the case-sensitive name of the entity. The semicolon is required.
+
+--------------------------------------------------------------------------------------
+HTML and unicode
+-----------------
+
+https://en.wikipedia.org/wiki/Unicode_and_HTML
+
+
