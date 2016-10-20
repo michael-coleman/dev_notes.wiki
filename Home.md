@@ -48,7 +48,7 @@ Bash utilities and scripting
 
 ------
 
-## CSS & HTML
+## CSS
 
 * [CSS](css) - technical aspects of CSS & LESS
     * References on structuring/organising CSS and HTML
