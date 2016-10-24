@@ -1,7 +1,7 @@
 [back to home](Home) | [Back to css](css)
 
-z index
-=======
+z index - and general stacking order of HTML elements
+=====================================================
 
 Learning resources
 ------------------
