@@ -3,6 +3,12 @@
 z index
 =======
 
+Learning resources
+------------------
+
+* MDN Guide:  
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Positioning/Understanding_z_index
+
 Introduction
 --------------
 Z-index can be set on any **positioned element** and has three possible values:
