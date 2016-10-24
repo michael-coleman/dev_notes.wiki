@@ -33,7 +33,7 @@ Organising CSS
 z index
 --------
 
-* [z index](css-zindex)
+* [z index - and general stacking order of HTML elements](css-zindex)
 
 ----------------------------------------------------------------
 Browser (desktop and mobile) Viewport
