@@ -6,7 +6,7 @@ z index
 Learning resources
 ------------------
 
-* MDN Guide:  
+* MDN Guide article on how z-index and related concepts work:  
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Positioning/Understanding_z_index
 
 Introduction
