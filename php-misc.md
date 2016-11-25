@@ -17,7 +17,8 @@ When using a clean url + front controller pattern the following problems occur:
 
 ### Major problems
 
-* **The install is no longer "drag and drop"**  
+* **The install is no longer "drag and drop"**  - and its definitely not drag and drop
+into **any directory** (within the doc root) - like a page controller is.  
 Admittedly, the app install probably won't be totally "drag and drop" anyway, but at least
 a page controller will get you to a wordpress style "install page" where the app can 
 provide  "error" messages and feedback - which is hugely encouraging.  
@@ -26,14 +27,24 @@ installation, you and your team members will be in the dark about install, unles
 have a properly maintained shell script that does setup. but even then: 
     * the shell script won't be very portable to other team members
     * its more work to write and maintain the shell code
-* Because its so difficult/impossible to try match the - redirect containing -virtual server by port
- or IP address (e.g. what if your development laptop get a DHCP assigned IP address) you usually end
+ 
+Its impossible to try match the - redirect containing - virtual server by  IP address  
+(e.g. what if your development laptop gets a DHCP assigned IP address) so you usually end
 up using `hostname` for the virtual server selection, this means:
 * you have to do a domain redirect via `/etc/hosts` which in turn means
     * you can't view the development site and the production side simultaneously
     * you have to deal with problems related to caching of the `/etc/hosts` configs
     * because the browser address bar shows an identical url for the production and
       development servers, you never know which website you are looking at!  
+* It should be possible to use a `listen <wildcard IP:specific port number>` for 
+selection of the - redirect containing - virtual server, this could work for 
+    * incoming mobile requests
+    * and local requests
+
+* you will have a non-standard hardcoded virtual server config containing hardcoded  
+(document) `root` `path/to/application/dir`.  
+    * this means you have to put the project into the exact directory matching 
+the hard coded document `root` - **and not change any part of the path**
 
 ### Minor problems
 
