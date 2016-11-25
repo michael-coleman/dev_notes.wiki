@@ -33,7 +33,7 @@ have a properly maintained shell script that does setup. but even then:
 **always** be called, and therefore may not be re-usable for requests made to URL's
 which you can't easily rewrite, e.g. requests made from the google auth API.
 * * the app won't be portable across webservers - i.e. it will
-only work on nginx and not apache etc
+only work on nginx and not apache, local PHP cli servers etc
 
 ### General considerations
 
