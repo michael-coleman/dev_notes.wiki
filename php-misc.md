@@ -37,16 +37,18 @@ up using `hostname` for the virtual server selection, this means:
     * you can't view the development site and the production side simultaneously
     * you have to deal with problems related to caching of the `/etc/hosts` configs
     * because the browser address bar shows an identical url for the production and
-      development servers, you never know which website you are looking at!  
+      development sites, its difficult to know which website you are looking at!  
 * It should be possible to use a `listen <wildcard IP:specific port number>` for 
 selection of the - redirect containing - virtual server, this could work for 
     * incoming mobile requests
     * and local requests
 
-* you will have a non-standard hardcoded virtual server config containing hardcoded  
-(document) `root` `path/to/application/dir`.  
-    * this means you have to put the project into the exact directory matching 
+* but you will still have a non-standard hardcoded virtual server config containing 
+    * hardcoded (document) `root` `path/to/application/dir`.  
+        * this means you have to put the project into the exact directory matching 
 the hard coded document `root` - **and not change any part of the path**
+     * non-standard port to have to use and remember
+
 
 ### Minor problems
 
