@@ -22,8 +22,8 @@ into **any directory** (within the doc root) - like a page controller is.
 Admittedly, the app install probably won't be totally "drag and drop" anyway, but at least
 a page controller will get you to a wordpress style "install page" where the app can 
 provide  "error" messages and feedback - which is hugely encouraging.  
-With URL rewrites you must have a virtual server configured to perform the internal redirect, during 
-installation, you and your team members will be in the dark about install, unless you
+With URL rewrites, during the install, you and your team members will be in the dark 
+until properly configured virtual is setup. Unless you
 have a properly maintained shell script that does setup. but even then: 
     * the shell script won't be very portable to other team members
     * its more work to write and maintain the shell code
