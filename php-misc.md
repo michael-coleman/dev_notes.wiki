@@ -56,7 +56,8 @@ and you can't use `myapp.com/blog/2010/september/announcements`
 
 ### Minor problems
 
-#### non-obvious / slightly confusing relationship between clean URI's and file paths 
+#### non-obvious / slightly confusing relationship between clean URI's which are just a string
+ and file paths folders which are hierarchical. 
 
 e.g. for:
 
@@ -70,7 +71,27 @@ document file: `changepassword.xcf` and put it in folder
 `/app_project/assets/wireframes/accounts/changepassword` and you do something similar for a view,
 and then you find that this makes you think the clean URI `accounts/changepassword` also relates
 to a folder/file arrangement but it doesn't its essentially just a string - that looks like a folder
-and file - although admittedly - I don't think this is a real problem. i.e. you might be confused for
+and file.
+where files and folders would have a hierarchy like:
+
+    └── wireframes
+        ├── existing_views
+        │   ├── rate--process_rate_category_form.xcf
+        │   └── root.xcf
+        └── proposed_views
+            ├── rate
+            │   ├── item_builder--display_form_2.xcf
+            │   ├── item_builder--display_form_3.xcf
+            │   └── item_builder--display_results.xcf
+            └── root_url--work_item_builder--form_1.xcf
+
+whereas clean urls are just a collection of strings in the same namespace, e.g.
+
+    ├── item_builder--display_form_2.xcf
+    ├── item_builder--display_form_3.xcf
+    ├── item_builder--display_results.xcf
+
+ i.e. you might be confused for
  a minute when you go to find a controller, but then you remember that the controller for that URL is
  basically a method: `changepassword` in the controller classes `accounts`
 
@@ -80,9 +101,9 @@ And also to the reconciliation between controller class, URL and page content.
 i.e. the codeigniter style URLs are not too bad as the controller always is hard coded to the URL.  
 So you can then say, this controller class will be responsible for this **group** of URL's.
 but the laravel controller classes could be any thing as they are totally disconnected.  
-With the laravel architecture, I ended up getting caught up in the idea of the controller
-class + methods being responsibly for some category of task, e.g, *this class will be used to
-manage user accounts* when thats totally wrong. The correct thinking should be:
+With the laravel architecture, I ended up getting caught up in the object oriented ideas, like the controller
+class + methods being responsibly for some category of task or "thing", e.g, *this class will be used to
+manage user accounts* when . The correct thinking should be:
 
 > this controller+method is used to handle this this URL - i.e. this IS the PHP for this
 URL.
