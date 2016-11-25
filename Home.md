@@ -157,6 +157,7 @@ category because they involve multiple aspects of PHP
 * [php miscellaneous](php-misc)  
 Includes:
     * online PHP fiddles 
+    * "clean URL + front controller" vs. page controllers
 
 ------------------------------------------------------------------------- 
 Security
