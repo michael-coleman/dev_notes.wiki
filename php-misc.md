@@ -24,8 +24,16 @@ provide  "error" messages and feedback - which is hugely encouraging.
 With URL rewrites you must have a virtual server configured to perform the internal redirect, during 
 installation, you and your team members will be in the dark about install, unless you
 have a properly maintained shell script that does setup. but even then: 
-    * the shell script won't be very portable
+    * the shell script won't be very portable to other team members
     * its more work to write and maintain the shell code
+* Because its so difficult/impossible to try match the - redirect containing -virtual server by port
+ or IP address (e.g. what if your development laptop get a DHCP assigned IP address) you usually end
+up using `hostname` for the virtual server selection, this means:
+* you have to do a domain redirect via `/etc/hosts` which in turn means
+    * you can't view the development site and the production side simultaneously
+    * you have to deal with problems related to caching of the `/etc/hosts` configs
+    * because the browser address bar shows an identical url for the production and
+      development servers, you never know which website you are looking at!  
 
 ### Minor problems
 
