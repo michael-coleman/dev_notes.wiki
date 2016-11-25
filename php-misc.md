@@ -81,6 +81,10 @@ i.e. the codeigniter style URLs are not too bad as the controller always is hard
 So you can then say, this controller class will be responsible for this **group** of URL's.
 but the laravel controller classes could be any thing as they are totally disconnected.  
 .  
+What I like about the page controller method, is that because the file name for the controller
+code **is the URL** its very obvious that this PHP controller code is specific to this 
+URL.
+
 I think the URL should just match what the content is, in a way that's obvious to the user,
 
 
