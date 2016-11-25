@@ -17,17 +17,23 @@ When using a clean url + front controller pattern the following problems occur:
 
 ### Major problems
 
-* you must have a virtual server configured to perform the internal redirect, during 
+* **The install is no longer "drag and drop"**  
+Admittedly, the app install probably won't be totally "drag and drop" anyway, but at least
+a page controller will get you to a wordpress style "install page" where the app can 
+provide  "error" messages and feedback - which is hugely encouraging.  
+With URL rewrites you must have a virtual server configured to perform the internal redirect, during 
 installation, you and your team members will be in the dark about install, unless you
-have a properly maintained shell script that does setup. but even then, the shell script
-won't be portable and neither will the app be portable across webservers - i.e. it will
-only work on nginx and not apache etc
+have a properly maintained shell script that does setup. but even then: 
+    * the shell script won't be very portable
+    * its more work to write and maintain the shell code
 
 ### Minor problems
 
 * An init component that is written on the assumption it will
 **always** be called, and therefore may not be re-usable for requests made to URL's
 which you can't easily rewrite, e.g. requests made from the google auth API.
+* * the app won't be portable across webservers - i.e. it will
+only work on nginx and not apache etc
 
 ### General considerations
 
