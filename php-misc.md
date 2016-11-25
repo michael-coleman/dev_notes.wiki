@@ -27,6 +27,8 @@ until properly configured virtual is setup. Unless you
 have a properly maintained shell script that does setup. but even then: 
     * the shell script won't be very portable to other team members
     * its more work to write and maintain the shell code
+
+#### ON the issue of selecting the virtual server
  
 Its impossible to try match the - redirect containing - virtual server by  IP address  
 (e.g. what if your development laptop gets a DHCP assigned IP address) so you usually end
