@@ -74,6 +74,7 @@ to a folder/file arrangement but it doesn't its essentially just a string - that
 and file.
 where files and folders would have a hierarchy like:
 
+```
     └── wireframes
         ├── existing_views
         │   ├── rate--process_rate_category_form.xcf
@@ -84,12 +85,15 @@ where files and folders would have a hierarchy like:
             │   ├── item_builder--display_form_3.xcf
             │   └── item_builder--display_results.xcf
             └── root_url--work_item_builder--form_1.xcf
+```
 
 whereas clean urls are just a collection of strings in the same namespace, e.g.
 
+```
     ├── item_builder--display_form_2.xcf
     ├── item_builder--display_form_3.xcf
     ├── item_builder--display_results.xcf
+```
 
  i.e. you might be confused for
  a minute when you go to find a controller, but then you remember that the controller for that URL is
