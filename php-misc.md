@@ -69,10 +69,10 @@ e.g. you want to make a wireframe for a URL `myapp.com/accounts/changepassword`,
 document file: `changepassword.xcf` and put it in folder 
 `/app_project/assets/wireframes/accounts/changepassword` and you do something similar for a view,
 and then you find that this makes you think the clean URI `accounts/changepassword` also relates
-to a folder/file arrangement but it doesn't - although admittedly - I don't think this is a real
-problem - i.e. you might be confused for a minute when you go to find a controller, but then 
-you remember that the controller for that URL is basically a method: `changepassword` in the controller
-classes `accounts`
+to a folder/file arrangement but it doesn't its essentially just a string - that looks like a folder
+and file - although admittedly - I don't think this is a real problem. i.e. you might be confused for
+ a minute when you go to find a controller, but then you remember that the controller for that URL is
+ basically a method: `changepassword` in the controller classes `accounts`
 
 #### non-obvious / slightly confusing relationship between controller class name for URL and content
 As it applies to naming controllers and finding them, knowing only the URL.  
