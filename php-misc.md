@@ -80,14 +80,22 @@ And also to the reconciliation between controller class, URL and page content.
 i.e. the codeigniter style URLs are not too bad as the controller always is hard coded to the URL.  
 So you can then say, this controller class will be responsible for this **group** of URL's.
 but the laravel controller classes could be any thing as they are totally disconnected.  
-.  
+With the laravel architecture, I ended up getting caught up in the idea of the controller
+class + methods being responsibly for some category of task, e.g, *this class will be used to
+manage user accounts* when thats totally wrong. The correct thinking should be:
+
+> this controller+method is used to handle this this URL - i.e. this IS the PHP for this
+URL.
+And therefore the class name is just a downstream consequence of what ever the URL naming/grouping
+is, and probably should not be the other way around, where the URL naming is a downstream consequence
+of what classes you've written.
+
+I think the URL should just match what the content is, ideally in a way that's obvious to the 
+user and outside world in general e.g. google bot.
+
 What I like about the page controller method, is that because the file name for the controller
 code **is the URL** its very obvious that this PHP controller code is specific to this 
 URL.
-
-I think the URL should just match what the content is, in a way that's obvious to the user,
-
-
 
 * An init component that is written on the assumption it will
 **always** be called, and therefore may not be re-usable for requests made to URL's
