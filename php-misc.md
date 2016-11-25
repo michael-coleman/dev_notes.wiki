@@ -54,10 +54,14 @@ the hard coded document `root` - **and not change any part of the path**
 e.g. you can't use `myapp.com/contact`, it has to be `myapp.com/static/contact`
 and you can't use `myapp.com/blog/2010/september/announcements`
 
-#### URL paths can  not easily  be matched by assets related to that URL
+#### non-obvious / slightly confusing relationship between clean URI's file paths used for assets
 
 e.g. wireframes and UI flow diagrams
 
+#### non-obvious / slightly confusing relationship between controller class name for URL and content
+As it applies to naming controllers and finding them, knowing only the URL.  
+i.e. the codeigniter style URLs are not too bad as the controller always is hard coded to the URL, 
+but the laravel controller classes could be any  thing as they are totally disconnected.
 
 ### Minor problems
 
