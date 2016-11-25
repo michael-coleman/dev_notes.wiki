@@ -23,7 +23,7 @@ Admittedly, the app install probably won't be totally "drag and drop" anyway, bu
 a page controller will get you to a wordpress style "install page" where the app can 
 provide  "error" messages and feedback - which is hugely encouraging.  
 With URL rewrites, during the install, you and your team members will be in the dark 
-until properly configured virtual is setup. Unless you
+until properly configured virtual server is setup. Unless you
 have a properly maintained shell script that does setup. but even then: 
     * the shell script won't be very portable to other team members
     * its more work to write and maintain the shell code
@@ -49,8 +49,18 @@ selection of the - redirect containing - virtual server, this could work for
 the hard coded document `root` - **and not change any part of the path**
      * non-standard port to have to use and remember
 
+#### non-flexible url structure
+
+e.g. you can't use `myapp.com/contact`, it has to be `myapp.com/static/contact`
+and you can't use `myapp.com/blog/2010/september/announcements`
+
+#### URL paths can  not easily  be matched by assets related to that URL
+
+e.g. wireframes and UI flow diagrams
+
 
 ### Minor problems
+
 
 * An init component that is written on the assumption it will
 **always** be called, and therefore may not be re-usable for requests made to URL's
