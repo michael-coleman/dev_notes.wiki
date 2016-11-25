@@ -54,16 +54,35 @@ the hard coded document `root` - **and not change any part of the path**
 e.g. you can't use `myapp.com/contact`, it has to be `myapp.com/static/contact`
 and you can't use `myapp.com/blog/2010/september/announcements`
 
-#### non-obvious / slightly confusing relationship between clean URI's file paths used for assets
+### Minor problems
 
-e.g. wireframes and UI flow diagrams
+#### non-obvious / slightly confusing relationship between clean URI's and file paths 
+
+e.g. for:
+
+* assets
+    * wireframes and 
+    * UI flow diagrams  
+* views
+
+e.g. you want to make a wireframe for a URL `myapp.com/accounts/changepassword`, so you create a XCF
+document file: `changepassword.xcf` and put it in folder 
+`/app_project/assets/wireframes/accounts/changepassword` and you do something similar for a view,
+and then you find that this makes you think the clean URI `accounts/changepassword` also relates
+to a folder/file arrangement but it doesn't - although admittedly - I don't think this is a real
+problem - i.e. you might be confused for a minute when you go to find a controller, but then 
+you remember that the controller for that URL is basically a method: `changepassword` in the controller
+classes `accounts`
 
 #### non-obvious / slightly confusing relationship between controller class name for URL and content
 As it applies to naming controllers and finding them, knowing only the URL.  
-i.e. the codeigniter style URLs are not too bad as the controller always is hard coded to the URL, 
-but the laravel controller classes could be any  thing as they are totally disconnected.
+And also to the reconciliation between controller class, URL and page content.
+i.e. the codeigniter style URLs are not too bad as the controller always is hard coded to the URL.  
+So you can then say, this controller class will be responsible for this **group** of URL's.
+but the laravel controller classes could be any thing as they are totally disconnected.  
+.  
+I think the URL should just match what the content is, in a way that's obvious to the user,
 
-### Minor problems
 
 
 * An init component that is written on the assumption it will
