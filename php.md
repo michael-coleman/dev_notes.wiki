@@ -104,12 +104,6 @@ CURL
 * [curl](php-curl) 
 
 ------------------------------------------------------------------------------
-Dealing with Dates and Time in PHP - including timezone and locale info
-------------------------------------------------------------------------
-
-* [php-dates-time](php-dates-time) - Currently also includes **locale** and **timezone** info
-
-------------------------------------------------------------------------------
 Running PHP from the command line
 ---------------------------------
 
