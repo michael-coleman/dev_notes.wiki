@@ -153,13 +153,13 @@ PHP
 * [php](php) - installation and configuration (core and 3rd party stuff  
 debuggers etc
 * [php architecture](php-architecture) - Application architecture
-Includes:
+    * Includes:
     * "clean URL + front controller" vs. page controllers
 * [php language](php-language) - Language Reference
 * [php how to guides](php-how-to) - Tasks that can't be placed in a single
 category because they involve multiple aspects of PHP
 * [php miscellaneous](php-misc)  
-Includes:
+    * Includes:
     * online PHP fiddles 
 
 ------------------------------------------------------------------------- 
