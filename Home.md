@@ -152,7 +152,7 @@ PHP
 
 * [php](php) - installation and configuration (core and 3rd party stuff  
 debuggers etc
-* [php architechture](php-architecture) - Application architecture
+* [php architecture](php-architecture) - Application architecture
 * [php language](php-language) - Language Reference
 * [php how to guides](php-how-to) - Tasks that can't be placed in a single
 category because they involve multiple aspects of PHP
