@@ -149,6 +149,7 @@ Payment Processing (online)
 PHP
 ---
 
+* [php](php-architecture) - Application architecture
 * [php](php) - installation and configuration (core and 3rd party stuff  
 debuggers etc
 * [php language](php-language) - Language Reference
