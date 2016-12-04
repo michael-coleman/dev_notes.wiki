@@ -155,7 +155,10 @@ debuggers etc
 * [php architecture](php-architecture) - Application architecture
     * Includes:
     * "clean URL + front controller" vs. page controllers
-* [php language](php-language) - Language Reference
+* [php language and builtins](php-language) - Language Reference
+    * for example includes
+    * array manipulation
+    * working with dates and time
 * [php how to guides](php-how-to) - Tasks that can't be placed in a single
 category because they involve multiple aspects of PHP
 * [php miscellaneous](php-misc)  
