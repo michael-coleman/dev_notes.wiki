@@ -29,3 +29,9 @@ echo current($array), PHP_EOL ;
 echo key($array), PHP_EOL ;
 
 ```
+
+------------------------------------------------------------------------------
+Dealing with Dates and Time in PHP - including timezone and locale info
+------------------------------------------------------------------------
+
+* [php-dates-time](php-dates-time) - Currently also includes **locale** and **timezone** info
