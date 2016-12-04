@@ -1,4 +1,4 @@
-[Back to home](Home) | [Back to PHP](php)
+[home](Home) | | [PHP](php) | [PHP language and builtins](php-language)
 
 # Dealing with Dates and Time in PHP - including timezone and locale info
 
