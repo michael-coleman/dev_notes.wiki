@@ -4,6 +4,12 @@ PHP Language Reference
 ======================
 
 
+CURL
+----
+
+* [curl](php-curl) 
+
+------------------------------------------------------------------------
 Dealing with Dates and Time in PHP - including timezone and locale info
 ------------------------------------------------------------------------
 
