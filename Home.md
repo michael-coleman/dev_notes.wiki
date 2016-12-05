@@ -150,8 +150,8 @@ PHP
 ---
 
 
-* [php](php) - installation and configuration (core and 3rd party stuff  
-debuggers etc
+* [php - Setting up](php) - installation, configuration, error reporting,  
+debuging, running from command line etc
 * [php architecture](php-architecture) - Application architecture
     * Includes:
     * "clean URL + front controller" vs. page controllers
