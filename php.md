@@ -3,13 +3,6 @@
 PHP - Setting up
 ================
 
-
-PHP learning and reference resources
--------------------------------------
-
-* <http://php.net>
-
--------------------------------------------------------------------------------
 Installation and configuration
 ------------------------------
 
