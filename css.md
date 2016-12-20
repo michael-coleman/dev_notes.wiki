@@ -46,6 +46,13 @@ Browser (desktop and mobile) Viewport
 * <https://developers.google.com/speed/docs/insights/ConfigureViewport#overview>
 * Lon Hosford explanation - <https://www.youtube.com/watch?v=5xFRFBW-jwQ>
 
+--------------------------------------------------------------------------
+
+Floats
+-------
+
+* https://www.w3.org/TR/CSS2/visuren.html#propdef-float
+
 -------------------------------------------------------------------------
 Preprocessors - LESS and SASS
 -----------------------------
