@@ -51,7 +51,7 @@ Browser (desktop and mobile) Viewport
 Floats
 -------
 
-* https://www.w3.org/TR/CSS2/visuren.html#propdef-float
+* https://www.w3.org/TR/CSS2/visuren.html#floats
 
 -------------------------------------------------------------------------
 Preprocessors - LESS and SASS
