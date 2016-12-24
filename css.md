@@ -52,6 +52,7 @@ Floats
 -------
 
 * https://www.w3.org/TR/CSS2/visuren.html#floats
+* https://www.smashingmagazine.com/2007/05/css-float-theory-things-you-should-know/
 
 -------------------------------------------------------------------------
 Preprocessors - LESS and SASS
