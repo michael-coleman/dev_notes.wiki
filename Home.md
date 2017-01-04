@@ -150,7 +150,7 @@ PHP
 ---
 
 
-* [php - Setting up](php) - installation, configuration, error reporting,  
+* [php - Setting up](php-setting-up) - installation, configuration, error reporting,  
 debuging, running from command line etc
 * [php architecture](php-architecture) - Application architecture
     * Includes:
