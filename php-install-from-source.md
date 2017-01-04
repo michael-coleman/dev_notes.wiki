@@ -10,8 +10,7 @@ Compiling PHP from source
 Setting up systemd unitfile to start php-fpm on reboot
 -------------------------------------------------------
 
-copy pre-generated file `php-src/sapi/fpm/php-fpm.service` to systemd unit file folder
-
+copy pre-generated file `php-src/sapi/fpm/php-fpm.service` to systemd unit file folder 
 i.e.
 
     cp /usr/local/src/php-src/sapi/fpm/php-fpm.service /lib/systemd/system/php-fpm.service
@@ -20,4 +19,4 @@ i.e.
 
     sudo systemctl enable php-fpm.service
 
-**make sure to comment out/disable the "prevent `/tmp` use as well**
+**make sure to comment out/disable the "prevent `/tmp`" use as well**
