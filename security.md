@@ -61,7 +61,6 @@ Iptables (netfilter)
 #### General usage
 
 * [modifying iptables rules](modifying-iptables) - General use of and configuring iptables
-* [Saving iptables rules](persisting-rules) - allowing iptables rules on reboot
 
 #### Specific scenarios
 
