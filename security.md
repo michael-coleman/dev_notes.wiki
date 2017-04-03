@@ -55,7 +55,7 @@ Iptables (netfilter)
 
 
 #### General introduction and overview
-* [introduction ufw and iptables](iptables-ufw-overview) - general intro iptables AND ufw
+
 * [Introduction to iptables](iptables-introduction) - general introduction to iptables itself
 
 #### General usage
