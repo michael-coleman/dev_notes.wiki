@@ -59,7 +59,6 @@ Iptables (netfilter)
 
 #### Specific scenarios
 
-* [Port forwarding with iptables](iptables-portforwarding) - e.g. packet hits filewall at port 1000 and you want to direct it to an apache webserver listening on port 80 (behind the firewall)
 * [Iptables - blocking countries](iptables-deny-countries)
 * Rate limiting using iptables
     * [Rate limiting - debian article](http://www.debian-administration.org/article/187/Using_iptables_to_rate-limit_incoming_connections) - external Link to 10yr old  article - havent confirmed it works yet
