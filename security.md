@@ -53,11 +53,6 @@ Aide can also be installed on Ubuntu through apt-get
 Iptables (netfilter)
 ---------------------
 
-
-#### General introduction and overview
-
-* [Introduction to iptables](iptables-introduction) - general introduction to iptables itself
-
 #### General usage
 
 * [modifying iptables rules](modifying-iptables) - General use of and configuring iptables
