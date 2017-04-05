@@ -159,9 +159,5 @@ or (on ubuntu)
 
     sudo service nginx configtest
  
-------
-## nginx template configs
-
-* [nginx templates](nginx-templates)
 
 
