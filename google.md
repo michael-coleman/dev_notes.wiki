@@ -7,10 +7,20 @@ Google
 Search operators
 -------------------
 
+### Resources (documentation style)
+
 * <https://support.google.com/websearch/answer/2466433?hl=en>
 * <http://www.googleguide.com/advanced_operators_reference.html>
 
-Also
+### Resources (Tutorial)
+
+* Daniel Russell's "Power Searching With Google" tutorials:
+    * [Youtube channel](https://www.youtube.com/channel/UCnUG1pZExvfGKFNJZC9s8Dw)
+
+I found out about the above page from here:  
+<http://musingsaboutlibrarianship.blogspot.co.nz/2015/10/6-common-misconceptions-when-doing.html>
+
+### Operators
 
 filetype:<type> e.g.
 
