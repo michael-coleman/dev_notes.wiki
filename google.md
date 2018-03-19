@@ -16,7 +16,8 @@ Search operators
 
 * Daniel Russell's "Power Searching With Google" tutorials:
     * [Youtube channel](https://www.youtube.com/channel/UCnUG1pZExvfGKFNJZC9s8Dw)
-    * PSWG Channel doesn't have a playlist for lessons, so here is [PSWG channel with `lesson` search filter applied](https://www.youtube.com/channel/UCnUG1pZExvfGKFNJZC9s8Dw/search?query=lesson)
+    * PSWG Channel doesn't have a playlist for lessons, so here is  
+[PSWG channel with `lesson` search filter applied](https://www.youtube.com/channel/UCnUG1pZExvfGKFNJZC9s8Dw/search?query=lesson)
 
 I found out about the above page from here:  
 <http://musingsaboutlibrarianship.blogspot.co.nz/2015/10/6-common-misconceptions-when-doing.html>
